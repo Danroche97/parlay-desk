@@ -412,13 +412,17 @@ def main():
 
         def hist_tag(kind, label):
             """Does a durable situational trend back this bet or argue against it?"""
-            for h in history:
+            # strongest trend first, so a weak one never hides a strong one that disagrees
+            for h in sorted(history, key=lambda x: -abs(x["rate"] - 0.5)):
                 if not h["lean"]:
                     continue
-                if kind == "total" and h["key"] in ("wind_10_14", "wind_15_19", "wind_20", "cold", "division"):
+                if kind == "total" and (h["key"].startswith("wind_") or h["key"].startswith("total_")
+                                        or h["key"] in ("cold", "division")):
                     agree = label.startswith("Under") == (h["lean"] == "under")
+                    others = [x for x in history if x["lean"] and x is not h and x["stat"] == "over" and x["lean"] != h["lean"]]
                     return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: "
-                            f"{'unders' if h['lean'] == 'under' else 'overs'} {round(100 * (1 - h['rate'] if h['lean'] == 'under' else h['rate']))}% in spots like this"}
+                            f"{'unders' if h['lean'] == 'under' else 'overs'} {round(100 * (1 - h['rate'] if h['lean'] == 'under' else h['rate']))}% in spots like this"
+                            + (" (another trend points the other way)" if others else "")}
                 if kind == "spread" and h["key"].startswith("fav_"):
                     is_fav = line_num(label.split(" ")[-1]) is not None and line_num(label.split(" ")[-1]) < 0
                     agree = is_fav == (h["lean"] == "for")

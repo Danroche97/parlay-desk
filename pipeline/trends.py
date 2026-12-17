@@ -73,6 +73,11 @@ def situations(games, through_season):
         ("cold", "over", "Outdoor, under 25°F", outdoor & (g.temp < 25)),
         ("dome", "over", "Dome or closed roof", g.roof.isin(["dome", "closed"])),
         ("division", "over", "Division games", g.div_game == 1),
+        ("total_low", "over", "Totals of 38 or less", g.total_line <= 38),
+        ("total_mid_low", "over", "Totals of 38.5-41.5", (g.total_line > 38) & (g.total_line <= 41.5)),
+        ("total_mid", "over", "Totals of 42-49.5", (g.total_line > 41.5) & (g.total_line <= 49.5)),
+        ("total_high", "over", "Totals of 50-53.5", (g.total_line > 49.5) & (g.total_line <= 53.5)),
+        ("total_very_high", "over", "Totals of 54 or more", g.total_line >= 54),
         ("fav_0_3", "fav_cover", "Favorites of 3 or less", (g["size"] > 0) & (g["size"] <= 3)),
         ("fav_3_7", "fav_cover", "Favorites of 3.5-7", (g["size"] > 3) & (g["size"] <= 7)),
         ("fav_7_10", "fav_cover", "Favorites of 7.5-10", (g["size"] > 7) & (g["size"] <= 10)),
@@ -129,7 +134,7 @@ def notes_for(game_lines, wx, roof, div_game, sit):
     def add(key, text):
         s = sit.get(key)
         if s and s["rate"] is not None:
-            out.append({"key": key, "lean": s["lean"], "rate": s["rate"], "n": s["n"],
+            out.append({"key": key, "stat": s["stat"], "lean": s["lean"], "rate": s["rate"], "n": s["n"],
                         "text": text.format(r=round(100 * s["rate"]), u=round(100 * (1 - s["rate"])), n=s["n"],
                                             e=round(100 * (s["early"] or 0)), rc=round(100 * (s["recent"] or 0)))})
     if roof == "outdoor" and wx and not wx.get("error") and wx.get("wind") is not None:
@@ -139,6 +144,12 @@ def notes_for(game_lines, wx, roof, div_game, sit):
             add(k, "Wind like this: since 2010, unders hit {u}% of the time ({n} games; overs {e}% in 2010-17, {rc}% since).")
         if wx.get("temp") is not None and wx["temp"] < 25:
             add("cold", "Under 25°F: overs have hit {r}% since 2010 ({n} games).")
+    tl = game_lines.get("total")
+    if tl is not None:
+        k = ("total_low" if tl <= 38 else "total_mid_low" if tl <= 41.5 else "total_mid" if tl <= 49.5
+             else "total_high" if tl <= 53.5 else "total_very_high")
+        if k != "total_mid":
+            add(k, "Totals set this " + ("low" if tl <= 41.5 else "high") + ": overs have hit {r}% since 2010 ({n} games).")
     if div_game:
         add("division", "Division game: overs have hit {r}% since 2010 ({n} games).")
     hs = game_lines.get("home_spread")
