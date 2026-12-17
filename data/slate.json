@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-17T21:44+00:00",
+ "built": "2026-12-17T21:59+00:00",
  "data_through_week": 14,
  "params": {
   "sd_total": 13.16,
@@ -44,9 +44,9 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 60.5,
-    "wind": 4.4,
-    "gusts": 8.5,
+    "temp": 60.1,
+    "wind": 3.9,
+    "gusts": 8.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -337,18 +337,18 @@
    "injuries": {
     "home": [
      {
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Knee",
-      "role": "12% of targets"
-     },
-     {
       "name": "Riq Woolen",
       "pos": "CB",
       "status": "Out",
       "detail": "Quadriceps",
       "role": ""
+     },
+     {
+      "name": "Darius Cooper",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Knee",
+      "role": "12% of targets"
      },
      {
       "name": "Kelee Ringo",
@@ -735,16 +735,16 @@
     }
    },
    "projection": {
-    "home_pts": 25.5,
+    "home_pts": 25.8,
     "away_pts": 17.9,
-    "total": 43.4,
-    "margin": 7.6
+    "total": 43.6,
+    "margin": 7.9
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.9,
+    "diff": 1.1,
     "strength": "No real edge",
-    "p": 0.515
+    "p": 0.519
    },
    "total_why": [
     {
@@ -758,10 +758,6 @@
     {
      "text": "Greg Dulcich (TE, 15% of targets) is Questionable",
      "pts": -0.1
-    },
-    {
-     "text": "Christian Watson (WR, 22% of targets) is Questionable",
-     "pts": -0.2
     },
     {
      "text": "Tucker Kraft (TE, 15% of targets) is Injured Reserve",
@@ -787,13 +783,6 @@
    "injuries": {
     "home": [
      {
-      "name": "Christian Watson",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "",
-      "role": "22% of targets"
-     },
-     {
       "name": "Josh Jacobs",
       "pos": "RB",
       "status": "Questionable",
@@ -813,6 +802,13 @@
       "status": "Questionable",
       "detail": "Toe",
       "role": ""
+     },
+     {
+      "name": "Micah Parsons",
+      "pos": "DE",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
      }
     ],
     "away": [
@@ -828,13 +824,6 @@
       "pos": "S",
       "status": "Questionable",
       "detail": "Groin",
-      "role": ""
-     },
-     {
-      "name": "Josh Uche",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Hand",
       "role": ""
      },
      {
@@ -1210,6 +1199,13 @@
       "role": ""
      },
      {
+      "name": "Jevon Holland",
+      "pos": "S",
+      "status": "Questionable",
+      "detail": "Shoulder - AC Joint",
+      "role": ""
+     },
+     {
       "name": "Darnell Mooney",
       "pos": "WR",
       "status": "Questionable",
@@ -1228,13 +1224,6 @@
       "pos": "WR",
       "status": "Questionable",
       "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Francis Mauigoa",
-      "pos": "OT",
-      "status": "Questionable",
-      "detail": "Shoulder",
       "role": ""
      }
     ],
@@ -1614,8 +1603,8 @@
     "total": 42.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -329.0,
-    "away_ml": 266.0,
+    "home_ml": -327.0,
+    "away_ml": 264.0,
     "open": {
      "home_spread": -3.5,
      "total": 45.5
@@ -1875,18 +1864,18 @@
    "injuries": {
     "home": [
      {
-      "name": "Antonio Williams",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Knee - Meniscus",
-      "role": "14% of targets"
-     },
-     {
       "name": "Amik Robertson",
       "pos": "CB",
       "status": "Questionable",
       "detail": "Ankle",
       "role": ""
+     },
+     {
+      "name": "Antonio Williams",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Knee - Meniscus",
+      "role": "14% of targets"
      },
      {
       "name": "Colson Yankoff",
@@ -2248,14 +2237,14 @@
    "lines": {
     "book": "DraftKings",
     "home_spread": -3.0,
-    "home_spread_odds": -106.0,
+    "home_spread_odds": -114.0,
     "away_spread": 3.0,
-    "away_spread_odds": -114.0,
-    "total": 42.5,
-    "over_odds": -113.0,
-    "under_odds": -106.0,
-    "home_ml": -161.0,
-    "away_ml": 136.0,
+    "away_spread_odds": -105.0,
+    "total": 41.5,
+    "over_odds": -115.0,
+    "under_odds": -105.0,
+    "home_ml": -168.0,
+    "away_ml": 142.0,
     "open": {
      "home_spread": -3.0,
      "total": 43.5
@@ -2263,15 +2252,15 @@
    },
    "projection": {
     "home_pts": 20.8,
-    "away_pts": 22.3,
-    "total": 43.1,
-    "margin": -1.4
+    "away_pts": 22.5,
+    "total": 43.4,
+    "margin": -1.7
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.6,
+    "diff": 1.9,
     "strength": "No real edge",
-    "p": 0.513
+    "p": 0.534
    },
    "total_why": [
     {
@@ -2279,23 +2268,19 @@
      "pts": 45.0
     },
     {
-     "text": "Bhayshul Tuten (RB, 48% of carries) is Questionable",
-     "pts": -0.1
-    },
-    {
      "text": "Trevor Lawrence (QB, Starting QB, worth 5.4 pts over a backup) is Questionable",
      "pts": -1.3
     },
     {
-     "text": "Parker Washington (WR, 21% of targets) is Questionable",
-     "pts": -0.2
+     "text": "Bhayshul Tuten (RB, 48% of carries) is Questionable",
+     "pts": -0.1
     },
     {
      "text": "Xavier Hutchinson (WR, 17% of targets) is Questionable",
      "pts": -0.1
     },
     {
-     "text": "The total opened at 43.5 and has moved down to 42.5: the betting market leans under (news, weather or sharp money)",
+     "text": "The total opened at 43.5 and has moved down to 41.5: the betting market leans under (news, weather or sharp money)",
      "pts": 0
     }
    ],
@@ -2339,13 +2324,6 @@
     ],
     "away": [
      {
-      "name": "Bhayshul Tuten",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": "48% of carries"
-     },
-     {
       "name": "Trevor Lawrence",
       "pos": "QB",
       "status": "Questionable",
@@ -2353,11 +2331,11 @@
       "role": "Starting QB, worth 5.4 pts over a backup"
      },
      {
-      "name": "Parker Washington",
-      "pos": "WR",
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
       "status": "Questionable",
-      "detail": "Shoulder - AC Joint",
-      "role": "21% of targets"
+      "detail": "Ankle",
+      "role": "48% of carries"
      },
      {
       "name": "Antonio Johnson",
@@ -2371,6 +2349,13 @@
       "pos": "LB",
       "status": "Questionable",
       "detail": "Neck",
+      "role": ""
+     },
+     {
+      "name": "Jalen McLeod",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Concussion",
       "role": ""
      }
     ]
@@ -3357,8 +3342,8 @@
     "total": 37.5,
     "over_odds": -110.0,
     "under_odds": -110.0,
-    "home_ml": -598.0,
-    "away_ml": 445.0,
+    "home_ml": -599.0,
+    "away_ml": 446.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
@@ -3549,10 +3534,10 @@
    "odds": -870.0,
    "eligible": false,
    "p_market": 0.8621,
-   "p_model": 0.73,
-   "p": 0.8555,
+   "p_model": 0.7366,
+   "p": 0.8558,
    "agree": true,
-   "why": "Model win chance: GB 73%"
+   "why": "Model win chance: GB 74%"
   },
   {
    "game": "SEA @ PHI",
@@ -3588,11 +3573,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -598.0,
+   "odds": -599.0,
    "eligible": false,
-   "p_market": 0.8236,
+   "p_market": 0.8239,
    "p_model": 0.7216,
-   "p": 0.8185,
+   "p": 0.8188,
    "agree": true,
    "why": "Model win chance: KC 72%"
   },
@@ -3602,11 +3587,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TB ML",
-   "odds": -329.0,
+   "odds": -327.0,
    "eligible": false,
-   "p_market": 0.7373,
+   "p_market": 0.736,
    "p_model": 0.5977,
-   "p": 0.7303,
+   "p": 0.7291,
    "agree": true,
    "why": "Model win chance: TB 60%"
   },
@@ -4163,6 +4148,20 @@
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
+   "kind": "moneyline",
+   "label": "HOU ML",
+   "odds": -168.0,
+   "eligible": false,
+   "p_market": 0.6027,
+   "p_model": 0.4466,
+   "p": 0.5949,
+   "agree": false,
+   "why": "Model win chance: HOU 45%"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
    "kind": "prop",
    "label": "Xavier Hutchinson Under 3.5 Receptions",
    "odds": -167.0,
@@ -4292,20 +4291,6 @@
    "p": 0.5861,
    "agree": true,
    "why": "Typical game 2.5 (13 games, weighted avg 3.2)"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "HOU ML",
-   "odds": -161.0,
-   "eligible": false,
-   "p_market": 0.5928,
-   "p_model": 0.4546,
-   "p": 0.5859,
-   "agree": false,
-   "why": "Model win chance: HOU 45%"
   },
   {
    "game": "CHI @ BUF",
@@ -5413,6 +5398,20 @@
    "why": "Typical game 1.3 (13 games, weighted avg 1.7)"
   },
   {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.5108,
+   "p_model": 0.5564,
+   "p": 0.5336,
+   "agree": true,
+   "why": "Model total: 43.4"
+  },
+  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -6051,6 +6050,20 @@
    "game": "MIA @ GB",
    "game_id": "401873133",
    "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.5341,
+   "p": 0.5187,
+   "agree": true,
+   "why": "Model total: 43.6"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
    "kind": "prop",
    "label": "Savion Williams Under 8.5 Rush yds",
    "odds": -120.0,
@@ -6211,34 +6224,6 @@
    "p": 0.5153,
    "agree": true,
    "why": "Typical game 24.9 (12 games, weighted avg 28.5; BAL allows 58 TE receiving yards/game vs 53 avg (x1.05))"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "JAX +3",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5087,
-   "p_model": 0.6386,
-   "p": 0.5152,
-   "agree": true,
-   "why": "Model margin: HOU -1.4"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.5266,
-   "p": 0.5149,
-   "agree": true,
-   "why": "Model total: 43.4"
   },
   {
    "game": "ATL @ WAS",
@@ -6464,20 +6449,6 @@
    "p": 0.5134,
    "agree": true,
    "why": "Typical game 20.6 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; NE allows 166 WR receiving yards/game vs 149 avg (x1.06))"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.5187,
-   "p": 0.5132,
-   "agree": true,
-   "why": "Model total: 43.1"
   },
   {
    "game": "ATL @ WAS",
@@ -6989,20 +6960,6 @@
    "why": "Typical game 1.7 (13 games, weighted avg 2.6; MIA allows 6 QB rushing yards/game vs 16 avg (x0.70))"
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "MIA +13.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.6807,
-   "p": 0.5101,
-   "agree": true,
-   "why": "Model margin: GB +7.6"
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -7135,6 +7092,20 @@
    "p": 0.5098,
    "agree": true,
    "why": "Typical game 23.7 (12 games, weighted avg 29.4; DAL allows 45 TE receiving yards/game vs 53 avg (x0.93))"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "MIA +13.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.6735,
+   "p": 0.5097,
+   "agree": true,
+   "why": "Model margin: GB +7.9"
   },
   {
    "game": "DAL @ LA",
@@ -11609,6 +11580,20 @@
    "why": "Typical game 36.0 (13 games, weighted avg 46.9; DET allows 69 RB rushing yards/game vs 93 avg (x0.87))"
   },
   {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "HOU -3",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.3539,
+   "p": 0.502,
+   "agree": false,
+   "why": "Model margin: HOU -1.7"
+  },
+  {
    "game": "MIA @ GB",
    "game_id": "401873133",
    "day": "Sunday",
@@ -14890,6 +14875,20 @@
    "p": 0.4981,
    "agree": false,
    "why": "Typical game 14.1 (8 games, weighted avg 14.8; LV allows 118 RB rushing yards/game vs 93 avg (x1.13))"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "JAX +3",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.6461,
+   "p": 0.498,
+   "agree": true,
+   "why": "Model margin: HOU -1.7"
   },
   {
    "game": "MIA @ GB",
@@ -19439,6 +19438,20 @@
    "why": "Typical game 15.0 (6 games, weighted avg 14.2; DET allows 71 TE receiving yards/game vs 53 avg (x1.17))"
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "GB -13.5",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.3265,
+   "p": 0.4903,
+   "agree": false,
+   "why": "Model margin: GB +7.9"
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -19541,20 +19554,6 @@
    "p": 0.49,
    "agree": false,
    "why": "Typical game 23.5 (8 games, weighted avg 27.0; last 3 games 15.3 vs 29.0 season (cold streak, not weighted extra); GB allows 15 QB rushing yards/game vs 16 avg (x0.97))"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "GB -13.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.3193,
-   "p": 0.4899,
-   "agree": false,
-   "why": "Model margin: GB +7.6"
   },
   {
    "game": "BAL @ PIT",
@@ -20096,20 +20095,6 @@
    "why": "Typical game 31.0 (12 games, weighted avg 42.3; JAX allows 66 RB rushing yards/game vs 93 avg (x0.86))"
   },
   {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.4813,
-   "p": 0.4868,
-   "agree": false,
-   "why": "Model total: 43.1"
-  },
-  {
    "game": "ATL @ WAS",
    "game_id": "401873127",
    "day": "Sunday",
@@ -20365,34 +20350,6 @@
    "why": "Typical game 13.5 (5 games, weighted avg 15.9; snap share 44% last 2 games vs 28% season; JAX allows 33 TE receiving yards/game vs 53 avg (x0.82))"
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.4734,
-   "p": 0.4851,
-   "agree": false,
-   "why": "Model total: 43.4"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "HOU -3",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4913,
-   "p_model": 0.3614,
-   "p": 0.4848,
-   "agree": false,
-   "why": "Model margin: HOU -1.4"
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -20556,6 +20513,20 @@
    "p": 0.4819,
    "agree": false,
    "why": "Typical game 10.2 (13 games, weighted avg 12.5; ARI allows 31 RB receiving yards/game vs 32 avg (x0.99))"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.4659,
+   "p": 0.4813,
+   "agree": false,
+   "why": "Model total: 43.6"
   },
   {
    "game": "BAL @ PIT",
@@ -21191,6 +21162,20 @@
    "p": 0.4672,
    "agree": true,
    "why": "Typical game 3.4 (13 games, weighted avg 4.3)"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4892,
+   "p_model": 0.4436,
+   "p": 0.4664,
+   "agree": false,
+   "why": "Model total: 43.4"
   },
   {
    "game": "NYJ @ ARI",
@@ -22298,20 +22283,6 @@
    "why": "Model total: 50.4"
   },
   {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "JAX ML",
-   "odds": 136.0,
-   "eligible": true,
-   "p_market": 0.4072,
-   "p_model": 0.5454,
-   "p": 0.4141,
-   "agree": true,
-   "why": "Model win chance: JAX 55%"
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -22444,6 +22415,20 @@
    "p": 0.4058,
    "agree": false,
    "why": "Typical game 3.0 (9 games, weighted avg 3.6)"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "JAX ML",
+   "odds": 142.0,
+   "eligible": true,
+   "p_market": 0.3973,
+   "p_model": 0.5534,
+   "p": 0.4051,
+   "agree": true,
+   "why": "Model win chance: JAX 55%"
   },
   {
    "game": "CLE @ NYG",
@@ -23000,11 +22985,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": 266.0,
+   "odds": 264.0,
    "eligible": true,
-   "p_market": 0.2627,
+   "p_market": 0.264,
    "p_model": 0.4023,
-   "p": 0.2697,
+   "p": 0.2709,
    "agree": false,
    "why": "Model win chance: NO 40%"
   },
@@ -23014,11 +22999,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 445.0,
+   "odds": 446.0,
    "eligible": true,
-   "p_market": 0.1764,
+   "p_market": 0.1761,
    "p_model": 0.2784,
-   "p": 0.1815,
+   "p": 0.1812,
    "agree": false,
    "why": "Model win chance: NE 28%"
   },
@@ -23059,10 +23044,10 @@
    "odds": 597.0,
    "eligible": true,
    "p_market": 0.1379,
-   "p_model": 0.27,
-   "p": 0.1445,
+   "p_model": 0.2634,
+   "p": 0.1442,
    "agree": false,
-   "why": "Model win chance: MIA 27%"
+   "why": "Model win chance: MIA 26%"
   }
  ],
  "league": {
