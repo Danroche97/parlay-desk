@@ -136,13 +136,53 @@ def coverage_tests():
     return res
 
 
+def luck_tests(data):
+    """1) Does taking turnover/field-goal luck out make the model more accurate?
+    2) Does the market misprice lucky teams? (fumble + FG luck, comparable back to 2015)"""
+    from model import _luck, TURNOVER_PTS
+    model_rows = [{"name": "No luck adjustment", **mae(backtest.run(cfg={"luck": 0.0}, data=data))},
+                  {"name": "Half the luck taken out", **mae(backtest.run(cfg={"luck": 0.5}, data=data))},
+                  {"name": "All the luck taken out", **mae(backtest.run(cfg={"luck": 1.0}, data=data))}]
+    games = sources.games()
+    rows = []
+    for season in range(2015, 2027):
+        p = sources.pbp(season)
+        if p is None:
+            continue
+        p = p.copy()
+        p["is_interception_worthy"] = np.nan
+        L = _luck(p)
+        L["lp"] = TURNOVER_PTS * L.fum_luck + 3 * L.fg_luck
+        gm = games[games.season == season][["game_id", "week", "home_team", "away_team"]]
+        L = L.merge(gm, on="game_id")
+        L["opp"] = np.where(L.posteam == L.home_team, L.away_team, L.home_team)
+        o = L[["game_id", "posteam", "lp"]].rename(columns={"posteam": "opp", "lp": "olp"})
+        L = L.merge(o, on=["game_id", "opp"])
+        L["net"] = L.lp - L.olp
+        g = games[(games.season == season) & (games.game_type == "REG") & games.result.notna() & games.spread_line.notna()]
+        for x in g.itertuples():
+            if x.week < 5 or x.result == x.spread_line:
+                continue
+            pr = L[L.week < x.week]
+            lh, la = pr[pr.posteam == x.home_team].net.mean(), pr[pr.posteam == x.away_team].net.mean()
+            if np.isnan(lh) or np.isnan(la) or abs(lh - la) < 2:
+                continue
+            rows.append((season, (x.result > x.spread_line) == (lh > la)))
+    d = pd.DataFrame(rows, columns=["season", "luckier_covers"])
+    eras = [("2015-19", d[d.season < 2020]), ("2020-23", d[(d.season >= 2020) & (d.season < 2024)]),
+            ("2024+", d[d.season >= 2024]), ("All", d)]
+    cover = [{"era": n, "rate": r3(x.luckier_covers.mean()), "n": int(len(x))} for n, x in eras]
+    return {"model": model_rows, "cover": cover}
+
+
 def main():
     data = backtest.load()
     team, team_recency = team_tests(data)
     recency, snaps = player_tests()
     stability = coverage_tests()
+    luck = luck_tests(data)
     out = dict(run=str(date.today()), config=CONFIG, team=team, team_recency=team_recency,
-               player_recency=recency, snaps=snaps, stability=stability)
+               player_recency=recency, snaps=snaps, stability=stability, luck=luck)
     with open(os.path.join(ROOT, "data", "research.json"), "w") as f:
         json.dump(out, f, indent=1)
     print(json.dumps(out, indent=1))

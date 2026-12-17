@@ -39,7 +39,7 @@ def wind_adj(wind, temp, roof, coef):
 
 def load():
     games = sources.games()
-    frames = [sources.pbp(s) for s in range(2024, 2027)]
+    frames = [sources.pbp_with_ftn(s) for s in range(2024, 2027)]
     tg = team_games(pd.concat([f for f in frames if f is not None]), games)
     return games, tg
 

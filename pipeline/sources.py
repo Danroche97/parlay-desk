@@ -14,6 +14,7 @@ import time
 import urllib.parse
 import urllib.request
 
+import numpy as np
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -71,6 +72,7 @@ PBP_COLS = [
     "pass_location", "receiver_player_id", "receiver_player_name", "passer_player_id",
     "passer_player_name", "rusher_player_id", "qb_dropback", "sack", "qb_hit", "interception",
     "complete_pass", "qb_scramble", "roof", "wind", "temp",
+    "fumble", "fumble_lost", "field_goal_attempt", "field_goal_result", "kick_distance",
 ]
 
 
@@ -155,3 +157,18 @@ def participation(season):
 def pfr_defense(season):
     path = _try(cached, f"pfrdef_{season}.parquet", f"{NFLVERSE}/pfr_advstats/advstats_week_def_{season}.parquet")
     return None if path is None else pd.read_parquet(path)
+
+
+def pbp_with_ftn(season):
+    """Play-by-play with FTN's interception-worthy flag, where FTN charted the season."""
+    p = pbp(season)
+    if p is None:
+        return None
+    f = ftn(season)
+    if f is not None:
+        f = f[["nflverse_game_id", "nflverse_play_id", "is_interception_worthy"]]
+        p = p.merge(f, left_on=["game_id", "play_id"], right_on=["nflverse_game_id", "nflverse_play_id"], how="left")
+        p = p.drop(columns=["nflverse_game_id", "nflverse_play_id"])
+    else:
+        p["is_interception_worthy"] = np.nan
+    return p

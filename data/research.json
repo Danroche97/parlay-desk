@@ -7,7 +7,8 @@
   "ridge_qb": 16.0,
   "epa_share": 0.6,
   "use_qb": true,
-  "use_rest": false
+  "use_rest": false,
+  "luck": 0.0
  },
  "team": [
   {
@@ -173,5 +174,52 @@
    "n": 27,
    "verdict": "real"
   }
- ]
+ ],
+ "luck": {
+  "model": [
+   {
+    "name": "No luck adjustment",
+    "margin": 9.823,
+    "total": 10.343,
+    "margin_line": 9.632,
+    "total_line": 10.296
+   },
+   {
+    "name": "Half the luck taken out",
+    "margin": 9.885,
+    "total": 10.322,
+    "margin_line": 9.632,
+    "total_line": 10.296
+   },
+   {
+    "name": "All the luck taken out",
+    "margin": 9.982,
+    "total": 10.323,
+    "margin_line": 9.632,
+    "total_line": 10.296
+   }
+  ],
+  "cover": [
+   {
+    "era": "2015-19",
+    "rate": 0.496,
+    "n": 276
+   },
+   {
+    "era": "2020-23",
+    "rate": 0.562,
+    "n": 260
+   },
+   {
+    "era": "2024+",
+    "rate": 0.554,
+    "n": 202
+   },
+   {
+    "era": "All",
+    "rate": 0.535,
+    "n": 738
+   }
+  ]
+ }
 }

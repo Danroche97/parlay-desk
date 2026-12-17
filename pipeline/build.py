@@ -20,7 +20,7 @@ import sources  # noqa: E402
 import props as propmod  # noqa: E402
 import trends  # noqa: E402
 from matchups import Season, SHELLS  # noqa: E402
-from model import CONFIG, Ratings, team_games, no_vig, norm_cdf  # noqa: E402
+from model import CONFIG, TURNOVER_PTS, Ratings, team_games, no_vig, norm_cdf  # noqa: E402
 from stadiums import STADIUMS, team as nv  # noqa: E402
 
 ROOT = sources.ROOT
@@ -237,6 +237,25 @@ def side_notes(off, de, S, ranks, qb_id):
     return notes
 
 
+def team_luck(tg, season):
+    """Each team's luck per game this season, in points (positive = lucky), and its rank.
+    Shown for context: taking it out didn't make the model more accurate, and
+    whether the market misprices it hasn't held up across eras (research.py)."""
+    t = tg[tg.season == season].copy()
+    if not len(t):
+        return {}
+    t["fum"] = TURNOVER_PTS * t.fum_luck
+    t["int"] = TURNOVER_PTS * t.int_luck
+    t["fg"] = 3 * t.fg_luck
+    own = t.groupby("team")[["fum", "int", "fg"]].mean()
+    # a defense's luck is the opponent's bad luck: count both sides
+    opp = t.groupby("opp")[["fum", "int", "fg"]].mean()
+    net = own.sub(opp, fill_value=0)
+    net["total"] = net.sum(axis=1)
+    net["rank"] = net.total.rank(ascending=False, method="min").astype(int)
+    return {tm: {k: round(float(v), 1) if k != "rank" else int(v) for k, v in r.items()} for tm, r in net.iterrows()}
+
+
 def load_params():
     path = os.path.join(ROOT, "data", "model-params.json")
     if not os.path.exists(path):
@@ -262,7 +281,7 @@ def main():
     W = params["blend_weights"]
 
     games = sources.games()
-    pbp_now, pbp_prev = sources.pbp(season), sources.pbp(season - 1)
+    pbp_now, pbp_prev = sources.pbp_with_ftn(season), sources.pbp_with_ftn(season - 1)
     pbp_all = pd.concat([x for x in (pbp_prev, pbp_now) if x is not None])
     tg = team_games(pbp_all, games)
     R = Ratings(tg, season, week)
@@ -275,6 +294,7 @@ def main():
                coverage_pbp=cov_pbp[cov_pbp.qb_dropback == 1] if cov_pbp is not None else None,
                coverage_season=cov_season, pfr_def=sources.pfr_defense(season))
     records = trends.team_records(games, season)
+    luck = team_luck(tg, season)
     sit = trends.situations(games, season - 1)
     with open(os.path.join(ROOT, "data", "trends.json"), "w") as f:
         json.dump({"situations": sit, "persistence": trends.persistence(games, season - 1)}, f, indent=1)
@@ -479,7 +499,7 @@ def main():
             "projection": {k: round(v, 1) for k, v in proj.items()},
             "total_verdict": verdict, "total_why": [{"text": t, "pts": round(p, 1)} for t, p in total_why],
             "injuries": injuries, "next_man_up": nmu, "notes": notes,
-            "history": history, "division": div, "records": {home: records.get(home), away: records.get(away)},
+            "history": history, "division": div, "luck": {home: luck.get(home), away: luck.get(away)}, "records": {home: records.get(home), away: records.get(away)},
             "ranks": {t: {k: ranks[k].get(t) for k in ranks} for t in (home, away)},
         })
 

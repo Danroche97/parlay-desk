@@ -27,6 +27,7 @@ CONFIG = {
     "epa_share": 0.6,      # EPA projection's share of the blend
     "use_qb": True,
     "use_rest": False,   # tested: rest and travel made it worse
+    "luck": 0.0,         # share of turnover and field-goal luck taken out of the numbers (tune.py)
 }
 MIN_QB_DROPBACKS = 150
 
@@ -53,6 +54,9 @@ def team_games(pbp, games):
     db = p[(p.qb_dropback == 1) & p.passer_player_id.notna()]
     qb = db.groupby(["game_id", "posteam"]).passer_player_id.agg(lambda s: s.value_counts().index[0]).rename("qb")
     dbs = db.groupby(["passer_player_id"]).size()
+    g = g.merge(_luck(pbp), on=["game_id", "posteam"], how="left")
+    for c in ("fum_luck", "int_luck", "fg_luck"):
+        g[c] = g[c].fillna(0.0)
     g = g.merge(qb.reset_index(), on=["game_id", "posteam"], how="left")
     gm = games[["game_id", "season", "week", "home_team", "away_team", "home_score", "away_score", "location",
                 "home_rest", "away_rest"]]
@@ -66,6 +70,48 @@ def team_games(pbp, games):
     g["travel"] = np.where(g.home == -1, m, np.where(g.home == 1, -m, 0.0))
     g["dropbacks"] = g.qb.map(dbs)
     return g.rename(columns={"posteam": "team", "defteam": "opp"})
+
+
+TURNOVER_EPA = 4.0   # a turnover costs about this many expected points
+TURNOVER_PTS = 3.5   # and about this many actual points on the scoreboard
+
+
+def _luck(pbp):
+    """Per team-game luck, from the offense's side (positive = got lucky):
+    fum_luck: expected lost fumbles minus actual (recoveries are close to coin flips)
+    int_luck: expected interceptions (from FTN's interception-worthy throws) minus actual
+    fg_luck:  field goals made minus expected for the distances tried"""
+    p = pbp[pbp.posteam.notna()]
+    fum = p[p.fumble == 1]
+    lost_rate = fum.fumble_lost.mean() if len(fum) else 0.5
+    g = p.groupby(["game_id", "posteam"]).agg(fum=("fumble", "sum"), lost=("fumble_lost", "sum"))
+    g["fum_luck"] = g.fum * lost_rate - g.lost
+    pa = p[(p["pass"] == 1) & p.is_interception_worthy.notna()] if "is_interception_worthy" in p else p.iloc[0:0]
+    if len(pa):
+        worthy = pa.is_interception_worthy.astype(float)
+        pick_rate = pa.interception.sum() / max(1, worthy.sum())
+        gi = pa.assign(w=worthy).groupby(["game_id", "posteam"]).agg(w=("w", "sum"), i=("interception", "sum"))
+        g["int_luck"] = (gi.w * pick_rate - gi.i).reindex(g.index)
+    else:
+        g["int_luck"] = 0.0
+    fg = p[(p.field_goal_attempt == 1) & p.kick_distance.notna()].copy()
+    if len(fg):
+        fg["made"] = (fg.field_goal_result == "made").astype(float)
+        fg["band"] = (fg.kick_distance // 5) * 5
+        fg["exp"] = fg.groupby("band").made.transform("mean")
+        gf = fg.groupby(["game_id", "posteam"]).agg(m=("made", "sum"), e=("exp", "sum"))
+        g["fg_luck"] = (gf.m - gf.e).reindex(g.index)
+    else:
+        g["fg_luck"] = 0.0
+    return g[["fum_luck", "int_luck", "fg_luck"]].reset_index()
+
+
+def luck_adjusted(df, k):
+    """Points and EPA with share k of the luck taken out."""
+    to = df.fum_luck + df.int_luck
+    pts = df.points - k * (TURNOVER_PTS * to + 3 * df.fg_luck)
+    epa = df.epa - k * TURNOVER_EPA * to / df.plays
+    return pts, epa
 
 
 def _weights(df, season, week, cfg):
@@ -118,8 +164,9 @@ class Ratings:
             # QBs without their own term are folded into a shared "backup" column
             df["qb"] = df.qb.where(df.qb.isin(qbs), "_backup")
             qbs = qbs + ["_backup"]
-        self.pts = _ridge(df, df.points.values.astype(float), w, teams, qbs, cfg)
-        self.epa = _ridge(df, df.epa.values.astype(float), w, teams, qbs, cfg)
+        pts, epa = luck_adjusted(df, cfg["luck"]) if cfg["luck"] else (df.points, df.epa)
+        self.pts = _ridge(df, pts.values.astype(float), w, teams, qbs, cfg)
+        self.epa = _ridge(df, epa.values.astype(float), w, teams, qbs, cfg)
         ok = df.pass_epa.notna().values
         self.pass_epa = _ridge(df[ok], df.pass_epa.values[ok], w[ok], teams, [], {**cfg, "use_rest": False})
         ok = df.rush_epa.notna().values

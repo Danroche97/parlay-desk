@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-17T22:08+00:00",
+ "built": "2026-12-17T22:12+00:00",
  "data_through_week": 14,
  "params": {
   "sd_total": 13.16,
@@ -24,10 +24,11 @@
    "ridge_qb": 16.0,
    "epa_share": 0.6,
    "use_qb": true,
-   "use_rest": false
+   "use_rest": false,
+   "luck": 0.0
   }
  },
- "props": "cached, 1212 prop bets, fetched 0h ago",
+ "props": "cached, 1212 prop bets, fetched 1h ago",
  "games": [
   {
    "id": "401873124",
@@ -239,6 +240,7 @@
    "history": [
     {
      "key": "total_high",
+     "stat": "over",
      "lean": null,
      "rate": 0.501,
      "n": 405,
@@ -246,6 +248,7 @@
     },
     {
      "key": "fav_7_10",
+     "stat": "fav_cover",
      "lean": "against",
      "rate": 0.461,
      "n": 534,
@@ -253,6 +256,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "LAC": {
+     "fum": 0.2,
+     "int": 0.7,
+     "fg": 0.2,
+     "total": 1.1,
+     "rank": 5
+    },
+    "SF": {
+     "fum": 0.4,
+     "int": 0.6,
+     "fg": -0.9,
+     "total": 0.1,
+     "rank": 17
+    }
+   },
    "records": {
     "LAC": {
      "ats": [
@@ -577,6 +596,7 @@
    "history": [
     {
      "key": "total_mid_low",
+     "stat": "over",
      "lean": "over",
      "rate": 0.531,
      "n": 748,
@@ -584,6 +604,7 @@
     },
     {
      "key": "fav_10",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.514,
      "n": 391,
@@ -591,6 +612,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "PHI": {
+     "fum": -0.8,
+     "int": -1.3,
+     "fg": 0.3,
+     "total": -1.8,
+     "rank": 28
+    },
+    "SEA": {
+     "fum": -0.9,
+     "int": -0.2,
+     "fg": 0.3,
+     "total": -0.7,
+     "rank": 24
+    }
+   },
    "records": {
     "PHI": {
      "ats": [
@@ -859,6 +896,7 @@
    "history": [
     {
      "key": "total_very_high",
+     "stat": "over",
      "lean": null,
      "rate": 0.458,
      "n": 131,
@@ -866,6 +904,7 @@
     },
     {
      "key": "fav_0_3",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.486,
      "n": 1492,
@@ -873,6 +912,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "BUF": {
+     "fum": -0.2,
+     "int": -1.2,
+     "fg": 1.2,
+     "total": -0.2,
+     "rank": 20
+    },
+    "CHI": {
+     "fum": -1.5,
+     "int": 0.8,
+     "fg": 0.0,
+     "total": -0.7,
+     "rank": 22
+    }
+   },
    "records": {
     "BUF": {
      "ats": [
@@ -1176,6 +1231,7 @@
    "history": [
     {
      "key": "fav_10",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.514,
      "n": 391,
@@ -1183,6 +1239,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "GB": {
+     "fum": 0.2,
+     "int": 1.4,
+     "fg": -0.8,
+     "total": 0.8,
+     "rank": 10
+    },
+    "MIA": {
+     "fum": -0.4,
+     "int": -0.1,
+     "fg": -0.5,
+     "total": -1.0,
+     "rank": 25
+    }
+   },
    "records": {
     "GB": {
      "ats": [
@@ -1455,6 +1527,7 @@
    "history": [
     {
      "key": "division",
+     "stat": "over",
      "lean": null,
      "rate": 0.478,
      "n": 1520,
@@ -1462,6 +1535,7 @@
     },
     {
      "key": "fav_0_3",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.486,
      "n": 1492,
@@ -1469,6 +1543,22 @@
     }
    ],
    "division": true,
+   "luck": {
+    "TEN": {
+     "fum": -0.1,
+     "int": -0.2,
+     "fg": -0.2,
+     "total": -0.5,
+     "rank": 21
+    },
+    "IND": {
+     "fum": 0.3,
+     "int": 0.0,
+     "fg": 0.4,
+     "total": 0.7,
+     "rank": 12
+    }
+   },
    "records": {
     "TEN": {
      "ats": [
@@ -1669,7 +1759,7 @@
      {
       "name": "Bryan Hudson",
       "pos": "C",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": "Ankle",
       "role": ""
      },
@@ -1781,6 +1871,7 @@
    "history": [
     {
      "key": "total_mid_low",
+     "stat": "over",
      "lean": "over",
      "rate": 0.531,
      "n": 748,
@@ -1788,6 +1879,7 @@
     },
     {
      "key": "fav_0_3",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.486,
      "n": 1492,
@@ -1795,6 +1887,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "NYG": {
+     "fum": 0.3,
+     "int": 0.6,
+     "fg": -0.9,
+     "total": 0.0,
+     "rank": 18
+    },
+    "CLE": {
+     "fum": -1.0,
+     "int": -0.1,
+     "fg": 0.4,
+     "total": -0.7,
+     "rank": 23
+    }
+   },
    "records": {
     "NYG": {
      "ats": [
@@ -2097,6 +2205,7 @@
    "history": [
     {
      "key": "total_mid_low",
+     "stat": "over",
      "lean": "over",
      "rate": 0.531,
      "n": 748,
@@ -2104,6 +2213,7 @@
     },
     {
      "key": "division",
+     "stat": "over",
      "lean": null,
      "rate": 0.478,
      "n": 1520,
@@ -2111,6 +2221,7 @@
     },
     {
      "key": "fav_0_3",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.486,
      "n": 1492,
@@ -2118,6 +2229,22 @@
     }
    ],
    "division": true,
+   "luck": {
+    "PIT": {
+     "fum": 0.6,
+     "int": 0.3,
+     "fg": 0.2,
+     "total": 1.1,
+     "rank": 6
+    },
+    "BAL": {
+     "fum": -1.7,
+     "int": 0.4,
+     "fg": -0.6,
+     "total": -2.0,
+     "rank": 31
+    }
+   },
    "records": {
     "PIT": {
      "ats": [
@@ -2422,6 +2549,7 @@
    "history": [
     {
      "key": "division",
+     "stat": "over",
      "lean": null,
      "rate": 0.478,
      "n": 1520,
@@ -2429,6 +2557,7 @@
     },
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -2436,6 +2565,22 @@
     }
    ],
    "division": true,
+   "luck": {
+    "TB": {
+     "fum": 0.8,
+     "int": 1.4,
+     "fg": 0.0,
+     "total": 2.2,
+     "rank": 1
+    },
+    "NO": {
+     "fum": 0.1,
+     "int": -1.1,
+     "fg": -1.0,
+     "total": -1.9,
+     "rank": 30
+    }
+   },
    "records": {
     "TB": {
      "ats": [
@@ -2741,6 +2886,7 @@
    "history": [
     {
      "key": "total_mid_low",
+     "stat": "over",
      "lean": "over",
      "rate": 0.531,
      "n": 748,
@@ -2748,6 +2894,7 @@
     },
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -2755,6 +2902,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "WAS": {
+     "fum": 1.0,
+     "int": 0.5,
+     "fg": 0.3,
+     "total": 1.8,
+     "rank": 3
+    },
+    "ATL": {
+     "fum": 0.8,
+     "int": -0.3,
+     "fg": -0.5,
+     "total": -0.0,
+     "rank": 19
+    }
+   },
    "records": {
     "WAS": {
      "ats": [
@@ -3034,6 +3197,7 @@
    "history": [
     {
      "key": "total_very_high",
+     "stat": "over",
      "lean": null,
      "rate": 0.458,
      "n": 131,
@@ -3041,6 +3205,7 @@
     },
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -3048,6 +3213,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "CAR": {
+     "fum": 0.9,
+     "int": 0.3,
+     "fg": 0.4,
+     "total": 1.6,
+     "rank": 4
+    },
+    "CIN": {
+     "fum": 0.1,
+     "int": -0.3,
+     "fg": 0.4,
+     "total": 0.2,
+     "rank": 16
+    }
+   },
    "records": {
     "CAR": {
      "ats": [
@@ -3181,7 +3362,7 @@
     "total": 41.5,
     "over_odds": -115.0,
     "under_odds": -105.0,
-    "home_ml": -168.0,
+    "home_ml": -169.0,
     "away_ml": 142.0,
     "open": {
      "home_spread": -3.0,
@@ -3206,12 +3387,12 @@
      "pts": 45.0
     },
     {
-     "text": "Trevor Lawrence (QB, Starting QB, worth 5.4 pts over a backup) is Questionable",
-     "pts": -1.3
-    },
-    {
      "text": "Bhayshul Tuten (RB, 48% of carries) is Questionable",
      "pts": -0.1
+    },
+    {
+     "text": "Trevor Lawrence (QB, Starting QB, worth 5.4 pts over a backup) is Questionable",
+     "pts": -1.3
     },
     {
      "text": "Xavier Hutchinson (WR, 17% of targets) is Questionable",
@@ -3262,13 +3443,6 @@
     ],
     "away": [
      {
-      "name": "Trevor Lawrence",
-      "pos": "QB",
-      "status": "Questionable",
-      "detail": "Concussion",
-      "role": "Starting QB, worth 5.4 pts over a backup"
-     },
-     {
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "status": "Questionable",
@@ -3288,6 +3462,13 @@
       "status": "Questionable",
       "detail": "Neck",
       "role": ""
+     },
+     {
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "status": "Questionable",
+      "detail": "Concussion",
+      "role": "Starting QB, worth 5.4 pts over a backup"
      },
      {
       "name": "Jalen McLeod",
@@ -3368,6 +3549,7 @@
    "history": [
     {
      "key": "total_mid_low",
+     "stat": "over",
      "lean": "over",
      "rate": 0.531,
      "n": 748,
@@ -3375,6 +3557,7 @@
     },
     {
      "key": "division",
+     "stat": "over",
      "lean": null,
      "rate": 0.478,
      "n": 1520,
@@ -3382,6 +3565,7 @@
     },
     {
      "key": "fav_0_3",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.486,
      "n": 1492,
@@ -3389,6 +3573,22 @@
     }
    ],
    "division": true,
+   "luck": {
+    "HOU": {
+     "fum": -0.1,
+     "int": -0.1,
+     "fg": 0.9,
+     "total": 0.8,
+     "rank": 11
+    },
+    "JAX": {
+     "fum": 0.3,
+     "int": -0.2,
+     "fg": 0.7,
+     "total": 0.8,
+     "rank": 9
+    }
+   },
    "records": {
     "HOU": {
      "ats": [
@@ -3680,6 +3880,7 @@
    "history": [
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -3687,6 +3888,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "ARI": {
+     "fum": 0.1,
+     "int": -1.4,
+     "fg": -0.1,
+     "total": -1.4,
+     "rank": 27
+    },
+    "NYJ": {
+     "fum": -0.9,
+     "int": -0.3,
+     "fg": -0.1,
+     "total": -1.3,
+     "rank": 26
+    }
+   },
    "records": {
     "ARI": {
      "ats": [
@@ -3977,6 +4194,7 @@
    "history": [
     {
      "key": "division",
+     "stat": "over",
      "lean": null,
      "rate": 0.478,
      "n": 1520,
@@ -3984,6 +4202,7 @@
     },
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -3991,6 +4210,22 @@
     }
    ],
    "division": true,
+   "luck": {
+    "LV": {
+     "fum": -0.0,
+     "int": 0.3,
+     "fg": 0.5,
+     "total": 0.9,
+     "rank": 8
+    },
+    "DEN": {
+     "fum": 0.7,
+     "int": -0.1,
+     "fg": 0.4,
+     "total": 1.0,
+     "rank": 7
+    }
+   },
    "records": {
     "LV": {
      "ats": [
@@ -4305,6 +4540,7 @@
    "history": [
     {
      "key": "total_high",
+     "stat": "over",
      "lean": null,
      "rate": 0.501,
      "n": 405,
@@ -4312,6 +4548,7 @@
     },
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -4319,6 +4556,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "LA": {
+     "fum": -0.9,
+     "int": -1.4,
+     "fg": -0.5,
+     "total": -2.8,
+     "rank": 32
+    },
+    "DAL": {
+     "fum": -1.0,
+     "int": -0.0,
+     "fg": -0.8,
+     "total": -1.8,
+     "rank": 29
+    }
+   },
    "records": {
     "LA": {
      "ats": [
@@ -4618,6 +4871,7 @@
    "history": [
     {
      "key": "division",
+     "stat": "over",
      "lean": null,
      "rate": 0.478,
      "n": 1520,
@@ -4625,6 +4879,7 @@
     },
     {
      "key": "fav_3_7",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.495,
      "n": 1648,
@@ -4632,6 +4887,22 @@
     }
    ],
    "division": true,
+   "luck": {
+    "MIN": {
+     "fum": 0.8,
+     "int": 0.4,
+     "fg": 0.7,
+     "total": 1.9,
+     "rank": 2
+    },
+    "DET": {
+     "fum": -0.2,
+     "int": 0.0,
+     "fg": 0.9,
+     "total": 0.7,
+     "rank": 13
+    }
+   },
    "records": {
     "MIN": {
      "ats": [
@@ -4926,6 +5197,7 @@
    "history": [
     {
      "key": "total_low",
+     "stat": "over",
      "lean": null,
      "rate": 0.482,
      "n": 245,
@@ -4933,6 +5205,7 @@
     },
     {
      "key": "fav_10",
+     "stat": "fav_cover",
      "lean": null,
      "rate": 0.514,
      "n": 391,
@@ -4940,6 +5213,22 @@
     }
    ],
    "division": false,
+   "luck": {
+    "KC": {
+     "fum": 1.7,
+     "int": 0.4,
+     "fg": -1.5,
+     "total": 0.6,
+     "rank": 14
+    },
+    "NE": {
+     "fum": 0.4,
+     "int": -0.0,
+     "fg": -0.0,
+     "total": 0.4,
+     "rank": 15
+    }
+   },
    "records": {
     "KC": {
      "ats": [
@@ -5685,11 +5974,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "HOU ML",
-   "odds": -168.0,
+   "odds": -169.0,
    "eligible": false,
-   "p_market": 0.6027,
+   "p_market": 0.6032,
    "p_model": 0.4466,
-   "p": 0.5949,
+   "p": 0.5954,
    "agree": false,
    "why": "Model win chance: HOU 45%",
    "history": null
@@ -6877,7 +7166,10 @@
    "p": 0.5385,
    "agree": true,
    "why": "Model total: 44.3",
-   "history": null
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "BAL @ PIT",
@@ -6982,7 +7274,10 @@
    "p": 0.5336,
    "agree": true,
    "why": "Model total: 43.4",
-   "history": null
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "DEN @ LV",
@@ -7072,7 +7367,10 @@
    "p": 0.5302,
    "agree": true,
    "why": "Model total: 41.2",
-   "history": null
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "IND @ TEN",
@@ -7147,7 +7445,10 @@
    "p": 0.5271,
    "agree": true,
    "why": "Model total: 39.9",
-   "history": null
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "BAL @ PIT",
@@ -7462,7 +7763,10 @@
    "p": 0.5211,
    "agree": true,
    "why": "Model total: 40.3",
-   "history": null
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "CIN @ CAR",
@@ -22258,7 +22562,10 @@
    "p": 0.4789,
    "agree": false,
    "why": "Model total: 40.3",
-   "history": null
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "CIN @ CAR",
@@ -22588,7 +22895,10 @@
    "p": 0.4729,
    "agree": false,
    "why": "Model total: 39.9",
-   "history": null
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "JAX @ HOU",
@@ -22663,7 +22973,10 @@
    "p": 0.4698,
    "agree": false,
    "why": "Model total: 41.2",
-   "history": null
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "DAL @ LA",
@@ -22753,7 +23066,10 @@
    "p": 0.4664,
    "agree": false,
    "why": "Model total: 43.4",
-   "history": null
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "NYJ @ ARI",
@@ -22858,7 +23174,10 @@
    "p": 0.4615,
    "agree": false,
    "why": "Model total: 44.3",
-   "history": null
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "DAL @ LA",
@@ -24038,9 +24357,9 @@
    "label": "JAX ML",
    "odds": 142.0,
    "eligible": true,
-   "p_market": 0.3973,
+   "p_market": 0.3968,
    "p_model": 0.5534,
-   "p": 0.4051,
+   "p": 0.4046,
    "agree": true,
    "why": "Model win chance: JAX 55%",
    "history": null

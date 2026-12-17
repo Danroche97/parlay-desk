@@ -185,7 +185,12 @@ function trendsBlock(g) {
   const dist = t => { const r = recs[t]; if (!r) return '';
     return `<div class="small"><b>${esc(t)}</b> vs the spread: ${Object.entries(r.cover_by).map(([k, v]) => `${esc(k)} ${v}`).join(' · ')}</div>`; };
   const hist = (g.history || []).map(h => `<div class="note ${h.lean ? 'good' : ''}">${h.lean ? '<b>Durable trend.</b> ' : '<span class="muted">No edge here: </span>'}${esc(h.text)}</div>`).join('');
-  return `<h3>Betting trends</h3>
+  const lk = t => { const l = (g.luck || {})[t]; if (!l) return '';
+    const s = v => (v > 0 ? '+' : '') + v.toFixed(1);
+    return `<div class="small"><b>${esc(t)}</b> luck: ${s(l.total)} pts/game (${l.rank === 1 ? 'luckiest' : l.rank === 32 ? 'unluckiest' : '#' + l.rank + ' of 32'}): fumbles ${s(l.fum)}, interceptions ${s(l.int)}, field goals ${s(l.fg)}</div>`; };
+  const luckRow = (g.luck && (g.luck[g.home] || g.luck[g.away])) ? `<div style="margin:8px 0">${lk(g.away)}${lk(g.home)}
+    <p class="small muted">Turnover and kicking luck vs what's expected (fumble recoveries, dropped or caught interception-worthy throws, field goals by distance), both sides of the ball. For context only: taking it out didn't make the model sharper, and luckier teams covering more has held since 2020 but not in 2015-19.</p></div>` : '';
+  return `<h3>Betting trends</h3>${luckRow}
   <table><tr><th>${SLATE.season}</th><th class="n">ATS</th><th class="n">Fav / dog</th><th class="n">Avg cover</th><th class="n">O/U</th><th class="n">vs total</th></tr>
   ${row(g.away)}${row(g.home)}</table>
   <div style="margin:6px 0">${dist(g.away)}${dist(g.home)}</div>
@@ -220,6 +225,19 @@ function viewRecord() {
   <div class="card"><table><tr><th>Week</th><th>Top leg</th><th class="n">Chance</th><th class="n">Result</th></tr>
   ${R.weekly.slice().reverse().map(w => `<tr><td>${w.season} W${w.week}</td><td class="small">${esc(w.pick)}</td><td class="n">${pct(w.p)}</td><td class="n ${w.hit ? 'hit' : 'miss'}">${w.hit ? 'Hit' : 'Miss'}</td></tr>`).join('')}
   </table></div>`;
+}
+
+function viewLuck() {
+  const L = RESEARCH && RESEARCH.luck;
+  if (!L) return '';
+  return `<div class="card"><h3 style="margin-top:0">Box-score luck</h3>
+    <p class="small">Fumble recoveries, interceptions vs interception-worthy throws, and field goals vs expected by distance.</p>
+    <table><tr><th></th><th class="n">Margin</th><th class="n">Total</th></tr>
+    ${L.model.map(r => `<tr><td class="small">${esc(r.name)}</td><td class="n">${r.margin.toFixed(2)}</td><td class="n">${r.total.toFixed(2)}</td></tr>`).join('')}</table>
+    <p class="small">Taking luck out made the margin worse and the total no better, so the model leaves it alone. It already leans on per-play efficiency over a long window, which washes most luck out.</p>
+    <table><tr><th>Luckier team (2+ pts/game gap) covers</th><th class="n">Rate</th><th class="n">Games</th></tr>
+    ${L.cover.map(c => `<tr><td class="small">${esc(c.era)}</td><td class="n">${pct(c.rate)}</td><td class="n">${c.n}</td></tr>`).join('')}</table>
+    <p class="small">The usual advice is to fade lucky teams. Here they've covered more since 2020, but not in 2015-19, so it's on the watch list, not in the numbers.</p></div>`;
 }
 
 function viewSituations() {
@@ -274,6 +292,7 @@ function viewResearch() {
     <table><tr><th></th><th class="n">Corr.</th><th></th></tr>
     ${R.stability.map(r => `<tr><td class="small">${esc(r.name)}<br><span class="muted">${esc(r.test)}, ${r.n}</span></td><td class="n">${r.corr.toFixed(2)}</td><td><span class="tag ${verdict[r.verdict][0]}">${verdict[r.verdict][1]}</span></td></tr>`).join('')}</table>
     <p class="small">Correlation near 0 means last year's number tells you nothing about this year's. Team habits (blitz rate, man coverage, pressure) hold up. Player splits ("he struggles vs the blitz", "he feasts on man") don't, so the app shows them for context only.</p></div>
+  ${viewLuck()}
   ${viewSituations()}`;
 }
 
