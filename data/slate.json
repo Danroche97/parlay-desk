@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-17T21:59+00:00",
+ "built": "2026-12-17T22:03+00:00",
  "data_through_week": 14,
  "params": {
   "sd_total": 13.16,
@@ -2965,17 +2965,17 @@
     ],
     "away": [
      {
-      "name": "KaVontae Turpin",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Toe",
-      "role": ""
-     },
-     {
       "name": "Jake Ferguson",
       "pos": "TE",
       "status": "Questionable",
       "detail": "Knee - MCL",
+      "role": ""
+     },
+     {
+      "name": "KaVontae Turpin",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Toe",
       "role": ""
      },
      {
