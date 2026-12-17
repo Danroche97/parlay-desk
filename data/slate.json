@@ -45,10 +45,18 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "error": "weather skipped"
+    "temp": 60.1,
+    "wind": 3.9,
+    "gusts": 8.3,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 10.0,
     "home_spread_odds": -112.0,
     "away_spread": -10.0,
@@ -394,10 +402,18 @@
    "venue": "Lincoln Financial Field",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 39.5,
+    "wind": 5.7,
+    "gusts": 13.6,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 11.5,
     "home_spread_odds": -111.0,
     "away_spread": -11.5,
@@ -750,10 +766,18 @@
    "venue": "Highmark Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 30.6,
+    "wind": 12.4,
+    "gusts": 28.0,
+    "precip_prob": 9,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
     "home_spread_odds": -110.0,
     "away_spread": 3.0,
@@ -769,21 +793,25 @@
     }
    },
    "projection": {
-    "home_pts": 26.4,
-    "away_pts": 25.4,
-    "total": 51.9,
+    "home_pts": 25.7,
+    "away_pts": 24.7,
+    "total": 50.4,
     "margin": 1.0
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -4.6,
-    "strength": "Lean",
-    "p": 0.564
+    "diff": -6.1,
+    "strength": "Strong lean",
+    "p": 0.585
    },
    "total_why": [
     {
      "text": "Team ratings: CHI 25.4, BUF 26.4",
      "pts": 51.9
+    },
+    {
+     "text": "Wind 12 mph (gusts 28) hurts passing and kicking",
+     "pts": -1.5
     },
     {
      "text": "The total opened at 51.5 and has moved up to 56.5: the betting market leans over (news, weather or sharp money)",
@@ -894,6 +922,14 @@
     ]
    },
    "history": [
+    {
+     "key": "wind_10_14",
+     "stat": "over",
+     "lean": "under",
+     "rate": 0.438,
+     "n": 633,
+     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
+    },
     {
      "key": "total_very_high",
      "stat": "over",
@@ -1050,10 +1086,18 @@
    "venue": "Lambeau Field",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 39.9,
+    "wind": 8.8,
+    "gusts": 21.9,
+    "precip_prob": 5,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -13.5,
     "home_spread_odds": -109.0,
     "away_spread": 13.5,
@@ -1069,16 +1113,16 @@
     }
    },
    "projection": {
-    "home_pts": 25.9,
-    "away_pts": 18.0,
-    "total": 43.9,
+    "home_pts": 25.8,
+    "away_pts": 17.9,
+    "total": 43.6,
     "margin": 7.9
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.4,
+    "diff": 1.1,
     "strength": "No real edge",
-    "p": 0.523
+    "p": 0.519
    },
    "total_why": [
     {
@@ -1096,6 +1140,10 @@
     {
      "text": "Tucker Kraft (TE, 15% of targets) is Injured Reserve",
      "pts": -0.5
+    },
+    {
+     "text": "Wind 9 mph (gusts 22) hurts passing and kicking",
+     "pts": -0.3
     },
     {
      "text": "The total opened at 45.5 and has moved down to 42.5: the betting market leans under (news, weather or sharp money)",
@@ -1377,10 +1425,18 @@
    "venue": "Nissan Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 54.6,
+    "wind": 8.4,
+    "gusts": 16.6,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 1.5,
     "home_spread_odds": -113.0,
     "away_spread": -1.5,
@@ -1396,21 +1452,25 @@
     }
    },
    "projection": {
-    "home_pts": 22.5,
-    "away_pts": 22.3,
-    "total": 44.8,
+    "home_pts": 22.4,
+    "away_pts": 22.2,
+    "total": 44.7,
     "margin": 0.2
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -3.7,
+    "diff": -3.8,
     "strength": "Lean",
-    "p": 0.561
+    "p": 0.563
    },
    "total_why": [
     {
      "text": "Team ratings: IND 22.3, TEN 22.5",
      "pts": 44.8
+    },
+    {
+     "text": "Wind 8 mph (gusts 17) hurts passing and kicking",
+     "pts": -0.1
     },
     {
      "text": "The total opened at 47.5 and has moved up to 48.5: the betting market leans over (news, weather or sharp money)",
@@ -1681,10 +1741,18 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 45.7,
+    "wind": 10.2,
+    "gusts": 18.1,
+    "precip_prob": 2,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
     "home_spread_odds": -101.0,
     "away_spread": 3.0,
@@ -1700,16 +1768,16 @@
     }
    },
    "projection": {
-    "home_pts": 22.4,
-    "away_pts": 21.9,
-    "total": 44.3,
+    "home_pts": 22.1,
+    "away_pts": 21.5,
+    "total": 43.6,
     "margin": 0.6
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 2.8,
-    "strength": "Lean",
-    "p": 0.538
+    "diff": 2.1,
+    "strength": "No real edge",
+    "p": 0.527
    },
    "total_why": [
     {
@@ -1723,6 +1791,10 @@
     {
      "text": "Denzel Boston (WR, 16% of targets) is Questionable",
      "pts": -0.1
+    },
+    {
+     "text": "Wind 10 mph (gusts 18) hurts passing and kicking",
+     "pts": -0.7
     },
     {
      "text": "The total opened at 40.5 and has moved up to 41.5: the betting market leans over (news, weather or sharp money)",
@@ -1869,6 +1941,14 @@
     ]
    },
    "history": [
+    {
+     "key": "wind_10_14",
+     "stat": "over",
+     "lean": "under",
+     "rate": 0.438,
+     "n": 633,
+     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
+    },
     {
      "key": "total_mid_low",
      "stat": "over",
@@ -2025,10 +2105,20 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 43.0,
+    "wind": 8.8,
+    "gusts": 21.5,
+    "precip_prob": 3,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     1,
+     2,
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -2.5,
     "home_spread_odds": -115.0,
     "away_spread": 2.5,
@@ -2044,16 +2134,16 @@
     }
    },
    "projection": {
-    "home_pts": 19.7,
-    "away_pts": 21.4,
-    "total": 41.2,
+    "home_pts": 19.6,
+    "away_pts": 21.3,
+    "total": 40.9,
     "margin": -1.7
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.7,
+    "diff": 1.4,
     "strength": "No real edge",
-    "p": 0.53
+    "p": 0.526
    },
    "total_why": [
     {
@@ -2063,6 +2153,10 @@
     {
      "text": "Zay Flowers (WR, 26% of targets) is Questionable",
      "pts": -0.2
+    },
+    {
+     "text": "Wind 9 mph (gusts 22) hurts passing and kicking",
+     "pts": -0.3
     },
     {
      "text": "The total opened at 45.5 and has moved down to 39.5: the betting market leans under (news, weather or sharp money)",
@@ -2367,10 +2461,19 @@
    "venue": "Raymond James Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 63.7,
+    "wind": 6.8,
+    "gusts": 8.9,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     2,
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -6.5,
     "home_spread_odds": -113.0,
     "away_spread": 6.5,
@@ -2378,8 +2481,8 @@
     "total": 42.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -327.0,
-    "away_ml": 264.0,
+    "home_ml": -329.0,
+    "away_ml": 265.0,
     "open": {
      "home_spread": -3.5,
      "total": 45.5
@@ -2703,10 +2806,18 @@
    "venue": "Northwest Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 46.2,
+    "wind": 6.8,
+    "gusts": 15.4,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -5.5,
     "home_spread_odds": -108.0,
     "away_spread": 5.5,
@@ -3040,10 +3151,18 @@
    "venue": "Bank of America Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 52.1,
+    "wind": 6.1,
+    "gusts": 11.2,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 3.5,
     "home_spread_odds": -110.0,
     "away_spread": -3.5,
@@ -3351,10 +3470,19 @@
    "venue": "NRG Stadium",
    "roof": "retractable",
    "weather": {
-    "error": "weather skipped"
+    "temp": 59.6,
+    "wind": 8.1,
+    "gusts": 21.0,
+    "precip_prob": 52,
+    "precip_in": 0.28,
+    "snow_in": 0.0,
+    "codes": [
+     51,
+     63
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
     "home_spread_odds": -114.0,
     "away_spread": 3.0,
@@ -3406,17 +3534,17 @@
    "injuries": {
     "home": [
      {
-      "name": "Reed Blankenship",
-      "pos": "S",
+      "name": "Henry To'oTo'o",
+      "pos": "LB",
       "status": "Questionable",
-      "detail": "Elbow",
+      "detail": "Hand",
       "role": ""
      },
      {
-      "name": "Marlin Klein",
-      "pos": "TE",
+      "name": "Christian Barmore",
+      "pos": "DT",
       "status": "Questionable",
-      "detail": "Concussion",
+      "detail": "Knee",
       "role": ""
      },
      {
@@ -3427,18 +3555,18 @@
       "role": "7% of targets"
      },
      {
+      "name": "Marlin Klein",
+      "pos": "TE",
+      "status": "Questionable",
+      "detail": "Concussion",
+      "role": ""
+     },
+     {
       "name": "Xavier Hutchinson",
       "pos": "WR",
       "status": "Questionable",
       "detail": "Hip",
       "role": "17% of targets"
-     },
-     {
-      "name": "Naquan Jones",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Hip",
-      "role": ""
      }
     ],
     "away": [
@@ -3448,6 +3576,13 @@
       "status": "Questionable",
       "detail": "Ankle",
       "role": "48% of carries"
+     },
+     {
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "status": "Questionable",
+      "detail": "Concussion",
+      "role": "Starting QB, worth 5.4 pts over a backup"
      },
      {
       "name": "Antonio Johnson",
@@ -3711,10 +3846,18 @@
    "venue": "State Farm Stadium",
    "roof": "retractable",
    "weather": {
-    "error": "weather skipped"
+    "temp": 70.8,
+    "wind": 4.3,
+    "gusts": 5.6,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 5.5,
     "home_spread_odds": -110.0,
     "away_spread": -5.5,
@@ -4026,10 +4169,18 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "error": "weather skipped"
+    "temp": 58.6,
+    "wind": 4.5,
+    "gusts": 5.8,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 7.0,
     "home_spread_odds": -120.0,
     "away_spread": -7.0,
@@ -4348,10 +4499,18 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "error": "weather skipped"
+    "temp": 68.2,
+    "wind": 11.1,
+    "gusts": 11.6,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     0
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.5,
     "home_spread_odds": -102.0,
     "away_spread": 3.5,
@@ -4694,10 +4853,18 @@
    "venue": "U.S. Bank Stadium",
    "roof": "dome",
    "weather": {
-    "error": "weather skipped"
+    "temp": 33.7,
+    "wind": 5.4,
+    "gusts": 25.3,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -4.5,
     "home_spread_odds": -102.0,
     "away_spread": 4.5,
@@ -5025,10 +5192,18 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "error": "weather skipped"
+    "temp": 59.2,
+    "wind": 22.4,
+    "gusts": 42.7,
+    "precip_prob": 0,
+    "precip_in": 0.0,
+    "snow_in": 0.0,
+    "codes": [
+     3
+    ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -10.5,
     "home_spread_odds": -110.0,
     "away_spread": 10.5,
@@ -5044,16 +5219,16 @@
     }
    },
    "projection": {
-    "home_pts": 24.1,
-    "away_pts": 16.7,
-    "total": 40.8,
+    "home_pts": 21.6,
+    "away_pts": 14.3,
+    "total": 35.9,
     "margin": 7.3
    },
    "total_verdict": {
-    "side": "Over",
-    "diff": 3.3,
-    "strength": "Lean",
-    "p": 0.549
+    "side": "Under",
+    "diff": -1.6,
+    "strength": "No real edge",
+    "p": 0.525
    },
    "total_why": [
     {
@@ -5063,6 +5238,10 @@
     {
      "text": "DeMario Douglas (WR, 17% of targets) is Questionable",
      "pts": -0.1
+    },
+    {
+     "text": "Wind 22 mph (gusts 43) hurts passing and kicking",
+     "pts": -4.9
     },
     {
      "text": "The total opened at 45.5 and has moved down to 37.5: the betting market leans under (news, weather or sharp money)",
@@ -5195,6 +5374,14 @@
     ]
    },
    "history": [
+    {
+     "key": "wind_20",
+     "stat": "over",
+     "lean": null,
+     "rate": 0.475,
+     "n": 80,
+     "text": "Wind like this: since 2010, unders hit 52% of the time (80 games; overs 45% in 2010-17, 52% since)."
+    },
     {
      "key": "total_low",
      "stat": "over",
@@ -5404,11 +5591,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TB ML",
-   "odds": -327.0,
+   "odds": -329.0,
    "eligible": false,
-   "p_market": 0.736,
+   "p_market": 0.7368,
    "p_model": 0.5977,
-   "p": 0.7291,
+   "p": 0.7298,
    "agree": true,
    "why": "Model win chance: TB 60%",
    "history": null
@@ -6119,6 +6306,24 @@
    "why": "Typical game 2.5 (13 games, weighted avg 3.2)"
   },
   {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Under 56.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.6788,
+   "p": 0.5845,
+   "agree": true,
+   "why": "Model total: 50.4",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this"
+   }
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -6614,21 +6819,6 @@
    "why": "Typical game 3.2 (9 games, weighted avg 5.4; last 3 games 4.0 vs 5.9 season (cold streak, not weighted extra); snap share 36% last 2 games vs 74% season)"
   },
   {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Under 56.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.637,
-   "p": 0.5636,
-   "agree": true,
-   "why": "Model total: 51.9",
-   "history": null
-  },
-  {
    "game": "NYJ @ ARI",
    "game_id": "401873135",
    "day": "Sunday",
@@ -6642,6 +6832,21 @@
    "p": 0.5636,
    "agree": true,
    "why": "Typical game 4.2 (5 games, weighted avg 4.7; snap share 82% last 2 games vs 63% season)"
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 48.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.5108,
+   "p_model": 0.6147,
+   "p": 0.5628,
+   "agree": true,
+   "why": "Model total: 44.7",
+   "history": null
   },
   {
    "game": "IND @ TEN",
@@ -6672,21 +6877,6 @@
    "p": 0.5615,
    "agree": true,
    "why": "Typical game 1.7 (13 games, weighted avg 2.5; snap share 30% last 2 games vs 42% season)"
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 48.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.5108,
-   "p_model": 0.6108,
-   "p": 0.5608,
-   "agree": true,
-   "why": "Model total: 44.8",
-   "history": null
   },
   {
    "game": "IND @ TEN",
@@ -6957,21 +7147,6 @@
    "p": 0.5492,
    "agree": false,
    "why": "Typical game 2.8 (14 games, weighted avg 3.7; snap share 52% last 2 games vs 64% season)"
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "total",
-   "label": "Over 37.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5982,
-   "p": 0.5491,
-   "agree": true,
-   "why": "Model total: 40.8",
-   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -7433,6 +7608,24 @@
    "why": "Typical game 2.3 (13 games, weighted avg 2.8; last 3 games 2.3 vs 3.4 season (cold streak, not weighted extra))"
   },
   {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.5623,
+   "p": 0.5273,
+   "agree": true,
+   "why": "Model total: 43.6",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this (another trend points the other way)"
+   }
+  },
+  {
    "game": "SEA @ PHI",
    "game_id": "401873125",
    "day": "Saturday",
@@ -7466,6 +7659,24 @@
    "why": "Typical game 1.5 (12 games, weighted avg 1.8)"
   },
   {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 39.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5424,
+   "p": 0.5261,
+   "agree": true,
+   "why": "Model total: 40.9",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   }
+  },
+  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -7494,6 +7705,21 @@
    "p": 0.5248,
    "agree": true,
    "why": "Typical game 10.6 (8 games, weighted avg 12.1; NO allows 115 RB rushing yards/game vs 93 avg (x1.11))"
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Under 37.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5494,
+   "p": 0.5247,
+   "agree": true,
+   "why": "Model total: 35.9",
+   "history": null
   },
   {
    "game": "DEN @ LV",
@@ -7614,21 +7840,6 @@
    "p": 0.5232,
    "agree": true,
    "why": "Typical game 3.4 (12 games, weighted avg 4.5)"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.5423,
-   "p": 0.5228,
-   "agree": true,
-   "why": "Model total: 43.9",
-   "history": null
   },
   {
    "game": "CLE @ NYG",
@@ -7917,6 +8128,21 @@
    "p": 0.5188,
    "agree": true,
    "why": "Typical game 5.9 (10 games, weighted avg 9.4; last 3 games 1.0 vs 11.2 season (cold streak, not weighted extra); BAL allows 22 RB receiving yards/game vs 32 avg (x0.84))"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.5341,
+   "p": 0.5187,
+   "agree": true,
+   "why": "Model total: 43.6",
+   "history": null
   },
   {
    "game": "MIA @ GB",
@@ -22415,6 +22641,21 @@
    "why": "Typical game 10.2 (13 games, weighted avg 12.5; ARI allows 31 RB receiving yards/game vs 32 avg (x0.99))"
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.4659,
+   "p": 0.4813,
+   "agree": false,
+   "why": "Model total: 43.6",
+   "history": null
+  },
+  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -22703,21 +22944,6 @@
    "history": null
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.4577,
-   "p": 0.4772,
-   "agree": false,
-   "why": "Model total: 43.9",
-   "history": null
-  },
-  {
    "game": "DET @ MIN",
    "game_id": "401873138",
    "day": "Sunday",
@@ -22838,6 +23064,21 @@
    "why": "Typical game 3.5 (8 games, weighted avg 4.6)"
   },
   {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Over 37.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4506,
+   "p": 0.4753,
+   "agree": false,
+   "why": "Model total: 35.9",
+   "history": null
+  },
+  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -22866,6 +23107,24 @@
    "p": 0.4752,
    "agree": false,
    "why": "Typical game 10.6 (8 games, weighted avg 12.1; NO allows 115 RB rushing yards/game vs 93 avg (x1.11))"
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 39.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4576,
+   "p": 0.4739,
+   "agree": false,
+   "why": "Model total: 40.9",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   }
   },
   {
    "game": "BAL @ PIT",
@@ -23363,21 +23622,6 @@
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
-   "kind": "total",
-   "label": "Under 37.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4018,
-   "p": 0.4509,
-   "agree": false,
-   "why": "Model total: 40.8",
-   "history": null
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
    "kind": "prop",
    "label": "Josh Downs Under 3.5 Receptions",
    "odds": 113.0,
@@ -23645,21 +23889,6 @@
    "why": "Typical game 2.6 (12 games, weighted avg 3.1)"
   },
   {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 48.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4892,
-   "p_model": 0.3892,
-   "p": 0.4392,
-   "agree": false,
-   "why": "Model total: 44.8",
-   "history": null
-  },
-  {
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
@@ -23690,18 +23919,18 @@
    "why": "Typical game 3.4 (11 games, weighted avg 4.2; last 3 games 3.3 vs 4.5 season (cold streak, not weighted extra))"
   },
   {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
    "kind": "total",
-   "label": "Over 56.5",
-   "odds": -114.0,
+   "label": "Over 48.5",
+   "odds": -105.0,
    "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.363,
-   "p": 0.4364,
+   "p_market": 0.4892,
+   "p_model": 0.3853,
+   "p": 0.4372,
    "agree": false,
-   "why": "Model total: 51.9",
+   "why": "Model total: 44.7",
    "history": null
   },
   {
@@ -24213,6 +24442,24 @@
    "p": 0.4158,
    "agree": true,
    "why": "Typical game 4.3 (13 games, weighted avg 5.3)"
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Over 56.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.3212,
+   "p": 0.4155,
+   "agree": false,
+   "why": "Model total: 50.4",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this"
+   }
   },
   {
    "game": "CIN @ CAR",
@@ -24925,11 +25172,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": 264.0,
+   "odds": 265.0,
    "eligible": true,
-   "p_market": 0.264,
+   "p_market": 0.2632,
    "p_model": 0.4023,
-   "p": 0.2709,
+   "p": 0.2702,
    "agree": false,
    "why": "Model win chance: NO 40%",
    "history": null
