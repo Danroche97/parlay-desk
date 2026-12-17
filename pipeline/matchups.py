@@ -11,8 +11,20 @@ def _rank(s, ascending):
     return s.rank(ascending=ascending, method="min").astype(int)
 
 
+def _norm(n):
+    n = (n.str.lower().str.replace(r"[^a-z ]", "", regex=True)
+         .str.replace(r"\b(jr|sr|ii|iii|iv|v)\b", "", regex=True).str.strip())
+    return n
+
+
+SHELLS = {"COVER_0": "Cover 0", "COVER_1": "Cover 1 (man, one deep safety)", "COVER_2": "Cover 2",
+          "COVER_3": "Cover 3", "COVER_4": "Cover 4 (quarters)", "COVER_6": "Cover 6", "2_MAN": "2-Man",
+          "COVER_9": "Cover 9"}
+
+
 class Season:
-    def __init__(self, pbp, ftn, players, through_week):
+    def __init__(self, pbp, ftn, players, through_week, snaps=None, coverage=None, coverage_pbp=None,
+                 coverage_season=None, pfr_def=None):
         p = pbp[pbp.week <= through_week].copy()
         self.weeks_played = p.groupby("posteam").game_id.nunique().to_dict()
         if ftn is not None and len(ftn):
@@ -27,7 +39,11 @@ class Season:
         pl = players[players.week <= through_week].copy() if players is not None else pd.DataFrame()
         self.players = pl
         self.pos = (pl.drop_duplicates("player_id").set_index("player_id").position.to_dict() if len(pl) else {})
+        self._snaps(snaps, through_week)
         self._defense()
+        self.coverage_pbp = coverage_pbp
+        self._coverage(coverage, coverage_season)
+        self._pressure(pfr_def, through_week)
         self._qbs()
 
     # ---------- defense ----------
@@ -38,7 +54,7 @@ class Season:
             "blitz_rate": known.groupby("defteam").blitz.mean(),
             "pass_epa": db.groupby("defteam").epa.mean(),
             "sack_rate": db.groupby("defteam").sack.mean(),
-            "pressure_rate": db.groupby("defteam").apply(lambda g: ((g.sack == 1) | (g.qb_hit == 1)).mean(), include_groups=False),
+            "hit_rate": db.groupby("defteam").apply(lambda g: ((g.sack == 1) | (g.qb_hit == 1)).mean(), include_groups=False),
         })
         runs = self.p[(self.p.rush == 1) & (self.p.qb_scramble != 1) & self.p.epa.notna()]
         d["rush_epa"] = runs.groupby("defteam").epa.mean()
@@ -65,6 +81,76 @@ class Season:
             "epa_no_blitz": float(known[known.blitz == 0].epa.mean()) if len(known) else None,
             "sack_blitz": float(known[known.blitz == 1].sack.mean()) if len(known) else None,
         }
+
+    # ---------- snaps ----------
+    def _snaps(self, snaps, through_week):
+        """Offensive snap share per player-game, matched to player ids by name and team."""
+        self.snap = pd.DataFrame()
+        pl = self.players
+        if snaps is None or not len(pl):
+            return
+        sn = snaps[snaps.week <= through_week][["game_id", "team", "player", "offense_pct"]].copy()
+        sn["k"] = _norm(sn.player)
+        ids = pl[["game_id", "team", "player_id", "player_display_name", "position"]].copy()
+        ids["k"] = _norm(ids.player_display_name)
+        self.snap = sn.merge(ids, on=["game_id", "team", "k"], how="inner")
+
+    def snap_line(self, player_id):
+        """(season share, last-2-games share, games) of offensive snaps."""
+        s = self.snap[self.snap.player_id == player_id].sort_values("game_id") if len(self.snap) else self.snap
+        if not len(s):
+            return None
+        return float(s.offense_pct.mean()), float(s.offense_pct.tail(2).mean()), len(s)
+
+    def role_changes(self, team, min_change=0.15):
+        """Skill players whose snap share over the last 2 games moved a lot vs the season."""
+        if not len(self.snap):
+            return []
+        t = self.snap[(self.snap.team == team) & self.snap.position.isin(["WR", "TE", "RB"])]
+        recent = sorted(t.game_id.unique())[-2:]
+        out = []
+        for pid, g in t.groupby("player_id"):
+            if len(g) < 3:
+                continue
+            last = g[g.game_id.isin(recent)]
+            if len(last) < 2:
+                continue
+            before = g[~g.game_id.isin(recent)].offense_pct.mean()
+            now = last.offense_pct.mean()
+            if abs(now - before) >= min_change and max(now, before) >= 0.4:
+                out.append({"name": g.player_display_name.iloc[0], "pos": g.position.iloc[0],
+                            "before": round(float(before), 2), "now": round(float(now), 2)})
+        return sorted(out, key=lambda r: -abs(r["now"] - r["before"]))
+
+    # ---------- coverage (last season's charting) ----------
+    def _coverage(self, part, season):
+        self.coverage_season = season
+        self.coverage = pd.DataFrame()
+        if part is None or self.coverage_pbp is None:
+            return
+        pa = part[["nflverse_game_id", "play_id", "defense_man_zone_type", "defense_coverage_type"]]
+        p = self.coverage_pbp.merge(pa, left_on=["game_id", "play_id"], right_on=["nflverse_game_id", "play_id"])
+        p = p[p.defense_man_zone_type.isin(["MAN_COVERAGE", "ZONE_COVERAGE"])]
+        if not len(p):
+            return
+        p["man"] = p.defense_man_zone_type == "MAN_COVERAGE"
+        c = pd.DataFrame({"man_rate": p.groupby("defteam").man.mean(),
+                          "shell": p.groupby("defteam").defense_coverage_type.agg(lambda s: s.value_counts().index[0]),
+                          "shell_rate": p.groupby("defteam").defense_coverage_type.agg(lambda s: s.value_counts(normalize=True).iloc[0])})
+        c["man_rank"] = _rank(c.man_rate, False)
+        self.coverage = c
+        self.league_man = float(p.man.mean())
+
+    # ---------- pressure ----------
+    def _pressure(self, pfr, through_week):
+        d = self.defense
+        if pfr is None or not len(pfr):
+            return
+        f = pfr[pfr.week <= through_week]
+        pres = f.groupby("team").def_pressures.sum()
+        drop = self.db.groupby("defteam").size()
+        d["pressure_rate"] = (pres / drop).reindex(d.index)
+        d["pressure_rank"] = _rank(d.pressure_rate.fillna(0), False)
 
     # ---------- quarterbacks ----------
     def _qbs(self):
@@ -151,6 +237,11 @@ class Season:
                    "games_with": len(w), "games_without": len(wo)}
             for col in ("targets", "receptions", "receiving_yards", "carries", "rushing_yards"):
                 row[col] = [round(per(w, col), 1), round(per(wo, col), 1)]
+            if len(self.snap):
+                sn = self.snap[(self.snap.player_id == pid) & (self.snap.team == team)]
+                a, b = sn[sn.game_id.isin(played)].offense_pct, sn[sn.game_id.isin(missed)].offense_pct
+                if len(a) and len(b):
+                    row["snap_pct"] = [round(100 * float(a.mean())), round(100 * float(b.mean()))]
             row["bump"] = (row["targets"][1] - row["targets"][0]) + 0.5 * (row["carries"][1] - row["carries"][0])
             out.append(row)
         out.sort(key=lambda r: -r["bump"])

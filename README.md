@@ -40,6 +40,11 @@ Get a free key at the-odds-api.com, then add it in the repo's Settings → Secre
 
 ## The model, briefly
 
-- Opponent-adjusted offense and defense ratings for every team from points and EPA per play (weighted ridge regression; recent games count more).
-- Weather, injuries and pace on top, each shown as points in the "why" list.
-- Probabilities: normal curves with spreads fit on past errors. The final "chance" is the market's no-vig probability blended with the model at the weight the backtest supports (currently 10%). The market is sharper than the model, so the model mostly says what to **avoid**.
+- Opponent-adjusted offense and defense ratings for every team, plus a rating for each QB, from points and EPA per play (weighted ridge regression; a game's weight halves every 10 weeks).
+- Weather, injuries and line movement on top, each shown in the "why" list. A starting QB's injury costs what the model rates him over a backup.
+- Matchup notes: blitz rate, pressure rate, last season's man/zone and coverage shell, defense vs each position, QB target tendencies, snap-count role changes, and "next man up" splits with snap shares.
+- Probabilities: normal curves with spreads fit on past errors. The final "chance" blends the market's no-vig probability with the model, at weights fit separately for totals (model is about as good as Vegas: 50%) and sides (Vegas is sharper: 5%).
+
+## Testing ideas
+
+`python3 pipeline/research.py` reruns every test behind the model and writes `data/research.json`, shown under Track record → What we tested. `python3 pipeline/tune.py` searches the model settings. What failed so far: rest and travel, key-number margins, heavy "hot hand" weighting, and player man/zone or blitz splits (they don't carry over from one season to the next).

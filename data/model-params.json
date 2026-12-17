@@ -1,12 +1,15 @@
 {
- "sd_total": 13.37,
- "sd_margin": 12.92,
+ "sd_total": 13.16,
+ "sd_margin": 12.47,
  "weather": {
   "wind_free": 8,
-  "wind": -0.3275852147698748,
+  "wind": -0.3407121377336479,
   "cold": -3.0
  },
- "blend_weight": 0.1,
+ "blend_weights": {
+  "total": 0.5,
+  "spread": 0.05
+ },
  "fitted": "2026-12-17",
  "games": 416
 }

@@ -37,19 +37,29 @@ def wind_adj(wind, temp, roof, coef):
     return adj
 
 
-def run(seasons=(2025, 2026), first_week=3):
+def load():
     games = sources.games()
-    frames = [sources.pbp(s) for s in range(min(seasons) - 1, max(seasons) + 1)]
+    frames = [sources.pbp(s) for s in range(2024, 2027)]
     tg = team_games(pd.concat([f for f in frames if f is not None]), games)
+    return games, tg
+
+
+def run(seasons=(2025, 2026), first_week=3, cfg=None, data=None):
+    games, tg = data or load()
+    starters = {(r.game_id, r.team): r.qb for r in tg.itertuples()}
     rows = []
     for season in seasons:
         done = games[(games.season == season) & (games.game_type == "REG") & games.home_score.notna()]
         for week in sorted(done.week.unique()):
             if week < first_week:
                 continue
-            r = Ratings(tg, season, week)
+            r = Ratings(tg, season, week, cfg)
             for g in done[done.week == week].itertuples():
-                pr = r.project(g.home_team, g.away_team, neutral=(g.location == "Neutral"))
+                # the starters are known before kickoff, so using them is fair
+                pr = r.project(g.home_team, g.away_team, neutral=(g.location == "Neutral"),
+                               home_qb=starters.get((g.game_id, g.home_team)),
+                               away_qb=starters.get((g.game_id, g.away_team)),
+                               home_rest=g.home_rest, away_rest=g.away_rest)
                 rows.append(dict(season=season, week=int(week), game_id=g.game_id, weekday=g.weekday,
                                  home=g.home_team, away=g.away_team,
                                  proj_total=pr["total"], proj_margin=pr["margin"],
@@ -93,13 +103,20 @@ def market_probs(r):
     return hc, ov, hw
 
 
+def weight(w, kind):
+    """The model's share of a bet's chance: one number, or one per kind of bet."""
+    if isinstance(w, dict):
+        return w.get("spread" if kind == "moneyline" else kind, 0.1)
+    return w
+
+
 def legs_for(r, sd_total, sd_margin, w):
     """Every bet on a past game with its blended probability and whether it hit."""
     hc_m, ov_m, hw_m = market_probs(r)
     # nflverse spread_line = expected home margin, so home's spread is -spread_line
     p_hc = norm_cdf((r.proj_margin - r.spread_line) / sd_margin)
-    p_ov = 1 - norm_cdf((r.total_line - r.proj_total) / sd_total)
     p_hw = norm_cdf(r.proj_margin / sd_margin)
+    p_ov = 1 - norm_cdf((r.total_line - r.proj_total) / sd_total)
     out = []
     def add(kind, label, odds, p_mod, p_mkt, result):
         if p_mkt is None or pd.isna(odds):
@@ -107,7 +124,7 @@ def legs_for(r, sd_total, sd_margin, w):
         if result is None:  # push
             return
         out.append(dict(kind=kind, label=label, odds=float(odds), p_model=p_mod, p_market=p_mkt,
-                        p=(1 - w) * p_mkt + w * p_mod, hit=bool(result)))
+                        p=(1 - weight(w, kind)) * p_mkt + weight(w, kind) * p_mod, hit=bool(result)))
     m, t = r.margin, r.total
     hc = None if m - r.spread_line == 0 else (m - r.spread_line > 0)
     ov = None if t == r.total_line else (t > r.total_line)
@@ -128,18 +145,22 @@ def logloss(p, y):
 
 
 def evaluate(bt, sd_total, sd_margin):
-    # How much should the model move the market's number? Pick the weight with the
-    # best log loss on spread and total bets (moneylines are tied to spreads).
-    allr = []
+    # How much should the model move the market's number? For totals and for
+    # spreads separately, pick the weight with the best log loss (moneylines follow
+    # spreads, since both come from the projected margin).
+    by = {"total": [], "spread": []}
     for r in bt.itertuples():
         for leg in legs_for(r, sd_total, sd_margin, 0):
-            if leg["kind"] != "moneyline":
-                allr.append((leg["p_model"], leg["p_market"], leg["hit"]))
-    a = np.array(allr, dtype=float)
+            if leg["kind"] in by:
+                by[leg["kind"]].append((leg["p_model"], leg["p_market"], leg["hit"]))
     grid = np.round(np.arange(0, 1.01, 0.05), 2)
-    losses = {float(w): logloss((1 - w) * a[:, 1] + w * a[:, 0], a[:, 2]) for w in grid}
-    w_best = min(losses, key=losses.get)
-    w = float(np.clip(w_best, 0.1, 0.5))  # always let the model speak a little, never let it shout
+    w, w_raw, ll = {}, {}, {}
+    for kind, rows in by.items():
+        a = np.array(rows, dtype=float)
+        losses = {float(x): logloss((1 - x) * a[:, 1] + x * a[:, 0], a[:, 2]) for x in grid}
+        w_raw[kind] = min(losses, key=losses.get)
+        w[kind] = float(np.clip(w_raw[kind], 0.05, 0.5))  # a small voice at least, never a shout
+        ll[kind] = {"market": losses[0.0], "blend": losses[min(grid, key=lambda g: abs(g - w[kind]))]}
 
     # Picks where model and line disagree by a lot
     def disagree(col_p, col_l, actual, thresh):
@@ -170,8 +191,7 @@ def evaluate(bt, sd_total, sd_margin):
         weekly.append(dict(season=int(season), week=int(week), pick=f'{top["game"]}: {top["label"]} ({top["odds"]:+.0f})',
                            p=round(top["p"], 3), hit=top["hit"], market_pick_hit=fav["hit"]))
     return dict(
-        blend_weight=w, blend_weight_raw=w_best,
-        logloss_market=losses[0.0], logloss_blend=losses[min(grid, key=lambda g: abs(g - w))],
+        blend_weights=w, blend_weights_raw=w_raw, logloss=ll,
         total_mae_model=float(np.abs(bt.total - bt.proj_total).mean()),
         total_mae_line=float(np.abs(bt.total - bt.total_line).mean()),
         margin_mae_model=float(np.abs(bt.margin - bt.proj_margin).mean()),
@@ -187,7 +207,7 @@ def main():
     coef, sd_total, sd_margin, bt = fit_params(bt)
     ev = evaluate(bt, sd_total, sd_margin)
     params = dict(sd_total=round(sd_total, 2), sd_margin=round(sd_margin, 2), weather=coef,
-                  blend_weight=ev["blend_weight"], fitted=str(date.today()), games=len(bt))
+                  blend_weights=ev["blend_weights"], fitted=str(date.today()), games=len(bt))
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     with open(os.path.join(ROOT, "data", "model-params.json"), "w") as f:
         json.dump(params, f, indent=1)

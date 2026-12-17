@@ -1,19 +1,31 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-17T20:49+00:00",
+ "built": "2026-12-17T21:39+00:00",
  "data_through_week": 14,
  "params": {
-  "sd_total": 13.37,
-  "sd_margin": 12.92,
+  "sd_total": 13.16,
+  "sd_margin": 12.47,
   "weather": {
    "wind_free": 8,
-   "wind": -0.3275852147698748,
+   "wind": -0.3407121377336479,
    "cold": -3.0
   },
-  "blend_weight": 0.1,
+  "blend_weights": {
+   "total": 0.5,
+   "spread": 0.05
+  },
   "fitted": "2026-12-17",
-  "games": 416
+  "games": 416,
+  "config": {
+   "half_life": 10,
+   "offseason": 10,
+   "ridge": 12.0,
+   "ridge_qb": 16.0,
+   "epa_share": 0.6,
+   "use_qb": true,
+   "use_rest": false
+  }
  },
  "props": "off (no ODDS_API_KEY)",
  "games": [
@@ -32,18 +44,10 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 60.5,
-    "wind": 4.4,
-    "gusts": 8.5,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 10.0,
     "home_spread_odds": -112.0,
     "away_spread": -10.0,
@@ -51,29 +55,29 @@
     "total": 50.5,
     "over_odds": -114.0,
     "under_odds": -106.0,
-    "home_ml": 425.0,
-    "away_ml": -565.0,
+    "home_ml": 436.0,
+    "away_ml": -583.0,
     "open": {
      "home_spread": -2.5,
      "total": 47.5
     }
    },
    "projection": {
-    "home_pts": 18.4,
-    "away_pts": 32.0,
-    "total": 50.4,
-    "margin": -13.6
+    "home_pts": 19.3,
+    "away_pts": 30.6,
+    "total": 49.8,
+    "margin": -11.3
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -0.1,
+    "diff": -0.7,
     "strength": "No real edge",
-    "p": 0.492
+    "p": 0.506
    },
    "total_why": [
     {
-     "text": "Team ratings: SF 32.2, LAC 18.5",
-     "pts": 50.7
+     "text": "Team ratings: SF 30.7, LAC 19.4",
+     "pts": 50.1
     },
     {
      "text": "Mike Evans (WR, 17% of targets) is Questionable",
@@ -98,6 +102,13 @@
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Derwin James Jr.",
+      "pos": "S",
+      "status": "Questionable",
+      "detail": "Hamstring",
+      "role": ""
+     },
      {
       "name": "Tre' Harris",
       "pos": "WR",
@@ -163,7 +174,19 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "B.Purdy vs the blitz: +0.46 EPA per dropback (1st of 44 QBs), +0.25 without it. LAC blitzes on 25% of dropbacks (25th). He's been better when blitzed than when not."
+      "text": "LAC blitzes on 25% of dropbacks (25th most), a steady habit week to week. B.Purdy: +0.46 EPA per dropback when blitzed, +0.25 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "good",
+      "text": "LAC rarely gets pressure (20% of dropbacks, 4th least)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: LAC played man on 22% of dropbacks (27th most; league 31%), most often Cover 3 (31%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Jordan Watkins (WR) has played 40% of snaps over the last 2 games, down from 63% before that."
      },
      {
       "tone": "neutral",
@@ -175,13 +198,29 @@
      },
      {
       "tone": "neutral",
-      "text": "SF pass offense 1st vs LAC pass defense 22nd; SF run game 2nd vs LAC run defense 26th (by EPA, adjusted for opponents)."
+      "text": "SF pass offense 1st vs LAC pass defense 20th; SF run game 1st vs LAC run defense 24th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "J.Herbert vs the blitz: -0.06 EPA per dropback (29th of 44 QBs), -0.16 without it. SF blitzes on 30% of dropbacks (17th). He's been better when blitzed than when not."
+      "text": "SF blitzes on 30% of dropbacks (17th most), a steady habit week to week. J.Herbert: -0.06 EPA per dropback when blitzed, -0.16 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: SF played man on 25% of dropbacks (25th most; league 31%), most often Cover 3 (32%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Oronde Gadsden II (TE) has played 18% of snaps over the last 2 games, down from 43% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: KeAndre Lambert-Smith (WR) has played 17% of snaps over the last 2 games, down from 40% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Ladd McConkey (WR) has played 78% of snaps over the last 2 games, up from 59% before that."
      },
      {
       "tone": "neutral",
@@ -193,25 +232,25 @@
      },
      {
       "tone": "neutral",
-      "text": "LAC pass offense 24th vs SF pass defense 12th; LAC run game 24th vs SF run defense 14th (by EPA, adjusted for opponents)."
+      "text": "LAC pass offense 25th vs SF pass defense 12th; LAC run game 25th vs SF run defense 14th (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "LAC": {
-     "off": 27,
-     "def": 21,
-     "pass_off": 24,
-     "pass_def": 22,
-     "rush_off": 24,
-     "rush_def": 26
+     "off": 24,
+     "def": 19,
+     "pass_off": 25,
+     "pass_def": 20,
+     "rush_off": 25,
+     "rush_def": 24
     },
     "SF": {
      "off": 1,
-     "def": 11,
+     "def": 10,
      "pass_off": 1,
      "pass_def": 12,
-     "rush_off": 2,
+     "rush_off": 1,
      "rush_def": 14
     }
    }
@@ -231,18 +270,10 @@
    "venue": "Lincoln Financial Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 39.5,
-    "wind": 5.7,
-    "gusts": 13.6,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 11.5,
     "home_spread_odds": -111.0,
     "away_spread": -11.5,
@@ -250,7 +281,7 @@
     "total": 38.5,
     "over_odds": -115.0,
     "under_odds": -105.0,
-    "home_ml": 476.0,
+    "home_ml": 474.0,
     "away_ml": -650.0,
     "open": {
      "home_spread": -1.5,
@@ -258,21 +289,21 @@
     }
    },
    "projection": {
-    "home_pts": 11.4,
-    "away_pts": 25.4,
-    "total": 36.8,
-    "margin": -14.0
+    "home_pts": 13.9,
+    "away_pts": 26.0,
+    "total": 39.9,
+    "margin": -12.1
    },
    "total_verdict": {
-    "side": "Under",
-    "diff": -1.7,
+    "side": "Over",
+    "diff": 1.4,
     "strength": "No real edge",
-    "p": 0.495
+    "p": 0.527
    },
    "total_why": [
     {
-     "text": "Team ratings: SEA 25.4, PHI 11.4",
-     "pts": 36.8
+     "text": "Team ratings: SEA 26.0, PHI 13.9",
+     "pts": 39.9
     },
     {
      "text": "The total opened at 43.5 and has moved down to 38.5: the betting market leans under (news, weather or sharp money)",
@@ -290,39 +321,39 @@
    "injuries": {
     "home": [
      {
+      "name": "Darius Cooper",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Knee",
+      "role": "12% of targets"
+     },
+     {
       "name": "Riq Woolen",
       "pos": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": "Quadriceps",
       "role": ""
      },
      {
-      "name": "Jalen Carter",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Neck",
+      "name": "Kelee Ringo",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Hamstring",
       "role": ""
      },
      {
-      "name": "Jihaad Campbell",
-      "pos": "LB",
+      "name": "Mac McWilliams",
+      "pos": "CB",
       "status": "Questionable",
-      "detail": "Knee",
+      "detail": "Ankle",
       "role": ""
      },
      {
-      "name": "Jeremiah Trotter Jr.",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Concussion",
-      "role": ""
-     },
-     {
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": "12% of targets"
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "status": "Out",
+      "detail": "Shoulder",
+      "role": "11% of targets"
      }
     ],
     "away": [
@@ -368,7 +399,23 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "S.Darnold vs the blitz: +0.12 EPA per dropback (10th of 44 QBs), -0.04 without it. PHI blitzes on 25% of dropbacks (26th). He's been better when blitzed than when not."
+      "text": "PHI blitzes on 25% of dropbacks (26th most), a steady habit week to week. S.Darnold: +0.12 EPA per dropback when blitzed, -0.04 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "good",
+      "text": "PHI rarely gets pressure (20% of dropbacks, 5th least)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: PHI played man on 44% of dropbacks (2nd most; league 31%), most often Cover 1 (man, one deep safety) (35%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Cooper Kupp (WR) has played 42% of snaps over the last 2 games, down from 71% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Jaxon Smith-Njigba (WR) has played 68% of snaps over the last 2 games, down from 85% before that."
      },
      {
       "tone": "neutral",
@@ -384,13 +431,21 @@
      },
      {
       "tone": "neutral",
-      "text": "SEA pass offense 6th vs PHI pass defense 24th; SEA run game 25th vs PHI run defense 15th (by EPA, adjusted for opponents)."
+      "text": "SEA pass offense 6th vs PHI pass defense 23rd; SEA run game 24th vs PHI run defense 16th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "J.Milton vs the blitz: -0.03 EPA per dropback (22nd of 44 QBs), -0.21 without it. SEA blitzes on 25% of dropbacks (27th). He's been better when blitzed than when not."
+      "text": "SEA blitzes on 25% of dropbacks (27th most), a steady habit week to week. J.Milton: -0.03 EPA per dropback when blitzed, -0.21 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "bad",
+      "text": "SEA pressures the QB on 29% of dropbacks (2nd most)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: SEA played man on 28% of dropbacks (19th most; league 31%), most often Cover 2 (31%). 2026 coverage data isn't public, and a new coordinator can change this."
      },
      {
       "tone": "neutral",
@@ -416,19 +471,19 @@
    },
    "ranks": {
     "PHI": {
-     "off": 32,
-     "def": 24,
+     "off": 30,
+     "def": 25,
      "pass_off": 31,
-     "pass_def": 24,
+     "pass_def": 23,
      "rush_off": 27,
-     "rush_def": 15
+     "rush_def": 16
     },
     "SEA": {
-     "off": 14,
+     "off": 13,
      "def": 1,
      "pass_off": 6,
      "pass_def": 2,
-     "rush_off": 25,
+     "rush_off": 24,
      "rush_def": 2
     }
    }
@@ -448,18 +503,10 @@
    "venue": "Highmark Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 30.6,
-    "wind": 12.4,
-    "gusts": 28.0,
-    "precip_prob": 12,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -110.0,
     "away_spread": 3.0,
@@ -475,25 +522,21 @@
     }
    },
    "projection": {
-    "home_pts": 25.9,
-    "away_pts": 23.7,
-    "total": 49.6,
-    "margin": 2.2
+    "home_pts": 26.4,
+    "away_pts": 25.4,
+    "total": 51.9,
+    "margin": 1.0
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -6.9,
-    "strength": "Strong lean",
-    "p": 0.511
+    "diff": -4.6,
+    "strength": "Lean",
+    "p": 0.564
    },
    "total_why": [
     {
-     "text": "Team ratings: CHI 24.4, BUF 26.6",
-     "pts": 51.0
-    },
-    {
-     "text": "Wind 12 mph (gusts 28) hurts passing and kicking",
-     "pts": -1.4
+     "text": "Team ratings: CHI 25.4, BUF 26.4",
+     "pts": 51.9
     },
     {
      "text": "The total opened at 51.5 and has moved up to 56.5: the betting market leans over (news, weather or sharp money)",
@@ -557,7 +600,23 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "C.Williams vs the blitz: -0.02 EPA per dropback (20th of 44 QBs), +0.19 without it. BUF blitzes on 35% of dropbacks (8th)."
+      "text": "BUF blitzes on 35% of dropbacks (8th most), a steady habit week to week. C.Williams: -0.02 EPA per dropback when blitzed, +0.19 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: BUF played man on 31% of dropbacks (15th most; league 31%), most often Cover 2 (26%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Sam Roush (TE) has played 85% of snaps over the last 2 games, up from 38% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Kyle Monangai (RB) has played 60% of snaps over the last 2 games, up from 39% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Kalif Raymond (WR) has played 46% of snaps over the last 2 games, down from 63% before that."
      },
      {
       "tone": "neutral",
@@ -565,13 +624,17 @@
      },
      {
       "tone": "neutral",
-      "text": "CHI pass offense 13th vs BUF pass defense 7th; CHI run game 7th vs BUF run defense 30th (by EPA, adjusted for opponents)."
+      "text": "CHI pass offense 13th vs BUF pass defense 7th; CHI run game 7th vs BUF run defense 31st (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "J.Allen vs the blitz: -0.03 EPA per dropback (23rd of 44 QBs), +0.20 without it. CHI blitzes on 34% of dropbacks (11th)."
+      "text": "CHI blitzes on 34% of dropbacks (11th most), a steady habit week to week. J.Allen: -0.03 EPA per dropback when blitzed, +0.20 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: CHI played man on 42% of dropbacks (3rd most; league 31%), most often Cover 1 (man, one deep safety) (31%). 2026 coverage data isn't public, and a new coordinator can change this."
      },
      {
       "tone": "neutral",
@@ -586,15 +649,15 @@
    "ranks": {
     "BUF": {
      "off": 2,
-     "def": 12,
+     "def": 13,
      "pass_off": 7,
      "pass_def": 7,
      "rush_off": 3,
-     "rush_def": 30
+     "rush_def": 31
     },
     "CHI": {
-     "off": 9,
-     "def": 7,
+     "off": 8,
+     "def": 6,
      "pass_off": 13,
      "pass_def": 5,
      "rush_off": 7,
@@ -617,18 +680,10 @@
    "venue": "Lambeau Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 39.9,
-    "wind": 8.8,
-    "gusts": 21.9,
-    "precip_prob": 2,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -13.5,
     "home_spread_odds": -109.0,
     "away_spread": 13.5,
@@ -644,21 +699,21 @@
     }
    },
    "projection": {
-    "home_pts": 26.3,
+    "home_pts": 25.6,
     "away_pts": 18.0,
-    "total": 44.3,
-    "margin": 8.3
+    "total": 43.6,
+    "margin": 7.6
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.8,
+    "diff": 1.1,
     "strength": "No real edge",
-    "p": 0.508
+    "p": 0.519
    },
    "total_why": [
     {
-     "text": "Team ratings: MIA 18.4, GB 27.2",
-     "pts": 45.5
+     "text": "Team ratings: MIA 18.3, GB 26.4",
+     "pts": 44.6
     },
     {
      "text": "Ollie Gordon II (RB, 49% of carries) is Questionable",
@@ -675,10 +730,6 @@
     {
      "text": "Tucker Kraft (TE, 15% of targets) is Injured Reserve",
      "pts": -0.5
-    },
-    {
-     "text": "Wind 9 mph (gusts 22) hurts passing and kicking",
-     "pts": -0.3
     },
     {
      "text": "The total opened at 45.5 and has moved down to 42.5: the betting market leans under (news, weather or sharp money)",
@@ -699,7 +750,7 @@
       "name": "Christian Watson",
       "pos": "WR",
       "status": "Questionable",
-      "detail": "Undisclosed",
+      "detail": "",
       "role": "22% of targets"
      },
      {
@@ -760,7 +811,19 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "K.McCord vs the blitz: -0.10 EPA per dropback (32nd of 44 QBs), -0.27 without it. GB blitzes on 36% of dropbacks (5th). He's been better when blitzed than when not."
+      "text": "GB blitzes on 36% of dropbacks (5th most), a steady habit week to week. K.McCord: -0.10 EPA per dropback when blitzed, -0.27 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: GB played man on 20% of dropbacks (31st most; league 31%), most often Cover 3 (34%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Caleb Douglas (WR) has played 61% of snaps over the last 2 games, down from 81% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Chris Bell (WR) has played 79% of snaps over the last 2 games, up from 63% before that."
      },
      {
       "tone": "neutral",
@@ -782,7 +845,19 @@
     "home_off": [
      {
       "tone": "neutral",
-      "text": "J.Love vs the blitz: +0.15 EPA per dropback (7th of 44 QBs), +0.09 without it. MIA blitzes on 22% of dropbacks (30th). He's been better when blitzed than when not."
+      "text": "MIA blitzes on 22% of dropbacks (30th most), a steady habit week to week. J.Love: +0.15 EPA per dropback when blitzed, +0.09 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: MIA played man on 27% of dropbacks (21st most; league 31%), most often Cover 2 (35%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Tucker Kraft (TE) has played 60% of snaps over the last 2 games, down from 85% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Josh Jacobs (RB) has played 61% of snaps over the last 2 games, up from 46% before that."
      },
      {
       "tone": "neutral",
@@ -790,26 +865,26 @@
      },
      {
       "tone": "neutral",
-      "text": "GB pass offense 4th vs MIA pass defense 25th; GB run game 28th vs MIA run defense 20th (by EPA, adjusted for opponents)."
+      "text": "GB pass offense 5th vs MIA pass defense 27th; GB run game 29th vs MIA run defense 21st (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "GB": {
-     "off": 8,
+     "off": 9,
      "def": 16,
-     "pass_off": 4,
+     "pass_off": 5,
      "pass_def": 17,
-     "rush_off": 28,
+     "rush_off": 29,
      "rush_def": 11
     },
     "MIA": {
-     "off": 30,
-     "def": 25,
+     "off": 27,
+     "def": 23,
      "pass_off": 27,
-     "pass_def": 25,
+     "pass_def": 27,
      "rush_off": 26,
-     "rush_def": 20
+     "rush_def": 21
     }
    }
   },
@@ -828,18 +903,10 @@
    "venue": "Nissan Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 54.6,
-    "wind": 8.4,
-    "gusts": 16.6,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 1.5,
     "home_spread_odds": -113.0,
     "away_spread": -1.5,
@@ -856,28 +923,20 @@
    },
    "projection": {
     "home_pts": 22.5,
-    "away_pts": 24.8,
-    "total": 47.3,
-    "margin": -2.3
+    "away_pts": 22.3,
+    "total": 44.8,
+    "margin": 0.2
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -1.2,
-    "strength": "No real edge",
-    "p": 0.513
+    "diff": -3.7,
+    "strength": "Lean",
+    "p": 0.561
    },
    "total_why": [
     {
-     "text": "Team ratings: IND 24.9, TEN 22.7",
-     "pts": 47.5
-    },
-    {
-     "text": "Tony Pollard (RB, 72% of carries) is Questionable",
-     "pts": -0.1
-    },
-    {
-     "text": "Wind 8 mph (gusts 17) hurts passing and kicking",
-     "pts": -0.1
+     "text": "Team ratings: IND 22.3, TEN 22.5",
+     "pts": 44.8
     },
     {
      "text": "The total opened at 47.5 and has moved up to 48.5: the betting market leans over (news, weather or sharp money)",
@@ -887,28 +946,21 @@
    "injuries": {
     "home": [
      {
-      "name": "Tony Pollard",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": "72% of carries"
-     },
-     {
-      "name": "Solomon Thomas",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Illness",
-      "role": ""
-     }
-    ],
-    "away": [
-     {
-      "name": "Seth McGowan",
-      "pos": "RB",
+      "name": "Truman Jones",
+      "pos": "DE",
       "status": "Questionable",
       "detail": "Hamstring",
       "role": ""
      },
+     {
+      "name": "Dan Moore Jr.",
+      "pos": "OT",
+      "status": "Questionable",
+      "detail": "Biceps",
+      "role": ""
+     }
+    ],
+    "away": [
      {
       "name": "Sauce Gardner",
       "pos": "CB",
@@ -943,6 +995,22 @@
    "notes": {
     "away_off": [
      {
+      "tone": "neutral",
+      "text": "TEN blitzes on 25% of dropbacks (28th most), a steady habit week to week."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: TEN played man on 26% of dropbacks (22nd most; league 31%), most often Cover 2 (29%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Anthony Gould (WR) has played 61% of snaps over the last 2 games, up from 14% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Deion Burks (WR) has played 59% of snaps over the last 2 games, up from 27% before that."
+     },
+     {
       "tone": "good",
       "text": "TEN gets beat by WRs (202 yds/game allowed, 1st most)"
      },
@@ -952,13 +1020,25 @@
      },
      {
       "tone": "neutral",
-      "text": "IND pass offense 32nd vs TEN pass defense 31st; IND run game 10th vs TEN run defense 24th (by EPA, adjusted for opponents)."
+      "text": "IND pass offense 32nd vs TEN pass defense 31st; IND run game 9th vs TEN run defense 23rd (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "C.Ward vs the blitz: +0.02 EPA per dropback (15th of 44 QBs), -0.06 without it. IND blitzes on 21% of dropbacks (31st). He's been better when blitzed than when not."
+      "text": "IND blitzes on 21% of dropbacks (31st most), a steady habit week to week. C.Ward: +0.02 EPA per dropback when blitzed, -0.06 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: IND played man on 36% of dropbacks (8th most; league 31%), most often Cover 3 (26%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Xavier Restrepo (WR) has played 59% of snaps over the last 2 games, up from 16% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Tony Pollard (RB) has played 92% of snaps over the last 2 games, up from 67% before that."
      },
      {
       "tone": "neutral",
@@ -966,25 +1046,25 @@
      },
      {
       "tone": "neutral",
-      "text": "TEN pass offense 18th vs IND pass defense 14th; TEN run game 13th vs IND run defense 17th (by EPA, adjusted for opponents)."
+      "text": "TEN pass offense 18th vs IND pass defense 15th; TEN run game 15th vs IND run defense 17th (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "TEN": {
-     "off": 17,
+     "off": 20,
      "def": 31,
      "pass_off": 18,
      "pass_def": 31,
-     "rush_off": 13,
-     "rush_def": 24
+     "rush_off": 15,
+     "rush_def": 23
     },
     "IND": {
-     "off": 31,
-     "def": 13,
+     "off": 29,
+     "def": 14,
      "pass_off": 32,
-     "pass_def": 14,
-     "rush_off": 10,
+     "pass_def": 15,
+     "rush_off": 9,
      "rush_def": 17
     }
    }
@@ -1004,18 +1084,10 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 45.7,
-    "wind": 10.2,
-    "gusts": 18.1,
-    "precip_prob": 2,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -101.0,
     "away_spread": 3.0,
@@ -1024,40 +1096,36 @@
     "over_odds": -106.0,
     "under_odds": -113.0,
     "home_ml": -150.0,
-    "away_ml": 126.0,
+    "away_ml": 127.0,
     "open": {
      "home_spread": -4.5,
      "total": 40.5
     }
    },
    "projection": {
-    "home_pts": 20.9,
-    "away_pts": 21.1,
-    "total": 42.0,
-    "margin": -0.2
+    "home_pts": 22.4,
+    "away_pts": 21.9,
+    "total": 44.3,
+    "margin": 0.6
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.5,
-    "strength": "No real edge",
-    "p": 0.495
+    "diff": 2.8,
+    "strength": "Lean",
+    "p": 0.538
    },
    "total_why": [
     {
-     "text": "Team ratings: CLE 21.8, NYG 21.3",
-     "pts": 43.1
-    },
-    {
-     "text": "Denzel Boston (WR, 16% of targets) is Questionable",
-     "pts": -0.1
+     "text": "Team ratings: CLE 22.3, NYG 22.4",
+     "pts": 44.7
     },
     {
      "text": "Harold Fannin Jr. (TE, 21% of targets) is Questionable",
      "pts": -0.2
     },
     {
-     "text": "Wind 10 mph (gusts 18) hurts passing and kicking",
-     "pts": -0.7
+     "text": "Denzel Boston (WR, 16% of targets) is Questionable",
+     "pts": -0.1
     },
     {
      "text": "The total opened at 40.5 and has moved up to 41.5: the betting market leans over (news, weather or sharp money)",
@@ -1070,6 +1138,20 @@
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Jermaine Eluemunor",
+      "pos": "OT",
+      "status": "Questionable",
+      "detail": "Chest",
+      "role": ""
+     },
+     {
+      "name": "Darnell Mooney",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": "10% of targets"
+     },
      {
       "name": "Bryan Hudson",
       "pos": "C",
@@ -1090,23 +1172,16 @@
       "status": "Questionable",
       "detail": "Shoulder",
       "role": ""
-     },
-     {
-      "name": "Darnell Mooney",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": "10% of targets"
-     },
-     {
-      "name": "Jevon Holland",
-      "pos": "S",
-      "status": "Questionable",
-      "detail": "Shoulder - AC Joint",
-      "role": ""
      }
     ],
     "away": [
+     {
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "status": "Questionable",
+      "detail": "Groin",
+      "role": "21% of targets"
+     },
      {
       "name": "Denzel Boston",
       "pos": "WR",
@@ -1120,13 +1195,6 @@
       "status": "Questionable",
       "detail": "Concussion",
       "role": "43% of carries"
-     },
-     {
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Groin",
-      "role": "21% of targets"
      },
      {
       "name": "Isaiah McGuire",
@@ -1148,8 +1216,24 @@
    "notes": {
     "away_off": [
      {
+      "tone": "neutral",
+      "text": "NYG blitzes on 38% of dropbacks (4th most), a steady habit week to week. S.Sanders: +0.24 EPA per dropback when blitzed, +0.07 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
       "tone": "good",
-      "text": "Blitz won't scare him: S.Sanders vs the blitz: +0.24 EPA per dropback (2nd of 44 QBs), +0.07 without it. NYG blitzes on 38% of dropbacks (4th). He's been better when blitzed than when not."
+      "text": "NYG rarely gets pressure (21% of dropbacks, 6th least)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: NYG played man on 40% of dropbacks (7th most; league 31%), most often Cover 1 (man, one deep safety) (31%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Denzel Boston (WR) has played 35% of snaps over the last 2 games, down from 90% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Tylan Wallace (WR) has played 55% of snaps over the last 2 games, up from 26% before that."
      },
      {
       "tone": "neutral",
@@ -1157,13 +1241,21 @@
      },
      {
       "tone": "neutral",
-      "text": "CLE pass offense 22nd vs NYG pass defense 27th; CLE run game 29th vs NYG run defense 23rd (by EPA, adjusted for opponents)."
+      "text": "CLE pass offense 23rd vs NYG pass defense 26th; CLE run game 28th vs NYG run defense 27th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "J.McCarthy vs the blitz: +0.08 EPA per dropback (12th of 44 QBs), +0.03 without it. CLE blitzes on 29% of dropbacks (18th). He's been better when blitzed than when not."
+      "text": "CLE blitzes on 29% of dropbacks (18th most), a steady habit week to week. J.McCarthy: +0.08 EPA per dropback when blitzed, +0.03 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: CLE played man on 41% of dropbacks (5th most; league 31%), most often Cover 1 (man, one deep safety) (35%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Patrick Ricard (RB) has played 30% of snaps over the last 2 games, down from 47% before that."
      },
      {
       "tone": "neutral",
@@ -1171,7 +1263,7 @@
      },
      {
       "tone": "neutral",
-      "text": "NYG pass offense 15th vs CLE pass defense 8th; NYG run game 18th vs CLE run defense 9th (by EPA, adjusted for opponents)."
+      "text": "NYG pass offense 16th vs CLE pass defense 8th; NYG run game 17th vs CLE run defense 9th (by EPA, adjusted for opponents)."
      },
      {
       "tone": "bad",
@@ -1181,19 +1273,19 @@
    },
    "ranks": {
     "NYG": {
-     "off": 15,
+     "off": 11,
      "def": 26,
-     "pass_off": 15,
-     "pass_def": 27,
-     "rush_off": 18,
-     "rush_def": 23
+     "pass_off": 16,
+     "pass_def": 26,
+     "rush_off": 17,
+     "rush_def": 27
     },
     "CLE": {
-     "off": 25,
-     "def": 8,
-     "pass_off": 22,
+     "off": 23,
+     "def": 9,
+     "pass_off": 23,
      "pass_def": 8,
-     "rush_off": 29,
+     "rush_off": 28,
      "rush_def": 9
     }
    }
@@ -1213,20 +1305,10 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.0,
-    "wind": 8.8,
-    "gusts": 21.5,
-    "precip_prob": 4,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     1,
-     2,
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -2.5,
     "home_spread_odds": -115.0,
     "away_spread": 2.5,
@@ -1242,29 +1324,25 @@
     }
    },
    "projection": {
-    "home_pts": 23.3,
-    "away_pts": 19.4,
-    "total": 42.7,
-    "margin": 3.9
+    "home_pts": 19.7,
+    "away_pts": 21.4,
+    "total": 41.2,
+    "margin": -1.7
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 3.2,
-    "strength": "Lean",
-    "p": 0.518
+    "diff": 1.7,
+    "strength": "No real edge",
+    "p": 0.53
    },
    "total_why": [
     {
-     "text": "Team ratings: BAL 19.8, PIT 23.4",
-     "pts": 43.2
+     "text": "Team ratings: BAL 21.7, PIT 19.7",
+     "pts": 41.4
     },
     {
      "text": "Zay Flowers (WR, 26% of targets) is Questionable",
      "pts": -0.2
-    },
-    {
-     "text": "Wind 9 mph (gusts 22) hurts passing and kicking",
-     "pts": -0.3
     },
     {
      "text": "The total opened at 45.5 and has moved down to 39.5: the betting market leans under (news, weather or sharp money)",
@@ -1296,7 +1374,7 @@
       "role": ""
      },
      {
-      "name": "Cole Holcomb",
+      "name": "Jack Sawyer",
       "pos": "LB",
       "status": "Questionable",
       "detail": "Knee",
@@ -1305,10 +1383,17 @@
     ],
     "away": [
      {
-      "name": "Devontez Walker",
-      "pos": "WR",
+      "name": "Nnamdi Madubuike",
+      "pos": "DT",
       "status": "Questionable",
-      "detail": "Knee",
+      "detail": "Hamstring",
+      "role": ""
+     },
+     {
+      "name": "Mike Green",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Foot",
       "role": ""
      },
      {
@@ -1319,17 +1404,17 @@
       "role": "26% of targets"
      },
      {
+      "name": "Devontez Walker",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
       "name": "Nate Wiggins",
       "pos": "CB",
       "status": "Questionable",
       "detail": "Concussion",
-      "role": ""
-     },
-     {
-      "name": "Trey Hendrickson",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Elbow",
       "role": ""
      }
     ]
@@ -1339,7 +1424,19 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "J.Brissett vs the blitz: -0.21 EPA per dropback (41st of 44 QBs), +0.01 without it. PIT blitzes on 31% of dropbacks (15th)."
+      "text": "PIT blitzes on 31% of dropbacks (15th most), a steady habit week to week. J.Brissett: -0.21 EPA per dropback when blitzed, +0.01 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "good",
+      "text": "PIT rarely gets pressure (18% of dropbacks, 1st least)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: PIT played man on 35% of dropbacks (11th most; league 31%), most often Cover 3 (29%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Matthew Hibner (TE) has played 68% of snaps over the last 2 games, up from 47% before that."
      },
      {
       "tone": "neutral",
@@ -1347,13 +1444,25 @@
      },
      {
       "tone": "neutral",
-      "text": "BAL pass offense 23rd vs PIT pass defense 11th; BAL run game 14th vs PIT run defense 6th (by EPA, adjusted for opponents)."
+      "text": "BAL pass offense 19th vs PIT pass defense 11th; BAL run game 12th vs PIT run defense 5th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "M.Rudolph vs the blitz: -0.06 EPA per dropback (27th of 44 QBs), +0.02 without it. BAL blitzes on 33% of dropbacks (12th)."
+      "text": "BAL blitzes on 33% of dropbacks (12th most), a steady habit week to week. M.Rudolph: -0.06 EPA per dropback when blitzed, +0.02 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: BAL played man on 32% of dropbacks (13th most; league 31%), most often Cover 3 (31%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Roman Wilson (WR) has played 6% of snaps over the last 2 games, down from 45% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Michael Pittman (WR) has played 39% of snaps over the last 2 games, down from 68% before that."
      },
      {
       "tone": "neutral",
@@ -1369,25 +1478,25 @@
      },
      {
       "tone": "neutral",
-      "text": "PIT pass offense 19th vs BAL pass defense 21st; PIT run game 15th vs BAL run defense 12th (by EPA, adjusted for opponents)."
+      "text": "PIT pass offense 20th vs BAL pass defense 21st; PIT run game 14th vs BAL run defense 12th (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "PIT": {
-     "off": 21,
-     "def": 10,
-     "pass_off": 19,
+     "off": 28,
+     "def": 11,
+     "pass_off": 20,
      "pass_def": 11,
-     "rush_off": 15,
-     "rush_def": 6
+     "rush_off": 14,
+     "rush_def": 5
     },
     "BAL": {
-     "off": 19,
-     "def": 19,
-     "pass_off": 23,
+     "off": 16,
+     "def": 18,
+     "pass_off": 19,
      "pass_def": 21,
-     "rush_off": 14,
+     "rush_off": 12,
      "rush_def": 12
     }
    }
@@ -1407,19 +1516,10 @@
    "venue": "Raymond James Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 63.7,
-    "wind": 6.8,
-    "gusts": 8.9,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     2,
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -6.5,
     "home_spread_odds": -113.0,
     "away_spread": 6.5,
@@ -1427,29 +1527,29 @@
     "total": 42.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -334.0,
-    "away_ml": 269.0,
+    "home_ml": -329.0,
+    "away_ml": 266.0,
     "open": {
      "home_spread": -3.5,
      "total": 45.5
     }
    },
    "projection": {
-    "home_pts": 24.0,
-    "away_pts": 19.0,
-    "total": 43.0,
-    "margin": 4.9
+    "home_pts": 24.1,
+    "away_pts": 21.0,
+    "total": 45.1,
+    "margin": 3.1
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.5,
-    "strength": "No real edge",
-    "p": 0.51
+    "diff": 2.6,
+    "strength": "Lean",
+    "p": 0.544
    },
    "total_why": [
     {
-     "text": "Team ratings: NO 19.0, TB 24.1",
-     "pts": 43.1
+     "text": "Team ratings: NO 21.0, TB 24.2",
+     "pts": 45.2
     },
     {
      "text": "Bucky Irving (RB, 62% of carries) is Questionable",
@@ -1548,6 +1648,14 @@
    "notes": {
     "away_off": [
      {
+      "tone": "neutral",
+      "text": "TB blitzes on 41% of dropbacks (3rd most), a steady habit week to week."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: TB played man on 29% of dropbacks (18th most; league 31%), most often Cover 3 (32%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
       "tone": "good",
       "text": "TB gets beat by TEs (63 yds/game allowed, 5th most)"
      },
@@ -1557,13 +1665,21 @@
      },
      {
       "tone": "neutral",
-      "text": "NO pass offense 20th vs TB pass defense 9th; NO run game 32nd vs TB run defense 13th (by EPA, adjusted for opponents)."
+      "text": "NO pass offense 21st vs TB pass defense 10th; NO run game 31st vs TB run defense 13th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
-      "tone": "bad",
-      "text": "Blitz problem: B.Mayfield vs the blitz: -0.18 EPA per dropback (38th of 44 QBs), -0.02 without it. NO blitzes on 35% of dropbacks (8th)."
+      "tone": "neutral",
+      "text": "NO blitzes on 35% of dropbacks (8th most), a steady habit week to week. B.Mayfield: -0.18 EPA per dropback when blitzed, -0.02 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: NO played man on 22% of dropbacks (28th most; league 31%), most often Cover 3 (40%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Ted Hurst III (WR) has played 74% of snaps over the last 2 games, up from 54% before that."
      },
      {
       "tone": "neutral",
@@ -1575,26 +1691,26 @@
      },
      {
       "tone": "neutral",
-      "text": "TB pass offense 26th vs NO pass defense 23rd; TB run game 8th vs NO run defense 21st (by EPA, adjusted for opponents)."
+      "text": "TB pass offense 26th vs NO pass defense 24th; TB run game 8th vs NO run defense 20th (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "TB": {
-     "off": 20,
-     "def": 9,
+     "off": 18,
+     "def": 7,
      "pass_off": 26,
-     "pass_def": 9,
+     "pass_def": 10,
      "rush_off": 8,
      "rush_def": 13
     },
     "NO": {
-     "off": 26,
-     "def": 23,
-     "pass_off": 20,
-     "pass_def": 23,
-     "rush_off": 32,
-     "rush_def": 21
+     "off": 19,
+     "def": 21,
+     "pass_off": 21,
+     "pass_def": 24,
+     "rush_off": 31,
+     "rush_def": 20
     }
    }
   },
@@ -1613,18 +1729,10 @@
    "venue": "Northwest Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 46.2,
-    "wind": 6.8,
-    "gusts": 15.4,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -5.5,
     "home_spread_odds": -108.0,
     "away_spread": 5.5,
@@ -1641,20 +1749,20 @@
    },
    "projection": {
     "home_pts": 23.0,
-    "away_pts": 20.4,
-    "total": 43.5,
-    "margin": 2.6
+    "away_pts": 17.3,
+    "total": 40.3,
+    "margin": 5.8
    },
    "total_verdict": {
-    "side": "Over",
-    "diff": 2.0,
+    "side": "Under",
+    "diff": -1.2,
     "strength": "No real edge",
-    "p": 0.501
+    "p": 0.521
    },
    "total_why": [
     {
-     "text": "Team ratings: ATL 20.4, WAS 23.2",
-     "pts": 43.6
+     "text": "Team ratings: ATL 17.3, WAS 23.2",
+     "pts": 40.4
     },
     {
      "text": "Antonio Williams (WR, 14% of targets) is Questionable",
@@ -1743,7 +1851,19 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "A.Dalton vs the blitz: -0.01 EPA per dropback (18th of 44 QBs), -0.14 without it. WAS blitzes on 44% of dropbacks (2nd). He's been better when blitzed than when not."
+      "text": "WAS blitzes on 44% of dropbacks (2nd most), a steady habit week to week. A.Dalton: -0.01 EPA per dropback when blitzed, -0.14 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: WAS played man on 31% of dropbacks (16th most; league 31%), most often Cover 1 (man, one deep safety) (25%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Zachariah Branch (WR) has played 57% of snaps over the last 2 games, up from 24% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Charlie Woerner (TE) has played 37% of snaps over the last 2 games, down from 59% before that."
      },
      {
       "tone": "neutral",
@@ -1755,13 +1875,25 @@
      },
      {
       "tone": "neutral",
-      "text": "ATL pass offense 29th vs WAS pass defense 20th; ATL run game 16th vs WAS run defense 5th (by EPA, adjusted for opponents)."
+      "text": "ATL pass offense 29th vs WAS pass defense 22nd; ATL run game 16th vs WAS run defense 8th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "J.Daniels vs the blitz: +0.08 EPA per dropback (13th of 44 QBs), -0.12 without it. ATL blitzes on 28% of dropbacks (19th). He's been better when blitzed than when not."
+      "text": "ATL blitzes on 28% of dropbacks (19th most), a steady habit week to week. J.Daniels: +0.08 EPA per dropback when blitzed, -0.12 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: ATL played man on 33% of dropbacks (12th most; league 31%), most often Cover 1 (man, one deep safety) (28%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Rachaad White (RB) has played 15% of snaps over the last 2 games, down from 47% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Treylon Burks (WR) has played 82% of snaps over the last 2 games, up from 57% before that."
      },
      {
       "tone": "neutral",
@@ -1773,24 +1905,24 @@
      },
      {
       "tone": "neutral",
-      "text": "WAS pass offense 25th vs ATL pass defense 13th; WAS run game 9th vs ATL run defense 22nd (by EPA, adjusted for opponents)."
+      "text": "WAS pass offense 24th vs ATL pass defense 14th; WAS run game 10th vs ATL run defense 22nd (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "WAS": {
-     "off": 18,
-     "def": 17,
-     "pass_off": 25,
-     "pass_def": 20,
-     "rush_off": 9,
-     "rush_def": 5
+     "off": 17,
+     "def": 22,
+     "pass_off": 24,
+     "pass_def": 22,
+     "rush_off": 10,
+     "rush_def": 8
     },
     "ATL": {
-     "off": 24,
-     "def": 18,
+     "off": 31,
+     "def": 17,
      "pass_off": 29,
-     "pass_def": 13,
+     "pass_def": 14,
      "rush_off": 16,
      "rush_def": 22
     }
@@ -1811,18 +1943,10 @@
    "venue": "Bank of America Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 52.1,
-    "wind": 6.1,
-    "gusts": 11.2,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.5,
     "home_spread_odds": -110.0,
     "away_spread": -3.5,
@@ -1830,29 +1954,33 @@
     "total": 55.5,
     "over_odds": -118.0,
     "under_odds": -101.0,
-    "home_ml": 164.0,
-    "away_ml": -196.0,
+    "home_ml": 162.0,
+    "away_ml": -193.0,
     "open": {
      "home_spread": 2.5,
      "total": 47.5
     }
    },
    "projection": {
-    "home_pts": 27.7,
-    "away_pts": 30.5,
-    "total": 58.2,
-    "margin": -2.9
+    "home_pts": 26.5,
+    "away_pts": 27.1,
+    "total": 53.6,
+    "margin": -0.7
    },
    "total_verdict": {
-    "side": "Over",
-    "diff": 2.7,
-    "strength": "Lean",
-    "p": 0.525
+    "side": "Under",
+    "diff": -1.9,
+    "strength": "No real edge",
+    "p": 0.519
    },
    "total_why": [
     {
-     "text": "Team ratings: CIN 30.5, CAR 27.7",
-     "pts": 58.2
+     "text": "Team ratings: CIN 28.6, CAR 26.5",
+     "pts": 55.1
+    },
+    {
+     "text": "Joe Burrow (QB, Starting QB, worth 6.1 pts over a backup) is Questionable",
+     "pts": -1.5
     },
     {
      "text": "The total opened at 47.5 and has moved up to 55.5: the betting market leans over (news, weather or sharp money)",
@@ -1861,6 +1989,13 @@
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Darren Waller",
+      "pos": "TE",
+      "status": "Doubtful",
+      "detail": "Knee",
+      "role": "11% of targets"
+     },
      {
       "name": "Damien Lewis",
       "pos": "G",
@@ -1876,13 +2011,6 @@
       "role": ""
      },
      {
-      "name": "Darren Waller",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": "11% of targets"
-     },
-     {
       "name": "Derrick Brown",
       "pos": "DT",
       "status": "Questionable",
@@ -1891,6 +2019,20 @@
      }
     ],
     "away": [
+     {
+      "name": "Samaje Perine",
+      "pos": "RB",
+      "status": "Questionable",
+      "detail": "Hip",
+      "role": "29% of carries"
+     },
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "detail": "Ribs",
+      "role": "Starting QB, worth 6.1 pts over a backup"
+     },
      {
       "name": "B.J. Hill",
       "pos": "DT",
@@ -1905,7 +2047,15 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "J.Burrow vs the blitz: +0.13 EPA per dropback (9th of 44 QBs), +0.20 without it. CAR blitzes on 28% of dropbacks (21st)."
+      "text": "CAR blitzes on 28% of dropbacks (21st most), a steady habit week to week. J.Burrow: +0.13 EPA per dropback when blitzed, +0.20 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: CAR played man on 22% of dropbacks (29th most; league 31%), most often Cover 3 (33%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Mike Gesicki (TE) has played 29% of snaps over the last 2 games, down from 46% before that."
      },
      {
       "tone": "neutral",
@@ -1913,13 +2063,25 @@
      },
      {
       "tone": "neutral",
-      "text": "CIN pass offense 2nd vs CAR pass defense 26th; CIN run game 23rd vs CAR run defense 31st (by EPA, adjusted for opponents)."
+      "text": "CIN pass offense 2nd vs CAR pass defense 25th; CIN run game 22nd vs CAR run defense 30th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "B.Young vs the blitz: -0.01 EPA per dropback (19th of 44 QBs), +0.11 without it. CIN blitzes on 18% of dropbacks (32nd)."
+      "text": "CIN blitzes on 18% of dropbacks (32nd most), a steady habit week to week. B.Young: -0.01 EPA per dropback when blitzed, +0.11 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "bad",
+      "text": "CIN pressures the QB on 27% of dropbacks (3rd most)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: CIN played man on 36% of dropbacks (10th most; league 31%), most often Cover 3 (32%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Tommy Tremble (TE) has played 84% of snaps over the last 2 games, up from 62% before that."
      },
      {
       "tone": "neutral",
@@ -1931,25 +2093,25 @@
      },
      {
       "tone": "neutral",
-      "text": "CAR pass offense 11th vs CIN pass defense 19th; CAR run game 1st vs CIN run defense 25th (by EPA, adjusted for opponents)."
+      "text": "CAR pass offense 12th vs CIN pass defense 19th; CAR run game 2nd vs CIN run defense 25th (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "CAR": {
      "off": 6,
-     "def": 29,
-     "pass_off": 11,
-     "pass_def": 26,
-     "rush_off": 1,
-     "rush_def": 31
+     "def": 27,
+     "pass_off": 12,
+     "pass_def": 25,
+     "rush_off": 2,
+     "rush_def": 30
     },
     "CIN": {
      "off": 4,
-     "def": 22,
+     "def": 20,
      "pass_off": 2,
      "pass_def": 19,
-     "rush_off": 23,
+     "rush_off": 22,
      "rush_def": 25
     }
    }
@@ -1969,19 +2131,10 @@
    "venue": "NRG Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 59.6,
-    "wind": 8.1,
-    "gusts": 21.0,
-    "precip_prob": 61,
-    "precip_in": 0.28,
-    "snow_in": 0.0,
-    "codes": [
-     51,
-     63
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -106.0,
     "away_spread": 3.0,
@@ -1997,29 +2150,29 @@
     }
    },
    "projection": {
-    "home_pts": 19.4,
-    "away_pts": 22.5,
-    "total": 41.9,
-    "margin": -3.1
+    "home_pts": 20.8,
+    "away_pts": 22.3,
+    "total": 43.1,
+    "margin": -1.4
    },
    "total_verdict": {
-    "side": "Under",
-    "diff": -0.6,
+    "side": "Over",
+    "diff": 0.6,
     "strength": "No real edge",
-    "p": 0.495
+    "p": 0.513
    },
    "total_why": [
     {
-     "text": "Team ratings: JAX 23.8, HOU 19.5",
-     "pts": 43.4
+     "text": "Team ratings: JAX 24.0, HOU 21.0",
+     "pts": 45.0
     },
     {
      "text": "Bhayshul Tuten (RB, 48% of carries) is Questionable",
      "pts": -0.1
     },
     {
-     "text": "Trevor Lawrence (QB, Starting QB) is Questionable",
-     "pts": -1.0
+     "text": "Trevor Lawrence (QB, Starting QB, worth 5.4 pts over a backup) is Questionable",
+     "pts": -1.3
     },
     {
      "text": "Parker Washington (WR, 21% of targets) is Questionable",
@@ -2085,7 +2238,7 @@
       "pos": "QB",
       "status": "Questionable",
       "detail": "Concussion",
-      "role": "Starting QB"
+      "role": "Starting QB, worth 5.4 pts over a backup"
      },
      {
       "name": "Parker Washington",
@@ -2115,7 +2268,15 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "T.Lawrence vs the blitz: -0.03 EPA per dropback (25th of 44 QBs), +0.20 without it. HOU blitzes on 26% of dropbacks (24th)."
+      "text": "HOU blitzes on 26% of dropbacks (24th most), a steady habit week to week. T.Lawrence: -0.03 EPA per dropback when blitzed, +0.20 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: HOU played man on 31% of dropbacks (14th most; league 31%), most often Cover 1 (man, one deep safety) (29%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Josh Cameron (WR) has played 93% of snaps over the last 2 games, up from 40% before that."
      },
      {
       "tone": "neutral",
@@ -2123,7 +2284,7 @@
      },
      {
       "tone": "neutral",
-      "text": "JAX pass offense 12th vs HOU pass defense 15th; JAX run game 12th vs HOU run defense 18th (by EPA, adjusted for opponents)."
+      "text": "JAX pass offense 11th vs HOU pass defense 13th; JAX run game 13th vs HOU run defense 15th (by EPA, adjusted for opponents)."
      },
      {
       "tone": "bad",
@@ -2133,7 +2294,19 @@
     "home_off": [
      {
       "tone": "neutral",
-      "text": "C.Stroud vs the blitz: +0.21 EPA per dropback (4th of 44 QBs), +0.06 without it. JAX blitzes on 33% of dropbacks (13th). He's been better when blitzed than when not."
+      "text": "JAX blitzes on 33% of dropbacks (13th most), a steady habit week to week. C.Stroud: +0.21 EPA per dropback when blitzed, +0.06 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: JAX played man on 24% of dropbacks (26th most; league 31%), most often Cover 3 (30%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Marlin Klein (TE) has played 45% of snaps over the last 2 games, up from 17% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Marvin Harrison Jr. (WR) has played 65% of snaps over the last 2 games, up from 39% before that."
      },
      {
       "tone": "neutral",
@@ -2159,19 +2332,19 @@
    },
    "ranks": {
     "HOU": {
-     "off": 11,
+     "off": 12,
      "def": 15,
      "pass_off": 8,
-     "pass_def": 15,
+     "pass_def": 13,
      "rush_off": 30,
-     "rush_def": 18
+     "rush_def": 15
     },
     "JAX": {
-     "off": 13,
+     "off": 14,
      "def": 3,
-     "pass_off": 12,
+     "pass_off": 11,
      "pass_def": 3,
-     "rush_off": 12,
+     "rush_off": 13,
      "rush_def": 1
     }
    }
@@ -2191,48 +2364,40 @@
    "venue": "State Farm Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 70.8,
-    "wind": 4.3,
-    "gusts": 5.6,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 5.5,
     "home_spread_odds": -110.0,
     "away_spread": -5.5,
     "away_spread_odds": -109.0,
     "total": 43.5,
-    "over_odds": -110.0,
-    "under_odds": -109.0,
-    "home_ml": 199.0,
-    "away_ml": -240.0,
+    "over_odds": -102.0,
+    "under_odds": -117.0,
+    "home_ml": 195.0,
+    "away_ml": -236.0,
     "open": {
      "home_spread": 1.5,
      "total": 41.5
     }
    },
    "projection": {
-    "home_pts": 23.3,
-    "away_pts": 25.1,
-    "total": 48.4,
-    "margin": -1.9
+    "home_pts": 19.9,
+    "away_pts": 24.6,
+    "total": 44.5,
+    "margin": -4.7
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 4.9,
-    "strength": "Lean",
-    "p": 0.515
+    "diff": 1.0,
+    "strength": "No real edge",
+    "p": 0.506
    },
    "total_why": [
     {
-     "text": "Team ratings: NYJ 25.2, ARI 23.3",
-     "pts": 48.5
+     "text": "Team ratings: NYJ 24.7, ARI 19.9",
+     "pts": 44.6
     },
     {
      "text": "Adonai Mitchell (WR, 15% of targets) is Questionable",
@@ -2307,7 +2472,23 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "G.Smith vs the blitz: -0.05 EPA per dropback (26th of 44 QBs), +0.08 without it. ARI blitzes on 33% of dropbacks (14th)."
+      "text": "ARI blitzes on 33% of dropbacks (14th most), a steady habit week to week. G.Smith: -0.05 EPA per dropback when blitzed, +0.08 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "good",
+      "text": "ARI rarely gets pressure (19% of dropbacks, 3rd least)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: ARI played man on 28% of dropbacks (20th most; league 31%), most often Cover 3 (26%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Isaiah Williams (WR) has played 22% of snaps over the last 2 games, down from 57% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Breece Hall (RB) has played 40% of snaps over the last 2 games, down from 56% before that."
      },
      {
       "tone": "neutral",
@@ -2315,17 +2496,33 @@
      },
      {
       "tone": "neutral",
-      "text": "NYJ pass offense 21st vs ARI pass defense 30th; NYJ run game 20th vs ARI run defense 19th (by EPA, adjusted for opponents)."
+      "text": "NYJ pass offense 22nd vs ARI pass defense 30th; NYJ run game 21st vs ARI run defense 18th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
+     {
+      "tone": "neutral",
+      "text": "NYJ blitzes on 36% of dropbacks (6th most), a steady habit week to week."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: NYJ played man on 40% of dropbacks (6th most; league 31%), most often Cover 1 (man, one deep safety) (28%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Simi Fehoko (WR) has played 84% of snaps over the last 2 games, up from 32% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Tyler Allgeier (RB) has played 78% of snaps over the last 2 games, up from 56% before that."
+     },
      {
       "tone": "bad",
       "text": "NYJ shuts down WRs (120 yds/game allowed, 3rd fewest)"
      },
      {
       "tone": "neutral",
-      "text": "ARI pass offense 30th vs NYJ pass defense 28th; ARI run game 17th vs NYJ run defense 28th (by EPA, adjusted for opponents)."
+      "text": "ARI pass offense 30th vs NYJ pass defense 28th; ARI run game 18th vs NYJ run defense 28th (by EPA, adjusted for opponents)."
      },
      {
       "tone": "bad",
@@ -2335,19 +2532,19 @@
    },
    "ranks": {
     "ARI": {
-     "off": 28,
-     "def": 28,
+     "off": 32,
+     "def": 29,
      "pass_off": 30,
      "pass_def": 30,
-     "rush_off": 17,
-     "rush_def": 19
+     "rush_off": 18,
+     "rush_def": 18
     },
     "NYJ": {
-     "off": 22,
-     "def": 27,
-     "pass_off": 21,
+     "off": 21,
+     "def": 28,
+     "pass_off": 22,
      "pass_def": 28,
-     "rush_off": 20,
+     "rush_off": 21,
      "rush_def": 28
     }
    }
@@ -2367,18 +2564,10 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 58.6,
-    "wind": 4.5,
-    "gusts": 5.8,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 7.0,
     "home_spread_odds": -120.0,
     "away_spread": -7.0,
@@ -2394,21 +2583,21 @@
     }
    },
    "projection": {
-    "home_pts": 19.7,
-    "away_pts": 28.3,
-    "total": 48.0,
-    "margin": -8.6
+    "home_pts": 19.2,
+    "away_pts": 26.9,
+    "total": 46.1,
+    "margin": -7.6
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 2.5,
+    "diff": 0.6,
     "strength": "No real edge",
-    "p": 0.5
+    "p": 0.506
    },
    "total_why": [
     {
-     "text": "Team ratings: DEN 28.3, LV 19.8",
-     "pts": 48.1
+     "text": "Team ratings: DEN 26.9, LV 19.4",
+     "pts": 46.2
     },
     {
      "text": "Brock Bowers (TE, 18% of targets) is Questionable",
@@ -2490,7 +2679,15 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "B.Nix vs the blitz: -0.11 EPA per dropback (33rd of 44 QBs), +0.07 without it. LV blitzes on 30% of dropbacks (16th)."
+      "text": "LV blitzes on 30% of dropbacks (16th most), a steady habit week to week. B.Nix: -0.11 EPA per dropback when blitzed, +0.07 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "bad",
+      "text": "LV pressures the QB on 27% of dropbacks (5th most)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: LV played man on 20% of dropbacks (30th most; league 31%), most often Cover 3 (38%). 2026 coverage data isn't public, and a new coordinator can change this."
      },
      {
       "tone": "neutral",
@@ -2502,13 +2699,21 @@
      },
      {
       "tone": "neutral",
-      "text": "DEN pass offense 14th vs LV pass defense 29th; DEN run game 19th vs LV run defense 27th (by EPA, adjusted for opponents)."
+      "text": "DEN pass offense 15th vs LV pass defense 29th; DEN run game 19th vs LV run defense 26th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
+      "tone": "neutral",
+      "text": "DEN blitzes on 35% of dropbacks (7th most), a steady habit week to week. F.Mendoza: -0.31 EPA per dropback when blitzed, +0.03 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
       "tone": "bad",
-      "text": "Blitz problem: F.Mendoza vs the blitz: -0.31 EPA per dropback (43rd of 44 QBs), +0.03 without it. DEN blitzes on 35% of dropbacks (7th)."
+      "text": "DEN pressures the QB on 27% of dropbacks (6th most)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: DEN played man on 45% of dropbacks (1st most; league 31%), most often Cover 1 (man, one deep safety) (31%). 2026 coverage data isn't public, and a new coordinator can change this."
      },
      {
       "tone": "neutral",
@@ -2520,24 +2725,24 @@
      },
      {
       "tone": "neutral",
-      "text": "LV pass offense 17th vs DEN pass defense 10th; LV run game 31st vs DEN run defense 10th (by EPA, adjusted for opponents)."
+      "text": "LV pass offense 17th vs DEN pass defense 9th; LV run game 32nd vs DEN run defense 10th (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "LV": {
-     "off": 23,
+     "off": 26,
      "def": 30,
      "pass_off": 17,
      "pass_def": 29,
-     "rush_off": 31,
-     "rush_def": 27
+     "rush_off": 32,
+     "rush_def": 26
     },
     "DEN": {
-     "off": 16,
-     "def": 6,
-     "pass_off": 14,
-     "pass_def": 10,
+     "off": 15,
+     "def": 8,
+     "pass_off": 15,
+     "pass_def": 9,
      "rush_off": 19,
      "rush_def": 10
     }
@@ -2558,18 +2763,10 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 68.2,
-    "wind": 11.1,
-    "gusts": 11.6,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.5,
     "home_spread_odds": -102.0,
     "away_spread": 3.5,
@@ -2585,21 +2782,21 @@
     }
    },
    "projection": {
-    "home_pts": 30.9,
-    "away_pts": 23.2,
-    "total": 54.1,
-    "margin": 7.8
+    "home_pts": 29.6,
+    "away_pts": 23.7,
+    "total": 53.3,
+    "margin": 5.9
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 2.6,
-    "strength": "Lean",
-    "p": 0.513
+    "diff": 1.8,
+    "strength": "No real edge",
+    "p": 0.531
    },
    "total_why": [
     {
-     "text": "Team ratings: DAL 23.2, LA 30.9",
-     "pts": 54.1
+     "text": "Team ratings: DAL 23.7, LA 29.6",
+     "pts": 53.3
     },
     {
      "text": "The total opened at 52.5 and has moved down to 51.5: the betting market leans under (news, weather or sharp money)",
@@ -2681,7 +2878,19 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "D.Prescott vs the blitz: +0.02 EPA per dropback (17th of 44 QBs), +0.22 without it. LA blitzes on 28% of dropbacks (20th)."
+      "text": "LA blitzes on 28% of dropbacks (20th most), a steady habit week to week. D.Prescott: +0.02 EPA per dropback when blitzed, +0.22 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "good",
+      "text": "LA rarely gets pressure (19% of dropbacks, 2nd least)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: LA played man on 26% of dropbacks (23rd most; league 31%), most often Cover 3 (28%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Brevyn Spann-Ford (TE) has played 76% of snaps over the last 2 games, up from 51% before that."
      },
      {
       "tone": "neutral",
@@ -2697,13 +2906,33 @@
      },
      {
       "tone": "neutral",
-      "text": "DAL pass offense 5th vs LA pass defense 6th; DAL run game 6th vs LA run defense 3rd (by EPA, adjusted for opponents)."
+      "text": "DAL pass offense 4th vs LA pass defense 6th; DAL run game 6th vs LA run defense 3rd (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "M.Stafford vs the blitz: -0.02 EPA per dropback (21st of 44 QBs), +0.08 without it. DAL blitzes on 23% of dropbacks (29th)."
+      "text": "DAL blitzes on 23% of dropbacks (29th most), a steady habit week to week. M.Stafford: -0.02 EPA per dropback when blitzed, +0.08 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "bad",
+      "text": "DAL pressures the QB on 27% of dropbacks (4th most)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: DAL played man on 25% of dropbacks (24th most; league 31%), most often Cover 3 (29%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Konata Mumpfield (WR) has played 95% of snaps over the last 2 games, up from 53% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: CJ Daniels (WR) has played 26% of snaps over the last 2 games, down from 61% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Blake Corum (RB) has played 57% of snaps over the last 2 games, up from 37% before that."
      },
      {
       "tone": "neutral",
@@ -2719,15 +2948,15 @@
      },
      {
       "tone": "neutral",
-      "text": "LA pass offense 16th vs DAL pass defense 32nd; LA run game 4th vs DAL run defense 32nd (by EPA, adjusted for opponents)."
+      "text": "LA pass offense 14th vs DAL pass defense 32nd; LA run game 4th vs DAL run defense 32nd (by EPA, adjusted for opponents)."
      }
     ]
    },
    "ranks": {
     "LA": {
-     "off": 12,
+     "off": 10,
      "def": 4,
-     "pass_off": 16,
+     "pass_off": 14,
      "pass_def": 6,
      "rush_off": 4,
      "rush_def": 3
@@ -2735,7 +2964,7 @@
     "DAL": {
      "off": 5,
      "def": 32,
-     "pass_off": 5,
+     "pass_off": 4,
      "pass_def": 32,
      "rush_off": 6,
      "rush_def": 32
@@ -2757,18 +2986,10 @@
    "venue": "U.S. Bank Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 33.7,
-    "wind": 5.4,
-    "gusts": 25.3,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -4.5,
     "home_spread_odds": -102.0,
     "away_spread": 4.5,
@@ -2784,21 +3005,21 @@
     }
    },
    "projection": {
-    "home_pts": 19.9,
-    "away_pts": 20.7,
-    "total": 40.6,
-    "margin": -0.7
+    "home_pts": 22.7,
+    "away_pts": 22.0,
+    "total": 44.7,
+    "margin": 0.7
    },
    "total_verdict": {
-    "side": "Under",
-    "diff": -3.9,
-    "strength": "Lean",
-    "p": 0.503
+    "side": "Over",
+    "diff": 0.2,
+    "strength": "No real edge",
+    "p": 0.507
    },
    "total_why": [
     {
-     "text": "Team ratings: DET 20.8, MIN 20.0",
-     "pts": 40.8
+     "text": "Team ratings: DET 22.1, MIN 22.8",
+     "pts": 44.9
     },
     {
      "text": "Jahmyr Gibbs (RB, 16% of targets) is Questionable",
@@ -2843,6 +3064,13 @@
     ],
     "away": [
      {
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "status": "Questionable",
+      "detail": "Concussion",
+      "role": ""
+     },
+     {
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "status": "Questionable",
@@ -2850,24 +3078,17 @@
       "role": "16% of targets"
      },
      {
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "status": "Questionable",
+      "detail": "Ankle",
+      "role": ""
+     },
+     {
       "name": "Giovanni Manu",
       "pos": "OT",
       "status": "Out",
       "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Devin Cochran",
-      "pos": "OT",
-      "status": "Out",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Chuck Clark",
-      "pos": "S",
-      "status": "Suspension",
-      "detail": "Suspension",
       "role": ""
      }
     ]
@@ -2876,8 +3097,20 @@
    "notes": {
     "away_off": [
      {
+      "tone": "neutral",
+      "text": "MIN blitzes on 67% of dropbacks (1st most), a steady habit week to week. J.Goff: +0.16 EPA per dropback when blitzed, +0.21 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "bad",
+      "text": "MIN pressures the QB on 35% of dropbacks (1st most)."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: MIN played man on 18% of dropbacks (32nd most; league 31%), most often Cover 2 (37%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
       "tone": "good",
-      "text": "Blitz won't scare him: J.Goff vs the blitz: +0.16 EPA per dropback (6th of 44 QBs), +0.21 without it. MIN blitzes on 67% of dropbacks (1st)."
+      "text": "Role change: Sione Vaki (RB) has played 40% of snaps over the last 2 games, up from 25% before that."
      },
      {
       "tone": "neutral",
@@ -2885,7 +3118,7 @@
      },
      {
       "tone": "neutral",
-      "text": "DET pass offense 3rd vs MIN pass defense 1st; DET run game 5th vs MIN run defense 8th (by EPA, adjusted for opponents)."
+      "text": "DET pass offense 3rd vs MIN pass defense 1st; DET run game 5th vs MIN run defense 7th (by EPA, adjusted for opponents)."
      },
      {
       "tone": "bad",
@@ -2895,7 +3128,19 @@
     "home_off": [
      {
       "tone": "neutral",
-      "text": "K.Cousins vs the blitz: +0.13 EPA per dropback (8th of 44 QBs), +0.06 without it. DET blitzes on 28% of dropbacks (22nd). He's been better when blitzed than when not."
+      "text": "DET blitzes on 28% of dropbacks (22nd most), a steady habit week to week. K.Cousins: +0.13 EPA per dropback when blitzed, +0.06 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: DET played man on 41% of dropbacks (4th most; league 31%), most often Cover 1 (man, one deep safety) (28%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Jordan Addison (WR) has played 56% of snaps over the last 2 games, down from 92% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Tai Felton (WR) has played 34% of snaps over the last 2 games, down from 56% before that."
      },
      {
       "tone": "neutral",
@@ -2907,7 +3152,7 @@
      },
      {
       "tone": "neutral",
-      "text": "MIN pass offense 28th vs DET pass defense 18th; MIN run game 22nd vs DET run defense 16th (by EPA, adjusted for opponents)."
+      "text": "MIN pass offense 28th vs DET pass defense 18th; MIN run game 23rd vs DET run defense 19th (by EPA, adjusted for opponents)."
      },
      {
       "tone": "bad",
@@ -2917,20 +3162,20 @@
    },
    "ranks": {
     "MIN": {
-     "off": 29,
+     "off": 22,
      "def": 2,
      "pass_off": 28,
      "pass_def": 1,
-     "rush_off": 22,
-     "rush_def": 8
+     "rush_off": 23,
+     "rush_def": 7
     },
     "DET": {
      "off": 3,
-     "def": 20,
+     "def": 24,
      "pass_off": 3,
      "pass_def": 18,
      "rush_off": 5,
-     "rush_def": 16
+     "rush_def": 19
     }
    }
   },
@@ -2949,18 +3194,10 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 59.2,
-    "wind": 22.4,
-    "gusts": 42.7,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     3
-    ]
+    "error": "weather skipped"
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -10.5,
     "home_spread_odds": -110.0,
     "away_spread": 10.5,
@@ -2968,41 +3205,29 @@
     "total": 37.5,
     "over_odds": -110.0,
     "under_odds": -110.0,
-    "home_ml": -575.0,
-    "away_ml": 431.0,
+    "home_ml": -598.0,
+    "away_ml": 445.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
     }
    },
    "projection": {
-    "home_pts": 20.2,
-    "away_pts": 16.4,
-    "total": 36.6,
-    "margin": 3.8
+    "home_pts": 24.1,
+    "away_pts": 16.8,
+    "total": 40.9,
+    "margin": 7.2
    },
    "total_verdict": {
-    "side": "Under",
-    "diff": -0.9,
-    "strength": "No real edge",
-    "p": 0.503
+    "side": "Over",
+    "diff": 3.4,
+    "strength": "Lean",
+    "p": 0.551
    },
    "total_why": [
     {
-     "text": "Team ratings: NE 19.7, KC 23.5",
-     "pts": 43.3
-    },
-    {
-     "text": "Tommy DeVito (QB, Starting QB) is Questionable",
-     "pts": -1.0
-    },
-    {
-     "text": "Patrick Mahomes (QB, Starting QB) is Questionable",
-     "pts": -1.0
-    },
-    {
-     "text": "Wind 22 mph (gusts 43) hurts passing and kicking",
-     "pts": -4.7
+     "text": "Team ratings: NE 16.8, KC 24.1",
+     "pts": 40.9
     },
     {
      "text": "The total opened at 45.5 and has moved down to 37.5: the betting market leans under (news, weather or sharp money)",
@@ -3015,13 +3240,6 @@
    ],
    "injuries": {
     "home": [
-     {
-      "name": "Patrick Mahomes",
-      "pos": "QB",
-      "status": "Questionable",
-      "detail": "Hamstring",
-      "role": "Starting QB"
-     },
      {
       "name": "Melvin Smith Jr.",
       "pos": "CB",
@@ -3042,8 +3260,8 @@
       "name": "Tommy DeVito",
       "pos": "QB",
       "status": "Questionable",
-      "detail": "Ribs",
-      "role": "Starting QB"
+      "detail": "Chest",
+      "role": "Starting QB (little history, rated like a backup)"
      },
      {
       "name": "Harold Landry III",
@@ -3066,7 +3284,15 @@
     "away_off": [
      {
       "tone": "neutral",
-      "text": "T.DeVito vs the blitz: -0.06 EPA per dropback (28th of 44 QBs), -0.18 without it. KC blitzes on 26% of dropbacks (23rd). He's been better when blitzed than when not."
+      "text": "KC blitzes on 26% of dropbacks (23rd most), a steady habit week to week. T.DeVito: -0.06 EPA per dropback when blitzed, -0.18 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: KC played man on 36% of dropbacks (9th most; league 31%), most often Cover 2 (26%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Rhamondre Stevenson (RB) has played 80% of snaps over the last 2 games, up from 63% before that."
      },
      {
       "tone": "neutral",
@@ -3078,13 +3304,29 @@
      },
      {
       "tone": "neutral",
-      "text": "NE pass offense 9th vs KC pass defense 4th; NE run game 21st vs KC run defense 7th (by EPA, adjusted for opponents)."
+      "text": "NE pass offense 9th vs KC pass defense 4th; NE run game 20th vs KC run defense 6th (by EPA, adjusted for opponents)."
      }
     ],
     "home_off": [
      {
       "tone": "neutral",
-      "text": "P.Mahomes vs the blitz: +0.17 EPA per dropback (5th of 44 QBs), +0.15 without it. NE blitzes on 34% of dropbacks (10th)."
+      "text": "NE blitzes on 34% of dropbacks (10th most), a steady habit week to week. P.Mahomes: +0.17 EPA per dropback when blitzed, +0.15 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
+     },
+     {
+      "tone": "neutral",
+      "text": "Coverage, 2025 season: NE played man on 31% of dropbacks (17th most; league 31%), most often Cover 3 (30%). 2026 coverage data isn't public, and a new coordinator can change this."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Josh Downs (WR) has played 52% of snaps over the last 2 games, up from 24% before that."
+     },
+     {
+      "tone": "neutral",
+      "text": "Role change: Xavier Worthy (WR) has played 57% of snaps over the last 2 games, down from 81% before that."
+     },
+     {
+      "tone": "good",
+      "text": "Role change: Travis Kelce (TE) has played 89% of snaps over the last 2 games, up from 72% before that."
      },
      {
       "tone": "neutral",
@@ -3103,14 +3345,14 @@
      "pass_off": 10,
      "pass_def": 4,
      "rush_off": 11,
-     "rush_def": 7
+     "rush_def": 6
     },
     "NE": {
-     "off": 10,
-     "def": 14,
+     "off": 25,
+     "def": 12,
      "pass_off": 9,
      "pass_def": 16,
-     "rush_off": 21,
+     "rush_off": 20,
      "rush_def": 4
     }
    }
@@ -3126,10 +3368,10 @@
    "odds": -870.0,
    "eligible": false,
    "p_market": 0.8621,
-   "p_model": 0.7401,
-   "p": 0.8499,
+   "p_model": 0.73,
+   "p": 0.8555,
    "agree": true,
-   "why": "Model win chance: GB 74%"
+   "why": "Model win chance: GB 73%"
   },
   {
    "game": "SEA @ PHI",
@@ -3139,11 +3381,11 @@
    "label": "SEA ML",
    "odds": -650.0,
    "eligible": false,
-   "p_market": 0.8331,
-   "p_model": 0.8613,
-   "p": 0.8359,
+   "p_market": 0.8326,
+   "p_model": 0.8338,
+   "p": 0.8327,
    "agree": true,
-   "why": "Model win chance: SEA 86%"
+   "why": "Model win chance: SEA 83%"
   },
   {
    "game": "SF @ LAC",
@@ -3151,13 +3393,13 @@
    "day": "Thursday",
    "kind": "moneyline",
    "label": "SF ML",
-   "odds": -565.0,
+   "odds": -583.0,
    "eligible": false,
-   "p_market": 0.8169,
-   "p_model": 0.8542,
-   "p": 0.8206,
+   "p_market": 0.8206,
+   "p_model": 0.8177,
+   "p": 0.8205,
    "agree": true,
-   "why": "Model win chance: SF 85%"
+   "why": "Model win chance: SF 82%"
   },
   {
    "game": "NE @ KC",
@@ -3165,13 +3407,13 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -575.0,
+   "odds": -598.0,
    "eligible": false,
-   "p_market": 0.8189,
-   "p_model": 0.6154,
-   "p": 0.7986,
+   "p_market": 0.8236,
+   "p_model": 0.7182,
+   "p": 0.8183,
    "agree": true,
-   "why": "Model win chance: KC 62%"
+   "why": "Model win chance: KC 72%"
   },
   {
    "game": "NO @ TB",
@@ -3179,13 +3421,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TB ML",
-   "odds": -334.0,
+   "odds": -329.0,
    "eligible": false,
-   "p_market": 0.7396,
-   "p_model": 0.6482,
-   "p": 0.7304,
+   "p_market": 0.7373,
+   "p_model": 0.5977,
+   "p": 0.7303,
    "agree": true,
-   "why": "Model win chance: TB 65%"
+   "why": "Model win chance: TB 60%"
   },
   {
    "game": "DEN @ LV",
@@ -3196,10 +3438,10 @@
    "odds": -310.0,
    "eligible": false,
    "p_market": 0.7269,
-   "p_model": 0.7484,
-   "p": 0.729,
+   "p_model": 0.7301,
+   "p": 0.727,
    "agree": true,
-   "why": "Model win chance: DEN 75%"
+   "why": "Model win chance: DEN 73%"
   },
   {
    "game": "ATL @ WAS",
@@ -3210,10 +3452,10 @@
    "odds": -249.0,
    "eligible": false,
    "p_market": 0.6859,
-   "p_model": 0.5803,
-   "p": 0.6753,
+   "p_model": 0.6782,
+   "p": 0.6855,
    "agree": true,
-   "why": "Model win chance: WAS 58%"
+   "why": "Model win chance: WAS 68%"
   },
   {
    "game": "NYJ @ ARI",
@@ -3221,13 +3463,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NYJ ML",
-   "odds": -240.0,
+   "odds": -236.0,
    "eligible": false,
-   "p_market": 0.6785,
-   "p_model": 0.557,
-   "p": 0.6664,
+   "p_market": 0.6745,
+   "p_model": 0.6456,
+   "p": 0.673,
    "agree": true,
-   "why": "Model win chance: NYJ 56%"
+   "why": "Model win chance: NYJ 65%"
   },
   {
    "game": "DET @ MIN",
@@ -3238,10 +3480,10 @@
    "odds": -215.0,
    "eligible": false,
    "p_market": 0.6557,
-   "p_model": 0.4773,
-   "p": 0.6378,
-   "agree": false,
-   "why": "Model win chance: MIN 48%"
+   "p_model": 0.524,
+   "p": 0.6491,
+   "agree": true,
+   "why": "Model win chance: MIN 52%"
   },
   {
    "game": "DAL @ LA",
@@ -3252,10 +3494,10 @@
    "odds": -188.0,
    "eligible": false,
    "p_market": 0.6274,
-   "p_model": 0.7259,
-   "p": 0.6373,
+   "p_model": 0.6825,
+   "p": 0.6302,
    "agree": true,
-   "why": "Model win chance: LA 73%"
+   "why": "Model win chance: LA 68%"
   },
   {
    "game": "CIN @ CAR",
@@ -3263,13 +3505,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "CIN ML",
-   "odds": -196.0,
+   "odds": -193.0,
    "eligible": false,
-   "p_market": 0.6361,
-   "p_model": 0.5877,
-   "p": 0.6313,
+   "p_market": 0.6331,
+   "p_model": 0.521,
+   "p": 0.6275,
    "agree": true,
-   "why": "Model win chance: CIN 59%"
+   "why": "Model win chance: CIN 52%"
   },
   {
    "game": "CHI @ BUF",
@@ -3280,10 +3522,10 @@
    "odds": -160.0,
    "eligible": false,
    "p_market": 0.5912,
-   "p_model": 0.5691,
-   "p": 0.589,
+   "p_model": 0.5316,
+   "p": 0.5882,
    "agree": true,
-   "why": "Model win chance: BUF 57%"
+   "why": "Model win chance: BUF 53%"
   },
   {
    "game": "JAX @ HOU",
@@ -3294,10 +3536,10 @@
    "odds": -161.0,
    "eligible": false,
    "p_market": 0.5928,
-   "p_model": 0.4058,
-   "p": 0.5741,
+   "p_model": 0.4546,
+   "p": 0.5859,
    "agree": false,
-   "why": "Model win chance: HOU 41%"
+   "why": "Model win chance: HOU 45%"
   },
   {
    "game": "CLE @ NYG",
@@ -3307,235 +3549,11 @@
    "label": "NYG ML",
    "odds": -150.0,
    "eligible": true,
-   "p_market": 0.5756,
-   "p_model": 0.4953,
-   "p": 0.5675,
-   "agree": false,
-   "why": "Model win chance: NYG 50%"
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "PIT ML",
-   "odds": -136.0,
-   "eligible": true,
-   "p_market": 0.5534,
-   "p_model": 0.6184,
-   "p": 0.5599,
+   "p_market": 0.5766,
+   "p_model": 0.5178,
+   "p": 0.5737,
    "agree": true,
-   "why": "Model win chance: PIT 62%"
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "DET +4.5",
-   "odds": -117.0,
-   "eligible": true,
-   "p_market": 0.5164,
-   "p_model": 0.6573,
-   "p": 0.5305,
-   "agree": true,
-   "why": "Model margin: MIN -0.7"
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CLE +3",
-   "odds": -119.0,
-   "eligible": true,
-   "p_market": 0.5195,
-   "p_model": 0.5964,
-   "p": 0.5272,
-   "agree": true,
-   "why": "Model margin: NYG -0.2"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "JAX +3",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5087,
-   "p_model": 0.681,
-   "p": 0.5259,
-   "agree": true,
-   "why": "Model margin: HOU -3.1"
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 55.5",
-   "odds": -118.0,
-   "eligible": true,
-   "p_market": 0.5186,
-   "p_model": 0.5804,
-   "p": 0.5248,
-   "agree": true,
-   "why": "Model total: 58.2"
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "spread",
-   "label": "NE +10.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.6982,
-   "p": 0.5188,
-   "agree": true,
-   "why": "Model margin: KC +3.8"
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 39.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.5952,
-   "p": 0.5184,
-   "agree": true,
-   "why": "Model total: 42.7"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "MIA +13.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.6558,
-   "p": 0.5166,
-   "agree": true,
-   "why": "Model margin: GB +8.3"
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "IND ML",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.51,
-   "p_model": 0.5714,
-   "p": 0.5161,
-   "agree": true,
-   "why": "Model win chance: IND 57%"
-  },
-  {
-   "game": "NYJ @ ARI",
-   "game_id": "401873135",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 43.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.6428,
-   "p": 0.5153,
-   "agree": true,
-   "why": "Model total: 48.4"
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "PIT -2.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.543,
-   "p": 0.5151,
-   "agree": true,
-   "why": "Model margin: PIT +3.9"
-  },
-  {
-   "game": "DEN @ LV",
-   "game_id": "401873137",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "LV +7",
-   "odds": -120.0,
-   "eligible": true,
-   "p_market": 0.5217,
-   "p_model": 0.4492,
-   "p": 0.5145,
-   "agree": false,
-   "why": "Model margin: LV -8.6"
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 48.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.5108,
-   "p_model": 0.5365,
-   "p": 0.5134,
-   "agree": true,
-   "why": "Model total: 47.3"
-  },
-  {
-   "game": "DAL @ LA",
-   "game_id": "401873136",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 51.5",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.5768,
-   "p": 0.5126,
-   "agree": true,
-   "why": "Model total: 54.1"
-  },
-  {
-   "game": "NYJ @ ARI",
-   "game_id": "401873135",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "ARI +5.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.6112,
-   "p": 0.5121,
-   "agree": true,
-   "why": "Model margin: ARI -1.9"
-  },
-  {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "ATL +5.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.5882,
-   "p": 0.5118,
-   "agree": true,
-   "why": "Model margin: WAS +2.6"
+   "why": "Model win chance: NYG 52%"
   },
   {
    "game": "CHI @ BUF",
@@ -3546,332 +3564,24 @@
    "odds": -105.0,
    "eligible": true,
    "p_market": 0.4902,
-   "p_model": 0.6977,
-   "p": 0.5109,
+   "p_model": 0.637,
+   "p": 0.5636,
    "agree": true,
-   "why": "Model total: 49.6"
-  },
-  {
-   "game": "NO @ TB",
-   "game_id": "401873134",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.5145,
-   "p": 0.5103,
-   "agree": true,
-   "why": "Model total: 43.0"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.5523,
-   "p": 0.5082,
-   "agree": true,
-   "why": "Model total: 44.3"
-  },
-  {
-   "game": "SF @ LAC",
-   "game_id": "401873124",
-   "day": "Thursday",
-   "kind": "total",
-   "label": "Over 50.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5087,
-   "p_model": 0.4983,
-   "p": 0.5076,
-   "agree": false,
-   "why": "Model total: 50.4"
-  },
-  {
-   "game": "SF @ LAC",
-   "game_id": "401873124",
-   "day": "Thursday",
-   "kind": "spread",
-   "label": "SF -10",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.6105,
-   "p": 0.5061,
-   "agree": true,
-   "why": "Model margin: LAC -13.6"
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4842,
-   "p": 0.5053,
-   "agree": false,
-   "why": "Model total: 42.0"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4809,
-   "p": 0.505,
-   "agree": false,
-   "why": "Model total: 41.9"
-  },
-  {
-   "game": "SEA @ PHI",
-   "game_id": "401873125",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "SEA -11.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.5778,
-   "p": 0.5048,
-   "agree": true,
-   "why": "Model margin: PHI -14.0"
-  },
-  {
-   "game": "SEA @ PHI",
-   "game_id": "401873125",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Over 38.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.5108,
-   "p_model": 0.4497,
-   "p": 0.5047,
-   "agree": false,
-   "why": "Model total: 36.8"
+   "why": "Model total: 51.9"
   },
   {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
-   "kind": "spread",
-   "label": "TEN +1.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4745,
-   "p": 0.5043,
-   "agree": false,
-   "why": "Model margin: TEN -2.3"
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CAR +3.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.5196,
-   "p": 0.5029,
-   "agree": true,
-   "why": "Model margin: CAR -2.9"
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
    "kind": "total",
-   "label": "Under 37.5",
-   "odds": -110.0,
+   "label": "Under 48.5",
+   "odds": -115.0,
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5277,
-   "p": 0.5028,
+   "p_market": 0.5108,
+   "p_model": 0.6108,
+   "p": 0.5608,
    "agree": true,
-   "why": "Model total: 36.6"
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 44.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.6153,
-   "p": 0.5027,
-   "agree": true,
-   "why": "Model total: 40.6"
-  },
-  {
-   "game": "NO @ TB",
-   "game_id": "401873134",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "TB -6.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4511,
-   "p": 0.502,
-   "agree": false,
-   "why": "Model margin: TB +4.9"
-  },
-  {
-   "game": "DAL @ LA",
-   "game_id": "401873136",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "DAL +3.5",
-   "odds": -117.0,
-   "eligible": true,
-   "p_market": 0.5164,
-   "p_model": 0.3708,
-   "p": 0.5018,
-   "agree": false,
-   "why": "Model margin: LA +7.8"
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "CHI +3",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.5232,
-   "p": 0.5013,
-   "agree": true,
-   "why": "Model margin: BUF +2.2"
-  },
-  {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.5586,
-   "p": 0.501,
-   "agree": true,
-   "why": "Model total: 43.5"
-  },
-  {
-   "game": "DEN @ LV",
-   "game_id": "401873137",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 45.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.5736,
-   "p": 0.5005,
-   "agree": true,
-   "why": "Model total: 48.0"
-  },
-  {
-   "game": "DEN @ LV",
-   "game_id": "401873137",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 45.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4264,
-   "p": 0.4995,
-   "agree": false,
-   "why": "Model total: 48.0"
-  },
-  {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.4414,
-   "p": 0.499,
-   "agree": false,
-   "why": "Model total: 43.5"
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "BUF -3",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.4768,
-   "p": 0.4987,
-   "agree": false,
-   "why": "Model margin: BUF +2.2"
-  },
-  {
-   "game": "DAL @ LA",
-   "game_id": "401873136",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "LA -3.5",
-   "odds": -102.0,
-   "eligible": true,
-   "p_market": 0.4836,
-   "p_model": 0.6292,
-   "p": 0.4982,
-   "agree": true,
-   "why": "Model margin: LA +7.8"
-  },
-  {
-   "game": "NO @ TB",
-   "game_id": "401873134",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "NO +6.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.5489,
-   "p": 0.498,
-   "agree": true,
-   "why": "Model margin: TB +4.9"
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 44.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.3847,
-   "p": 0.4973,
-   "agree": false,
-   "why": "Model total: 40.6"
+   "why": "Model total: 44.8"
   },
   {
    "game": "NE @ KC",
@@ -3882,80 +3592,38 @@
    "odds": -110.0,
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4723,
-   "p": 0.4972,
-   "agree": false,
-   "why": "Model total: 36.6"
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CIN -3.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.4804,
-   "p": 0.4971,
-   "agree": false,
-   "why": "Model margin: CAR -2.9"
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "IND -1.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.5255,
-   "p": 0.4957,
+   "p_model": 0.6019,
+   "p": 0.5509,
    "agree": true,
-   "why": "Model margin: TEN -2.3"
+   "why": "Model total: 40.9"
   },
   {
-   "game": "SEA @ PHI",
-   "game_id": "401873125",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Under 38.5",
-   "odds": -105.0,
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "PIT ML",
+   "odds": -136.0,
    "eligible": true,
-   "p_market": 0.4892,
-   "p_model": 0.5503,
-   "p": 0.4953,
-   "agree": true,
-   "why": "Model total: 36.8"
-  },
-  {
-   "game": "SEA @ PHI",
-   "game_id": "401873125",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "PHI +11.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.4222,
-   "p": 0.4952,
+   "p_market": 0.5534,
+   "p_model": 0.4451,
+   "p": 0.548,
    "agree": false,
-   "why": "Model margin: PHI -14.0"
+   "why": "Model win chance: PIT 45%"
   },
   {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
+   "game": "NO @ TB",
+   "game_id": "401873134",
    "day": "Sunday",
    "kind": "total",
-   "label": "Under 42.5",
-   "odds": -106.0,
+   "label": "Over 42.5",
+   "odds": -114.0,
    "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.5191,
-   "p": 0.495,
+   "p_market": 0.5098,
+   "p_model": 0.5787,
+   "p": 0.5443,
    "agree": true,
-   "why": "Model total: 41.9"
+   "why": "Model total: 45.1"
   },
   {
    "game": "CLE @ NYG",
@@ -3966,24 +3634,248 @@
    "odds": -106.0,
    "eligible": true,
    "p_market": 0.4924,
-   "p_model": 0.5158,
-   "p": 0.4947,
+   "p_model": 0.5846,
+   "p": 0.5385,
    "agree": true,
-   "why": "Model total: 42.0"
+   "why": "Model total: 44.3"
   },
   {
-   "game": "SF @ LAC",
-   "game_id": "401873124",
-   "day": "Thursday",
-   "kind": "spread",
-   "label": "LAC +10",
+   "game": "DAL @ LA",
+   "game_id": "401873136",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 51.5",
    "odds": -112.0,
    "eligible": true,
    "p_market": 0.5055,
-   "p_model": 0.3895,
-   "p": 0.4939,
+   "p_model": 0.5558,
+   "p": 0.5306,
+   "agree": true,
+   "why": "Model total: 53.3"
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 39.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5507,
+   "p": 0.5302,
+   "agree": true,
+   "why": "Model total: 41.2"
+  },
+  {
+   "game": "SEA @ PHI",
+   "game_id": "401873125",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Over 38.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.5108,
+   "p_model": 0.5434,
+   "p": 0.5271,
+   "agree": true,
+   "why": "Model total: 39.9"
+  },
+  {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "CLE +3",
+   "odds": -119.0,
+   "eligible": true,
+   "p_market": 0.5195,
+   "p_model": 0.5776,
+   "p": 0.5225,
+   "agree": true,
+   "why": "Model margin: NYG +0.6"
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "DET +4.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5164,
+   "p_model": 0.6182,
+   "p": 0.5215,
+   "agree": true,
+   "why": "Model margin: MIN +0.7"
+  },
+  {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.5367,
+   "p": 0.5211,
+   "agree": true,
+   "why": "Model total: 40.3"
+  },
+  {
+   "game": "DEN @ LV",
+   "game_id": "401873137",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "LV +7",
+   "odds": -120.0,
+   "eligible": true,
+   "p_market": 0.5217,
+   "p_model": 0.4793,
+   "p": 0.5196,
    "agree": false,
-   "why": "Model margin: LAC -13.6"
+   "why": "Model margin: LV -7.6"
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 55.5",
+   "odds": -101.0,
+   "eligible": true,
+   "p_market": 0.4814,
+   "p_model": 0.5573,
+   "p": 0.5194,
+   "agree": true,
+   "why": "Model total: 53.6"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.5348,
+   "p": 0.519,
+   "agree": true,
+   "why": "Model total: 43.6"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "JAX +3",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5087,
+   "p_model": 0.6386,
+   "p": 0.5152,
+   "agree": true,
+   "why": "Model margin: HOU -1.4"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.5187,
+   "p": 0.5132,
+   "agree": true,
+   "why": "Model total: 43.1"
+  },
+  {
+   "game": "DAL @ LA",
+   "game_id": "401873136",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "DAL +3.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5164,
+   "p_model": 0.4231,
+   "p": 0.5117,
+   "agree": false,
+   "why": "Model margin: LA +5.9"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "MIA +13.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.6807,
+   "p": 0.5101,
+   "agree": true,
+   "why": "Model margin: GB +7.6"
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "TEN +1.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.5534,
+   "p": 0.5099,
+   "agree": true,
+   "why": "Model margin: TEN +0.2"
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "IND ML",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.51,
+   "p_model": 0.4944,
+   "p": 0.5092,
+   "agree": false,
+   "why": "Model win chance: IND 49%"
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 44.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5048,
+   "p": 0.5073,
+   "agree": true,
+   "why": "Model total: 44.7"
+  },
+  {
+   "game": "NYJ @ ARI",
+   "game_id": "401873135",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 43.5",
+   "odds": -102.0,
+   "eligible": true,
+   "p_market": 0.4836,
+   "p_model": 0.5291,
+   "p": 0.5064,
+   "agree": true,
+   "why": "Model total: 44.5"
   },
   {
    "game": "SF @ LAC",
@@ -3994,10 +3886,416 @@
    "odds": -106.0,
    "eligible": true,
    "p_market": 0.4913,
-   "p_model": 0.5017,
-   "p": 0.4924,
+   "p_model": 0.5205,
+   "p": 0.5059,
    "agree": true,
-   "why": "Model total: 50.4"
+   "why": "Model total: 49.8"
+  },
+  {
+   "game": "DEN @ LV",
+   "game_id": "401873137",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 45.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.5188,
+   "p": 0.5056,
+   "agree": true,
+   "why": "Model total: 46.1"
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "CAR +3.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.5901,
+   "p": 0.5055,
+   "agree": true,
+   "why": "Model margin: CAR -0.7"
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "PIT -2.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.512,
+   "p_model": 0.3675,
+   "p": 0.5048,
+   "agree": false,
+   "why": "Model margin: PIT -1.7"
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "spread",
+   "label": "NE +10.5",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.6043,
+   "p": 0.5042,
+   "agree": true,
+   "why": "Model margin: KC +7.2"
+  },
+  {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "spread",
+   "label": "LAC +10",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.4583,
+   "p": 0.5031,
+   "agree": false,
+   "why": "Model margin: LAC -11.3"
+  },
+  {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "ATL +5.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.4914,
+   "p": 0.5027,
+   "agree": false,
+   "why": "Model margin: WAS +5.8"
+  },
+  {
+   "game": "NYJ @ ARI",
+   "game_id": "401873135",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "ARI +5.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.5269,
+   "p": 0.5024,
+   "agree": true,
+   "why": "Model margin: ARI -4.7"
+  },
+  {
+   "game": "SEA @ PHI",
+   "game_id": "401873125",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "PHI +11.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.4812,
+   "p": 0.5022,
+   "agree": false,
+   "why": "Model margin: PHI -12.1"
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "CHI +3",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.5641,
+   "p": 0.5022,
+   "agree": true,
+   "why": "Model margin: BUF +1.0"
+  },
+  {
+   "game": "NO @ TB",
+   "game_id": "401873134",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "TB -6.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.3921,
+   "p": 0.5019,
+   "agree": false,
+   "why": "Model margin: TB +3.1"
+  },
+  {
+   "game": "NO @ TB",
+   "game_id": "401873134",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "NO +6.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.6079,
+   "p": 0.4981,
+   "agree": true,
+   "why": "Model margin: TB +3.1"
+  },
+  {
+   "game": "SEA @ PHI",
+   "game_id": "401873125",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "SEA -11.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.5188,
+   "p": 0.4978,
+   "agree": true,
+   "why": "Model margin: PHI -12.1"
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "BUF -3",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.4359,
+   "p": 0.4978,
+   "agree": false,
+   "why": "Model margin: BUF +1.0"
+  },
+  {
+   "game": "NYJ @ ARI",
+   "game_id": "401873135",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "NYJ -5.5",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.4731,
+   "p": 0.4976,
+   "agree": false,
+   "why": "Model margin: ARI -4.7"
+  },
+  {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "WAS -5.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.5086,
+   "p": 0.4973,
+   "agree": true,
+   "why": "Model margin: WAS +5.8"
+  },
+  {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "spread",
+   "label": "SF -10",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.5417,
+   "p": 0.4969,
+   "agree": true,
+   "why": "Model margin: LAC -11.3"
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "spread",
+   "label": "KC -10.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.3957,
+   "p": 0.4958,
+   "agree": false,
+   "why": "Model margin: KC +7.2"
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "BAL +2.5",
+   "odds": -104.0,
+   "eligible": true,
+   "p_market": 0.488,
+   "p_model": 0.6325,
+   "p": 0.4952,
+   "agree": true,
+   "why": "Model margin: PIT -1.7"
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "CIN -3.5",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.4099,
+   "p": 0.4945,
+   "agree": false,
+   "why": "Model margin: CAR -0.7"
+  },
+  {
+   "game": "DEN @ LV",
+   "game_id": "401873137",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 45.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4812,
+   "p": 0.4944,
+   "agree": false,
+   "why": "Model total: 46.1"
+  },
+  {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "total",
+   "label": "Over 50.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5087,
+   "p_model": 0.4795,
+   "p": 0.4941,
+   "agree": false,
+   "why": "Model total: 49.8"
+  },
+  {
+   "game": "NYJ @ ARI",
+   "game_id": "401873135",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 43.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5164,
+   "p_model": 0.4709,
+   "p": 0.4936,
+   "agree": false,
+   "why": "Model total: 44.5"
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 44.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4952,
+   "p": 0.4927,
+   "agree": false,
+   "why": "Model total: 44.7"
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "TEN ML",
+   "odds": -104.0,
+   "eligible": true,
+   "p_market": 0.49,
+   "p_model": 0.5056,
+   "p": 0.4908,
+   "agree": true,
+   "why": "Model win chance: TEN 51%"
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "IND -1.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.4466,
+   "p": 0.4901,
+   "agree": false,
+   "why": "Model margin: TEN +0.2"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "GB -13.5",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.3193,
+   "p": 0.4899,
+   "agree": false,
+   "why": "Model margin: GB +7.6"
+  },
+  {
+   "game": "DAL @ LA",
+   "game_id": "401873136",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "LA -3.5",
+   "odds": -102.0,
+   "eligible": true,
+   "p_market": 0.4836,
+   "p_model": 0.5769,
+   "p": 0.4883,
+   "agree": true,
+   "why": "Model margin: LA +5.9"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.4813,
+   "p": 0.4868,
+   "agree": false,
+   "why": "Model total: 43.1"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "HOU -3",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4913,
+   "p_model": 0.3614,
+   "p": 0.4848,
+   "agree": false,
+   "why": "Model margin: HOU -1.4"
   },
   {
    "game": "MIA @ GB",
@@ -4008,8 +4306,134 @@
    "odds": -108.0,
    "eligible": true,
    "p_market": 0.4967,
-   "p_model": 0.4477,
-   "p": 0.4918,
+   "p_model": 0.4652,
+   "p": 0.481,
+   "agree": false,
+   "why": "Model total: 43.6"
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 55.5",
+   "odds": -118.0,
+   "eligible": true,
+   "p_market": 0.5186,
+   "p_model": 0.4427,
+   "p": 0.4806,
+   "agree": false,
+   "why": "Model total: 53.6"
+  },
+  {
+   "game": "DEN @ LV",
+   "game_id": "401873137",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "DEN -7",
+   "odds": 100.0,
+   "eligible": true,
+   "p_market": 0.4783,
+   "p_model": 0.5207,
+   "p": 0.4804,
+   "agree": true,
+   "why": "Model margin: LV -7.6"
+  },
+  {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.4633,
+   "p": 0.4789,
+   "agree": false,
+   "why": "Model total: 40.3"
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "MIN -4.5",
+   "odds": -102.0,
+   "eligible": true,
+   "p_market": 0.4836,
+   "p_model": 0.3818,
+   "p": 0.4785,
+   "agree": false,
+   "why": "Model margin: MIN +0.7"
+  },
+  {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "NYG -3",
+   "odds": -101.0,
+   "eligible": true,
+   "p_market": 0.4805,
+   "p_model": 0.4224,
+   "p": 0.4775,
+   "agree": false,
+   "why": "Model margin: NYG +0.6"
+  },
+  {
+   "game": "SEA @ PHI",
+   "game_id": "401873125",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Under 38.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4892,
+   "p_model": 0.4566,
+   "p": 0.4729,
+   "agree": false,
+   "why": "Model total: 39.9"
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 39.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4493,
+   "p": 0.4698,
+   "agree": false,
+   "why": "Model total: 41.2"
+  },
+  {
+   "game": "DAL @ LA",
+   "game_id": "401873136",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 51.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.4442,
+   "p": 0.4694,
+   "agree": false,
+   "why": "Model total: 53.3"
+  },
+  {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4154,
+   "p": 0.4615,
    "agree": false,
    "why": "Model total: 44.3"
   },
@@ -4022,234 +4446,10 @@
    "odds": -105.0,
    "eligible": true,
    "p_market": 0.4902,
-   "p_model": 0.4855,
-   "p": 0.4897,
+   "p_model": 0.4213,
+   "p": 0.4557,
    "agree": false,
-   "why": "Model total: 43.0"
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Over 56.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.3023,
-   "p": 0.4891,
-   "agree": false,
-   "why": "Model total: 49.6"
-  },
-  {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "WAS -5.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.4118,
-   "p": 0.4882,
-   "agree": false,
-   "why": "Model margin: WAS +2.6"
-  },
-  {
-   "game": "NYJ @ ARI",
-   "game_id": "401873135",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "NYJ -5.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.3888,
-   "p": 0.4879,
-   "agree": false,
-   "why": "Model margin: ARI -1.9"
-  },
-  {
-   "game": "DAL @ LA",
-   "game_id": "401873136",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 51.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.4232,
-   "p": 0.4874,
-   "agree": false,
-   "why": "Model total: 54.1"
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 48.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4892,
-   "p_model": 0.4635,
-   "p": 0.4866,
-   "agree": false,
-   "why": "Model total: 47.3"
-  },
-  {
-   "game": "DEN @ LV",
-   "game_id": "401873137",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "DEN -7",
-   "odds": 100.0,
-   "eligible": true,
-   "p_market": 0.4783,
-   "p_model": 0.5508,
-   "p": 0.4855,
-   "agree": true,
-   "why": "Model margin: LV -8.6"
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "BAL +2.5",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.457,
-   "p": 0.4849,
-   "agree": false,
-   "why": "Model margin: PIT +3.9"
-  },
-  {
-   "game": "NYJ @ ARI",
-   "game_id": "401873135",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 43.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.3572,
-   "p": 0.4847,
-   "agree": false,
-   "why": "Model total: 48.4"
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "TEN ML",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.49,
-   "p_model": 0.4286,
-   "p": 0.4839,
-   "agree": false,
-   "why": "Model win chance: TEN 43%"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "GB -13.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.3442,
-   "p": 0.4834,
-   "agree": false,
-   "why": "Model margin: GB +8.3"
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 39.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.4048,
-   "p": 0.4816,
-   "agree": false,
-   "why": "Model total: 42.7"
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "spread",
-   "label": "KC -10.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.3018,
-   "p": 0.4812,
-   "agree": false,
-   "why": "Model margin: KC +3.8"
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 55.5",
-   "odds": -101.0,
-   "eligible": true,
-   "p_market": 0.4814,
-   "p_model": 0.4196,
-   "p": 0.4752,
-   "agree": false,
-   "why": "Model total: 58.2"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "HOU -3",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4913,
-   "p_model": 0.319,
-   "p": 0.4741,
-   "agree": false,
-   "why": "Model margin: HOU -3.1"
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "NYG -3",
-   "odds": -101.0,
-   "eligible": true,
-   "p_market": 0.4805,
-   "p_model": 0.4036,
-   "p": 0.4728,
-   "agree": false,
-   "why": "Model margin: NYG -0.2"
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "MIN -4.5",
-   "odds": -102.0,
-   "eligible": true,
-   "p_market": 0.4836,
-   "p_model": 0.3427,
-   "p": 0.4695,
-   "agree": false,
-   "why": "Model margin: MIN -0.7"
+   "why": "Model total: 45.1"
   },
   {
    "game": "BAL @ PIT",
@@ -4260,10 +4460,52 @@
    "odds": 115.0,
    "eligible": true,
    "p_market": 0.4466,
-   "p_model": 0.3816,
-   "p": 0.4401,
+   "p_model": 0.5549,
+   "p": 0.452,
+   "agree": true,
+   "why": "Model win chance: BAL 55%"
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Under 37.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.3981,
+   "p": 0.4491,
    "agree": false,
-   "why": "Model win chance: BAL 38%"
+   "why": "Model total: 40.9"
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 48.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4892,
+   "p_model": 0.3892,
+   "p": 0.4392,
+   "agree": false,
+   "why": "Model total: 44.8"
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Over 56.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.363,
+   "p": 0.4364,
+   "agree": false,
+   "why": "Model total: 51.9"
   },
   {
    "game": "CLE @ NYG",
@@ -4271,13 +4513,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "CLE ML",
-   "odds": 126.0,
+   "odds": 127.0,
    "eligible": true,
-   "p_market": 0.4244,
-   "p_model": 0.5047,
-   "p": 0.4325,
-   "agree": true,
-   "why": "Model win chance: CLE 50%"
+   "p_market": 0.4234,
+   "p_model": 0.4822,
+   "p": 0.4263,
+   "agree": false,
+   "why": "Model win chance: CLE 48%"
   },
   {
    "game": "JAX @ HOU",
@@ -4288,10 +4530,10 @@
    "odds": 136.0,
    "eligible": true,
    "p_market": 0.4072,
-   "p_model": 0.5942,
-   "p": 0.4259,
+   "p_model": 0.5454,
+   "p": 0.4141,
    "agree": true,
-   "why": "Model win chance: JAX 59%"
+   "why": "Model win chance: JAX 55%"
   },
   {
    "game": "CHI @ BUF",
@@ -4302,10 +4544,10 @@
    "odds": 135.0,
    "eligible": true,
    "p_market": 0.4088,
-   "p_model": 0.4309,
-   "p": 0.411,
+   "p_model": 0.4684,
+   "p": 0.4118,
    "agree": false,
-   "why": "Model win chance: CHI 43%"
+   "why": "Model win chance: CHI 47%"
   },
   {
    "game": "CIN @ CAR",
@@ -4313,13 +4555,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "CAR ML",
-   "odds": 164.0,
+   "odds": 162.0,
    "eligible": true,
-   "p_market": 0.3639,
-   "p_model": 0.4123,
-   "p": 0.3687,
+   "p_market": 0.3669,
+   "p_model": 0.479,
+   "p": 0.3725,
    "agree": false,
-   "why": "Model win chance: CAR 41%"
+   "why": "Model win chance: CAR 48%"
   },
   {
    "game": "DAL @ LA",
@@ -4330,10 +4572,10 @@
    "odds": 158.0,
    "eligible": true,
    "p_market": 0.3726,
-   "p_model": 0.2741,
-   "p": 0.3627,
+   "p_model": 0.3175,
+   "p": 0.3698,
    "agree": false,
-   "why": "Model win chance: DAL 27%"
+   "why": "Model win chance: DAL 32%"
   },
   {
    "game": "DET @ MIN",
@@ -4344,10 +4586,10 @@
    "odds": 179.0,
    "eligible": true,
    "p_market": 0.3443,
-   "p_model": 0.5227,
-   "p": 0.3622,
-   "agree": true,
-   "why": "Model win chance: DET 52%"
+   "p_model": 0.476,
+   "p": 0.3509,
+   "agree": false,
+   "why": "Model win chance: DET 48%"
   },
   {
    "game": "NYJ @ ARI",
@@ -4355,13 +4597,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ARI ML",
-   "odds": 199.0,
+   "odds": 195.0,
    "eligible": true,
-   "p_market": 0.3215,
-   "p_model": 0.443,
-   "p": 0.3336,
+   "p_market": 0.3255,
+   "p_model": 0.3544,
+   "p": 0.327,
    "agree": false,
-   "why": "Model win chance: ARI 44%"
+   "why": "Model win chance: ARI 35%"
   },
   {
    "game": "ATL @ WAS",
@@ -4372,10 +4614,10 @@
    "odds": 206.0,
    "eligible": true,
    "p_market": 0.3141,
-   "p_model": 0.4197,
-   "p": 0.3247,
+   "p_model": 0.3218,
+   "p": 0.3145,
    "agree": false,
-   "why": "Model win chance: ATL 42%"
+   "why": "Model win chance: ATL 32%"
   },
   {
    "game": "DEN @ LV",
@@ -4386,10 +4628,10 @@
    "odds": 252.0,
    "eligible": true,
    "p_market": 0.2731,
-   "p_model": 0.2516,
-   "p": 0.271,
+   "p_model": 0.2699,
+   "p": 0.273,
    "agree": false,
-   "why": "Model win chance: LV 25%"
+   "why": "Model win chance: LV 27%"
   },
   {
    "game": "NO @ TB",
@@ -4397,13 +4639,13 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": 269.0,
+   "odds": 266.0,
    "eligible": true,
-   "p_market": 0.2604,
-   "p_model": 0.3518,
-   "p": 0.2696,
+   "p_market": 0.2627,
+   "p_model": 0.4023,
+   "p": 0.2697,
    "agree": false,
-   "why": "Model win chance: NO 35%"
+   "why": "Model win chance: NO 40%"
   },
   {
    "game": "NE @ KC",
@@ -4411,13 +4653,13 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 431.0,
+   "odds": 445.0,
    "eligible": true,
-   "p_market": 0.1811,
-   "p_model": 0.3846,
-   "p": 0.2014,
+   "p_market": 0.1764,
+   "p_model": 0.2818,
+   "p": 0.1817,
    "agree": false,
-   "why": "Model win chance: NE 38%"
+   "why": "Model win chance: NE 28%"
   },
   {
    "game": "SF @ LAC",
@@ -4425,13 +4667,13 @@
    "day": "Thursday",
    "kind": "moneyline",
    "label": "LAC ML",
-   "odds": 425.0,
+   "odds": 436.0,
    "eligible": true,
-   "p_market": 0.1831,
-   "p_model": 0.1458,
-   "p": 0.1794,
+   "p_market": 0.1794,
+   "p_model": 0.1823,
+   "p": 0.1795,
    "agree": false,
-   "why": "Model win chance: LAC 15%"
+   "why": "Model win chance: LAC 18%"
   },
   {
    "game": "SEA @ PHI",
@@ -4439,13 +4681,13 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "PHI ML",
-   "odds": 476.0,
+   "odds": 474.0,
    "eligible": true,
-   "p_market": 0.1669,
-   "p_model": 0.1387,
-   "p": 0.1641,
+   "p_market": 0.1674,
+   "p_model": 0.1662,
+   "p": 0.1673,
    "agree": false,
-   "why": "Model win chance: PHI 14%"
+   "why": "Model win chance: PHI 17%"
   },
   {
    "game": "MIA @ GB",
@@ -4456,10 +4698,10 @@
    "odds": 597.0,
    "eligible": true,
    "p_market": 0.1379,
-   "p_model": 0.2599,
-   "p": 0.1501,
+   "p_model": 0.27,
+   "p": 0.1445,
    "agree": false,
-   "why": "Model win chance: MIA 26%"
+   "why": "Model win chance: MIA 27%"
   }
  ],
  "league": {

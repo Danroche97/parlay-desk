@@ -134,3 +134,24 @@ def odds_api(path, **params):
         return None
     params["apiKey"] = key
     return fetch_json(f"https://api.the-odds-api.com/v4/{path}?{urllib.parse.urlencode(params)}")
+
+
+def snaps(season):
+    path = _try(cached, f"snaps_{season}.parquet", f"{NFLVERSE}/snap_counts/snap_counts_{season}.parquet")
+    if path is None:
+        return None
+    df = pd.read_parquet(path)
+    return df[df.game_type == "REG"]
+
+
+def participation(season):
+    """Coverage (man/zone, shell) and pressure per play. nflverse has stopped
+    publishing this during the season, so the latest is usually last year's."""
+    path = _try(cached, f"part_{season}.parquet",
+                f"{NFLVERSE}/pbp_participation/pbp_participation_{season}.parquet", max_age_hours=24 * 7)
+    return None if path is None else pd.read_parquet(path)
+
+
+def pfr_defense(season):
+    path = _try(cached, f"pfrdef_{season}.parquet", f"{NFLVERSE}/pfr_advstats/advstats_week_def_{season}.parquet")
+    return None if path is None else pd.read_parquet(path)

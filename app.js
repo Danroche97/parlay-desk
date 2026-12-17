@@ -7,13 +7,13 @@ const pct = p => `${Math.round(p * 100)}%`;
 const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
-let SLATE = null, RECORD = null;
+let SLATE = null, RECORD = null, RESEARCH = null;
 const state = JSON.parse(localStorage.getItem('pd-filters') || 'null') || {days: ['Sunday', 'Monday'], kind: 'all', hideDisagree: false};
 const save = () => localStorage.setItem('pd-filters', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
-  [SLATE, RECORD] = await Promise.all([get('data/slate.json'), get('data/track-record.json')]);
+  [SLATE, RECORD, RESEARCH] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json')]);
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
   const built = new Date(SLATE.built);
   $('#sub').textContent = `Week ${SLATE.week}, ${SLATE.season} · updated ${built.toLocaleString([], {weekday: 'short', hour: 'numeric', minute: '2-digit'})}`;
@@ -92,7 +92,7 @@ function viewLeg() {
   ${propsNote}
   ${top ? legCard(top, true) : '<p class="empty">No qualifying bets for these filters.</p>'}
   ${legs.slice(1, 30).map(l => legCard(l)).join('')}
-  <p class="small muted">"Chance" is mostly the market's own odds with the bookmaker's cut removed, nudged a little by my model. In the backtest, the market alone picked winners better than the model did, so the model mainly gets a vote on what to avoid.</p>`;
+  <p class="small muted">"Chance" blends the market's odds (bookmaker's cut removed) with my model, at the weights the backtest earned: ${weights()}. The model is as good as Vegas on totals, so it gets half the say there; on sides it isn't, so it barely votes.</p>`;
 }
 
 function weatherLine(g) {
@@ -128,8 +128,9 @@ function injuryTable(g, s) {
 
 function nmuBlock(n) {
   return `<div class="card"><b>${esc(n.team)} without ${esc(n.out)}</b> <span class="small muted">(${esc(n.status)}; missed ${n.games_missed} game${n.games_missed === 1 ? '' : 's'} this year)</span>
-    <table><tr><th>Teammate</th><th class="n">Targets</th><th class="n">Rec yds</th><th class="n">Carries</th><th class="n">Rush yds</th></tr>
+    <table><tr><th>Teammate</th><th class="n">Snap %</th><th class="n">Targets</th><th class="n">Rec yds</th><th class="n">Carries</th><th class="n">Rush yds</th></tr>
     ${n.mates.map(m => `<tr><td>${esc(m.name)} <span class="muted small">${esc(m.pos)}</span></td>
+      <td class="n">${m.snap_pct ? `${m.snap_pct[0]} → <b>${m.snap_pct[1]}</b>` : '—'}</td>
       ${['targets', 'receiving_yards', 'carries', 'rushing_yards'].map(k => `<td class="n">${m[k][0]} → <b>${m[k][1]}</b></td>`).join('')}</tr>`).join('')}
     </table><p class="small muted">Per game: with him → without him. Small samples; treat one or two games with care.</p></div>`;
 }
@@ -147,7 +148,7 @@ function viewGame(id) {
       ? `No real edge. The model has ${P.total}, the line is ${L.total}. Skip the total unless something below changes your mind.`
       : `${v.strength} ${v.side.toUpperCase()} ${L.total}. The model has ${P.total} (${sgn(v.diff)}).`;
     why = `<div class="verdict"><div class="v">Over or under?</div>${esc(call)}
-      <div class="small muted">Chance the ${v.side.toLowerCase()} hits: ${pct(v.p)}. In the backtest, totals where the model and line were 5+ apart went the model's way ${RECORD ? recFrac(RECORD.totals_when_disagree['5']) : 'about 58% of the time'}.</div></div>
+      <div class="small muted">Chance the ${v.side.toLowerCase()} hits: ${pct(v.p)}. In the backtest, totals where the model and line were 4+ apart went the model's way ${RECORD ? recFrac(RECORD.totals_when_disagree['4']) : '—'}.</div></div>
       <ul class="why">${g.total_why.map(w => `<li><span>${esc(w.text)}</span><span class="pts">${w.pts ? (Math.abs(w.pts) > 20 ? w.pts.toFixed(1) : sgn(w.pts)) : ''}</span></li>`).join('')}
       <li><span><b>Projected total</b></span><span class="pts">${P.total}</span></li></ul>`;
   }
@@ -172,6 +173,7 @@ function viewGame(id) {
   ${g.next_man_up.length ? `<h3>Next man up</h3>${g.next_man_up.map(nmuBlock).join('')}` : ''}`;
 }
 
+const weights = () => { const w = SLATE.params.blend_weights || {}; return `over/unders ${pct(w.total ?? 0)} model, spreads and moneylines ${pct(w.spread ?? 0)} model`; };
 const recFrac = a => a ? `${a[0]} of ${a[1]} (${pct(a[0] / a[1])})` : '—';
 
 function viewRecord() {
@@ -188,16 +190,51 @@ function viewRecord() {
       <tr><td>Avg miss on the total</td><td class="n">${R.total_mae_model.toFixed(1)} pts</td><td class="n">${R.total_mae_line.toFixed(1)} pts</td></tr>
       <tr><td>Avg miss on the margin</td><td class="n">${R.margin_mae_model.toFixed(1)} pts</td><td class="n">${R.margin_mae_line.toFixed(1)} pts</td></tr>
     </table>
-    <p class="small">The line is sharper than the model. That's normal: bookmakers see everything. So the app trusts the market's probability and lets the model nudge it by ${pct(p.blend_weight)}.</p>
+    <p class="small">On totals the model is about as accurate as the line, and blending the two beat either alone, so the model gets half the say. On the margin the line is still sharper, so for spreads and moneylines the model barely votes. Current weights: ${weights()}.</p>
     <h3>When the model and the line disagree</h3>
     <table><tr><th>Disagree by</th><th class="n">Totals: model right</th><th class="n">Spreads: model right</th></tr>
     ${['2', '3', '4', '5'].map(k => `<tr><td>${k}+ pts</td><td class="n">${recFrac(R.totals_when_disagree[k])}</td><td class="n">${recFrac(R.spreads_when_disagree[k])}</td></tr>`).join('')}
     </table>
-    <p class="small muted">You need 52.4% to break even at -110. Totals with a big disagreement have a small edge; spreads don't, so don't take a side just because the model likes it.</p></div>
+    <p class="small muted">You need 52.4% to break even at -110. Totals with a big disagreement have gone the model's way; spreads haven't, so don't take a side just because the model likes it. Samples are small: a few dozen games.</p></div>
+  ${viewResearch()}
   <h2>Week by week</h2>
   <div class="card"><table><tr><th>Week</th><th>Top leg</th><th class="n">Chance</th><th class="n">Result</th></tr>
   ${R.weekly.slice().reverse().map(w => `<tr><td>${w.season} W${w.week}</td><td class="small">${esc(w.pick)}</td><td class="n">${pct(w.p)}</td><td class="n ${w.hit ? 'hit' : 'miss'}">${w.hit ? 'Hit' : 'Miss'}</td></tr>`).join('')}
   </table></div>`;
+}
+
+function viewResearch() {
+  const R = RESEARCH;
+  if (!R) return '';
+  const best = (rows, key) => Math.min(...rows.map(r => r[key]));
+  const cell = (v, b) => `<td class="n">${v === b ? `<b>${v.toFixed(2)}</b>` : v.toFixed(2)}</td>`;
+  const tm = R.team, bm = best(tm, 'margin'), bt = best(tm, 'total');
+  const pr = R.player_recency;
+  const verdict = {real: ['good', 'Holds up'], weak: ['warn', 'Weak'], noise: ['bad', 'Noise']};
+  const names = {receiving_yards: 'Receiving yards', receptions: 'Receptions', rushing_yards: 'Rushing yards'};
+  return `<h2>What we tested</h2>
+  <p class="small muted">Every idea is tested on past games before it touches the numbers. Ideas that fail stay out, even good-sounding ones. Last run ${esc(R.run)}.</p>
+  <div class="card"><h3 style="margin-top:0">Team model: average miss per game</h3>
+    <table><tr><th></th><th class="n">Margin</th><th class="n">Total</th></tr>
+    ${tm.map(r => `<tr><td class="small">${esc(r.name)}</td>${cell(r.margin, bm)}${cell(r.total, bt)}</tr>`).join('')}
+    <tr><td class="small muted">Vegas closing line</td><td class="n muted">${tm[0].margin_line.toFixed(2)}</td><td class="n muted">${tm[0].total_line.toFixed(2)}</td></tr></table>
+    <p class="small">Giving each QB his own rating was the biggest gain: a team's offense now changes when the starter does. Rest and travel made it worse, so they're out.</p></div>
+  <div class="card"><h3 style="margin-top:0">Hot and cold streaks</h3>
+    <p class="small"><b>Teams:</b> a game's weight halving every N weeks, average miss on the margin.</p>
+    <table><tr><th>N weeks</th>${R.team_recency.map(r => `<th class="n">${r.half_life}</th>`).join('')}</tr>
+    <tr><td>Margin</td>${R.team_recency.map(r => `<td class="n">${r.margin.toFixed(2)}</td>`).join('')}</tr></table>
+    <p class="small"><b>Players:</b> next-game miss when weighting the last few games heavily ("hot hand") vs a steadier average.</p>
+    <table><tr><th></th><th class="n">Last ~2</th><th class="n">Last ~3</th><th class="n">Last ~6</th><th class="n">Season</th></tr>
+    ${pr.map(r => { const ks = ['hl_1.5', 'hl_3', 'hl_6', 'season'], lo = Math.min(...ks.map(k => r[k])); return `<tr><td class="small">${names[r.stat]}</td>${ks.map(k => cell(r[k], lo)).join('')}</tr>`; }).join('')}</table>
+    <p class="small">Streaks barely predict anything. Leaning on the last game or two is the worst option for teams and players alike. The app shows streaks for context but doesn't weight them extra.</p></div>
+  <div class="card"><h3 style="margin-top:0">Snap counts</h3>
+    <table><tr><th></th><th class="n">Average only</th><th class="n">+ recent snap share</th></tr>
+    ${R.snaps.map(r => `<tr><td class="small">${names[r.stat]}</td><td class="n">${r.avg.toFixed(3)}</td><td class="n"><b>${r.with_snaps.toFixed(3)}</b></td></tr>`).join('')}</table>
+    <p class="small">A role change (more or fewer snaps the last two games) is a real signal, small but consistent. It's in the player projections.</p></div>
+  <div class="card"><h3 style="margin-top:0">Does it hold up from one season (or half-season) to the next?</h3>
+    <table><tr><th></th><th class="n">Corr.</th><th></th></tr>
+    ${R.stability.map(r => `<tr><td class="small">${esc(r.name)}<br><span class="muted">${esc(r.test)}, ${r.n}</span></td><td class="n">${r.corr.toFixed(2)}</td><td><span class="tag ${verdict[r.verdict][0]}">${verdict[r.verdict][1]}</span></td></tr>`).join('')}</table>
+    <p class="small">Correlation near 0 means last year's number tells you nothing about this year's. Team habits (blitz rate, man coverage, pressure) hold up. Player splits ("he struggles vs the blitz", "he feasts on man") don't, so the app shows them for context only.</p></div>`;
 }
 
 function viewAbout() {
@@ -205,14 +242,17 @@ function viewAbout() {
   return `<div class="card"><h3 style="margin-top:0">What goes into it</h3>
   <ul class="small">
     <li><b>Lines:</b> DraftKings spread, total and moneyline from ESPN. "Chance" removes the bookmaker's cut so both sides add to 100%.</li>
-    <li><b>Model:</b> every team gets an offense and defense rating, adjusted for who they played, from points and from EPA (expected points added per play). Recent games count more, last season a little. Home field included.</li>
+    <li><b>Model:</b> every team gets an offense and defense rating, adjusted for who they played, from points and from EPA (expected points added per play). Each QB with enough snaps gets his own rating, so a backup starting changes the projection. A game's weight halves every ${SLATE.params.config?.half_life ?? 10} weeks; last season counts a little. Home field included.</li>
     <li><b>Weather:</b> kickoff-hour forecast from Open-Meteo. From past games: each mph of wind over ${p.weather.wind_free} takes about ${Math.abs(p.weather.wind).toFixed(2)} points off the total; under 25°F takes ${Math.abs(p.weather.cold).toFixed(1)}. Steady rain or snow takes 1.</li>
-    <li><b>Injuries:</b> ESPN's report. A starting QB out costs his team ${4} points; a receiver with 20%+ of targets 1; smaller roles 0.5. Doubtful counts 75%, questionable 25%.</li>
+    <li><b>Injuries:</b> ESPN's report. A starting QB costs what the model rates him over a backup. A receiver with 20%+ of targets costs 1 point, smaller roles 0.5 (rough numbers). Doubtful counts 75%, questionable 25%.</li>
+    <li><b>Snap counts:</b> each player's share of snaps; big changes over the last two games are flagged as role changes, and feed the props.</li>
+    <li><b>Pressure:</b> how often each defense pressures the QB (Pro Football Reference, via nflverse).</li>
+    <li><b>Coverage:</b> how often each defense played man and its favorite shell. Only last season's data is public, so it's labeled that way.</li>
     <li><b>Next man up:</b> each teammate's per-game targets, catches, yards and carries in games the injured player missed vs played.</li>
-    <li><b>Blitz:</b> FTN charting via nflverse counts blitzers on every dropback. Each QB's EPA when blitzed vs not, and how often each defense blitzes.</li>
+    <li><b>Blitz:</b> FTN charting via nflverse counts blitzers on every dropback: how often each defense blitzes (a steady habit), and each QB's numbers when blitzed (shown, but it doesn't predict well).</li>
     <li><b>QB tendencies:</b> share of targets to WR/TE/RB, over the middle (where slot receivers and TEs work; the free data has no slot alignment, so this is the closest stand-in), and 20+ yards downfield.</li>
     <li><b>Defense by position:</b> yards per game allowed to WRs, TEs and RBs.</li>
-    <li><b>Player props</b> (optional): The Odds API. Projection = recent-weighted average, adjusted for what the opponent allows to the position and for teammates being out.</li>
+    <li><b>Player props</b> (optional): The Odds API. Projection = a steady recent average blended with per-snap production × recent snap share, adjusted for what the opponent allows to the position and for teammates being out.</li>
   </ul>
   <p class="small muted">Stats through Week ${SLATE.data_through_week}. Props: ${esc(SLATE.props)}.</p></div>
   <div class="card small"><b>Reality check.</b> An 8-leg parlay where every leg is 58% hits about 1 week in 80. Each leg is a coin flip with a slight lean. The goal is fewer bad legs, not certainty. Bet only what you're fine losing.</div>`;

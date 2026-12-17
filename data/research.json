@@ -1,0 +1,177 @@
+{
+ "run": "2026-12-17",
+ "config": {
+  "half_life": 10,
+  "offseason": 10,
+  "ridge": 12.0,
+  "ridge_qb": 16.0,
+  "epa_share": 0.6,
+  "use_qb": true,
+  "use_rest": false
+ },
+ "team": [
+  {
+   "name": "Original model",
+   "margin": 10.226,
+   "total": 10.657,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "name": "+ a rating for each QB",
+   "margin": 10.023,
+   "total": 10.436,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "name": "+ rest and travel",
+   "margin": 10.263,
+   "total": 10.657,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "name": "Current model (QB ratings, tuned)",
+   "margin": 9.823,
+   "total": 10.343,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "name": "Current model + rest and travel",
+   "margin": 9.909,
+   "total": 10.348,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  }
+ ],
+ "team_recency": [
+  {
+   "half_life": 3,
+   "margin": 10.109,
+   "total": 10.589,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "half_life": 5,
+   "margin": 9.912,
+   "total": 10.424,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "half_life": 10,
+   "margin": 9.823,
+   "total": 10.343,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  },
+  {
+   "half_life": 20,
+   "margin": 9.894,
+   "total": 10.362,
+   "margin_line": 9.632,
+   "total_line": 10.296
+  }
+ ],
+ "player_recency": [
+  {
+   "stat": "receiving_yards",
+   "hl_1.5": 17.177,
+   "hl_3": 16.695,
+   "hl_6": 16.559,
+   "season": 16.614
+  },
+  {
+   "stat": "receptions",
+   "hl_1.5": 1.276,
+   "hl_3": 1.248,
+   "hl_6": 1.245,
+   "season": 1.257
+  },
+  {
+   "stat": "rushing_yards",
+   "hl_1.5": 6.64,
+   "hl_3": 6.521,
+   "hl_6": 6.535,
+   "season": 6.611
+  }
+ ],
+ "snaps": [
+  {
+   "stat": "receiving_yards",
+   "avg": 16.559,
+   "with_snaps": 16.541
+  },
+  {
+   "stat": "receptions",
+   "avg": 1.245,
+   "with_snaps": 1.237
+  },
+  {
+   "stat": "rushing_yards",
+   "avg": 6.535,
+   "with_snaps": 6.504
+  }
+ ],
+ "stability": [
+  {
+   "name": "A receiver's man-vs-zone split (EPA per target)",
+   "test": "2024 vs 2025",
+   "corr": -0.042,
+   "n": 99,
+   "verdict": "noise"
+  },
+  {
+   "name": "A QB's man-vs-zone split",
+   "test": "2024 vs 2025",
+   "corr": -0.043,
+   "n": 30,
+   "verdict": "noise"
+  },
+  {
+   "name": "How often a defense plays man",
+   "test": "2024 vs 2025",
+   "corr": 0.453,
+   "n": 32,
+   "verdict": "real"
+  },
+  {
+   "name": "A defense's pressure rate",
+   "test": "2025 first half vs second half",
+   "corr": 0.441,
+   "n": 32,
+   "verdict": "real"
+  },
+  {
+   "name": "A QB being worse (or better) when blitzed",
+   "test": "2025 vs 2026",
+   "corr": -0.141,
+   "n": 28,
+   "verdict": "noise"
+  },
+  {
+   "name": "A QB being worse (or better) when blitzed",
+   "test": "2025 first half vs second half",
+   "corr": -0.032,
+   "n": 26,
+   "verdict": "noise"
+  },
+  {
+   "name": "How often a defense blitzes",
+   "test": "2025 vs 2026",
+   "corr": 0.582,
+   "n": 32,
+   "verdict": "real"
+  },
+  {
+   "name": "A QB's overall EPA per dropback (for comparison)",
+   "test": "2025 vs 2026",
+   "corr": 0.402,
+   "n": 27,
+   "verdict": "real"
+  }
+ ]
+}

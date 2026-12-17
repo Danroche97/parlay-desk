@@ -76,15 +76,33 @@ def offers(event):
     return res
 
 
+HALF_LIFE = 6  # games; tested in pipeline/research.py: shorter "hot hand" weighting predicted worse
+
+
 def project(players, pid, stat, opp, pos, S, bump=None):
+    """Projection = half recent-weighted average, half (per-snap rate x snap share
+    over the last 2 games), then opponent and teammate adjustments."""
     g = players[players.player_id == pid].sort_values("week")
     vals = g[stat].fillna(0).values.astype(float)
     if len(vals) < 3:
         return None
-    wts = 0.5 ** ((len(vals) - 1 - np.arange(len(vals))) / 4)
-    mean = float((vals * wts).sum() / wts.sum())
-    sd = float(max(np.sqrt(((vals - vals.mean()) ** 2 * wts).sum() / wts.sum()), 0.35 * mean, 1.2 if stat == "receptions" else 12))
-    why = [f"{len(vals)} games, recent-weighted avg {mean:.1f}"]
+    wts = 0.5 ** ((len(vals) - 1 - np.arange(len(vals))) / HALF_LIFE)
+    avg = float((vals * wts).sum() / wts.sum())
+    sd = float(max(np.sqrt(((vals - vals.mean()) ** 2 * wts).sum() / wts.sum()), 0.35 * avg, 1.2 if stat == "receptions" else 12))
+    mean = avg
+    why = [f"{len(vals)} games, weighted avg {avg:.1f}"]
+    last3 = float(vals[-3:].mean())
+    if abs(last3 - vals.mean()) >= max(0.25 * vals.mean(), 1 if stat == "receptions" else 10):
+        why.append(f"last 3 games {last3:.1f} vs {vals.mean():.1f} season ({'hot' if last3 > vals.mean() else 'cold'}; streaks barely predict, so this isn't weighted extra)")
+    if len(S.snap):
+        sn = S.snap[S.snap.player_id == pid].merge(g[["game_id", stat]], on="game_id")
+        if len(sn) >= 3:
+            w2 = 0.5 ** ((len(sn) - 1 - np.arange(len(sn))) / HALF_LIFE)
+            rate = float((sn[stat].fillna(0).values * w2).sum() / max(1e-6, (sn.offense_pct.values * w2).sum()))
+            recent = float(sn.offense_pct.tail(2).mean())
+            mean = 0.5 * avg + 0.5 * rate * recent
+            if abs(recent - sn.offense_pct.mean()) >= 0.1:
+                why.append(f"snap share {recent:.0%} last 2 games vs {sn.offense_pct.mean():.0%} season")
     # opponent: yards allowed to the position vs league, pulled halfway to average
     if stat != "receptions":
         pl = players

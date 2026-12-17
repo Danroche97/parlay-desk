@@ -18,17 +18,17 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sources  # noqa: E402
 import props as propmod  # noqa: E402
-from matchups import Season  # noqa: E402
-from model import Ratings, team_games, no_vig, norm_cdf  # noqa: E402
+from matchups import Season, SHELLS  # noqa: E402
+from model import CONFIG, Ratings, team_games, no_vig, norm_cdf  # noqa: E402
 from stadiums import STADIUMS, team as nv  # noqa: E402
 
 ROOT = sources.ROOT
 ET = ZoneInfo("America/New_York")
 MAX_ODDS = -150
 
-# Points a team's projection loses when a player is out (doubtful counts 75%,
-# questionable 25%). Rough, round numbers: the notes say so.
-QB_OUT = 4.0
+# Points a team's projection loses when a non-QB is out (doubtful counts 75%,
+# questionable 25%). Rough, round numbers: the notes say so. A QB's value comes
+# from the model's QB ratings instead.
 STATUS_WEIGHT = {"Out": 1.0, "Injured Reserve": 1.0, "Suspension": 1.0, "Doubtful": 0.75, "Questionable": 0.25}
 
 
@@ -170,26 +170,30 @@ def side_notes(off, de, S, ranks, qb_id):
     d = D.loc[de] if de in D.index else None
     q = S.qbs.loc[qb_id] if qb_id is not None and qb_id in S.qbs.index else None
     lg = S.league
-    if q is not None and d is not None and q.get("epa_blitz") is not None and not pd.isna(d.blitz_rate):
-        n = int(q.blitz_rank_of)
-        r = int(q.blitz_rank)
-        heavy = d.blitz_rank <= 8
-        light = d.blitz_rank >= 25
-        delta = q.epa_blitz - q.epa_no_blitz
-        bad = r > n * 2 / 3 and delta < -0.05
-        good = r <= n / 3 and delta > -0.05
-        txt = (f"{q['name']} vs the blitz: {q.epa_blitz:+.2f} EPA per dropback ({ordinal(r)} of {n} QBs), "
-               f"{q.epa_no_blitz:+.2f} without it. {de} blitzes on {pct(d.blitz_rate)} of dropbacks ({ordinal(d.blitz_rank)}).")
-        tone = "neutral"
-        if delta > 0.05:
-            txt += " He's been better when blitzed than when not."
-        if bad and heavy:
-            tone, txt = "bad", "Blitz problem: " + txt
-        elif good and heavy:
-            tone, txt = "good", "Blitz won't scare him: " + txt
-        elif bad and light:
-            txt += f" {de} rarely sends extra rushers, so this weakness may not get tested."
-        notes.append({"tone": tone, "text": txt})
+    if d is not None and not pd.isna(d.blitz_rate):
+        # Blitz rate is a steady team habit; a QB's blitz split is not (see research).
+        txt = f"{de} blitzes on {pct(d.blitz_rate)} of dropbacks ({ordinal(d.blitz_rank)} most), a steady habit week to week."
+        if q is not None and q.get("epa_blitz") is not None:
+            txt += (f" {q['name']}: {q.epa_blitz:+.2f} EPA per dropback when blitzed, {q.epa_no_blitz:+.2f} when not. "
+                    "Blitz splits like this haven't held up from season to season, so read it as how he's playing overall.")
+        notes.append({"tone": "neutral", "text": txt})
+    if d is not None and "pressure_rate" in d and not pd.isna(d.get("pressure_rate")):
+        if d.pressure_rank <= 6:
+            notes.append({"tone": "bad", "text": f"{de} pressures the QB on {pct(d.pressure_rate)} of dropbacks ({ordinal(d.pressure_rank)} most)."})
+        elif d.pressure_rank >= 27:
+            notes.append({"tone": "good", "text": f"{de} rarely gets pressure ({pct(d.pressure_rate)} of dropbacks, {ordinal(33 - d.pressure_rank)} least)."})
+    cov = S.coverage
+    if len(cov) and de in cov.index:
+        c = cov.loc[de]
+        shell = SHELLS.get(c.shell, c.shell.replace("_", " ").title())
+        notes.append({"tone": "neutral", "text": f"Coverage, {S.coverage_season} season: {de} played man on {pct(c.man_rate)} of dropbacks "
+                      f"({ordinal(c.man_rank)} most; league {pct(S.league_man)}), most often {shell} ({pct(c.shell_rate)}). "
+                      f"{S.coverage_season + 1} coverage data isn't public, and a new coordinator can change this."})
+    for r in S.role_changes(off)[:3]:
+        up = r["now"] > r["before"]
+        notes.append({"tone": "good" if up else "neutral",
+                      "text": f"Role change: {r['name']} ({r['pos']}) has played {pct(r['now'])} of snaps over the last 2 games, "
+                              f"{'up' if up else 'down'} from {pct(r['before'])} before that."})
     if q is not None and q.get("targets", 0):
         lt = S.league_targets
         bits = []
@@ -253,7 +257,8 @@ def main():
         sb = sources.espn_scoreboard(season, args.week)
         week = args.week
     params = load_params()
-    sd_t, sd_m, w = params["sd_total"], params["sd_margin"], params["blend_weight"]
+    sd_t, sd_m = params["sd_total"], params["sd_margin"]
+    W = params["blend_weights"]
 
     games = sources.games()
     pbp_now, pbp_prev = sources.pbp(season), sources.pbp(season - 1)
@@ -262,7 +267,14 @@ def main():
     R = Ratings(tg, season, week)
     ranks = R.rank_table()
     players = sources.player_weeks(season)
-    S = Season(pbp_now, sources.ftn(season), players, week - 1)
+    cov_season = next((y for y in (season, season - 1) if sources.participation(y) is not None), None)
+    cov_pbp = pbp_now if cov_season == season else pbp_prev
+    S = Season(pbp_now, sources.ftn(season), players, week - 1, snaps=sources.snaps(season),
+               coverage=sources.participation(cov_season) if cov_season else None,
+               coverage_pbp=cov_pbp[cov_pbp.qb_dropback == 1] if cov_pbp is not None else None,
+               coverage_season=cov_season, pfr_def=sources.pfr_defense(season))
+    qb_names = pbp_all.dropna(subset=["passer_player_id"]).groupby("passer_player_id").passer_player_name.last().to_dict()
+    sched = games[(games.season == season) & (games.week == week)].set_index(["home_team", "away_team"])
     data_through = int(pbp_now.week.max()) if pbp_now is not None else None
 
     out_games, legs = [], []
@@ -297,13 +309,27 @@ def main():
         except Exception:
             summ = {}
 
-        proj = R.project(home, away, neutral)
+        row = sched.loc[(home, away)] if (home, away) in sched.index else None
+        starters = {
+            home: (row.home_qb_id if row is not None and isinstance(row.home_qb_id, str) else R.usual_qb.get(home)),
+            away: (row.away_qb_id if row is not None and isinstance(row.away_qb_id, str) else R.usual_qb.get(away)),
+        }
+        proj = R.project(home, away, neutral, home_qb=starters[home], away_qb=starters[away])
         reasons = {"home": [], "away": []}  # (text, points) per team's projection
         total_why = []
         injuries = {}
         nmu = []
         for side, tm, opp in (("home", home, away), ("away", away, home)):
-            qb_id = S.starting_qb(tm)
+            qb_id = starters[tm]
+            usual = R.usual_qb.get(tm)
+            h = 0 if neutral else (1 if side == "home" else -1)
+            if usual and qb_id and usual != qb_id and (R.has_qb(usual) or R.has_qb(qb_id)):
+                q_new = qb_names.get(qb_id, "a backup")
+                q_old = qb_names.get(usual, "the usual starter")
+                sw = R.qb_swing(tm, opp, h, qb_id, usual)
+                reasons[side].append((f"{tm} is expected to start {q_new} instead of {q_old} (in the ratings already)", 0.0))
+                if abs(sw) >= 0.5:
+                    reasons[side][-1] = (reasons[side][-1][0].replace("(in the ratings already)", f"(worth {sw:+.1f} pts, in the ratings already)"), 0.0)
             inj = injuries_for(summ, tm)
             keep = []
             for i in inj:
@@ -323,7 +349,10 @@ def main():
                 role = ""
                 pts = 0.0
                 if pid == qb_id:
-                    role, pts = "Starting QB", QB_OUT
+                    # what the model thinks he's worth over a backup, for this matchup
+                    pts = max(0.0, R.qb_swing(tm, opp, h, qb_id, "_backup"))
+                    role = (f"Starting QB, worth {pts:.1f} pts over a backup" if R.has_qb(qb_id)
+                            else "Starting QB (little history, rated like a backup)")
                 elif ts >= 0.2:
                     role, pts = f"{pct(ts)} of targets", 1.0
                 elif ts >= 0.13:
@@ -349,7 +378,7 @@ def main():
         proj["total"] = proj["home_pts"] + proj["away_pts"]
         proj["margin"] = proj["home_pts"] - proj["away_pts"]
 
-        base = R.project(home, away, neutral)
+        base = R.project(home, away, neutral, home_qb=starters[home], away_qb=starters[away])
         total_why.append((f"Team ratings: {away} {base['away_pts']:.1f}, {home} {base['home_pts']:.1f}", base["total"]))
         for side in ("away", "home"):
             total_why += reasons[side]
@@ -369,8 +398,8 @@ def main():
             total_why.append((f"Pace: these teams run {pace:.0f} plays a game vs {lg_pace:.0f} league-wide (already in the ratings)", 0))
 
         notes = {
-            "away_off": side_notes(away, home, S, ranks, S.starting_qb(away)),
-            "home_off": side_notes(home, away, S, ranks, S.starting_qb(home)),
+            "away_off": side_notes(away, home, S, ranks, starters[away]),
+            "home_off": side_notes(home, away, S, ranks, starters[home]),
         }
 
         # every bet on the game
@@ -378,6 +407,7 @@ def main():
         def add(kind, label, odds, p_model, p_market, why):
             if odds is None or p_market is None:
                 return
+            w = W["spread" if kind == "moneyline" else kind]
             p = (1 - w) * p_market + w * p_model
             g_legs.append({"game": f"{away} @ {home}", "game_id": ev["id"], "day": day, "kind": kind,
                            "label": label, "odds": odds, "eligible": odds >= MAX_ODDS,
@@ -430,7 +460,7 @@ def main():
     legs.sort(key=lambda l: -l["p"])
     slate = {
         "season": season, "week": week, "built": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-        "data_through_week": data_through, "params": params, "props": prop_status,
+        "data_through_week": data_through, "params": {**params, "config": CONFIG}, "props": prop_status,
         "games": sorted(out_games, key=lambda g: g["kickoff"]), "legs": legs,
         "league": {"blitz_rate": S.league.get("blitz_rate")},
     }
