@@ -173,7 +173,7 @@ function viewGame(id) {
   ${g.next_man_up.length ? `<h3>Next man up</h3>${g.next_man_up.map(nmuBlock).join('')}` : ''}`;
 }
 
-const weights = () => { const w = SLATE.params.blend_weights || {}; return `over/unders ${pct(w.total ?? 0)} model, spreads and moneylines ${pct(w.spread ?? 0)} model`; };
+const weights = () => { const w = SLATE.params.blend_weights || {}; return `over/unders ${pct(w.total ?? 0)} model, spreads and moneylines ${pct(w.spread ?? 0)}, player props 5%`; };
 const recFrac = a => a ? `${a[0]} of ${a[1]} (${pct(a[0] / a[1])})` : '—';
 
 function viewRecord() {
@@ -252,7 +252,7 @@ function viewAbout() {
     <li><b>Blitz:</b> FTN charting via nflverse counts blitzers on every dropback: how often each defense blitzes (a steady habit), and each QB's numbers when blitzed (shown, but it doesn't predict well).</li>
     <li><b>QB tendencies:</b> share of targets to WR/TE/RB, over the middle (where slot receivers and TEs work; the free data has no slot alignment, so this is the closest stand-in), and 20+ yards downfield.</li>
     <li><b>Defense by position:</b> yards per game allowed to WRs, TEs and RBs.</li>
-    <li><b>Player props</b> (optional): The Odds API. Projection = a steady recent average blended with per-snap production × recent snap share, adjusted for what the opponent allows to the position and for teammates being out.</li>
+    <li><b>Player props</b> (optional): The Odds API. Projection = a steady recent average blended with per-snap production × recent snap share, adjusted for what the opponent allows to the position and for teammates being out. Calibrated so its chances match how often props have really hit, but it can't be tested against real prop lines (no free history), so it only gets a 5% say.</li>
   </ul>
   <p class="small muted">Stats through Week ${SLATE.data_through_week}. Props: ${esc(SLATE.props)}.</p></div>
   <div class="card small"><b>Reality check.</b> An 8-leg parlay where every leg is 58% hits about 1 week in 80. Each leg is a coin flip with a slight lean. The goal is fewer bad legs, not certainty. Bet only what you're fine losing.</div>`;

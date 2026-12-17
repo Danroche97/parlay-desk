@@ -27,7 +27,7 @@ MARKETS = {
 }
 BOOKS = ["draftkings", "fanduel", "betmgm", "caesars"]
 CACHE = os.path.join(sources.ROOT, "data", "props-raw.json")  # committed, so later runs reuse it
-W = 0.1  # model weight, same idea as the game lines
+W = 0.05  # model weight: no free history of real prop lines to test it against, so it barely votes
 
 
 def _norm(n):
@@ -77,6 +77,11 @@ def offers(event):
 
 
 HALF_LIFE = 6  # games; tested in pipeline/research.py: shorter "hot hand" weighting predicted worse
+# Calibration so the chances match how often props really hit. A typical game sits
+# below a player's average (a few big games pull it up), and outcomes vary more
+# than his own history shows. (centre x, spread x), fit on 2025 player games and
+# checked on 2026; before this, "80%" props hit about 65-70%.
+CALIB = {"receptions": (0.80, 1.2), "receiving_yards": (0.84, 1.4), "rushing_yards": (0.90, 1.2), "passing_yards": (1.0, 1.0)}
 
 
 def project(players, pid, stat, opp, pos, S, bump=None):
@@ -93,7 +98,7 @@ def project(players, pid, stat, opp, pos, S, bump=None):
     why = [f"{len(vals)} games, weighted avg {avg:.1f}"]
     last3 = float(vals[-3:].mean())
     if abs(last3 - vals.mean()) >= max(0.25 * vals.mean(), 1 if stat == "receptions" else 10):
-        why.append(f"last 3 games {last3:.1f} vs {vals.mean():.1f} season ({'hot' if last3 > vals.mean() else 'cold'}; streaks barely predict, so this isn't weighted extra)")
+        why.append(f"last 3 games {last3:.1f} vs {vals.mean():.1f} season ({'hot' if last3 > vals.mean() else 'cold'} streak, not weighted extra)")
     if len(S.snap):
         sn = S.snap[S.snap.player_id == pid].merge(g[["game_id", stat]], on="game_id")
         if len(sn) >= 3:
@@ -114,7 +119,8 @@ def project(players, pid, stat, opp, pos, S, bump=None):
     if bump is not None:
         mean = 0.5 * mean + 0.5 * bump[0]
         why.append(bump[1])
-    return mean, sd, why
+    c, k = CALIB.get(stat, (0.9, 1.3))
+    return mean * c, sd * k, why
 
 
 def build(games, players, S, week, sd_total):
@@ -159,6 +165,6 @@ def build(games, players, S, week, sd_total):
                              "label": f"{who} {side} {point:g} {label}", "odds": float(odds), "book": o["book"],
                              "eligible": odds >= -150, "p_market": round(pm, 4), "p_model": round(pmod, 4),
                              "p": round(p, 4), "agree": pmod >= 0.5,
-                             "why": f"Projection {mean:.1f} ({'; '.join(why)})"})
+                             "why": f"Typical game {mean:.1f} ({'; '.join(why)})"})
     age = (time.time() - data.get("fetched", time.time())) / 3600
     return legs, f"{status}, {len(legs)} prop bets, fetched {age:.0f}h ago"
