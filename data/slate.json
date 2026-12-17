@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-17T22:12+00:00",
+ "built": "2026-12-17T22:13+00:00",
  "data_through_week": 14,
  "params": {
   "sd_total": 13.16,
@@ -56,7 +56,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 10.0,
     "home_spread_odds": -112.0,
     "away_spread": -10.0,
@@ -64,8 +64,8 @@
     "total": 50.5,
     "over_odds": -114.0,
     "under_odds": -106.0,
-    "home_ml": 432.0,
-    "away_ml": -577.0,
+    "home_ml": 430.0,
+    "away_ml": -574.0,
     "open": {
      "home_spread": -2.5,
      "total": 47.5
@@ -413,7 +413,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 11.5,
     "home_spread_odds": -111.0,
     "away_spread": -11.5,
@@ -777,7 +777,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -110.0,
     "away_spread": 3.0,
@@ -1097,7 +1097,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -13.5,
     "home_spread_odds": -109.0,
     "away_spread": 13.5,
@@ -1436,7 +1436,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 1.5,
     "home_spread_odds": -113.0,
     "away_spread": -1.5,
@@ -1752,7 +1752,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -101.0,
     "away_spread": 3.0,
@@ -2118,7 +2118,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -2.5,
     "home_spread_odds": -115.0,
     "away_spread": 2.5,
@@ -2473,7 +2473,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -6.5,
     "home_spread_odds": -113.0,
     "away_spread": 6.5,
@@ -2817,7 +2817,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -5.5,
     "home_spread_odds": -108.0,
     "away_spread": 5.5,
@@ -3162,7 +3162,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.5,
     "home_spread_odds": -110.0,
     "away_spread": -3.5,
@@ -3482,7 +3482,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -114.0,
     "away_spread": 3.0,
@@ -3534,17 +3534,10 @@
    "injuries": {
     "home": [
      {
-      "name": "Henry To'oTo'o",
-      "pos": "LB",
+      "name": "Marlin Klein",
+      "pos": "TE",
       "status": "Questionable",
-      "detail": "Hand",
-      "role": ""
-     },
-     {
-      "name": "Christian Barmore",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Knee",
+      "detail": "Concussion",
       "role": ""
      },
      {
@@ -3555,18 +3548,25 @@
       "role": "7% of targets"
      },
      {
-      "name": "Marlin Klein",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Concussion",
-      "role": ""
-     },
-     {
       "name": "Xavier Hutchinson",
       "pos": "WR",
       "status": "Questionable",
       "detail": "Hip",
       "role": "17% of targets"
+     },
+     {
+      "name": "Naquan Jones",
+      "pos": "DT",
+      "status": "Questionable",
+      "detail": "Hip",
+      "role": ""
+     },
+     {
+      "name": "Logan Hall",
+      "pos": "DE",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
      }
     ],
     "away": [
@@ -3576,13 +3576,6 @@
       "status": "Questionable",
       "detail": "Ankle",
       "role": "48% of carries"
-     },
-     {
-      "name": "Trevor Lawrence",
-      "pos": "QB",
-      "status": "Questionable",
-      "detail": "Concussion",
-      "role": "Starting QB, worth 5.4 pts over a backup"
      },
      {
       "name": "Antonio Johnson",
@@ -3857,7 +3850,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 5.5,
     "home_spread_odds": -110.0,
     "away_spread": -5.5,
@@ -3865,8 +3858,8 @@
     "total": 43.5,
     "over_odds": -102.0,
     "under_odds": -117.0,
-    "home_ml": 195.0,
-    "away_ml": -236.0,
+    "home_ml": 196.0,
+    "away_ml": -237.0,
     "open": {
      "home_spread": 1.5,
      "total": 41.5
@@ -4180,7 +4173,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 7.0,
     "home_spread_odds": -120.0,
     "away_spread": -7.0,
@@ -4510,7 +4503,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.5,
     "home_spread_odds": -102.0,
     "away_spread": 3.5,
@@ -4864,7 +4857,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -4.5,
     "home_spread_odds": -102.0,
     "away_spread": 4.5,
@@ -5203,7 +5196,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -10.5,
     "home_spread_odds": -110.0,
     "away_spread": 10.5,
@@ -5556,21 +5549,6 @@
    "history": null
   },
   {
-   "game": "SF @ LAC",
-   "game_id": "401873124",
-   "day": "Thursday",
-   "kind": "moneyline",
-   "label": "SF ML",
-   "odds": -577.0,
-   "eligible": false,
-   "p_market": 0.8193,
-   "p_model": 0.8177,
-   "p": 0.8192,
-   "agree": true,
-   "why": "Model win chance: SF 82%",
-   "history": null
-  },
-  {
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
@@ -5583,6 +5561,21 @@
    "p": 0.8188,
    "agree": true,
    "why": "Model win chance: KC 72%",
+   "history": null
+  },
+  {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "moneyline",
+   "label": "SF ML",
+   "odds": -574.0,
+   "eligible": false,
+   "p_market": 0.8186,
+   "p_model": 0.8177,
+   "p": 0.8186,
+   "agree": true,
+   "why": "Model win chance: SF 82%",
    "history": null
   },
   {
@@ -5636,11 +5629,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NYJ ML",
-   "odds": -236.0,
+   "odds": -237.0,
    "eligible": false,
-   "p_market": 0.6745,
+   "p_market": 0.6755,
    "p_model": 0.6456,
-   "p": 0.673,
+   "p": 0.674,
    "agree": true,
    "why": "Model win chance: NYJ 65%",
    "history": null
@@ -7329,24 +7322,6 @@
    "why": "Typical game 1.7 (13 games, weighted avg 1.6; DAL allows 22 QB rushing yards/game vs 16 avg (x1.20))"
   },
   {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.5846,
-   "p": 0.5385,
-   "agree": true,
-   "why": "Model total: 44.3",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   }
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -7528,24 +7503,6 @@
    "agree": true,
    "why": "Model total: 53.3",
    "history": null
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 39.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.5507,
-   "p": 0.5302,
-   "agree": true,
-   "why": "Model total: 41.2",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   }
   },
   {
    "game": "IND @ TEN",
@@ -23160,6 +23117,24 @@
    }
   },
   {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4377,
+   "p": 0.4727,
+   "agree": false,
+   "why": "Model total: 43.6",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this (another trend points the other way)"
+   }
+  },
+  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -23218,24 +23193,6 @@
    "p": 0.4711,
    "agree": false,
    "why": "Typical game 1.2 (13 games, weighted avg 1.4)"
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 39.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.4493,
-   "p": 0.4698,
-   "agree": false,
-   "why": "Model total: 41.2",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   }
   },
   {
    "game": "DAL @ LA",
@@ -23419,24 +23376,6 @@
    "p": 0.4628,
    "agree": true,
    "why": "Typical game 1.6 (12 games, weighted avg 2.0)"
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4154,
-   "p": 0.4615,
-   "agree": false,
-   "why": "Model total: 44.3",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   }
   },
   {
    "game": "DAL @ LA",
@@ -25127,11 +25066,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ARI ML",
-   "odds": 195.0,
+   "odds": 196.0,
    "eligible": true,
-   "p_market": 0.3255,
+   "p_market": 0.3245,
    "p_model": 0.3544,
-   "p": 0.327,
+   "p": 0.326,
    "agree": false,
    "why": "Model win chance: ARI 35%",
    "history": null
@@ -25182,6 +25121,21 @@
    "history": null
   },
   {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "moneyline",
+   "label": "LAC ML",
+   "odds": 430.0,
+   "eligible": true,
+   "p_market": 0.1814,
+   "p_model": 0.1823,
+   "p": 0.1814,
+   "agree": false,
+   "why": "Model win chance: LAC 18%",
+   "history": null
+  },
+  {
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
@@ -25194,21 +25148,6 @@
    "p": 0.1812,
    "agree": false,
    "why": "Model win chance: NE 28%",
-   "history": null
-  },
-  {
-   "game": "SF @ LAC",
-   "game_id": "401873124",
-   "day": "Thursday",
-   "kind": "moneyline",
-   "label": "LAC ML",
-   "odds": 432.0,
-   "eligible": true,
-   "p_market": 0.1807,
-   "p_model": 0.1823,
-   "p": 0.1808,
-   "agree": false,
-   "why": "Model win chance: LAC 18%",
    "history": null
   },
   {
