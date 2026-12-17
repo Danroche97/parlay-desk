@@ -4138,17 +4138,17 @@
     ],
     "away": [
      {
-      "name": "KaVontae Turpin",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Toe",
-      "role": ""
-     },
-     {
       "name": "Jake Ferguson",
       "pos": "TE",
       "status": "Questionable",
       "detail": "Knee - MCL",
+      "role": ""
+     },
+     {
+      "name": "KaVontae Turpin",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Toe",
       "role": ""
      },
      {
@@ -7543,6 +7543,20 @@
    "p": 0.5188,
    "agree": true,
    "why": "Typical game 5.9 (10 games, weighted avg 9.4; last 3 games 1.0 vs 11.2 season (cold streak, not weighted extra); BAL allows 22 RB receiving yards/game vs 32 avg (x0.84))"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.5341,
+   "p": 0.5187,
+   "agree": true,
+   "why": "Model total: 43.6"
   },
   {
    "game": "MIA @ GB",
@@ -22039,6 +22053,20 @@
    "p": 0.4819,
    "agree": false,
    "why": "Typical game 10.2 (13 games, weighted avg 12.5; ARI allows 31 RB receiving yards/game vs 32 avg (x0.99))"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.4659,
+   "p": 0.4813,
+   "agree": false,
+   "why": "Model total: 43.6"
   },
   {
    "game": "BAL @ PIT",
