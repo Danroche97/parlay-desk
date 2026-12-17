@@ -18,6 +18,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sources  # noqa: E402
 import props as propmod  # noqa: E402
+import trends  # noqa: E402
 from matchups import Season, SHELLS  # noqa: E402
 from model import CONFIG, Ratings, team_games, no_vig, norm_cdf  # noqa: E402
 from stadiums import STADIUMS, team as nv  # noqa: E402
@@ -273,6 +274,10 @@ def main():
                coverage=sources.participation(cov_season) if cov_season else None,
                coverage_pbp=cov_pbp[cov_pbp.qb_dropback == 1] if cov_pbp is not None else None,
                coverage_season=cov_season, pfr_def=sources.pfr_defense(season))
+    records = trends.team_records(games, season)
+    sit = trends.situations(games, season - 1)
+    with open(os.path.join(ROOT, "data", "trends.json"), "w") as f:
+        json.dump({"situations": sit, "persistence": trends.persistence(games, season - 1)}, f, indent=1)
     qb_names = pbp_all.dropna(subset=["passer_player_id"]).groupby("passer_player_id").passer_player_name.last().to_dict()
     sched = games[(games.season == season) & (games.week == week)].set_index(["home_team", "away_team"])
     data_through = int(pbp_now.week.max()) if pbp_now is not None else None
@@ -402,6 +407,26 @@ def main():
             "home_off": side_notes(home, away, S, ranks, starters[home]),
         }
 
+        div = bool(row is not None and row.div_game == 1)
+        history = trends.notes_for(L, wx, roof, div, sit)
+
+        def hist_tag(kind, label):
+            """Does a durable situational trend back this bet or argue against it?"""
+            for h in history:
+                if not h["lean"]:
+                    continue
+                if kind == "total" and h["key"] in ("wind_10_14", "wind_15_19", "wind_20", "cold", "division"):
+                    agree = label.startswith("Under") == (h["lean"] == "under")
+                    return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: "
+                            f"{'unders' if h['lean'] == 'under' else 'overs'} {round(100 * (1 - h['rate'] if h['lean'] == 'under' else h['rate']))}% in spots like this"}
+                if kind == "spread" and h["key"].startswith("fav_"):
+                    is_fav = line_num(label.split(" ")[-1]) is not None and line_num(label.split(" ")[-1]) < 0
+                    agree = is_fav == (h["lean"] == "for")
+                    rate = h["rate"] if h["lean"] == "for" else 1 - h["rate"]
+                    return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: "
+                            f"{'favorites' if h['lean'] == 'for' else 'underdogs'} of this size cover {round(100 * rate)}%"}
+            return None
+
         # every bet on the game
         g_legs = []
         def add(kind, label, odds, p_model, p_market, why):
@@ -412,7 +437,7 @@ def main():
             g_legs.append({"game": f"{away} @ {home}", "game_id": ev["id"], "day": day, "kind": kind,
                            "label": label, "odds": odds, "eligible": odds >= MAX_ODDS,
                            "p_market": round(p_market, 4), "p_model": round(p_model, 4), "p": round(p, 4),
-                           "agree": p_model >= 0.5, "why": why})
+                           "agree": p_model >= 0.5, "why": why, "history": hist_tag(kind, label)})
         if L["home_spread"] is not None and L["home_spread_odds"] and L["away_spread_odds"]:
             pm = no_vig(L["home_spread_odds"], L["away_spread_odds"])[0]
             ph = norm_cdf((proj["margin"] + L["home_spread"]) / sd_m)
@@ -450,6 +475,7 @@ def main():
             "projection": {k: round(v, 1) for k, v in proj.items()},
             "total_verdict": verdict, "total_why": [{"text": t, "pts": round(p, 1)} for t, p in total_why],
             "injuries": injuries, "next_man_up": nmu, "notes": notes,
+            "history": history, "division": div, "records": {home: records.get(home), away: records.get(away)},
             "ranks": {t: {k: ranks[k].get(t) for k in ranks} for t in (home, away)},
         })
 

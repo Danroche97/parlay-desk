@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-17T21:43+00:00",
+ "built": "2026-12-17T21:57+00:00",
  "data_through_week": 14,
  "params": {
   "sd_total": 13.16,
@@ -236,6 +236,104 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "fav_7_10",
+     "lean": "against",
+     "rate": 0.461,
+     "n": 534,
+     "text": "Favorites of this size have covered 46% since 2010 (534 games), so the underdog covered 54%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "LAC": {
+     "ats": [
+      2,
+      10,
+      1
+     ],
+     "fav": [
+      0,
+      3,
+      0
+     ],
+     "dog": [
+      2,
+      7,
+      1
+     ],
+     "home": [
+      0,
+      6,
+      0
+     ],
+     "away": [
+      2,
+      4,
+      1
+     ],
+     "ou": [
+      6,
+      7,
+      0
+     ],
+     "avg_cover": -5.6,
+     "avg_vs_total": 0.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 3,
+      "lost by <3": 4,
+      "won by <3": 0,
+      "won by 3-10": 1,
+      "won by 10+": 1
+     }
+    },
+    "SF": {
+     "ats": [
+      10,
+      3,
+      0
+     ],
+     "fav": [
+      7,
+      3,
+      0
+     ],
+     "dog": [
+      3,
+      0,
+      0
+     ],
+     "home": [
+      6,
+      2,
+      0
+     ],
+     "away": [
+      4,
+      1,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": 6.5,
+     "avg_vs_total": 2.4,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 1,
+      "lost by 3-10": 0,
+      "lost by <3": 2,
+      "won by <3": 2,
+      "won by 3-10": 4,
+      "won by 10+": 4
+     }
+    }
+   },
    "ranks": {
     "LAC": {
      "off": 24,
@@ -321,18 +419,18 @@
    "injuries": {
     "home": [
      {
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Knee",
-      "role": "12% of targets"
-     },
-     {
       "name": "Riq Woolen",
       "pos": "CB",
       "status": "Out",
       "detail": "Quadriceps",
       "role": ""
+     },
+     {
+      "name": "Darius Cooper",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Knee",
+      "role": "12% of targets"
      },
      {
       "name": "Kelee Ringo",
@@ -468,6 +566,104 @@
       "text": "SEA gets home: sacks on 8% of dropbacks (6th)."
      }
     ]
+   },
+   "history": [
+    {
+     "key": "fav_10",
+     "lean": null,
+     "rate": 0.514,
+     "n": 391,
+     "text": "Favorites of this size have covered 51% since 2010 (391 games), so the underdog covered 49%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "PHI": {
+     "ats": [
+      3,
+      10,
+      0
+     ],
+     "fav": [
+      0,
+      5,
+      0
+     ],
+     "dog": [
+      3,
+      5,
+      0
+     ],
+     "home": [
+      1,
+      6,
+      0
+     ],
+     "away": [
+      2,
+      4,
+      0
+     ],
+     "ou": [
+      6,
+      7,
+      0
+     ],
+     "avg_cover": -6.2,
+     "avg_vs_total": 3.6,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 4,
+      "lost by <3": 2,
+      "won by <3": 0,
+      "won by 3-10": 3,
+      "won by 10+": 0
+     }
+    },
+    "SEA": {
+     "ats": [
+      6,
+      5,
+      2
+     ],
+     "fav": [
+      6,
+      5,
+      2
+     ],
+     "dog": [
+      0,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      2,
+      2
+     ],
+     "away": [
+      2,
+      3,
+      0
+     ],
+     "ou": [
+      5,
+      8,
+      0
+     ],
+     "avg_cover": 2.6,
+     "avg_vs_total": -2.0,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 3,
+      "lost by <3": 2,
+      "won by <3": 1,
+      "won by 3-10": 1,
+      "won by 10+": 4
+     }
+    }
    },
    "ranks": {
     "PHI": {
@@ -646,6 +842,104 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "fav_0_3",
+     "lean": null,
+     "rate": 0.486,
+     "n": 1492,
+     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "BUF": {
+     "ats": [
+      9,
+      3,
+      1
+     ],
+     "fav": [
+      8,
+      3,
+      1
+     ],
+     "dog": [
+      1,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      1,
+      1
+     ],
+     "away": [
+      5,
+      2,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": 3.2,
+     "avg_vs_total": 1.9,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 1,
+      "lost by 3-10": 1,
+      "lost by <3": 2,
+      "won by <3": 3,
+      "won by 3-10": 3,
+      "won by 10+": 3
+     }
+    },
+    "CHI": {
+     "ats": [
+      8,
+      5,
+      0
+     ],
+     "fav": [
+      6,
+      5,
+      0
+     ],
+     "dog": [
+      2,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      3,
+      0
+     ],
+     "away": [
+      4,
+      2,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": 3.3,
+     "avg_vs_total": 1.0,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 2,
+      "lost by <3": 0,
+      "won by <3": 2,
+      "won by 3-10": 2,
+      "won by 10+": 4
+     }
+    }
+   },
    "ranks": {
     "BUF": {
      "off": 2,
@@ -699,16 +993,16 @@
     }
    },
    "projection": {
-    "home_pts": 25.6,
+    "home_pts": 25.9,
     "away_pts": 18.0,
-    "total": 43.6,
-    "margin": 7.6
+    "total": 43.9,
+    "margin": 7.9
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.1,
+    "diff": 1.4,
     "strength": "No real edge",
-    "p": 0.519
+    "p": 0.523
    },
    "total_why": [
     {
@@ -722,10 +1016,6 @@
     {
      "text": "Greg Dulcich (TE, 15% of targets) is Questionable",
      "pts": -0.1
-    },
-    {
-     "text": "Christian Watson (WR, 22% of targets) is Questionable",
-     "pts": -0.2
     },
     {
      "text": "Tucker Kraft (TE, 15% of targets) is Injured Reserve",
@@ -747,13 +1037,6 @@
    "injuries": {
     "home": [
      {
-      "name": "Christian Watson",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "",
-      "role": "22% of targets"
-     },
-     {
       "name": "Josh Jacobs",
       "pos": "RB",
       "status": "Questionable",
@@ -773,6 +1056,13 @@
       "status": "Questionable",
       "detail": "Toe",
       "role": ""
+     },
+     {
+      "name": "Micah Parsons",
+      "pos": "DE",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
      }
     ],
     "away": [
@@ -788,13 +1078,6 @@
       "pos": "S",
       "status": "Questionable",
       "detail": "Groin",
-      "role": ""
-     },
-     {
-      "name": "Josh Uche",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Hand",
       "role": ""
      },
      {
@@ -868,6 +1151,104 @@
       "text": "GB pass offense 5th vs MIA pass defense 27th; GB run game 29th vs MIA run defense 21st (by EPA, adjusted for opponents)."
      }
     ]
+   },
+   "history": [
+    {
+     "key": "fav_10",
+     "lean": null,
+     "rate": 0.514,
+     "n": 391,
+     "text": "Favorites of this size have covered 51% since 2010 (391 games), so the underdog covered 49%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "GB": {
+     "ats": [
+      6,
+      6,
+      1
+     ],
+     "fav": [
+      2,
+      3,
+      1
+     ],
+     "dog": [
+      4,
+      3,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      0
+     ],
+     "away": [
+      3,
+      3,
+      1
+     ],
+     "ou": [
+      5,
+      8,
+      0
+     ],
+     "avg_cover": -0.4,
+     "avg_vs_total": 1.0,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 0,
+      "lost by <3": 3,
+      "won by <3": 1,
+      "won by 3-10": 2,
+      "won by 10+": 3
+     }
+    },
+    "MIA": {
+     "ats": [
+      5,
+      7,
+      1
+     ],
+     "fav": [
+      0,
+      0,
+      0
+     ],
+     "dog": [
+      5,
+      7,
+      1
+     ],
+     "home": [
+      2,
+      3,
+      1
+     ],
+     "away": [
+      3,
+      4,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": -1.6,
+     "avg_vs_total": 0.1,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 4,
+      "lost by <3": 2,
+      "won by <3": 2,
+      "won by 3-10": 2,
+      "won by 10+": 1
+     }
+    }
    },
    "ranks": {
     "GB": {
@@ -1050,6 +1431,111 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "division",
+     "lean": null,
+     "rate": 0.478,
+     "n": 1520,
+     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
+    },
+    {
+     "key": "fav_0_3",
+     "lean": null,
+     "rate": 0.486,
+     "n": 1492,
+     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+    }
+   ],
+   "division": true,
+   "records": {
+    "TEN": {
+     "ats": [
+      6,
+      7,
+      0
+     ],
+     "fav": [
+      0,
+      1,
+      0
+     ],
+     "dog": [
+      6,
+      6,
+      0
+     ],
+     "home": [
+      2,
+      4,
+      0
+     ],
+     "away": [
+      4,
+      3,
+      0
+     ],
+     "ou": [
+      9,
+      4,
+      0
+     ],
+     "avg_cover": -1.4,
+     "avg_vs_total": 6.2,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 2,
+      "lost by <3": 2,
+      "won by <3": 2,
+      "won by 3-10": 2,
+      "won by 10+": 2
+     }
+    },
+    "IND": {
+     "ats": [
+      7,
+      6,
+      0
+     ],
+     "fav": [
+      1,
+      2,
+      0
+     ],
+     "dog": [
+      6,
+      4,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      0
+     ],
+     "away": [
+      4,
+      3,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": -1.8,
+     "avg_vs_total": 2.1,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 1,
+      "lost by <3": 1,
+      "won by <3": 4,
+      "won by 3-10": 1,
+      "won by 10+": 2
+     }
+    }
+   },
    "ranks": {
     "TEN": {
      "off": 20,
@@ -1146,6 +1632,13 @@
       "role": ""
      },
      {
+      "name": "Jevon Holland",
+      "pos": "S",
+      "status": "Questionable",
+      "detail": "Shoulder - AC Joint",
+      "role": ""
+     },
+     {
       "name": "Darnell Mooney",
       "pos": "WR",
       "status": "Questionable",
@@ -1164,13 +1657,6 @@
       "pos": "WR",
       "status": "Questionable",
       "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Francis Mauigoa",
-      "pos": "OT",
-      "status": "Questionable",
-      "detail": "Shoulder",
       "role": ""
      }
     ],
@@ -1270,6 +1756,104 @@
       "text": "CLE gets home: sacks on 8% of dropbacks (5th)."
      }
     ]
+   },
+   "history": [
+    {
+     "key": "fav_0_3",
+     "lean": null,
+     "rate": 0.486,
+     "n": 1492,
+     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "NYG": {
+     "ats": [
+      7,
+      6,
+      0
+     ],
+     "fav": [
+      2,
+      2,
+      0
+     ],
+     "dog": [
+      5,
+      4,
+      0
+     ],
+     "home": [
+      4,
+      3,
+      0
+     ],
+     "away": [
+      3,
+      3,
+      0
+     ],
+     "ou": [
+      9,
+      4,
+      0
+     ],
+     "avg_cover": 1.2,
+     "avg_vs_total": 3.7,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 2,
+      "lost by <3": 2,
+      "won by <3": 1,
+      "won by 3-10": 2,
+      "won by 10+": 4
+     }
+    },
+    "CLE": {
+     "ats": [
+      9,
+      4,
+      0
+     ],
+     "fav": [
+      2,
+      1,
+      0
+     ],
+     "dog": [
+      7,
+      3,
+      0
+     ],
+     "home": [
+      6,
+      1,
+      0
+     ],
+     "away": [
+      3,
+      3,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": 2.4,
+     "avg_vs_total": 0.0,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 1,
+      "lost by <3": 1,
+      "won by <3": 1,
+      "won by 3-10": 5,
+      "won by 10+": 3
+     }
+    }
    },
    "ranks": {
     "NYG": {
@@ -1482,6 +2066,111 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "division",
+     "lean": null,
+     "rate": 0.478,
+     "n": 1520,
+     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
+    },
+    {
+     "key": "fav_0_3",
+     "lean": null,
+     "rate": 0.486,
+     "n": 1492,
+     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+    }
+   ],
+   "division": true,
+   "records": {
+    "PIT": {
+     "ats": [
+      8,
+      5,
+      0
+     ],
+     "fav": [
+      5,
+      2,
+      0
+     ],
+     "dog": [
+      3,
+      3,
+      0
+     ],
+     "home": [
+      6,
+      0,
+      0
+     ],
+     "away": [
+      2,
+      5,
+      0
+     ],
+     "ou": [
+      5,
+      8,
+      0
+     ],
+     "avg_cover": 1.6,
+     "avg_vs_total": -1.3,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 2,
+      "lost by <3": 0,
+      "won by <3": 2,
+      "won by 3-10": 4,
+      "won by 10+": 2
+     }
+    },
+    "BAL": {
+     "ats": [
+      4,
+      8,
+      1
+     ],
+     "fav": [
+      1,
+      5,
+      1
+     ],
+     "dog": [
+      3,
+      3,
+      0
+     ],
+     "home": [
+      0,
+      6,
+      0
+     ],
+     "away": [
+      4,
+      2,
+      1
+     ],
+     "ou": [
+      9,
+      4,
+      0
+     ],
+     "avg_cover": -5.0,
+     "avg_vs_total": 4.6,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 4,
+      "lost by <3": 1,
+      "won by <3": 1,
+      "won by 3-10": 1,
+      "won by 10+": 2
+     }
+    }
+   },
    "ranks": {
     "PIT": {
      "off": 28,
@@ -1527,8 +2216,8 @@
     "total": 42.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -329.0,
-    "away_ml": 266.0,
+    "home_ml": -327.0,
+    "away_ml": 264.0,
     "open": {
      "home_spread": -3.5,
      "total": 45.5
@@ -1695,6 +2384,111 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "division",
+     "lean": null,
+     "rate": 0.478,
+     "n": 1520,
+     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
+    },
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": true,
+   "records": {
+    "TB": {
+     "ats": [
+      6,
+      6,
+      1
+     ],
+     "fav": [
+      2,
+      2,
+      0
+     ],
+     "dog": [
+      4,
+      4,
+      1
+     ],
+     "home": [
+      2,
+      4,
+      1
+     ],
+     "away": [
+      4,
+      2,
+      0
+     ],
+     "ou": [
+      8,
+      5,
+      0
+     ],
+     "avg_cover": 1.5,
+     "avg_vs_total": 1.1,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 3,
+      "lost by <3": 2,
+      "won by <3": 1,
+      "won by 3-10": 2,
+      "won by 10+": 3
+     }
+    },
+    "NO": {
+     "ats": [
+      4,
+      9,
+      0
+     ],
+     "fav": [
+      1,
+      4,
+      0
+     ],
+     "dog": [
+      3,
+      5,
+      0
+     ],
+     "home": [
+      0,
+      7,
+      0
+     ],
+     "away": [
+      4,
+      2,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": -3.1,
+     "avg_vs_total": 3.5,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 4,
+      "lost by <3": 2,
+      "won by <3": 0,
+      "won by 3-10": 3,
+      "won by 10+": 1
+     }
+    }
+   },
    "ranks": {
     "TB": {
      "off": 18,
@@ -1780,18 +2574,18 @@
    "injuries": {
     "home": [
      {
-      "name": "Antonio Williams",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Knee - Meniscus",
-      "role": "14% of targets"
-     },
-     {
       "name": "Amik Robertson",
       "pos": "CB",
       "status": "Questionable",
       "detail": "Ankle",
       "role": ""
+     },
+     {
+      "name": "Antonio Williams",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Knee - Meniscus",
+      "role": "14% of targets"
      },
      {
       "name": "Colson Yankoff",
@@ -1908,6 +2702,104 @@
       "text": "WAS pass offense 24th vs ATL pass defense 14th; WAS run game 10th vs ATL run defense 22nd (by EPA, adjusted for opponents)."
      }
     ]
+   },
+   "history": [
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "WAS": {
+     "ats": [
+      8,
+      5,
+      0
+     ],
+     "fav": [
+      2,
+      2,
+      0
+     ],
+     "dog": [
+      6,
+      3,
+      0
+     ],
+     "home": [
+      4,
+      3,
+      0
+     ],
+     "away": [
+      4,
+      2,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": 0.5,
+     "avg_vs_total": 0.5,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 1,
+      "lost by <3": 1,
+      "won by <3": 1,
+      "won by 3-10": 5,
+      "won by 10+": 2
+     }
+    },
+    "ATL": {
+     "ats": [
+      3,
+      10,
+      0
+     ],
+     "fav": [
+      0,
+      1,
+      0
+     ],
+     "dog": [
+      3,
+      9,
+      0
+     ],
+     "home": [
+      1,
+      6,
+      0
+     ],
+     "away": [
+      2,
+      4,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": -4.0,
+     "avg_vs_total": -1.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 6,
+      "lost by 3-10": 2,
+      "lost by <3": 2,
+      "won by <3": 0,
+      "won by 3-10": 0,
+      "won by 10+": 3
+     }
+    }
    },
    "ranks": {
     "WAS": {
@@ -2097,6 +2989,104 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "CAR": {
+     "ats": [
+      6,
+      7,
+      0
+     ],
+     "fav": [
+      3,
+      3,
+      0
+     ],
+     "dog": [
+      3,
+      4,
+      0
+     ],
+     "home": [
+      2,
+      4,
+      0
+     ],
+     "away": [
+      4,
+      3,
+      0
+     ],
+     "ou": [
+      8,
+      5,
+      0
+     ],
+     "avg_cover": 1.0,
+     "avg_vs_total": 9.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 3,
+      "lost by <3": 2,
+      "won by <3": 0,
+      "won by 3-10": 2,
+      "won by 10+": 4
+     }
+    },
+    "CIN": {
+     "ats": [
+      7,
+      5,
+      1
+     ],
+     "fav": [
+      5,
+      5,
+      1
+     ],
+     "dog": [
+      2,
+      0,
+      0
+     ],
+     "home": [
+      4,
+      2,
+      0
+     ],
+     "away": [
+      3,
+      3,
+      1
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": 2.2,
+     "avg_vs_total": 0.7,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 1,
+      "lost by 3-10": 4,
+      "lost by <3": 1,
+      "won by <3": 2,
+      "won by 3-10": 0,
+      "won by 10+": 5
+     }
+    }
+   },
    "ranks": {
     "CAR": {
      "off": 6,
@@ -2136,14 +3126,14 @@
    "lines": {
     "book": "DraftKings",
     "home_spread": -3.0,
-    "home_spread_odds": -106.0,
+    "home_spread_odds": -114.0,
     "away_spread": 3.0,
-    "away_spread_odds": -114.0,
-    "total": 42.5,
-    "over_odds": -113.0,
-    "under_odds": -106.0,
-    "home_ml": -161.0,
-    "away_ml": 136.0,
+    "away_spread_odds": -105.0,
+    "total": 41.5,
+    "over_odds": -115.0,
+    "under_odds": -105.0,
+    "home_ml": -168.0,
+    "away_ml": 142.0,
     "open": {
      "home_spread": -3.0,
      "total": 43.5
@@ -2151,15 +3141,15 @@
    },
    "projection": {
     "home_pts": 20.8,
-    "away_pts": 22.3,
-    "total": 43.1,
-    "margin": -1.4
+    "away_pts": 22.5,
+    "total": 43.4,
+    "margin": -1.7
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.6,
+    "diff": 1.9,
     "strength": "No real edge",
-    "p": 0.513
+    "p": 0.534
    },
    "total_why": [
     {
@@ -2167,23 +3157,19 @@
      "pts": 45.0
     },
     {
-     "text": "Bhayshul Tuten (RB, 48% of carries) is Questionable",
-     "pts": -0.1
-    },
-    {
      "text": "Trevor Lawrence (QB, Starting QB, worth 5.4 pts over a backup) is Questionable",
      "pts": -1.3
     },
     {
-     "text": "Parker Washington (WR, 21% of targets) is Questionable",
-     "pts": -0.2
+     "text": "Bhayshul Tuten (RB, 48% of carries) is Questionable",
+     "pts": -0.1
     },
     {
      "text": "Xavier Hutchinson (WR, 17% of targets) is Questionable",
      "pts": -0.1
     },
     {
-     "text": "The total opened at 43.5 and has moved down to 42.5: the betting market leans under (news, weather or sharp money)",
+     "text": "The total opened at 43.5 and has moved down to 41.5: the betting market leans under (news, weather or sharp money)",
      "pts": 0
     }
    ],
@@ -2227,13 +3213,6 @@
     ],
     "away": [
      {
-      "name": "Bhayshul Tuten",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": "48% of carries"
-     },
-     {
       "name": "Trevor Lawrence",
       "pos": "QB",
       "status": "Questionable",
@@ -2241,11 +3220,11 @@
       "role": "Starting QB, worth 5.4 pts over a backup"
      },
      {
-      "name": "Parker Washington",
-      "pos": "WR",
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
       "status": "Questionable",
-      "detail": "Shoulder - AC Joint",
-      "role": "21% of targets"
+      "detail": "Ankle",
+      "role": "48% of carries"
      },
      {
       "name": "Antonio Johnson",
@@ -2259,6 +3238,13 @@
       "pos": "LB",
       "status": "Questionable",
       "detail": "Neck",
+      "role": ""
+     },
+     {
+      "name": "Jalen McLeod",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Concussion",
       "role": ""
      }
     ]
@@ -2329,6 +3315,111 @@
       "text": "HOU pass offense 8th vs JAX pass defense 3rd; HOU run game 30th vs JAX run defense 1st (by EPA, adjusted for opponents)."
      }
     ]
+   },
+   "history": [
+    {
+     "key": "division",
+     "lean": null,
+     "rate": 0.478,
+     "n": 1520,
+     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
+    },
+    {
+     "key": "fav_0_3",
+     "lean": null,
+     "rate": 0.486,
+     "n": 1492,
+     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+    }
+   ],
+   "division": true,
+   "records": {
+    "HOU": {
+     "ats": [
+      4,
+      9,
+      0
+     ],
+     "fav": [
+      3,
+      8,
+      0
+     ],
+     "dog": [
+      1,
+      1,
+      0
+     ],
+     "home": [
+      1,
+      5,
+      0
+     ],
+     "away": [
+      3,
+      4,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": -1.6,
+     "avg_vs_total": 2.9,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 7,
+      "lost by <3": 0,
+      "won by <3": 0,
+      "won by 3-10": 1,
+      "won by 10+": 3
+     }
+    },
+    "JAX": {
+     "ats": [
+      8,
+      5,
+      0
+     ],
+     "fav": [
+      7,
+      3,
+      0
+     ],
+     "dog": [
+      1,
+      2,
+      0
+     ],
+     "home": [
+      5,
+      2,
+      0
+     ],
+     "away": [
+      3,
+      3,
+      0
+     ],
+     "ou": [
+      6,
+      7,
+      0
+     ],
+     "avg_cover": 5.3,
+     "avg_vs_total": 0.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 3,
+      "lost by <3": 0,
+      "won by <3": 0,
+      "won by 3-10": 3,
+      "won by 10+": 5
+     }
+    }
    },
    "ranks": {
     "HOU": {
@@ -2530,6 +3621,104 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "ARI": {
+     "ats": [
+      5,
+      8,
+      0
+     ],
+     "fav": [
+      0,
+      1,
+      0
+     ],
+     "dog": [
+      5,
+      7,
+      0
+     ],
+     "home": [
+      1,
+      5,
+      0
+     ],
+     "away": [
+      4,
+      3,
+      0
+     ],
+     "ou": [
+      9,
+      4,
+      0
+     ],
+     "avg_cover": -3.9,
+     "avg_vs_total": 3.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 5,
+      "lost by 3-10": 3,
+      "lost by <3": 0,
+      "won by <3": 1,
+      "won by 3-10": 2,
+      "won by 10+": 2
+     }
+    },
+    "NYJ": {
+     "ats": [
+      7,
+      5,
+      1
+     ],
+     "fav": [
+      2,
+      2,
+      0
+     ],
+     "dog": [
+      5,
+      3,
+      1
+     ],
+     "home": [
+      3,
+      3,
+      0
+     ],
+     "away": [
+      4,
+      2,
+      1
+     ],
+     "ou": [
+      6,
+      7,
+      0
+     ],
+     "avg_cover": -1.2,
+     "avg_vs_total": 0.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 3,
+      "lost by <3": 1,
+      "won by <3": 4,
+      "won by 3-10": 2,
+      "won by 10+": 1
+     }
+    }
+   },
    "ranks": {
     "ARI": {
      "off": 32,
@@ -2728,6 +3917,111 @@
       "text": "LV pass offense 17th vs DEN pass defense 9th; LV run game 32nd vs DEN run defense 10th (by EPA, adjusted for opponents)."
      }
     ]
+   },
+   "history": [
+    {
+     "key": "division",
+     "lean": null,
+     "rate": 0.478,
+     "n": 1520,
+     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
+    },
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": true,
+   "records": {
+    "LV": {
+     "ats": [
+      7,
+      6,
+      0
+     ],
+     "fav": [
+      1,
+      1,
+      0
+     ],
+     "dog": [
+      6,
+      5,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      0
+     ],
+     "away": [
+      4,
+      3,
+      0
+     ],
+     "ou": [
+      9,
+      4,
+      0
+     ],
+     "avg_cover": -1.3,
+     "avg_vs_total": 8.1,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 0,
+      "lost by <3": 2,
+      "won by <3": 2,
+      "won by 3-10": 2,
+      "won by 10+": 3
+     }
+    },
+    "DEN": {
+     "ats": [
+      9,
+      4,
+      0
+     ],
+     "fav": [
+      8,
+      2,
+      0
+     ],
+     "dog": [
+      1,
+      2,
+      0
+     ],
+     "home": [
+      6,
+      0,
+      0
+     ],
+     "away": [
+      3,
+      4,
+      0
+     ],
+     "ou": [
+      7,
+      6,
+      0
+     ],
+     "avg_cover": -0.5,
+     "avg_vs_total": 1.7,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 1,
+      "lost by <3": 1,
+      "won by <3": 5,
+      "won by 3-10": 3,
+      "won by 10+": 1
+     }
+    }
    },
    "ranks": {
     "LV": {
@@ -2952,6 +4246,104 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "LA": {
+     "ats": [
+      7,
+      6,
+      0
+     ],
+     "fav": [
+      7,
+      4,
+      0
+     ],
+     "dog": [
+      0,
+      2,
+      0
+     ],
+     "home": [
+      3,
+      4,
+      0
+     ],
+     "away": [
+      4,
+      2,
+      0
+     ],
+     "ou": [
+      5,
+      8,
+      0
+     ],
+     "avg_cover": 0.0,
+     "avg_vs_total": -5.0,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 2,
+      "lost by <3": 1,
+      "won by <3": 2,
+      "won by 3-10": 1,
+      "won by 10+": 4
+     }
+    },
+    "DAL": {
+     "ats": [
+      4,
+      8,
+      1
+     ],
+     "fav": [
+      3,
+      6,
+      0
+     ],
+     "dog": [
+      1,
+      2,
+      1
+     ],
+     "home": [
+      2,
+      4,
+      1
+     ],
+     "away": [
+      2,
+      4,
+      0
+     ],
+     "ou": [
+      9,
+      4,
+      0
+     ],
+     "avg_cover": -2.8,
+     "avg_vs_total": 8.3,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 4,
+      "lost by 3-10": 2,
+      "lost by <3": 3,
+      "won by <3": 0,
+      "won by 3-10": 1,
+      "won by 10+": 3
+     }
+    }
+   },
    "ranks": {
     "LA": {
      "off": 10,
@@ -3160,6 +4552,111 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "division",
+     "lean": null,
+     "rate": 0.478,
+     "n": 1520,
+     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
+    },
+    {
+     "key": "fav_3_7",
+     "lean": null,
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
+    }
+   ],
+   "division": true,
+   "records": {
+    "MIN": {
+     "ats": [
+      7,
+      6,
+      0
+     ],
+     "fav": [
+      5,
+      3,
+      0
+     ],
+     "dog": [
+      2,
+      3,
+      0
+     ],
+     "home": [
+      3,
+      3,
+      0
+     ],
+     "away": [
+      4,
+      3,
+      0
+     ],
+     "ou": [
+      4,
+      9,
+      0
+     ],
+     "avg_cover": 2.4,
+     "avg_vs_total": -8.2,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 2,
+      "lost by <3": 2,
+      "won by <3": 0,
+      "won by 3-10": 4,
+      "won by 10+": 3
+     }
+    },
+    "DET": {
+     "ats": [
+      6,
+      6,
+      1
+     ],
+     "fav": [
+      6,
+      4,
+      1
+     ],
+     "dog": [
+      0,
+      2,
+      0
+     ],
+     "home": [
+      3,
+      4,
+      1
+     ],
+     "away": [
+      3,
+      2,
+      0
+     ],
+     "ou": [
+      8,
+      5,
+      0
+     ],
+     "avg_cover": 2.1,
+     "avg_vs_total": -0.6,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 1,
+      "lost by 3-10": 2,
+      "lost by <3": 4,
+      "won by <3": 2,
+      "won by 3-10": 2,
+      "won by 10+": 2
+     }
+    }
+   },
    "ranks": {
     "MIN": {
      "off": 22,
@@ -3205,8 +4702,8 @@
     "total": 37.5,
     "over_odds": -110.0,
     "under_odds": -110.0,
-    "home_ml": -598.0,
-    "away_ml": 445.0,
+    "home_ml": -599.0,
+    "away_ml": 446.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
@@ -3363,6 +4860,104 @@
      }
     ]
    },
+   "history": [
+    {
+     "key": "fav_10",
+     "lean": null,
+     "rate": 0.514,
+     "n": 391,
+     "text": "Favorites of this size have covered 51% since 2010 (391 games), so the underdog covered 49%."
+    }
+   ],
+   "division": false,
+   "records": {
+    "KC": {
+     "ats": [
+      7,
+      5,
+      1
+     ],
+     "fav": [
+      6,
+      3,
+      0
+     ],
+     "dog": [
+      1,
+      2,
+      1
+     ],
+     "home": [
+      4,
+      1,
+      0
+     ],
+     "away": [
+      3,
+      4,
+      1
+     ],
+     "ou": [
+      6,
+      7,
+      0
+     ],
+     "avg_cover": 3.8,
+     "avg_vs_total": -3.8,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 2,
+      "lost by 3-10": 0,
+      "lost by <3": 4,
+      "won by <3": 0,
+      "won by 3-10": 3,
+      "won by 10+": 4
+     }
+    },
+    "NE": {
+     "ats": [
+      6,
+      6,
+      1
+     ],
+     "fav": [
+      3,
+      3,
+      0
+     ],
+     "dog": [
+      3,
+      3,
+      1
+     ],
+     "home": [
+      4,
+      2,
+      0
+     ],
+     "away": [
+      2,
+      4,
+      1
+     ],
+     "ou": [
+      8,
+      5,
+      0
+     ],
+     "avg_cover": 0.6,
+     "avg_vs_total": -0.1,
+     "games": 13,
+     "cover_by": {
+      "lost by 10+": 3,
+      "lost by 3-10": 0,
+      "lost by <3": 4,
+      "won by <3": 0,
+      "won by 3-10": 2,
+      "won by 10+": 4
+     }
+    }
+   },
    "ranks": {
     "KC": {
      "off": 7,
@@ -3393,10 +4988,11 @@
    "odds": -870.0,
    "eligible": false,
    "p_market": 0.8621,
-   "p_model": 0.73,
-   "p": 0.8555,
+   "p_model": 0.7366,
+   "p": 0.8558,
    "agree": true,
-   "why": "Model win chance: GB 73%"
+   "why": "Model win chance: GB 74%",
+   "history": null
   },
   {
    "game": "SEA @ PHI",
@@ -3410,7 +5006,8 @@
    "p_model": 0.8338,
    "p": 0.8327,
    "agree": true,
-   "why": "Model win chance: SEA 83%"
+   "why": "Model win chance: SEA 83%",
+   "history": null
   },
   {
    "game": "SF @ LAC",
@@ -3424,7 +5021,8 @@
    "p_model": 0.8177,
    "p": 0.8192,
    "agree": true,
-   "why": "Model win chance: SF 82%"
+   "why": "Model win chance: SF 82%",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -3432,13 +5030,14 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -598.0,
+   "odds": -599.0,
    "eligible": false,
-   "p_market": 0.8236,
+   "p_market": 0.8239,
    "p_model": 0.7216,
-   "p": 0.8185,
+   "p": 0.8188,
    "agree": true,
-   "why": "Model win chance: KC 72%"
+   "why": "Model win chance: KC 72%",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -3446,13 +5045,14 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TB ML",
-   "odds": -329.0,
+   "odds": -327.0,
    "eligible": false,
-   "p_market": 0.7373,
+   "p_market": 0.736,
    "p_model": 0.5977,
-   "p": 0.7303,
+   "p": 0.7291,
    "agree": true,
-   "why": "Model win chance: TB 60%"
+   "why": "Model win chance: TB 60%",
+   "history": null
   },
   {
    "game": "DEN @ LV",
@@ -3466,7 +5066,8 @@
    "p_model": 0.7301,
    "p": 0.727,
    "agree": true,
-   "why": "Model win chance: DEN 73%"
+   "why": "Model win chance: DEN 73%",
+   "history": null
   },
   {
    "game": "ATL @ WAS",
@@ -3480,7 +5081,8 @@
    "p_model": 0.6782,
    "p": 0.6855,
    "agree": true,
-   "why": "Model win chance: WAS 68%"
+   "why": "Model win chance: WAS 68%",
+   "history": null
   },
   {
    "game": "NYJ @ ARI",
@@ -3494,7 +5096,8 @@
    "p_model": 0.6456,
    "p": 0.673,
    "agree": true,
-   "why": "Model win chance: NYJ 65%"
+   "why": "Model win chance: NYJ 65%",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -3538,7 +5141,8 @@
    "p_model": 0.524,
    "p": 0.6491,
    "agree": true,
-   "why": "Model win chance: MIN 52%"
+   "why": "Model win chance: MIN 52%",
+   "history": null
   },
   {
    "game": "DET @ MIN",
@@ -3627,7 +5231,8 @@
    "p_model": 0.6825,
    "p": 0.6302,
    "agree": true,
-   "why": "Model win chance: LA 68%"
+   "why": "Model win chance: LA 68%",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -3641,7 +5246,8 @@
    "p_model": 0.521,
    "p": 0.6288,
    "agree": true,
-   "why": "Model win chance: CIN 52%"
+   "why": "Model win chance: CIN 52%",
+   "history": null
   },
   {
    "game": "DET @ MIN",
@@ -4007,6 +5613,21 @@
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
+   "kind": "moneyline",
+   "label": "HOU ML",
+   "odds": -168.0,
+   "eligible": false,
+   "p_market": 0.6027,
+   "p_model": 0.4466,
+   "p": 0.5949,
+   "agree": false,
+   "why": "Model win chance: HOU 45%",
+   "history": null
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
    "kind": "prop",
    "label": "Xavier Hutchinson Under 3.5 Receptions",
    "odds": -167.0,
@@ -4105,7 +5726,8 @@
    "p_model": 0.5316,
    "p": 0.5882,
    "agree": true,
-   "why": "Model win chance: BUF 53%"
+   "why": "Model win chance: BUF 53%",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -4136,20 +5758,6 @@
    "p": 0.5861,
    "agree": true,
    "why": "Typical game 2.5 (13 games, weighted avg 3.2)"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "HOU ML",
-   "odds": -161.0,
-   "eligible": false,
-   "p_market": 0.5928,
-   "p_model": 0.4546,
-   "p": 0.5859,
-   "agree": false,
-   "why": "Model win chance: HOU 45%"
   },
   {
    "game": "CIN @ CAR",
@@ -4478,7 +6086,8 @@
    "p_model": 0.5178,
    "p": 0.5737,
    "agree": true,
-   "why": "Model win chance: NYG 52%"
+   "why": "Model win chance: NYG 52%",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -4657,7 +6266,8 @@
    "p_model": 0.637,
    "p": 0.5636,
    "agree": true,
-   "why": "Model total: 51.9"
+   "why": "Model total: 51.9",
+   "history": null
   },
   {
    "game": "NYJ @ ARI",
@@ -4716,7 +6326,8 @@
    "p_model": 0.6108,
    "p": 0.5608,
    "agree": true,
-   "why": "Model total: 44.8"
+   "why": "Model total: 44.8",
+   "history": null
   },
   {
    "game": "IND @ TEN",
@@ -5000,7 +6611,8 @@
    "p_model": 0.5982,
    "p": 0.5491,
    "agree": true,
-   "why": "Model total: 40.8"
+   "why": "Model total: 40.8",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -5014,7 +6626,8 @@
    "p_model": 0.4451,
    "p": 0.548,
    "agree": false,
-   "why": "Model win chance: PIT 45%"
+   "why": "Model win chance: PIT 45%",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -5118,7 +6731,8 @@
    "p_model": 0.5787,
    "p": 0.5443,
    "agree": true,
-   "why": "Model total: 45.1"
+   "why": "Model total: 45.1",
+   "history": null
   },
   {
    "game": "DAL @ LA",
@@ -5192,7 +6806,8 @@
    "p_model": 0.5846,
    "p": 0.5385,
    "agree": true,
-   "why": "Model total: 44.3"
+   "why": "Model total: 44.3",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -5285,6 +6900,21 @@
    "why": "Typical game 1.3 (13 games, weighted avg 1.7)"
   },
   {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.5108,
+   "p_model": 0.5564,
+   "p": 0.5336,
+   "agree": true,
+   "why": "Model total: 43.4",
+   "history": null
+  },
+  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -5356,7 +6986,8 @@
    "p_model": 0.5558,
    "p": 0.5306,
    "agree": true,
-   "why": "Model total: 53.3"
+   "why": "Model total: 53.3",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -5370,7 +7001,8 @@
    "p_model": 0.5507,
    "p": 0.5302,
    "agree": true,
-   "why": "Model total: 41.2"
+   "why": "Model total: 41.2",
+   "history": null
   },
   {
    "game": "IND @ TEN",
@@ -5444,7 +7076,8 @@
    "p_model": 0.5434,
    "p": 0.5271,
    "agree": true,
-   "why": "Model total: 39.9"
+   "why": "Model total: 39.9",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -5612,6 +7245,21 @@
    "why": "Typical game 3.4 (12 games, weighted avg 4.5)"
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.5423,
+   "p": 0.5228,
+   "agree": true,
+   "why": "Model total: 43.9",
+   "history": null
+  },
+  {
    "game": "CLE @ NYG",
    "game_id": "401873130",
    "day": "Sunday",
@@ -5623,7 +7271,8 @@
    "p_model": 0.5776,
    "p": 0.5225,
    "agree": true,
-   "why": "Model margin: NYG +0.6"
+   "why": "Model margin: NYG +0.6",
+   "history": null
   },
   {
    "game": "DET @ MIN",
@@ -5697,7 +7346,8 @@
    "p_model": 0.6182,
    "p": 0.5215,
    "agree": true,
-   "why": "Model margin: MIN +0.7"
+   "why": "Model margin: MIN +0.7",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -5741,7 +7391,8 @@
    "p_model": 0.5367,
    "p": 0.5211,
    "agree": true,
-   "why": "Model total: 40.3"
+   "why": "Model total: 40.3",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -5845,7 +7496,8 @@
    "p_model": 0.4793,
    "p": 0.5196,
    "agree": false,
-   "why": "Model margin: LV -7.6"
+   "why": "Model margin: LV -7.6",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -5859,7 +7511,8 @@
    "p_model": 0.5573,
    "p": 0.5194,
    "agree": true,
-   "why": "Model total: 53.6"
+   "why": "Model total: 53.6",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -5875,20 +7528,6 @@
    "p": 0.5191,
    "agree": true,
    "why": "Typical game 3.1 (6 games, weighted avg 3.7; last 3 games 2.7 vs 4.0 season (cold streak, not weighted extra))"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.5348,
-   "p": 0.519,
-   "agree": true,
-   "why": "Model total: 43.6"
   },
   {
    "game": "BAL @ PIT",
@@ -6069,20 +7708,6 @@
    "p": 0.5153,
    "agree": true,
    "why": "Typical game 24.9 (12 games, weighted avg 28.5; BAL allows 58 TE receiving yards/game vs 53 avg (x1.05))"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "JAX +3",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5087,
-   "p_model": 0.6386,
-   "p": 0.5152,
-   "agree": true,
-   "why": "Model margin: HOU -1.4"
   },
   {
    "game": "ATL @ WAS",
@@ -6308,20 +7933,6 @@
    "p": 0.5134,
    "agree": true,
    "why": "Typical game 20.6 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; NE allows 166 WR receiving yards/game vs 149 avg (x1.06))"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.5187,
-   "p": 0.5132,
-   "agree": true,
-   "why": "Model total: 43.1"
   },
   {
    "game": "ATL @ WAS",
@@ -6575,7 +8186,8 @@
    "p_model": 0.4231,
    "p": 0.5117,
    "agree": false,
-   "why": "Model margin: LA +5.9"
+   "why": "Model margin: LA +5.9",
+   "history": null
   },
   {
    "game": "ATL @ WAS",
@@ -6833,20 +8445,6 @@
    "why": "Typical game 1.7 (13 games, weighted avg 2.6; MIA allows 6 QB rushing yards/game vs 16 avg (x0.70))"
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "MIA +13.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.6807,
-   "p": 0.5101,
-   "agree": true,
-   "why": "Model margin: GB +7.6"
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -6933,7 +8531,8 @@
    "p_model": 0.5534,
    "p": 0.5099,
    "agree": true,
-   "why": "Model margin: TEN +0.2"
+   "why": "Model margin: TEN +0.2",
+   "history": null
   },
   {
    "game": "MIA @ GB",
@@ -6979,6 +8578,21 @@
    "p": 0.5098,
    "agree": true,
    "why": "Typical game 23.7 (12 games, weighted avg 29.4; DAL allows 45 TE receiving yards/game vs 53 avg (x0.93))"
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "MIA +13.5",
+   "odds": -110.0,
+   "eligible": true,
+   "p_market": 0.5011,
+   "p_model": 0.6735,
+   "p": 0.5097,
+   "agree": true,
+   "why": "Model margin: GB +7.9",
+   "history": null
   },
   {
    "game": "DAL @ LA",
@@ -7187,7 +8801,8 @@
    "p_model": 0.4944,
    "p": 0.5092,
    "agree": false,
-   "why": "Model win chance: IND 49%"
+   "why": "Model win chance: IND 49%",
+   "history": null
   },
   {
    "game": "DAL @ LA",
@@ -7831,7 +9446,8 @@
    "p_model": 0.5048,
    "p": 0.5073,
    "agree": true,
-   "why": "Model total: 44.7"
+   "why": "Model total: 44.7",
+   "history": null
   },
   {
    "game": "DET @ MIN",
@@ -8175,7 +9791,8 @@
    "p_model": 0.5291,
    "p": 0.5064,
    "agree": true,
-   "why": "Model total: 44.5"
+   "why": "Model total: 44.5",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -8369,7 +9986,8 @@
    "p_model": 0.5205,
    "p": 0.5059,
    "agree": true,
-   "why": "Model total: 49.8"
+   "why": "Model total: 49.8",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -8488,7 +10106,8 @@
    "p_model": 0.5188,
    "p": 0.5056,
    "agree": true,
-   "why": "Model total: 46.1"
+   "why": "Model total: 46.1",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -8547,7 +10166,8 @@
    "p_model": 0.5901,
    "p": 0.5055,
    "agree": true,
-   "why": "Model margin: CAR -0.7"
+   "why": "Model margin: CAR -0.7",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -9011,7 +10631,8 @@
    "p_model": 0.3675,
    "p": 0.5048,
    "agree": false,
-   "why": "Model margin: PIT -1.7"
+   "why": "Model margin: PIT -1.7",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -9790,7 +11411,8 @@
    "p_model": 0.6004,
    "p": 0.504,
    "agree": true,
-   "why": "Model margin: KC +7.3"
+   "why": "Model margin: KC +7.3",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -10569,7 +12191,11 @@
    "p_model": 0.4583,
    "p": 0.5031,
    "agree": false,
-   "why": "Model margin: LAC -11.3"
+   "why": "Model margin: LAC -11.3",
+   "history": {
+    "agree": true,
+    "text": "History agrees: underdogs of this size cover 54%"
+   }
   },
   {
    "game": "CIN @ CAR",
@@ -10988,7 +12614,8 @@
    "p_model": 0.4914,
    "p": 0.5027,
    "agree": false,
-   "why": "Model margin: WAS +5.8"
+   "why": "Model margin: WAS +5.8",
+   "history": null
   },
   {
    "game": "ATL @ WAS",
@@ -11182,7 +12809,8 @@
    "p_model": 0.5269,
    "p": 0.5024,
    "agree": true,
-   "why": "Model margin: ARI -4.7"
+   "why": "Model margin: ARI -4.7",
+   "history": null
   },
   {
    "game": "CLE @ NYG",
@@ -11286,7 +12914,8 @@
    "p_model": 0.4812,
    "p": 0.5022,
    "agree": false,
-   "why": "Model margin: PHI -12.1"
+   "why": "Model margin: PHI -12.1",
+   "history": null
   },
   {
    "game": "CHI @ BUF",
@@ -11300,7 +12929,8 @@
    "p_model": 0.5641,
    "p": 0.5022,
    "agree": true,
-   "why": "Model margin: BUF +1.0"
+   "why": "Model margin: BUF +1.0",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -11453,6 +13083,21 @@
    "why": "Typical game 36.0 (13 games, weighted avg 46.9; DET allows 69 RB rushing yards/game vs 93 avg (x0.87))"
   },
   {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "HOU -3",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.3539,
+   "p": 0.502,
+   "agree": false,
+   "why": "Model margin: HOU -1.7",
+   "history": null
+  },
+  {
    "game": "MIA @ GB",
    "game_id": "401873133",
    "day": "Sunday",
@@ -11569,7 +13214,8 @@
    "p_model": 0.3921,
    "p": 0.5019,
    "agree": false,
-   "why": "Model margin: TB +3.1"
+   "why": "Model margin: TB +3.1",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -14643,7 +16289,8 @@
    "p_model": 0.6079,
    "p": 0.4981,
    "agree": true,
-   "why": "Model margin: TB +3.1"
+   "why": "Model margin: TB +3.1",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -14734,6 +16381,21 @@
    "p": 0.4981,
    "agree": false,
    "why": "Typical game 14.1 (8 games, weighted avg 14.8; LV allows 118 RB rushing yards/game vs 93 avg (x1.13))"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "JAX +3",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.6461,
+   "p": 0.498,
+   "agree": true,
+   "why": "Model margin: HOU -1.7",
+   "history": null
   },
   {
    "game": "MIA @ GB",
@@ -14957,7 +16619,8 @@
    "p_model": 0.5188,
    "p": 0.4978,
    "agree": true,
-   "why": "Model margin: PHI -12.1"
+   "why": "Model margin: PHI -12.1",
+   "history": null
   },
   {
    "game": "CHI @ BUF",
@@ -14971,7 +16634,8 @@
    "p_model": 0.4359,
    "p": 0.4978,
    "agree": false,
-   "why": "Model margin: BUF +1.0"
+   "why": "Model margin: BUF +1.0",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -15090,7 +16754,8 @@
    "p_model": 0.4731,
    "p": 0.4976,
    "agree": false,
-   "why": "Model margin: ARI -4.7"
+   "why": "Model margin: ARI -4.7",
+   "history": null
   },
   {
    "game": "CLE @ NYG",
@@ -15224,7 +16889,8 @@
    "p_model": 0.5086,
    "p": 0.4973,
    "agree": true,
-   "why": "Model margin: WAS +5.8"
+   "why": "Model margin: WAS +5.8",
+   "history": null
   },
   {
    "game": "ATL @ WAS",
@@ -15673,7 +17339,11 @@
    "p_model": 0.5417,
    "p": 0.4969,
    "agree": true,
-   "why": "Model margin: LAC -11.3"
+   "why": "Model margin: LAC -11.3",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: underdogs of this size cover 54%"
+   }
   },
   {
    "game": "CIN @ CAR",
@@ -16437,7 +18107,8 @@
    "p_model": 0.3996,
    "p": 0.496,
    "agree": false,
-   "why": "Model margin: KC +7.3"
+   "why": "Model margin: KC +7.3",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -17216,7 +18887,8 @@
    "p_model": 0.6325,
    "p": 0.4952,
    "agree": true,
-   "why": "Model margin: PIT -1.7"
+   "why": "Model margin: PIT -1.7",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -17710,7 +19382,8 @@
    "p_model": 0.4099,
    "p": 0.4945,
    "agree": false,
-   "why": "Model margin: CAR -0.7"
+   "why": "Model margin: CAR -0.7",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -17769,7 +19442,8 @@
    "p_model": 0.4812,
    "p": 0.4944,
    "agree": false,
-   "why": "Model total: 46.1"
+   "why": "Model total: 46.1",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -17918,7 +19592,8 @@
    "p_model": 0.4795,
    "p": 0.4941,
    "agree": false,
-   "why": "Model total: 49.8"
+   "why": "Model total: 49.8",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -18082,7 +19757,8 @@
    "p_model": 0.4709,
    "p": 0.4936,
    "agree": false,
-   "why": "Model total: 44.5"
+   "why": "Model total: 44.5",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -18456,7 +20132,8 @@
    "p_model": 0.4952,
    "p": 0.4927,
    "agree": false,
-   "why": "Model total: 44.7"
+   "why": "Model total: 44.7",
+   "history": null
   },
   {
    "game": "DET @ MIN",
@@ -19115,7 +20792,8 @@
    "p_model": 0.5056,
    "p": 0.4908,
    "agree": true,
-   "why": "Model win chance: TEN 51%"
+   "why": "Model win chance: TEN 51%",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -19283,6 +20961,21 @@
    "why": "Typical game 15.0 (6 games, weighted avg 14.2; DET allows 71 TE receiving yards/game vs 53 avg (x1.17))"
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "GB -13.5",
+   "odds": -109.0,
+   "eligible": true,
+   "p_market": 0.4989,
+   "p_model": 0.3265,
+   "p": 0.4903,
+   "agree": false,
+   "why": "Model margin: GB +7.9",
+   "history": null
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -19369,7 +21062,8 @@
    "p_model": 0.4466,
    "p": 0.4901,
    "agree": false,
-   "why": "Model margin: TEN +0.2"
+   "why": "Model margin: TEN +0.2",
+   "history": null
   },
   {
    "game": "MIA @ GB",
@@ -19385,20 +21079,6 @@
    "p": 0.49,
    "agree": false,
    "why": "Typical game 23.5 (8 games, weighted avg 27.0; last 3 games 15.3 vs 29.0 season (cold streak, not weighted extra); GB allows 15 QB rushing yards/game vs 16 avg (x0.97))"
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "GB -13.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.3193,
-   "p": 0.4899,
-   "agree": false,
-   "why": "Model margin: GB +7.6"
   },
   {
    "game": "BAL @ PIT",
@@ -19727,7 +21407,8 @@
    "p_model": 0.5769,
    "p": 0.4883,
    "agree": true,
-   "why": "Model margin: LA +5.9"
+   "why": "Model margin: LA +5.9",
+   "history": null
   },
   {
    "game": "NYJ @ ARI",
@@ -19938,20 +21619,6 @@
    "p": 0.4869,
    "agree": false,
    "why": "Typical game 31.0 (12 games, weighted avg 42.3; JAX allows 66 RB rushing yards/game vs 93 avg (x0.86))"
-  },
-  {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.4813,
-   "p": 0.4868,
-   "agree": false,
-   "why": "Model total: 43.1"
   },
   {
    "game": "ATL @ WAS",
@@ -20209,20 +21876,6 @@
    "why": "Typical game 13.5 (5 games, weighted avg 15.9; snap share 44% last 2 games vs 28% season; JAX allows 33 TE receiving yards/game vs 53 avg (x0.82))"
   },
   {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "HOU -3",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4913,
-   "p_model": 0.3614,
-   "p": 0.4848,
-   "agree": false,
-   "why": "Model margin: HOU -1.4"
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -20403,20 +22056,6 @@
    "why": "Typical game 5.9 (10 games, weighted avg 9.4; last 3 games 1.0 vs 11.2 season (cold streak, not weighted extra); BAL allows 22 RB receiving yards/game vs 32 avg (x0.84))"
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.4652,
-   "p": 0.481,
-   "agree": false,
-   "why": "Model total: 43.6"
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -20443,7 +22082,8 @@
    "p_model": 0.4427,
    "p": 0.4806,
    "agree": false,
-   "why": "Model total: 53.6"
+   "why": "Model total: 53.6",
+   "history": null
   },
   {
    "game": "DEN @ LV",
@@ -20457,7 +22097,8 @@
    "p_model": 0.5207,
    "p": 0.4804,
    "agree": true,
-   "why": "Model margin: LV -7.6"
+   "why": "Model margin: LV -7.6",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -20546,7 +22187,8 @@
    "p_model": 0.4633,
    "p": 0.4789,
    "agree": false,
-   "why": "Model total: 40.3"
+   "why": "Model total: 40.3",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -20605,7 +22247,8 @@
    "p_model": 0.3818,
    "p": 0.4785,
    "agree": false,
-   "why": "Model margin: MIN +0.7"
+   "why": "Model margin: MIN +0.7",
+   "history": null
   },
   {
    "game": "IND @ TEN",
@@ -20679,7 +22322,23 @@
    "p_model": 0.4224,
    "p": 0.4775,
    "agree": false,
-   "why": "Model margin: NYG +0.6"
+   "why": "Model margin: NYG +0.6",
+   "history": null
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.4577,
+   "p": 0.4772,
+   "agree": false,
+   "why": "Model total: 43.9",
+   "history": null
   },
   {
    "game": "DET @ MIN",
@@ -20858,7 +22517,8 @@
    "p_model": 0.4566,
    "p": 0.4729,
    "agree": false,
-   "why": "Model total: 39.9"
+   "why": "Model total: 39.9",
+   "history": null
   },
   {
    "game": "JAX @ HOU",
@@ -20932,7 +22592,8 @@
    "p_model": 0.4493,
    "p": 0.4698,
    "agree": false,
-   "why": "Model total: 41.2"
+   "why": "Model total: 41.2",
+   "history": null
   },
   {
    "game": "DAL @ LA",
@@ -20946,7 +22607,8 @@
    "p_model": 0.4442,
    "p": 0.4694,
    "agree": false,
-   "why": "Model total: 53.3"
+   "why": "Model total: 53.3",
+   "history": null
   },
   {
    "game": "BAL @ PIT",
@@ -21007,6 +22669,21 @@
    "p": 0.4672,
    "agree": true,
    "why": "Typical game 3.4 (13 games, weighted avg 4.3)"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4892,
+   "p_model": 0.4436,
+   "p": 0.4664,
+   "agree": false,
+   "why": "Model total: 43.4",
+   "history": null
   },
   {
    "game": "NYJ @ ARI",
@@ -21110,7 +22787,8 @@
    "p_model": 0.4154,
    "p": 0.4615,
    "agree": false,
-   "why": "Model total: 44.3"
+   "why": "Model total: 44.3",
+   "history": null
   },
   {
    "game": "DAL @ LA",
@@ -21184,7 +22862,8 @@
    "p_model": 0.4213,
    "p": 0.4557,
    "agree": false,
-   "why": "Model total: 45.1"
+   "why": "Model total: 45.1",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -21288,7 +22967,8 @@
    "p_model": 0.5549,
    "p": 0.452,
    "agree": true,
-   "why": "Model win chance: BAL 55%"
+   "why": "Model win chance: BAL 55%",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -21302,7 +22982,8 @@
    "p_model": 0.4018,
    "p": 0.4509,
    "agree": false,
-   "why": "Model total: 40.8"
+   "why": "Model total: 40.8",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -21586,7 +23267,8 @@
    "p_model": 0.3892,
    "p": 0.4392,
    "agree": false,
-   "why": "Model total: 44.8"
+   "why": "Model total: 44.8",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -21630,7 +23312,8 @@
    "p_model": 0.363,
    "p": 0.4364,
    "agree": false,
-   "why": "Model total: 51.9"
+   "why": "Model total: 51.9",
+   "history": null
   },
   {
    "game": "NYJ @ ARI",
@@ -21824,7 +23507,8 @@
    "p_model": 0.4822,
    "p": 0.4263,
    "agree": false,
-   "why": "Model win chance: CLE 48%"
+   "why": "Model win chance: CLE 48%",
+   "history": null
   },
   {
    "game": "NYJ @ ARI",
@@ -22142,20 +23826,6 @@
    "why": "Typical game 4.3 (13 games, weighted avg 5.3)"
   },
   {
-   "game": "JAX @ HOU",
-   "game_id": "401873132",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "JAX ML",
-   "odds": 136.0,
-   "eligible": true,
-   "p_market": 0.4072,
-   "p_model": 0.5454,
-   "p": 0.4141,
-   "agree": true,
-   "why": "Model win chance: JAX 55%"
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -22197,7 +23867,8 @@
    "p_model": 0.4684,
    "p": 0.4118,
    "agree": false,
-   "why": "Model win chance: CHI 47%"
+   "why": "Model win chance: CHI 47%",
+   "history": null
   },
   {
    "game": "JAX @ HOU",
@@ -22288,6 +23959,21 @@
    "p": 0.4058,
    "agree": false,
    "why": "Typical game 3.0 (9 games, weighted avg 3.6)"
+  },
+  {
+   "game": "JAX @ HOU",
+   "game_id": "401873132",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "JAX ML",
+   "odds": 142.0,
+   "eligible": true,
+   "p_market": 0.3973,
+   "p_model": 0.5534,
+   "p": 0.4051,
+   "agree": true,
+   "why": "Model win chance: JAX 55%",
+   "history": null
   },
   {
    "game": "CLE @ NYG",
@@ -22661,7 +24347,8 @@
    "p_model": 0.479,
    "p": 0.3712,
    "agree": false,
-   "why": "Model win chance: CAR 48%"
+   "why": "Model win chance: CAR 48%",
+   "history": null
   },
   {
    "game": "DAL @ LA",
@@ -22675,7 +24362,8 @@
    "p_model": 0.3175,
    "p": 0.3698,
    "agree": false,
-   "why": "Model win chance: DAL 32%"
+   "why": "Model win chance: DAL 32%",
+   "history": null
   },
   {
    "game": "DEN @ LV",
@@ -22764,7 +24452,8 @@
    "p_model": 0.476,
    "p": 0.3509,
    "agree": false,
-   "why": "Model win chance: DET 48%"
+   "why": "Model win chance: DET 48%",
+   "history": null
   },
   {
    "game": "CIN @ CAR",
@@ -22808,7 +24497,8 @@
    "p_model": 0.3544,
    "p": 0.327,
    "agree": false,
-   "why": "Model win chance: ARI 35%"
+   "why": "Model win chance: ARI 35%",
+   "history": null
   },
   {
    "game": "ATL @ WAS",
@@ -22822,7 +24512,8 @@
    "p_model": 0.3218,
    "p": 0.3145,
    "agree": false,
-   "why": "Model win chance: ATL 32%"
+   "why": "Model win chance: ATL 32%",
+   "history": null
   },
   {
    "game": "DEN @ LV",
@@ -22836,7 +24527,8 @@
    "p_model": 0.2699,
    "p": 0.273,
    "agree": false,
-   "why": "Model win chance: LV 27%"
+   "why": "Model win chance: LV 27%",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -22844,13 +24536,14 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": 266.0,
+   "odds": 264.0,
    "eligible": true,
-   "p_market": 0.2627,
+   "p_market": 0.264,
    "p_model": 0.4023,
-   "p": 0.2697,
+   "p": 0.2709,
    "agree": false,
-   "why": "Model win chance: NO 40%"
+   "why": "Model win chance: NO 40%",
+   "history": null
   },
   {
    "game": "NE @ KC",
@@ -22858,13 +24551,14 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 445.0,
+   "odds": 446.0,
    "eligible": true,
-   "p_market": 0.1764,
+   "p_market": 0.1761,
    "p_model": 0.2784,
-   "p": 0.1815,
+   "p": 0.1812,
    "agree": false,
-   "why": "Model win chance: NE 28%"
+   "why": "Model win chance: NE 28%",
+   "history": null
   },
   {
    "game": "SF @ LAC",
@@ -22878,7 +24572,8 @@
    "p_model": 0.1823,
    "p": 0.1808,
    "agree": false,
-   "why": "Model win chance: LAC 18%"
+   "why": "Model win chance: LAC 18%",
+   "history": null
   },
   {
    "game": "SEA @ PHI",
@@ -22892,7 +24587,8 @@
    "p_model": 0.1662,
    "p": 0.1673,
    "agree": false,
-   "why": "Model win chance: PHI 17%"
+   "why": "Model win chance: PHI 17%",
+   "history": null
   },
   {
    "game": "MIA @ GB",
@@ -22903,10 +24599,11 @@
    "odds": 597.0,
    "eligible": true,
    "p_market": 0.1379,
-   "p_model": 0.27,
-   "p": 0.1445,
+   "p_model": 0.2634,
+   "p": 0.1442,
    "agree": false,
-   "why": "Model win chance: MIA 27%"
+   "why": "Model win chance: MIA 26%",
+   "history": null
   }
  ],
  "league": {

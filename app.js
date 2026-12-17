@@ -7,13 +7,13 @@ const pct = p => `${Math.round(p * 100)}%`;
 const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
-let SLATE = null, RECORD = null, RESEARCH = null;
+let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null;
 const state = JSON.parse(localStorage.getItem('pd-filters') || 'null') || {days: ['Sunday', 'Monday'], kind: 'all', hideDisagree: false};
 const save = () => localStorage.setItem('pd-filters', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
-  [SLATE, RECORD, RESEARCH] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json')]);
+  [SLATE, RECORD, RESEARCH, TRENDS] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json')]);
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
   const built = new Date(SLATE.built);
   $('#sub').textContent = `Week ${SLATE.week}, ${SLATE.season} · updated ${built.toLocaleString([], {weekday: 'short', hour: 'numeric', minute: '2-digit'})}`;
@@ -57,6 +57,7 @@ function risks(leg) {
     const name = leg.label.split(/ (Over|Under) /)[0];
     for (const s of ['home', 'away']) for (const i of g.injuries[s] || []) if (i.name === name) out.push(['bad', `${i.name} is ${i.status}`]);
   }
+  if (leg.history) out.push([leg.history.agree ? 'good' : 'bad', leg.history.text]);
   out.push(leg.agree ? ['good', `Model agrees (${pct(leg.p_model)})`] : ['bad', `Model disagrees (${pct(leg.p_model)})`]);
   return out;
 }
@@ -169,11 +170,29 @@ function viewGame(id) {
   </table>
   <h3>${esc(g.away)} offense vs ${esc(g.home)} defense</h3>${notes(g.notes.away_off)}
   <h3>${esc(g.home)} offense vs ${esc(g.away)} defense</h3>${notes(g.notes.home_off)}
+  ${trendsBlock(g)}
   <h3>Injuries</h3>${injuryTable(g, 'away')}${injuryTable(g, 'home')}
   ${g.next_man_up.length ? `<h3>Next man up</h3>${g.next_man_up.map(nmuBlock).join('')}` : ''}`;
 }
 
 const weights = () => { const w = SLATE.params.blend_weights || {}; return `over/unders ${pct(w.total ?? 0)} model, spreads and moneylines ${pct(w.spread ?? 0)}, player props 5%`; };
+const wlp = a => a ? `${a[0]}-${a[1]}${a[2] ? '-' + a[2] : ''}` : '—';
+
+function trendsBlock(g) {
+  const recs = g.records || {};
+  const row = t => { const r = recs[t]; if (!r) return `<tr><td>${esc(t)}</td><td colspan="5" class="muted">no games yet</td></tr>`;
+    return `<tr><td><b>${esc(t)}</b></td><td class="n">${wlp(r.ats)}</td><td class="n">${wlp(r.fav)} / ${wlp(r.dog)}</td><td class="n">${r.avg_cover > 0 ? '+' : ''}${r.avg_cover}</td><td class="n">${wlp(r.ou)}</td><td class="n">${r.avg_vs_total > 0 ? '+' : ''}${r.avg_vs_total}</td></tr>`; };
+  const dist = t => { const r = recs[t]; if (!r) return '';
+    return `<div class="small"><b>${esc(t)}</b> vs the spread: ${Object.entries(r.cover_by).map(([k, v]) => `${esc(k)} ${v}`).join(' · ')}</div>`; };
+  const hist = (g.history || []).map(h => `<div class="note ${h.lean ? 'good' : ''}">${h.lean ? '<b>Durable trend.</b> ' : '<span class="muted">No edge here: </span>'}${esc(h.text)}</div>`).join('');
+  return `<h3>Betting trends</h3>
+  <table><tr><th>${SLATE.season}</th><th class="n">ATS</th><th class="n">Fav / dog</th><th class="n">Avg cover</th><th class="n">O/U</th><th class="n">vs total</th></tr>
+  ${row(g.away)}${row(g.home)}</table>
+  <div style="margin:6px 0">${dist(g.away)}${dist(g.home)}</div>
+  <p class="small muted">Records are against the closing line. "Avg cover" is how many points a team beat (or missed) the spread by; "vs total" is points over (or under) the total. Shown for context: since 2010, teams covering 65%+ through Week 9 covered ${TRENDS ? pct(TRENDS.persistence.cover.hot_then) : '50%'} the rest of the way.</p>
+  ${hist ? `<h3>History says</h3>${hist}` : ''}`;
+}
+
 const recFrac = a => a ? `${a[0]} of ${a[1]} (${pct(a[0] / a[1])})` : '—';
 
 function viewRecord() {
@@ -201,6 +220,26 @@ function viewRecord() {
   <div class="card"><table><tr><th>Week</th><th>Top leg</th><th class="n">Chance</th><th class="n">Result</th></tr>
   ${R.weekly.slice().reverse().map(w => `<tr><td>${w.season} W${w.week}</td><td class="small">${esc(w.pick)}</td><td class="n">${pct(w.p)}</td><td class="n ${w.hit ? 'hit' : 'miss'}">${w.hit ? 'Hit' : 'Miss'}</td></tr>`).join('')}
   </table></div>`;
+}
+
+function viewSituations() {
+  const T = TRENDS;
+  if (!T) return '';
+  const rows = Object.values(T.situations);
+  const p = T.persistence;
+  const lean = s => s.lean ? `<span class="tag good">${s.stat === 'over' ? (s.lean === 'under' ? 'Under' : 'Over') : (s.lean === 'against' ? 'Underdog' : 'Favorite')}</span>` : '<span class="tag neutral">No edge</span>';
+  return `<div class="card"><h3 style="margin-top:0">Situations vs the closing line, since 2010</h3>
+    <table><tr><th></th><th class="n">Hit</th><th class="n">2010-17</th><th class="n">2018+</th><th></th></tr>
+    ${rows.map(s => `<tr><td class="small">${esc(s.label)}<br><span class="muted">${s.stat === 'over' ? 'over' : s.stat === 'fav_cover' ? 'favorite covers' : 'home covers'}, ${s.n} games</span></td>
+      <td class="n">${pct(s.rate)}</td><td class="n">${pct(s.early)}</td><td class="n">${pct(s.recent)}</td><td>${lean(s)}</td></tr>`).join('')}</table>
+    <p class="small">An edge needs 53%+ (or 47% or less), 150+ games, and the same lean in both eras. Two pass: <b>moderate wind (10-14 mph) favors the under</b>, and <b>favorites of 7.5-10 don't cover enough</b>. Rankings aren't here because the total already prices them: across 2012-2025, games between top-ranked offenses or defenses didn't go over or under the line more than others.</p></div>
+  <div class="card"><h3 style="margin-top:0">Do team betting streaks continue?</h3>
+    <table><tr><th>Through Week 9</th><th class="n">Rest of season</th><th class="n">Games</th></tr>
+    <tr><td class="small">Covered 65%+</td><td class="n">covered ${pct(p.cover.hot_then)}</td><td class="n">${p.cover.n_hot}</td></tr>
+    <tr><td class="small">Covered 35% or less</td><td class="n">covered ${pct(p.cover.cold_then)}</td><td class="n">${p.cover.n_cold}</td></tr>
+    <tr><td class="small">Went over 65%+</td><td class="n">went over ${pct(p.over.hot_then)}</td><td class="n">${p.over.n_hot}</td></tr>
+    <tr><td class="small">Went over 35% or less</td><td class="n">went over ${pct(p.over.cold_then)}</td><td class="n">${p.over.n_cold}</td></tr></table>
+    <p class="small">No. The line adjusts, and a team's record against it doesn't carry forward.</p></div>`;
 }
 
 function viewResearch() {
@@ -234,7 +273,8 @@ function viewResearch() {
   <div class="card"><h3 style="margin-top:0">Does it hold up from one season (or half-season) to the next?</h3>
     <table><tr><th></th><th class="n">Corr.</th><th></th></tr>
     ${R.stability.map(r => `<tr><td class="small">${esc(r.name)}<br><span class="muted">${esc(r.test)}, ${r.n}</span></td><td class="n">${r.corr.toFixed(2)}</td><td><span class="tag ${verdict[r.verdict][0]}">${verdict[r.verdict][1]}</span></td></tr>`).join('')}</table>
-    <p class="small">Correlation near 0 means last year's number tells you nothing about this year's. Team habits (blitz rate, man coverage, pressure) hold up. Player splits ("he struggles vs the blitz", "he feasts on man") don't, so the app shows them for context only.</p></div>`;
+    <p class="small">Correlation near 0 means last year's number tells you nothing about this year's. Team habits (blitz rate, man coverage, pressure) hold up. Player splits ("he struggles vs the blitz", "he feasts on man") don't, so the app shows them for context only.</p></div>
+  ${viewSituations()}`;
 }
 
 function viewAbout() {
