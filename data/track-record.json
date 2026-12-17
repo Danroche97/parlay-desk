@@ -1,0 +1,287 @@
+{
+ "params": {
+  "sd_total": 13.37,
+  "sd_margin": 12.92,
+  "weather": {
+   "wind_free": 8,
+   "wind": -0.3275852147698748,
+   "cold": -3.0
+  },
+  "blend_weight": 0.1,
+  "fitted": "2026-12-17",
+  "games": 416
+ },
+ "blend_weight": 0.1,
+ "blend_weight_raw": 0.0,
+ "logloss_market": 0.6925800892377761,
+ "logloss_blend": 0.692971323453506,
+ "total_mae_model": 10.612637100677585,
+ "total_mae_line": 10.295673076923077,
+ "margin_mae_model": 10.225764819027091,
+ "margin_mae_line": 9.632211538461538,
+ "totals_when_disagree": {
+  "2": [
+   126,
+   235
+  ],
+  "3": [
+   89,
+   166
+  ],
+  "4": [
+   55,
+   99
+  ],
+  "5": [
+   34,
+   59
+  ]
+ },
+ "spreads_when_disagree": {
+  "2": [
+   95,
+   211
+  ],
+  "3": [
+   65,
+   139
+  ],
+  "4": [
+   38,
+   92
+  ],
+  "5": [
+   23,
+   58
+  ]
+ },
+ "weekly": [
+  {
+   "season": 2025,
+   "week": 3,
+   "pick": "LV @ WAS: WAS -2.5 (-120)",
+   "p": 0.532,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 4,
+   "pick": "MIN @ PIT: MIN ML (-148)",
+   "p": 0.585,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2025,
+   "week": 5,
+   "pick": "HOU @ BAL: HOU ML (-148)",
+   "p": 0.543,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 6,
+   "pick": "DET @ KC: KC ML (-142)",
+   "p": 0.541,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 7,
+   "pick": "PHI @ MIN: PHI ML (-148)",
+   "p": 0.563,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 8,
+   "pick": "CHI @ BAL: BAL ML (-148)",
+   "p": 0.57,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 9,
+   "pick": "SEA @ WAS: SEA ML (-148)",
+   "p": 0.572,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 10,
+   "pick": "NE @ TB: TB ML (-148)",
+   "p": 0.577,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2025,
+   "week": 11,
+   "pick": "CHI @ MIN: MIN ML (-148)",
+   "p": 0.569,
+   "hit": false,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 12,
+   "pick": "JAX @ ARI: JAX ML (-135)",
+   "p": 0.549,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 13,
+   "pick": "ATL @ NYJ: Over 38.5 (-115)",
+   "p": 0.524,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 14,
+   "pick": "MIA @ NYJ: MIA ML (-148)",
+   "p": 0.572,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 15,
+   "pick": "WAS @ NYG: NYG ML (-148)",
+   "p": 0.573,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2025,
+   "week": 16,
+   "pick": "MIN @ NYG: MIN ML (-148)",
+   "p": 0.574,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 17,
+   "pick": "SEA @ CAR: SEA -6.5 (-118)",
+   "p": 0.529,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2025,
+   "week": 18,
+   "pick": "CLE @ CIN: Under 47.5 (-118)",
+   "p": 0.534,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 3,
+   "pick": "CAR @ CLE: CAR ML (-135)",
+   "p": 0.556,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2026,
+   "week": 4,
+   "pick": "ARI @ NYG: ARI ML (-135)",
+   "p": 0.543,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2026,
+   "week": 5,
+   "pick": "MIN @ NO: MIN ML (-142)",
+   "p": 0.574,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 6,
+   "pick": "HOU @ JAX: JAX ML (-142)",
+   "p": 0.576,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2026,
+   "week": 7,
+   "pick": "CLE @ TEN: CLE ML (-130)",
+   "p": 0.553,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 8,
+   "pick": "ATL @ TB: TB ML (-130)",
+   "p": 0.539,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 9,
+   "pick": "DET @ MIA: Over 49.5 (-122)",
+   "p": 0.535,
+   "hit": false,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 10,
+   "pick": "MIN @ GB: GB ML (-148)",
+   "p": 0.572,
+   "hit": false,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 11,
+   "pick": "BAL @ CAR: CAR ML (-141)",
+   "p": 0.558,
+   "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 12,
+   "pick": "ATL @ MIN: Under 41.5 (-115)",
+   "p": 0.529,
+   "hit": false,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 13,
+   "pick": "HOU @ PIT: HOU ML (-130)",
+   "p": 0.543,
+   "hit": false,
+   "market_pick_hit": false
+  },
+  {
+   "season": 2026,
+   "week": 14,
+   "pick": "KC @ CIN: KC ML (-131)",
+   "p": 0.553,
+   "hit": false,
+   "market_pick_hit": false
+  }
+ ],
+ "weekly_hits": 16,
+ "weekly_n": 28,
+ "market_pick_hits": 20
+}

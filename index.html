@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parlay Desk</title>
+<meta name="description" content="Weekly NFL lines, weather, injuries and matchups, ranked for one parlay leg at -150 or better.">
+<meta name="theme-color" content="#14213d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Parlay Desk">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div>
+      <h1>Parlay Desk</h1>
+      <p id="sub">Loading…</p>
+    </div>
+  </div>
+  <nav id="tabs" aria-label="Sections">
+    <a href="#leg" data-t="leg">My leg</a>
+    <a href="#games" data-t="games">Games</a>
+    <a href="#record" data-t="record">Track record</a>
+    <a href="#about" data-t="about">How it works</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"><p class="empty">Loading this week's slate…</p></main>
+<script src="app.js"></script>
+</body>
+</html>

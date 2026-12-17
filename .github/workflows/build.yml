@@ -1,0 +1,49 @@
+name: Build slate
+
+on:
+  schedule:
+    - cron: "17 13 * * 2-6"   # Tue-Sat morning: lines, injuries, forecast
+    - cron: "7 15 * * 0"      # Sunday 10 AM ET: also fetch player props
+    - cron: "47 16 * * 0"     # Sunday after the 11:30 ET inactives
+    - cron: "7 21 * * 1"      # Monday afternoon, for the Monday game
+    - cron: "37 11 * * 2"     # Tuesday: refit the model on last week's results
+  workflow_dispatch:
+    inputs:
+      props:
+        description: "Fetch player props (uses Odds API credits)"
+        type: boolean
+        default: false
+      backtest:
+        description: "Refit the model first"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: build-slate
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Refit model
+        if: github.event.schedule == '37 11 * * 2' || inputs.backtest
+        run: python pipeline/backtest.py
+      - name: Build slate
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          FETCH_PROPS: ${{ (github.event.schedule == '7 15 * * 0' || inputs.props) && '1' || '0' }}
+        run: python pipeline/build.py
+      - name: Commit data
+        run: |
+          git config user.name "parlay-desk bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update slate" && git push
