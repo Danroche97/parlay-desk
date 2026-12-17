@@ -8,8 +8,8 @@ const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
 let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null;
-const state = JSON.parse(localStorage.getItem('pd-filters') || 'null') || {days: ['Sunday', 'Monday'], kind: 'all', hideDisagree: false};
-const save = () => localStorage.setItem('pd-filters', JSON.stringify(state));
+const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Sunday', 'Monday'], kind: 'all', hideAvoid: true};
+const save = () => localStorage.setItem('pd-filters2', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
@@ -23,77 +23,75 @@ async function load() {
 function route() {
   const h = location.hash.slice(1) || 'leg';
   const [t, id] = h.split('/');
-  document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === (t === 'game' ? 'games' : t)));
+  document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === (t === 'game' ? 'games' : t === 'bet' ? 'leg' : t)));
   if (!SLATE) return;
   const v = $('#view');
-  v.innerHTML = t === 'game' ? viewGame(id) : t === 'games' ? viewGames() : t === 'record' ? viewRecord() : t === 'about' ? viewAbout() : viewLeg();
-  if (t !== 'game') window.scrollTo(0, 0);
+  v.innerHTML = t === 'bet' ? viewBet(id) : t === 'game' ? viewGame(id) : t === 'games' ? viewGames() : t === 'record' ? viewRecord() : t === 'about' ? viewAbout() : viewLeg();
+  window.scrollTo(0, 0);
   bind();
 }
 window.addEventListener('hashchange', route);
 
 const gameById = id => SLATE.games.find(g => g.id === id);
 
-// Things that could sink a leg: weather, injuries on that side, the line moving against it, model disagreeing.
-function risks(leg) {
-  const g = gameById(leg.game_id);
-  const out = [];
-  if (!g) return out;
-  const w = g.weather || {};
-  if (g.roof === 'outdoor' && !w.error) {
-    if ((w.wind || 0) >= 15) out.push(['warn', `Wind ${Math.round(w.wind)} mph`]);
-    if ((w.precip_prob || 0) >= 60) out.push(['warn', `${w.precip_prob}% chance of ${w.snow_in > 0.2 ? 'snow' : 'rain'}`]);
-    if (w.temp != null && w.temp < 25) out.push(['warn', `${Math.round(w.temp)}°F`]);
-  }
-  const team = leg.kind === 'prop' ? null : leg.label.split(' ')[0];
-  const sides = team ? [team === g.home ? 'home' : team === g.away ? 'away' : null].filter(Boolean) : ['home', 'away'];
-  for (const s of (leg.kind === 'total' ? ['home', 'away'] : sides)) {
-    for (const i of g.injuries[s] || []) {
-      if (i.role && (i.status === 'Questionable' || i.status === 'Doubtful' || i.status === 'Out'))
-        out.push([i.status === 'Questionable' ? 'warn' : 'bad', `${g[s]} ${i.name} ${i.status}`]);
-    }
-  }
-  if (leg.kind === 'prop') {
-    const name = leg.label.split(/ (Over|Under) /)[0];
-    for (const s of ['home', 'away']) for (const i of g.injuries[s] || []) if (i.name === name) out.push(['bad', `${i.name} is ${i.status}`]);
-  }
-  if (leg.history) out.push([leg.history.agree ? 'good' : 'bad', leg.history.text]);
-  out.push(leg.agree ? ['good', `Model agrees (${pct(leg.p_model)})`] : ['bad', `Model disagrees (${pct(leg.p_model)})`]);
-  return out;
-}
+const legKey = l => encodeURIComponent(`${l.game_id}|${l.label}`);
+const VERDICT = {'Good bet': 'good', 'Fair': 'warn', 'Avoid': 'bad'};
+const inTen = p => Math.round(p * 10);
+const chanceWords = p => `wins about ${inTen(p)} times in 10`;
 
 function legCard(l, hero) {
-  const tags = risks(l).map(([c, t]) => `<span class="tag ${c}">${esc(t)}</span>`).join('');
-  return `<a class="card leg ${hero ? 'hero' : ''}" href="#game/${l.game_id}">
-    ${hero ? '<div class="eyebrow">Likeliest leg on the board</div>' : ''}
+  const first = (l.points || [])[0];
+  return `<a class="card leg ${hero ? 'hero' : ''}" href="#bet/${legKey(l)}">
+    ${hero ? '<div class="eyebrow">Likeliest bet on the board</div>' : ''}
     <div class="row"><div class="grow">
       <div class="lbl">${esc(l.label)} <span class="odds">${odds(l.odds)}</span></div>
-      <div class="game">${esc(l.game)} · ${esc(l.day)}${l.book ? ' · ' + esc(l.book) : ''}</div>
-    </div><div class="pct">${pct(l.p)}<small>chance</small></div></div>
+      <div class="game">${esc(l.game)} · ${esc(l.day)}</div>
+    </div><div class="pct">${pct(l.p)}<small>hit chance</small></div></div>
     <div class="bar-p"><i style="width:${(l.p * 100).toFixed(1)}%"></i></div>
-    <div>${tags}</div>
-    ${hero ? `<p class="small muted">Market says ${pct(l.p_market)} once the bookmaker's cut is removed. ${esc(l.why)}. Tap for the full breakdown.</p>` : ''}
+    <div><span class="tag ${VERDICT[l.verdict] || 'neutral'}">${esc(l.verdict || '')}</span></div>
+    ${first ? `<p class="small" style="margin:6px 0 0">${first.dir === 'pro' ? '✓' : '✗'} ${esc(first.text)}</p>` : ''}
   </a>`;
+}
+
+function viewBet(key) {
+  const k = decodeURIComponent(key);
+  const l = SLATE.legs.find(x => `${x.game_id}|${x.label}` === k);
+  if (!l) return '<p class="empty">Bet not found. The slate may have updated.</p><a class="back" href="#leg">← Back</a>';
+  const g = gameById(l.game_id);
+  const pts = (l.points || []).map(p => `<li class="${p.dir}"><span class="ic">${p.dir === 'pro' ? '✓' : '✗'}</span><span>${esc(p.text)}</span></li>`).join('');
+  return `<a class="back" href="#leg">← All bets</a>
+  <div class="card bet">
+    <div class="small muted">${esc(l.game)} · ${esc(g ? g.kickoff_et : l.day)}</div>
+    <div class="lbl" style="font-size:20px;font-weight:750;margin:4px 0">${esc(l.label)} <span class="odds">${odds(l.odds)}</span></div>
+    <div class="verdict-big ${VERDICT[l.verdict] || ''}">${esc(l.verdict)}</div>
+    <div class="row" style="margin-top:10px"><div class="pct" style="text-align:left">${pct(l.p)}<small>hit chance</small></div>
+      <div class="grow small">This bet ${chanceWords(l.p)}, by our best estimate. Vegas's odds alone say ${pct(l.p_market)}${l.kind === 'prop' ? '' : `; my model says ${pct(l.p_model)}`}.</div></div>
+    <h3>Why</h3>
+    <ul class="points">${pts || '<li>Nothing stands out either way.</li>'}</ul>
+  </div>
+  <p class="small muted">"Good bet" means it's among the likelier bets on the board with nothing big against it. "Avoid" means it's less likely than not, or something serious (like a key injury) works against it.</p>
+  ${g ? `<a class="card leg" href="#game/${g.id}"><b>Full game breakdown →</b><div class="small muted">Lines, weather, matchups, injuries, trends</div></a>` : ''}`;
 }
 
 function viewLeg() {
   const days = [...new Set(SLATE.games.map(g => g.day))];
   const kinds = [['all', 'All'], ['moneyline', 'Moneyline'], ['spread', 'Spread'], ['total', 'Over/under'], ['prop', 'Player props']];
   let legs = SLATE.legs.filter(l => l.eligible && state.days.includes(l.day) && (state.kind === 'all' || l.kind === state.kind));
-  if (state.hideDisagree) legs = legs.filter(l => l.agree);
+  if (state.hideAvoid) legs = legs.filter(l => l.verdict !== 'Avoid');
   const started = id => new Date(gameById(id)?.kickoff) < new Date();
   legs = legs.filter(l => !started(l.game_id));
   const top = legs[0];
   const propsNote = SLATE.props && SLATE.props.startsWith('off') ? `<p class="small muted">Player props are off. Add an Odds API key to turn them on (see How it works).</p>` : '';
   return `
-  <div class="callout">Every bet here is <b>-150 or better</b>. At that price, even the safest leg wins only about 6 times in 10. Use this to dodge bad picks, not to find a lock.</div>
+  <div class="callout"><b>Hit chance</b> = how often a bet like this wins. 57% means it wins about 6 times in 10 and loses about 4. Every bet here is <b>-150 or better</b>, and at that price even the best one tops out near 60%. Use this to dodge bad picks, not to find a lock.</div>
   <div class="chips">${days.map(d => `<button class="chip ${state.days.includes(d) ? 'on' : ''}" data-day="${d}">${d}</button>`).join('')}</div>
   <div class="chips">${kinds.map(([k, t]) => `<button class="chip ${state.kind === k ? 'on' : ''}" data-kind="${k}">${t}</button>`).join('')}
-    <button class="chip ${state.hideDisagree ? 'on' : ''}" data-dis="1">Hide if model disagrees</button></div>
+    <button class="chip ${state.hideAvoid ? 'on' : ''}" data-dis="1">Hide "Avoid"</button></div>
   ${propsNote}
   ${top ? legCard(top, true) : '<p class="empty">No qualifying bets for these filters.</p>'}
   ${legs.slice(1, 30).map(l => legCard(l)).join('')}
-  <p class="small muted">"Chance" blends the market's odds (bookmaker's cut removed) with my model, at the weights the backtest earned: ${weights()}. The model is as good as Vegas on totals, so it gets half the say there; on sides it isn't, so it barely votes.</p>`;
+  <details class="small muted"><summary>Where hit chance comes from</summary>
+    <p>It starts from the betting odds: Vegas's price, with the bookmaker's cut removed, is the best single guess at how often a bet wins. Then my model gets a say where it has earned one in testing: ${weights()}. So on over/unders it's half Vegas, half model; on spreads, moneylines and props it's almost all Vegas.</p></details>`;
 }
 
 function weatherLine(g) {
@@ -149,7 +147,7 @@ function viewGame(id) {
       ? `No real edge. The model has ${P.total}, the line is ${L.total}. Skip the total unless something below changes your mind.`
       : `${v.strength} ${v.side.toUpperCase()} ${L.total}. The model has ${P.total} (${sgn(v.diff)}).`;
     why = `<div class="verdict"><div class="v">Over or under?</div>${esc(call)}
-      <div class="small muted">Chance the ${v.side.toLowerCase()} hits: ${pct(v.p)}. In the backtest, totals where the model and line were 4+ apart went the model's way ${RECORD ? recFrac(RECORD.totals_when_disagree['4']) : '—'}.</div></div>
+      <div class="small muted">Hit chance for the ${v.side.toLowerCase()}: ${pct(v.p)}. In the backtest, totals where the model and line were 4+ apart went the model's way ${RECORD ? recFrac(RECORD.totals_when_disagree['4']) : '—'}.</div></div>
       <ul class="why">${g.total_why.map(w => `<li><span>${esc(w.text)}</span><span class="pts">${w.pts ? (Math.abs(w.pts) > 20 ? w.pts.toFixed(1) : sgn(w.pts)) : ''}</span></li>`).join('')}
       <li><span><b>Projected total</b></span><span class="pts">${P.total}</span></li></ul>`;
   }
@@ -165,7 +163,7 @@ function viewGame(id) {
   <div class="small muted">${esc(L.book || '')} lines. Model projection: ${esc(g.away)} ${P.away_pts}, ${esc(g.home)} ${P.home_pts}.</div>
   ${why}
   <h3>Every bet on this game</h3>
-  <table><tr><th>Bet</th><th class="n">Odds</th><th class="n">Market</th><th class="n">Model</th><th class="n">Chance</th></tr>
+  <table><tr><th>Bet</th><th class="n">Odds</th><th class="n">Market</th><th class="n">Model</th><th class="n">Hit chance</th></tr>
   ${legs.map(l => `<tr><td>${esc(l.label)}${l.eligible ? '' : ' <span class="tag neutral">over -150</span>'}</td><td class="n">${odds(l.odds)}</td><td class="n">${pct(l.p_market)}</td><td class="n">${pct(l.p_model)}</td><td class="n"><b>${pct(l.p)}</b></td></tr>`).join('')}
   </table>
   <h3>${esc(g.away)} offense vs ${esc(g.home)} defense</h3>${notes(g.notes.away_off)}
@@ -324,7 +322,7 @@ function bind() {
     save(); route();
   });
   document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { state.kind = b.dataset.kind; save(); route(); });
-  document.querySelectorAll('[data-dis]').forEach(b => b.onclick = () => { state.hideDisagree = !state.hideDisagree; save(); route(); });
+  document.querySelectorAll('[data-dis]').forEach(b => b.onclick = () => { state.hideAvoid = !state.hideAvoid; save(); route(); });
 }
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

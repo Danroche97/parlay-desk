@@ -19,6 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sources  # noqa: E402
 import props as propmod  # noqa: E402
 import trends  # noqa: E402
+import explain  # noqa: E402
 from matchups import Season, SHELLS  # noqa: E402
 from model import CONFIG, TURNOVER_PTS, Ratings, team_games, no_vig, norm_cdf  # noqa: E402
 from stadiums import STADIUMS, team as nv  # noqa: E402
@@ -506,6 +507,7 @@ def main():
     # player props, if an Odds API key is set
     prop_legs, prop_status = propmod.build(out_games, players, S, week, sd_t)
     legs += prop_legs
+    explain.explain(legs, out_games, params)
 
     legs.sort(key=lambda l: -l["p"])
     slate = {

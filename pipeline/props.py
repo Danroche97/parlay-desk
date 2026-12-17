@@ -161,7 +161,10 @@ def build(games, players, S, week, sd_total):
             p_over = 1 - norm_cdf((point - mean) / sd)
             for side, odds, pm, pmod in (("Over", o["over"], p_over_mkt, p_over), ("Under", o["under"], 1 - p_over_mkt, 1 - p_over)):
                 p = (1 - W) * pm + W * pmod
+                sl = S.snap_line(pid)
+                snap_note = {"before": sl[0], "now": sl[1]} if sl and sl[2] >= 4 and abs(sl[1] - sl[0]) >= 0.1 else None
                 legs.append({"game": f"{g['away']} @ {g['home']}", "game_id": gid, "day": g["day"], "kind": "prop",
+                             "player": who, "team": team, "proj": round(mean, 1), "line": point, "snap_note": snap_note,
                              "label": f"{who} {side} {point:g} {label}", "odds": float(odds), "book": o["book"],
                              "eligible": odds >= -150, "p_market": round(pm, 4), "p_model": round(pmod, 4),
                              "p": round(p, 4), "agree": pmod >= 0.5,

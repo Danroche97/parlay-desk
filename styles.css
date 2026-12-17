@@ -65,3 +65,14 @@ details summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
 .wx { font-size: 13.5px; }
 .callout { background: var(--warn-bg); color: var(--ink); border-radius: 10px; padding: 10px 12px; font-size: 13.5px; }
 .hit { color: var(--good); font-weight: 700; } .miss { color: var(--bad); font-weight: 700; }
+.verdict-big { display: inline-block; font-size: 18px; font-weight: 800; padding: 4px 12px; border-radius: 8px; background: var(--chip); }
+.verdict-big.good { background: var(--good-bg); color: var(--good); }
+.verdict-big.warn { background: var(--warn-bg); color: var(--warn); }
+.verdict-big.bad { background: var(--bad-bg); color: var(--bad); }
+ul.points { list-style: none; padding: 0; margin: 6px 0; }
+ul.points li { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+ul.points li:last-child { border-bottom: 0; }
+ul.points .ic { font-weight: 800; width: 16px; flex: none; }
+ul.points li.pro .ic { color: var(--good); }
+ul.points li.con .ic { color: var(--bad); }
+details summary { color: var(--ink); }
