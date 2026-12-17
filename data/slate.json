@@ -3416,14 +3416,7 @@
       "name": "Henry To'oTo'o",
       "pos": "LB",
       "status": "Questionable",
-      "detail": "Hand",
-      "role": ""
-     },
-     {
-      "name": "Christian Barmore",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Knee",
+      "detail": "Concussion",
       "role": ""
      },
      {
@@ -5450,6 +5443,21 @@
      "text": "The line has moved toward KC since it opened (KC -2.5 to -10.5)."
     }
    ]
+  },
+  {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "moneyline",
+   "label": "SF ML",
+   "odds": -574.0,
+   "eligible": false,
+   "p_market": 0.8186,
+   "p_model": 0.8177,
+   "p": 0.8186,
+   "agree": true,
+   "why": "Model win chance: SF 82%",
+   "history": null
   },
   {
    "game": "NO @ TB",
@@ -43805,6 +43813,24 @@
    ]
   },
   {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4377,
+   "p": 0.4727,
+   "agree": false,
+   "why": "Model total: 43.6",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this (another trend points the other way)"
+   }
+  },
+  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -48238,6 +48264,21 @@
      "text": "TB Bucky Irving is questionable (62% of carries). That helps your side."
     }
    ]
+  },
+  {
+   "game": "SF @ LAC",
+   "game_id": "401873124",
+   "day": "Thursday",
+   "kind": "moneyline",
+   "label": "LAC ML",
+   "odds": 430.0,
+   "eligible": true,
+   "p_market": 0.1814,
+   "p_model": 0.1823,
+   "p": 0.1814,
+   "agree": false,
+   "why": "Model win chance: LAC 18%",
+   "history": null
   },
   {
    "game": "NE @ KC",
