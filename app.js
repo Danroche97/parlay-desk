@@ -7,13 +7,13 @@ const pct = p => `${Math.round(p * 100)}%`;
 const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
-let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null;
+let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null, PICKEM = null;
 const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Saturday', 'Sunday', 'Monday'], kind: 'all', hideAvoid: true};
 const save = () => localStorage.setItem('pd-filters2', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
-  [SLATE, RECORD, RESEARCH, TRENDS, PROPRES] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json'), get('data/prop-research.json')]);
+  [SLATE, RECORD, RESEARCH, TRENDS, PROPRES, PICKEM] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json'), get('data/prop-research.json'), get('data/pickem-params.json')]);
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
   // Weeks with Saturday games put them in the parlay: switch Saturday on once per week.
   const wk = `${SLATE.season}-${SLATE.week}`;
@@ -32,7 +32,7 @@ function route() {
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === (t === 'game' ? 'games' : t === 'bet' ? 'leg' : t)));
   if (!SLATE) return;
   const v = $('#view');
-  v.innerHTML = t === 'bet' ? viewBet(id) : t === 'game' ? viewGame(id) : t === 'games' ? viewGames() : t === 'record' ? viewRecord() : t === 'about' ? viewAbout() : viewLeg();
+  v.innerHTML = t === 'bet' ? viewBet(id) : t === 'game' ? viewGame(id) : t === 'games' ? viewGames() : t === 'record' ? viewRecord() : t === 'pickem' ? viewPickem() : t === 'about' ? viewAbout() : viewLeg();
   window.scrollTo(0, 0);
   bind();
 }
@@ -371,7 +371,99 @@ function viewAbout() {
   <div class="card small"><b>Reality check.</b> An 8-leg parlay where every leg is 58% hits about 1 week in 80. Each leg is a coin flip with a slight lean. The goal is fewer bad legs, not certainty. Bet only what you're fine losing.</div>`;
 }
 
+// ---------- Pick'em ----------
+// Scoring: underdog wins straight up 3, either side covers 2 (push = loss), favorite wins straight up 1.
+// One mortal lock a week: double points if right, -3 if wrong.
+const PK = JSON.parse(localStorage.getItem('pd-pickem') || '{}');  // {gameId: league home spread}
+const savePK = () => localStorage.setItem('pd-pickem', JSON.stringify(PK));
+const PTS = {dog: 3, ats: 2, fav: 1};
+const LOCK_MISS = 3;
+const noVig2 = (a, b) => { const i = o => o < 0 ? -o / (-o + 100) : 100 / (o + 100); const x = i(a), y = i(b); return x / (x + y); };
+
+function marginDist(s) {
+  // P(home margin = k): normal curve around the market spread, reshaped by how often each margin really happens
+  const P = PICKEM, out = [];
+  let tot = 0;
+  for (let k = -P.kmax; k <= P.kmax; k++) {
+    const v = Math.exp(-0.5 * ((k - s) / P.sd) ** 2) * (P.key[Math.abs(k)] ?? 1);
+    out.push([k, v]); tot += v;
+  }
+  return out.map(([k, v]) => [k, v / tot]);
+}
+
+function pickOptions(g) {
+  const L = g.lines || {};
+  if (L.home_spread == null || !PICKEM) return null;
+  const mkt = L.home_spread;
+  const line = PK[g.id] ?? mkt;  // league's locked home spread
+  const d = marginDist(-mkt);
+  const pAbove = x => d.filter(([k]) => k > x).reduce((a, [, p]) => a + p, 0);
+  const pHomeCover = pAbove(-line), pAwayCover = 1 - pAbove(-line - 1e-9) ;
+  const pPush = 1 - pHomeCover - pAwayCover;
+  // straight up: the moneyline (cut removed) is the best guess; the curve if there's none
+  const pHomeWin = (L.home_ml && L.away_ml) ? noVig2(L.home_ml, L.away_ml) : pAbove(0) / (1 - d.find(([k]) => k === 0)[1]);
+  const homeFav = line < 0 || (line === 0 && pHomeWin >= 0.5);
+  const fav = homeFav ? g.home : g.away, dog = homeFav ? g.away : g.home;
+  const pFav = homeFav ? pHomeWin : 1 - pHomeWin;
+  const sp = v => (v > 0 ? '+' : '') + v;
+  const opts = [
+    {key: 'dog', label: `${dog} to win`, kind: 'Underdog straight up', p: 1 - pFav, pts: PTS.dog},
+    {key: 'ats_h', label: `${g.home} ${sp(line)}`, kind: 'Spread', p: pHomeCover, pts: PTS.ats},
+    {key: 'ats_a', label: `${g.away} ${sp(-line)}`, kind: 'Spread', p: pAwayCover, pts: PTS.ats},
+    {key: 'fav', label: `${fav} to win`, kind: 'Favorite straight up', p: pFav, pts: PTS.fav},
+  ].map(o => ({...o, ev: o.p * o.pts, lockEv: 2 * o.pts * o.p - LOCK_MISS * (1 - o.p)}));
+  opts.sort((a, b) => b.ev - a.ev);
+  const best = opts[0];
+  const lock = opts.reduce((a, o) => (o.lockEv - best.ev > a.lockEv - best.ev ? o : a));
+  return {line, mkt, pPush, opts, best, lock, lockGain: lock.lockEv - best.ev, started: new Date(g.kickoff) < new Date()};
+}
+
+function viewPickem() {
+  if (!PICKEM) return '<p class="empty">Pick\'em data hasn\'t loaded yet.</p>';
+  const games = SLATE.games.slice().sort((a, b) => a.kickoff.localeCompare(b.kickoff)).map(g => ({g, o: pickOptions(g)})).filter(x => x.o);
+  const open = games.filter(x => !x.o.started);
+  const lock = open.reduce((a, x) => (!a || x.o.lockGain > a.o.lockGain ? x : a), null);
+  const total = open.reduce((a, x) => a + x.o.best.ev, 0) + (lock && lock.o.lockGain > 0 ? lock.o.lockGain : 0);
+  const sp = v => (v > 0 ? '+' : '') + v;
+  const card = ({g, o}) => {
+    const isLock = lock && lock.g.id === g.id && lock.o.lockGain > 0;
+    const pick = isLock ? o.lock : o.best;
+    const edited = PK[g.id] != null && PK[g.id] !== o.mkt;
+    return `<div class="card ${isLock ? 'hero' : ''}">
+      ${isLock ? '<div class="eyebrow">Mortal lock</div>' : ''}
+      <div class="row"><div class="grow"><b>${esc(g.away)} @ ${esc(g.home)}</b> <span class="small muted">${esc(g.kickoff_et)}</span></div>
+        ${o.started ? '<span class="tag neutral">Started</span>' : ''}</div>
+      <div class="pk-line small">League line: <button class="chip" data-pk="${g.id}" data-step="-0.5">−½</button>
+        <b>${esc(g.home)} ${sp(o.line)}</b>
+        <button class="chip" data-pk="${g.id}" data-step="0.5">+½</button>
+        ${edited ? `<button class="chip" data-pk="${g.id}" data-step="reset">Reset</button> <span class="muted">market ${esc(g.home)} ${sp(o.mkt)}</span>` : '<span class="muted">(market)</span>'}</div>
+      <div class="pk-pick">Pick: <b>${esc(pick.label)}</b> <span class="small muted">${pick.kind}${isLock ? ', locked' : ''}</span>
+        <span class="pct">${(isLock ? pick.lockEv : pick.ev).toFixed(2)}<small>expected pts</small></span></div>
+      <table class="small"><tr><th>Option</th><th>Chance</th><th>Pts</th><th>Expected</th></tr>
+      ${o.opts.map(x => `<tr class="${x === pick ? 'on' : ''}"><td>${esc(x.label)}<div class="muted">${x.kind}</div></td><td>${pct(x.p)}</td><td>${x.pts}</td><td>${x.ev.toFixed(2)}</td></tr>`).join('')}</table>
+      ${Number.isInteger(o.line) ? `<p class="small muted" style="margin:4px 0 0">Whole-number line: lands exactly on it about ${pct(o.pPush)} of the time, and a push is a loss for both spread picks.</p>` : ''}
+    </div>`;
+  };
+  const lk = lock && lock.o.lockGain > 0 ? lock : null;
+  return `<div class="callout"><b>Pick'em helper.</b> Each game shows the pick with the most expected points: chance it hits × what it pays (underdog wins 3, covers 2, favorite wins 1; a push loses). Enter your league's locked line with −½/+½ if it differs from today's market. That's where the edge is: the chances come from the current market.</div>
+  <div class="card"><b>This week</b>
+    <p class="small" style="margin:4px 0">${lk ? `Mortal lock: <b>${esc(lk.o.lock.label)}</b> (${pct(lk.o.lock.p)} to hit). Locked it's worth ${lk.o.lock.lockEv.toFixed(2)} expected points vs ${lk.o.best.ev.toFixed(2)} as a normal pick. A lock only pays off on a pick that hits 75%+ (favorite to win) or 60%+ (spread), because a miss costs 3.` : 'No pick is safe enough to be worth a lock this week (a miss costs 3).'}</p>
+    <p class="small muted" style="margin:4px 0">Expected total for the open games: about ${total.toFixed(1)} points.</p></div>
+  ${open.map(card).join('')}
+  ${games.filter(x => x.o.started).length ? `<details><summary class="small muted">Games already started</summary>${games.filter(x => x.o.started).map(card).join('')}</details>` : ''}
+  <details class="small muted"><summary>How the chances work</summary>
+    <p>Straight-up chances come from the moneyline with the bookmaker's cut removed. Spread chances come from how NFL games really finish around the market spread (${PICKEM.fit_games.toLocaleString()} games since 2002): margins bunch on 3 and 7, so a line of 3 or 7 pushes far more often than 2.5 or 6. Checked on 2020-2025 games after fitting on earlier ones: at a line of 3 it predicted ${pct(PICKEM.check_2020_2025.push_at_3.pred)} pushes and ${pct(PICKEM.check_2020_2025.push_at_3.real)} happened. My game model gets almost no say on spreads (it didn't beat the market in testing), so there's no model tilt here.</p></details>`;
+}
+
 function bind() {
+  document.querySelectorAll('[data-pk]').forEach(b => b.onclick = () => {
+    const id = b.dataset.pk, g = gameById(id), mkt = g.lines.home_spread;
+    if (b.dataset.step === 'reset') delete PK[id];
+    else PK[id] = Math.round(((PK[id] ?? mkt) + Number(b.dataset.step)) * 2) / 2;
+    if (PK[id] === mkt) delete PK[id];
+    savePK();
+    const y = window.scrollY; route(); window.scrollTo(0, y);
+  });
   document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => {
     const d = b.dataset.day;
     state.days = state.days.includes(d) ? state.days.filter(x => x !== d) : [...state.days, d];

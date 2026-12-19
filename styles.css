@@ -78,3 +78,9 @@ ul.points li.con .ic { color: var(--bad); }
 details summary { color: var(--ink); }
 .scroll { overflow-x: auto; }
 .scroll table td:first-child { min-width: 9em; }
+
+.pk-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.pk-line .chip { padding: 3px 10px; }
+.pk-pick { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; margin: 4px 0 6px; }
+.pk-pick .pct { margin-left: auto; text-align: right; }
+tr.on td { font-weight: 700; }
