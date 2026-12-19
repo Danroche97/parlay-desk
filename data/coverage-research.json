@@ -1,0 +1,190 @@
+{
+ "group": [
+  {
+   "season": 2024,
+   "pos": "TE",
+   "cov": "man",
+   "routes": 12006,
+   "yds_per_route": 0.966,
+   "tgt_per_route": 0.143,
+   "catch_per_route": 0.094
+  },
+  {
+   "season": 2024,
+   "pos": "TE",
+   "cov": "zone",
+   "routes": 12952,
+   "yds_per_route": 1.243,
+   "tgt_per_route": 0.162,
+   "catch_per_route": 0.126
+  },
+  {
+   "season": 2024,
+   "pos": "WR",
+   "cov": "man",
+   "routes": 26457,
+   "yds_per_route": 1.511,
+   "tgt_per_route": 0.205,
+   "catch_per_route": 0.119
+  },
+  {
+   "season": 2024,
+   "pos": "WR",
+   "cov": "zone",
+   "routes": 27957,
+   "yds_per_route": 1.482,
+   "tgt_per_route": 0.173,
+   "catch_per_route": 0.12
+  },
+  {
+   "season": 2025,
+   "pos": "TE",
+   "cov": "man",
+   "routes": 7675,
+   "yds_per_route": 0.991,
+   "tgt_per_route": 0.153,
+   "catch_per_route": 0.1
+  },
+  {
+   "season": 2025,
+   "pos": "TE",
+   "cov": "zone",
+   "routes": 17715,
+   "yds_per_route": 1.209,
+   "tgt_per_route": 0.159,
+   "catch_per_route": 0.118
+  },
+  {
+   "season": 2025,
+   "pos": "WR",
+   "cov": "man",
+   "routes": 16376,
+   "yds_per_route": 1.443,
+   "tgt_per_route": 0.201,
+   "catch_per_route": 0.11
+  },
+  {
+   "season": 2025,
+   "pos": "WR",
+   "cov": "zone",
+   "routes": 35600,
+   "yds_per_route": 1.459,
+   "tgt_per_route": 0.178,
+   "catch_per_route": 0.117
+  }
+ ],
+ "split_carryover": {
+  "players": 56,
+  "corr_2024_2025": 0.02
+ },
+ "prop_tests": [
+  {
+   "stat": "receiving_yards",
+   "pos": "WR",
+   "feature": "cov_player",
+   "n_test": 960,
+   "coef": -0.973,
+   "gain_pct": 0.08,
+   "lean_hit": 0.518
+  },
+  {
+   "stat": "receiving_yards",
+   "pos": "WR",
+   "feature": "opp_man",
+   "n_test": 960,
+   "coef": 0.199,
+   "gain_pct": -0.04,
+   "lean_hit": 0.495
+  },
+  {
+   "stat": "receiving_yards",
+   "pos": "TE",
+   "feature": "cov_player",
+   "n_test": 380,
+   "coef": 0.253,
+   "gain_pct": -0.13,
+   "lean_hit": 0.461
+  },
+  {
+   "stat": "receiving_yards",
+   "pos": "TE",
+   "feature": "opp_man",
+   "n_test": 380,
+   "coef": -0.035,
+   "gain_pct": 0.01,
+   "lean_hit": 0.52
+  },
+  {
+   "stat": "receiving_yards",
+   "pos": "both",
+   "feature": "cov_player",
+   "n_test": 1340,
+   "coef": -0.524,
+   "gain_pct": 0.11,
+   "lean_hit": 0.506
+  },
+  {
+   "stat": "receiving_yards",
+   "pos": "both",
+   "feature": "opp_man",
+   "n_test": 1340,
+   "coef": 0.152,
+   "gain_pct": -0.03,
+   "lean_hit": 0.495
+  },
+  {
+   "stat": "receptions",
+   "pos": "WR",
+   "feature": "cov_player",
+   "n_test": 826,
+   "coef": -0.852,
+   "gain_pct": -0.18,
+   "lean_hit": 0.509
+  },
+  {
+   "stat": "receptions",
+   "pos": "WR",
+   "feature": "opp_man",
+   "n_test": 826,
+   "coef": 0.104,
+   "gain_pct": -0.02,
+   "lean_hit": 0.527
+  },
+  {
+   "stat": "receptions",
+   "pos": "TE",
+   "feature": "cov_player",
+   "n_test": 390,
+   "coef": 0.592,
+   "gain_pct": -0.42,
+   "lean_hit": 0.436
+  },
+  {
+   "stat": "receptions",
+   "pos": "TE",
+   "feature": "opp_man",
+   "n_test": 390,
+   "coef": -0.186,
+   "gain_pct": -0.37,
+   "lean_hit": 0.513
+  },
+  {
+   "stat": "receptions",
+   "pos": "both",
+   "feature": "cov_player",
+   "n_test": 1216,
+   "coef": 0.017,
+   "gain_pct": -0.0,
+   "lean_hit": 0.484
+  },
+  {
+   "stat": "receptions",
+   "pos": "both",
+   "feature": "opp_man",
+   "n_test": 1216,
+   "coef": 0.029,
+   "gain_pct": 0.01,
+   "lean_hit": 0.526
+  }
+ ]
+}
