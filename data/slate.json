@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-19T07:25+00:00",
+ "built": "2026-12-19T14:20+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 1212 prop bets, fetched 34h ago",
+ "props": "cached, 1212 prop bets, fetched 41h ago",
  "games": [
   {
    "id": "401873125",
@@ -45,14 +45,14 @@
    "venue": "Lincoln Financial Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 35.9,
-    "wind": 3.5,
-    "gusts": 12.5,
+    "temp": 36.9,
+    "wind": 4.2,
+    "gusts": 13.4,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
+     2,
      3
     ]
    },
@@ -62,11 +62,11 @@
     "home_spread_odds": -111.0,
     "away_spread": -11.5,
     "away_spread_odds": -108.0,
-    "total": 38.5,
-    "over_odds": -118.0,
-    "under_odds": -102.0,
-    "home_ml": 516.0,
-    "away_ml": -720.0,
+    "total": 39.5,
+    "over_odds": -106.0,
+    "under_odds": -114.0,
+    "home_ml": 528.0,
+    "away_ml": -740.0,
     "open": {
      "home_spread": -1.5,
      "total": 43.5
@@ -94,9 +94,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.4,
+    "diff": 0.4,
     "strength": "No real edge",
-    "p": 0.53
+    "p": 0.502
    },
    "total_why": [
     {
@@ -104,7 +104,7 @@
      "pts": 39.9
     },
     {
-     "text": "The total opened at 43.5 and has moved down to 38.5: the betting market leans under (news, weather or sharp money)",
+     "text": "The total opened at 43.5 and has moved down to 39.5: the betting market leans under (news, weather or sharp money)",
      "pts": 0
     },
     {
@@ -424,10 +424,10 @@
    "venue": "Highmark Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 28.5,
-    "wind": 8.0,
-    "gusts": 27.3,
-    "precip_prob": 14,
+    "temp": 31.2,
+    "wind": 7.9,
+    "gusts": 24.4,
+    "precip_prob": 11,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -436,15 +436,15 @@
    },
    "lines": {
     "book": "DraftKings",
-    "home_spread": -3.0,
-    "home_spread_odds": -115.0,
-    "away_spread": 3.0,
-    "away_spread_odds": -104.0,
-    "total": 56.5,
-    "over_odds": -113.0,
-    "under_odds": -106.0,
-    "home_ml": -172.0,
-    "away_ml": 145.0,
+    "home_spread": -3.5,
+    "home_spread_odds": -102.0,
+    "away_spread": 3.5,
+    "away_spread_odds": -117.0,
+    "total": 55.5,
+    "over_odds": -116.0,
+    "under_odds": -103.0,
+    "home_ml": -181.0,
+    "away_ml": 152.0,
     "open": {
      "home_spread": -3.5,
      "total": 51.5
@@ -472,9 +472,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -4.6,
+    "diff": -3.6,
     "strength": "Lean",
-    "p": 0.565
+    "p": 0.547
    },
    "total_why": [
     {
@@ -482,7 +482,7 @@
      "pts": 51.9
     },
     {
-     "text": "The total opened at 51.5 and has moved up to 56.5: the betting market leans over (news, weather or sharp money)",
+     "text": "The total opened at 51.5 and has moved up to 55.5: the betting market leans over (news, weather or sharp money)",
      "pts": 0
     },
     {
@@ -599,12 +599,12 @@
      "text": "Totals set this high: overs have hit 46% since 2010 (131 games)."
     },
     {
-     "key": "fav_0_3",
+     "key": "fav_3_7",
      "stat": "fav_cover",
      "lean": null,
-     "rate": 0.486,
-     "n": 1492,
-     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
     }
    ],
    "division": false,
@@ -746,15 +746,15 @@
    "venue": "Lambeau Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 39.3,
-    "wind": 15.3,
-    "gusts": 31.5,
-    "precip_prob": 3,
-    "precip_in": 0.0,
+    "temp": 37.2,
+    "wind": 6.2,
+    "gusts": 17.2,
+    "precip_prob": 43,
+    "precip_in": 0.02,
     "snow_in": 0.0,
     "codes": [
-     0,
-     2
+     3,
+     51
     ]
    },
    "lines": {
@@ -766,7 +766,7 @@
     "total": 42.5,
     "over_odds": -112.0,
     "under_odds": -107.0,
-    "home_ml": -990.0,
+    "home_ml": -980.0,
     "away_ml": 650.0,
     "open": {
      "home_spread": -10.5,
@@ -774,9 +774,9 @@
     }
    },
    "projection": {
-    "home_pts": 25.2,
-    "away_pts": 16.9,
-    "total": 42.0,
+    "home_pts": 26.4,
+    "away_pts": 18.1,
+    "total": 44.5,
     "margin": 8.3
    },
    "qbs": {
@@ -794,10 +794,10 @@
     }
    },
    "total_verdict": {
-    "side": "Under",
-    "diff": -0.5,
+    "side": "Over",
+    "diff": 2.0,
     "strength": "No real edge",
-    "p": 0.504
+    "p": 0.533
    },
    "total_why": [
     {
@@ -807,10 +807,6 @@
     {
      "text": "Ollie Gordon II (RB, 49% of carries) is Questionable",
      "pts": -0.1
-    },
-    {
-     "text": "Wind 15 mph (gusts 32) hurts passing and kicking",
-     "pts": -2.5
     },
     {
      "text": "The total opened at 45.5 and has moved down to 42.5: the betting market leans under (news, weather or sharp money)",
@@ -937,14 +933,6 @@
     ]
    },
    "history": [
-    {
-     "key": "wind_15_19",
-     "stat": "over",
-     "lean": null,
-     "rate": 0.458,
-     "n": 253,
-     "text": "Wind like this: since 2010, unders hit 54% of the time (253 games; overs 50% in 2010-17, 41% since)."
-    },
     {
      "key": "fav_10",
      "stat": "fav_cover",
@@ -1093,9 +1081,9 @@
    "venue": "Nissan Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 56.7,
-    "wind": 11.9,
-    "gusts": 22.1,
+    "temp": 56.0,
+    "wind": 11.2,
+    "gusts": 21.0,
     "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1112,17 +1100,17 @@
     "total": 48.5,
     "over_odds": -105.0,
     "under_odds": -115.0,
-    "home_ml": 101.0,
-    "away_ml": -119.0,
+    "home_ml": 100.0,
+    "away_ml": -118.0,
     "open": {
      "home_spread": 1.5,
      "total": 47.5
     }
    },
    "projection": {
-    "home_pts": 21.8,
-    "away_pts": 21.6,
-    "total": 43.5,
+    "home_pts": 21.9,
+    "away_pts": 21.8,
+    "total": 43.7,
     "margin": 0.2
    },
    "qbs": {
@@ -1141,9 +1129,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -5.0,
-    "strength": "Strong lean",
-    "p": 0.58
+    "diff": -4.8,
+    "strength": "Lean",
+    "p": 0.577
    },
    "total_why": [
     {
@@ -1151,8 +1139,8 @@
      "pts": 44.8
     },
     {
-     "text": "Wind 12 mph (gusts 22) hurts passing and kicking",
-     "pts": -1.3
+     "text": "Wind 11 mph (gusts 21) hurts passing and kicking",
+     "pts": -1.1
     },
     {
      "text": "The total opened at 47.5 and has moved up to 48.5: the betting market leans over (news, weather or sharp money)",
@@ -1438,16 +1426,15 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 41.7,
-    "wind": 7.8,
-    "gusts": 15.7,
-    "precip_prob": 1,
+    "temp": 41.3,
+    "wind": 9.0,
+    "gusts": 18.3,
+    "precip_prob": 2,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     1,
-     3
+     1
     ]
    },
    "lines": {
@@ -1459,7 +1446,7 @@
     "total": 41.5,
     "over_odds": -106.0,
     "under_odds": -113.0,
-    "home_ml": -150.0,
+    "home_ml": -151.0,
     "away_ml": 127.0,
     "open": {
      "home_spread": -4.5,
@@ -1467,9 +1454,9 @@
     }
    },
    "projection": {
-    "home_pts": 22.4,
-    "away_pts": 22.1,
-    "total": 44.6,
+    "home_pts": 22.3,
+    "away_pts": 22.0,
+    "total": 44.2,
     "margin": 0.3
    },
    "qbs": {
@@ -1488,9 +1475,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 3.1,
+    "diff": 2.7,
     "strength": "Lean",
-    "p": 0.542
+    "p": 0.537
    },
    "total_why": [
     {
@@ -1500,6 +1487,10 @@
     {
      "text": "Denzel Boston (WR, 16% of targets) is Questionable",
      "pts": -0.1
+    },
+    {
+     "text": "Wind 9 mph (gusts 18) hurts passing and kicking",
+     "pts": -0.3
     },
     {
      "text": "The total opened at 40.5 and has moved up to 41.5: the betting market leans over (news, weather or sharp money)",
@@ -1915,10 +1906,10 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 42.3,
-    "wind": 10.3,
-    "gusts": 27.7,
-    "precip_prob": 4,
+    "temp": 41.8,
+    "wind": 7.7,
+    "gusts": 21.9,
+    "precip_prob": 5,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -1942,9 +1933,9 @@
     }
    },
    "projection": {
-    "home_pts": 19.3,
-    "away_pts": 21.3,
-    "total": 40.6,
+    "home_pts": 19.7,
+    "away_pts": 21.7,
+    "total": 41.4,
     "margin": -2.0
    },
    "qbs": {
@@ -1963,18 +1954,14 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.1,
+    "diff": 1.9,
     "strength": "No real edge",
-    "p": 0.522
+    "p": 0.534
    },
    "total_why": [
     {
      "text": "Team ratings: BAL 21.7, PIT 19.7",
      "pts": 41.4
-    },
-    {
-     "text": "Wind 10 mph (gusts 28) hurts passing and kicking",
-     "pts": -0.8
     },
     {
      "text": "The total opened at 45.5 and has moved down to 39.5: the betting market leans under (news, weather or sharp money)",
@@ -2122,14 +2109,6 @@
     ]
    },
    "history": [
-    {
-     "key": "wind_10_14",
-     "stat": "over",
-     "lean": "under",
-     "rate": 0.438,
-     "n": 633,
-     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
-    },
     {
      "key": "total_mid_low",
      "stat": "over",
@@ -2294,14 +2273,14 @@
    "venue": "Raymond James Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 62.7,
-    "wind": 4.6,
-    "gusts": 7.4,
+    "temp": 63.0,
+    "wind": 5.7,
+    "gusts": 9.2,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
+     0,
      3
     ]
    },
@@ -2646,15 +2625,15 @@
    "venue": "Northwest Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 47.5,
-    "wind": 8.1,
-    "gusts": 15.9,
-    "precip_prob": 2,
+    "temp": 48.4,
+    "wind": 7.3,
+    "gusts": 16.6,
+    "precip_prob": 3,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
-     3
+     0,
+     2
     ]
    },
    "lines": {
@@ -2666,8 +2645,8 @@
     "total": 41.5,
     "over_odds": -107.0,
     "under_odds": -112.0,
-    "home_ml": -254.0,
-    "away_ml": 210.0,
+    "home_ml": -256.0,
+    "away_ml": 211.0,
     "open": {
      "home_spread": -3.5,
      "total": 46.5
@@ -2675,7 +2654,7 @@
    },
    "projection": {
     "home_pts": 23.0,
-    "away_pts": 17.2,
+    "away_pts": 17.3,
     "total": 40.3,
     "margin": 5.8
    },
@@ -2697,7 +2676,7 @@
     "side": "Under",
     "diff": -1.2,
     "strength": "No real edge",
-    "p": 0.522
+    "p": 0.521
    },
    "total_why": [
     {
@@ -2707,10 +2686,6 @@
     {
      "text": "Antonio Williams (WR, 14% of targets) is Questionable",
      "pts": -0.1
-    },
-    {
-     "text": "Wind 8 mph (gusts 16) hurts passing and kicking",
-     "pts": -0.0
     },
     {
      "text": "The total opened at 46.5 and has moved down to 41.5: the betting market leans under (news, weather or sharp money)",
@@ -3003,10 +2978,10 @@
    "venue": "Bank of America Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 52.5,
-    "wind": 10.2,
+    "temp": 51.6,
+    "wind": 9.8,
     "gusts": 19.2,
-    "precip_prob": 0,
+    "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -3022,17 +2997,17 @@
     "total": 55.5,
     "over_odds": -117.0,
     "under_odds": -103.0,
-    "home_ml": 158.0,
-    "away_ml": -189.0,
+    "home_ml": 156.0,
+    "away_ml": -186.0,
     "open": {
      "home_spread": 2.5,
      "total": 47.5
     }
    },
    "projection": {
-    "home_pts": 26.1,
+    "home_pts": 26.2,
     "away_pts": 28.3,
-    "total": 54.4,
+    "total": 54.5,
     "margin": -2.2
    },
    "qbs": {
@@ -3051,9 +3026,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -1.1,
+    "diff": -1.0,
     "strength": "No real edge",
-    "p": 0.509
+    "p": 0.507
    },
    "total_why": [
     {
@@ -3062,7 +3037,7 @@
     },
     {
      "text": "Wind 10 mph (gusts 19) hurts passing and kicking",
-     "pts": -0.7
+     "pts": -0.6
     },
     {
      "text": "The total opened at 47.5 and has moved up to 55.5: the betting market leans over (news, weather or sharp money)",
@@ -3166,14 +3141,6 @@
     ]
    },
    "history": [
-    {
-     "key": "wind_10_14",
-     "stat": "over",
-     "lean": "under",
-     "rate": 0.438,
-     "n": 633,
-     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
-    },
     {
      "key": "total_very_high",
      "stat": "over",
@@ -3330,10 +3297,10 @@
    "venue": "NRG Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 67.8,
-    "wind": 6.0,
-    "gusts": 8.9,
-    "precip_prob": 45,
+    "temp": 65.0,
+    "wind": 6.8,
+    "gusts": 14.3,
+    "precip_prob": 37,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -3349,8 +3316,8 @@
     "total": 40.5,
     "over_odds": -104.0,
     "under_odds": -115.0,
-    "home_ml": -206.0,
-    "away_ml": 172.0,
+    "home_ml": -205.0,
+    "away_ml": 171.0,
     "open": {
      "home_spread": -3.0,
      "total": 43.5
@@ -3690,9 +3657,9 @@
    "venue": "State Farm Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 73.8,
-    "wind": 4.2,
-    "gusts": 7.6,
+    "temp": 73.3,
+    "wind": 3.3,
+    "gusts": 6.7,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -4002,15 +3969,14 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 64.1,
-    "wind": 4.2,
-    "gusts": 12.5,
+    "temp": 64.9,
+    "wind": 4.3,
+    "gusts": 10.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     1,
      2,
      3
     ]
@@ -4024,8 +3990,8 @@
     "total": 45.5,
     "over_odds": -106.0,
     "under_odds": -113.0,
-    "home_ml": 248.0,
-    "away_ml": -305.0,
+    "home_ml": 249.0,
+    "away_ml": -306.0,
     "open": {
      "home_spread": 4.5,
      "total": 41.5
@@ -4331,13 +4297,14 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 66.5,
-    "wind": 8.8,
-    "gusts": 12.0,
-    "precip_prob": 0,
+    "temp": 64.5,
+    "wind": 6.5,
+    "gusts": 10.7,
+    "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
+     2,
      3
     ]
    },
@@ -4685,17 +4652,15 @@
    "venue": "U.S. Bank Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 32.1,
-    "wind": 3.5,
-    "gusts": 6.5,
+    "temp": 31.5,
+    "wind": 5.5,
+    "gusts": 14.8,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     1,
-     2,
-     3
+     1
     ]
    },
    "lines": {
@@ -5030,14 +4995,13 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 57.5,
-    "wind": 21.6,
-    "gusts": 46.5,
+    "temp": 57.4,
+    "wind": 21.8,
+    "gusts": 44.7,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     2,
      3
     ]
    },
@@ -5050,8 +5014,8 @@
     "total": 37.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": -587.0,
-    "away_ml": 439.0,
+    "home_ml": -594.0,
+    "away_ml": 443.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
@@ -5081,7 +5045,7 @@
     "side": "Under",
     "diff": -1.4,
     "strength": "No real edge",
-    "p": 0.525
+    "p": 0.526
    },
    "total_why": [
     {
@@ -5093,8 +5057,8 @@
      "pts": -0.1
     },
     {
-     "text": "Wind 22 mph (gusts 46) hurts passing and kicking",
-     "pts": -4.6
+     "text": "Wind 22 mph (gusts 45) hurts passing and kicking",
+     "pts": -4.7
     },
     {
      "text": "The total opened at 45.5 and has moved down to 37.5: the betting market leans under (news, weather or sharp money)",
@@ -5391,11 +5355,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "GB ML",
-   "odds": -990.0,
+   "odds": -980.0,
    "eligible": false,
-   "p_market": 0.872,
+   "p_market": 0.8719,
    "p_model": 0.7463,
-   "p": 0.8657,
+   "p": 0.8656,
    "agree": true,
    "why": "Model win chance: GB 75%",
    "history": null,
@@ -5421,11 +5385,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "SEA ML",
-   "odds": -720.0,
+   "odds": -740.0,
    "eligible": false,
-   "p_market": 0.844,
+   "p_market": 0.8469,
    "p_model": 0.8338,
-   "p": 0.8435,
+   "p": 0.8463,
    "agree": true,
    "why": "Model win chance: SEA 83%",
    "history": null,
@@ -5433,7 +5397,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 84% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 85% of the time."
     },
     {
      "dir": "pro",
@@ -5451,11 +5415,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -587.0,
+   "odds": -594.0,
    "eligible": false,
-   "p_market": 0.8216,
+   "p_market": 0.8229,
    "p_model": 0.7216,
-   "p": 0.8166,
+   "p": 0.8179,
    "agree": true,
    "why": "Model win chance: KC 72%",
    "history": null,
@@ -5481,11 +5445,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "DEN ML",
-   "odds": -305.0,
+   "odds": -306.0,
    "eligible": false,
-   "p_market": 0.7238,
+   "p_market": 0.7245,
    "p_model": 0.7268,
-   "p": 0.724,
+   "p": 0.7247,
    "agree": true,
    "why": "Model win chance: DEN 73%",
    "history": null,
@@ -5541,11 +5505,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "WAS ML",
-   "odds": -254.0,
+   "odds": -256.0,
    "eligible": false,
-   "p_market": 0.6899,
+   "p_market": 0.691,
    "p_model": 0.6782,
-   "p": 0.6893,
+   "p": 0.6904,
    "agree": true,
    "why": "Model win chance: WAS 68%",
    "history": null,
@@ -5824,11 +5788,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "HOU ML",
-   "odds": -206.0,
+   "odds": -205.0,
    "eligible": false,
-   "p_market": 0.6468,
+   "p_market": 0.6456,
    "p_model": 0.5751,
-   "p": 0.6432,
+   "p": 0.6421,
    "agree": true,
    "why": "Model win chance: HOU 58%",
    "history": null,
@@ -5952,28 +5916,6 @@
    ]
   },
   {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "CIN ML",
-   "odds": -189.0,
-   "eligible": false,
-   "p_market": 0.6279,
-   "p_model": 0.5692,
-   "p": 0.6249,
-   "agree": true,
-   "why": "Model win chance: CIN 57%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 63% of the time."
-    }
-   ]
-  },
-  {
    "game": "DET @ MIN",
    "game_id": "401873138",
    "day": "Sunday",
@@ -6005,6 +5947,28 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 0.9 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "CIN ML",
+   "odds": -186.0,
+   "eligible": false,
+   "p_market": 0.6248,
+   "p_model": 0.5692,
+   "p": 0.622,
+   "agree": true,
+   "why": "Model win chance: CIN 57%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 62% of the time."
     }
    ]
   },
@@ -6082,6 +6046,28 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 2.1 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "moneyline",
+   "label": "BUF ML",
+   "odds": -181.0,
+   "eligible": false,
+   "p_market": 0.6188,
+   "p_model": 0.5316,
+   "p": 0.6144,
+   "agree": true,
+   "why": "Model win chance: BUF 53%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 62% of the time."
     }
    ]
   },
@@ -6348,28 +6334,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 1.0 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "moneyline",
-   "label": "BUF ML",
-   "odds": -172.0,
-   "eligible": false,
-   "p_market": 0.6077,
-   "p_model": 0.5316,
-   "p": 0.6039,
-   "agree": true,
-   "why": "Model win chance: BUF 53%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 61% of the time."
     }
    ]
   },
@@ -7694,39 +7658,6 @@
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
-   "kind": "total",
-   "label": "Under 48.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.5108,
-   "p_model": 0.6489,
-   "p": 0.5799,
-   "agree": true,
-   "why": "Model total: 43.5",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "My model projects 43.5 total points vs the line of 48.5, which backs this bet."
-    },
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 12 mph at kickoff (gusts to 22) makes passing and kicking harder."
-    }
-   ]
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
    "kind": "prop",
    "player": "Deion Burks",
    "team": "IND",
@@ -7797,6 +7728,39 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 4.3 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 48.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.5108,
+   "p_model": 0.6421,
+   "p": 0.5765,
+   "agree": true,
+   "why": "Model total: 43.7",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this"
+   },
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 43.7 total points vs the line of 48.5, which backs this bet."
+    },
+    {
+     "dir": "pro",
+     "text": "History backs it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "Wind about 11 mph at kickoff (gusts to 21) makes passing and kicking harder."
     }
    ]
   },
@@ -7874,6 +7838,36 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 1.4 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "NYG ML",
+   "odds": -151.0,
+   "eligible": false,
+   "p_market": 0.5773,
+   "p_model": 0.5099,
+   "p": 0.5739,
+   "agree": true,
+   "why": "Model win chance: NYG 51%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 58% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward CLE since it opened (NYG -4.5 to -3)."
+    },
+    {
+     "dir": "pro",
+     "text": "CLE Denzel Boston is questionable (16% of targets). That helps your side."
     }
    ]
   },
@@ -7986,36 +7980,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 2.1 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "NYG ML",
-   "odds": -150.0,
-   "eligible": true,
-   "p_market": 0.5766,
-   "p_model": 0.5099,
-   "p": 0.5733,
-   "agree": true,
-   "why": "Model win chance: NYG 51%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 58% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward CLE since it opened (NYG -4.5 to -3)."
-    },
-    {
-     "dir": "pro",
-     "text": "CLE Denzel Boston is questionable (16% of targets). That helps your side."
     }
    ]
   },
@@ -8338,36 +8302,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 2.1 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Under 56.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.637,
-   "p": 0.5647,
-   "agree": true,
-   "why": "Model total: 51.9",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "My model projects 51.9 total points vs the line of 56.5, which backs this bet."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 51.5 to 56.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -9382,6 +9316,36 @@
    ]
   },
   {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Under 55.5",
+   "odds": -103.0,
+   "eligible": true,
+   "p_market": 0.4858,
+   "p_model": 0.6082,
+   "p": 0.547,
+   "agree": true,
+   "why": "Model total: 51.9",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 51.9 total points vs the line of 55.5, which backs this bet."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 51.5 to 55.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -9525,39 +9489,6 @@
     {
      "dir": "pro",
      "text": "The odds imply it hits about 54% of the time."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.592,
-   "p": 0.5422,
-   "agree": true,
-   "why": "Model total: 44.6",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects 44.6 total points vs the line of 41.5, which backs this bet."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -9781,6 +9712,39 @@
    ]
   },
   {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.5819,
+   "p": 0.5371,
+   "agree": true,
+   "why": "Model total: 44.2",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects 44.2 total points vs the line of 41.5, which backs this bet."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "NYJ @ ARI",
    "game_id": "401873135",
    "day": "Sunday",
@@ -9967,6 +9931,39 @@
    ]
   },
   {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 39.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5582,
+   "p": 0.534,
+   "agree": true,
+   "why": "Model total: 41.4",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 39.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects 41.4 total points vs the line of 39.5, which backs this bet."
+    }
+   ]
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -10002,6 +9999,36 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.5611,
+   "p": 0.5333,
+   "agree": true,
+   "why": "Model total: 44.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects 44.5 total points vs the line of 42.5, which backs this bet."
+    },
+    {
+     "dir": "con",
+     "text": "MIA Ollie Gordon II is questionable (49% of carries), which could cost MIA points."
+    }
+   ]
+  },
+  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -10033,39 +10060,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 3.4 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SEA @ PHI",
-   "game_id": "401873125",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Over 38.5",
-   "odds": -118.0,
-   "eligible": true,
-   "p_market": 0.5174,
-   "p_model": 0.5434,
-   "p": 0.5304,
-   "agree": true,
-   "why": "Model total: 39.9",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 43.5 to 38.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects 39.9 total points vs the line of 38.5, which backs this bet."
     }
    ]
   },
@@ -10305,6 +10299,36 @@
    ]
   },
   {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Under 37.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5432,
+   "p": 0.5265,
+   "agree": true,
+   "why": "Model total: 36.1",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Wind about 22 mph at kickoff (gusts to 45) makes passing and kicking harder."
+    },
+    {
+     "dir": "pro",
+     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 37.5 since it opened: bettors are leaning under."
+    }
+   ]
+  },
+  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -10340,36 +10364,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "total",
-   "label": "Under 37.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.5412,
-   "p": 0.5255,
-   "agree": true,
-   "why": "Model total: 36.1",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Wind about 22 mph at kickoff (gusts to 46) makes passing and kicking harder."
-    },
-    {
-     "dir": "pro",
-     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 37.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -10735,39 +10729,6 @@
    ]
   },
   {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 39.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.5346,
-   "p": 0.5222,
-   "agree": true,
-   "why": "Model total: 40.6",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this (another trend points the other way)"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this (another trend points the other way) since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 10 mph at kickoff (gusts to 28) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 39.5 since it opened: bettors are leaning under."
-    }
-   ]
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -10799,39 +10760,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 84.4 vs the line of 97.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.5377,
-   "p": 0.5216,
-   "agree": true,
-   "why": "Model total: 40.3",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -10948,6 +10876,39 @@
    ]
   },
   {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.5367,
+   "p": 0.5211,
+   "agree": true,
+   "why": "Model total: 40.3",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -10979,28 +10940,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 53%."
-    }
-   ]
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "IND ML",
-   "odds": -119.0,
-   "eligible": true,
-   "p_market": 0.522,
-   "p_model": 0.4944,
-   "p": 0.5207,
-   "agree": false,
-   "why": "Model win chance: IND 49%",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -11138,6 +11077,28 @@
    ]
   },
   {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "CHI +3.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5164,
+   "p_model": 0.5798,
+   "p": 0.5196,
+   "agree": true,
+   "why": "Model margin: BUF +1.0",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
+    }
+   ]
+  },
+  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -11236,6 +11197,28 @@
      "dir": "pro",
      "text": "In a typical game he gets about 10.7 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
     },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
+    }
+   ]
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "IND ML",
+   "odds": -118.0,
+   "eligible": true,
+   "p_market": 0.5198,
+   "p_model": 0.4944,
+   "p": 0.5186,
+   "agree": false,
+   "why": "Model win chance: IND 49%",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 52%."
@@ -11355,84 +11338,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "proj": 110.3,
-   "line": 175.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 5,
-   "windy": true,
-   "label": "Malik Willis Under 175.5 Pass yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.8619,
-   "p": 0.5181,
-   "agree": true,
-   "why": "Typical game 110.3 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here); wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 110.3 vs the line of 175.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
-    },
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "proj": 110.3,
-   "line": 173.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 5,
-   "windy": true,
-   "label": "Malik Willis Under 173.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.8544,
-   "p": 0.5177,
-   "agree": true,
-   "why": "Typical game 110.3 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here); wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 110.3 vs the line of 173.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
-    },
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    }
-   ]
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -11468,45 +11373,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "proj": 110.3,
-   "line": 170.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 5,
-   "windy": true,
-   "label": "Malik Willis Under 170.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.8427,
-   "p": 0.5171,
-   "agree": true,
-   "why": "Typical game 110.3 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here); wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 110.3 vs the line of 170.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
-    },
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
     }
    ]
   },
@@ -11960,6 +11826,45 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "proj": 125.0,
+   "line": 175.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 5,
+   "windy": false,
+   "label": "Malik Willis Under 175.5 Pass yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.8003,
+   "p": 0.515,
+   "agree": true,
+   "why": "Typical game 125.0 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 125.0 vs the line of 175.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "pro",
+     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -12064,6 +11969,45 @@
     {
      "dir": "con",
      "text": "His snap share is 30% the last 2 games vs 18% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "proj": 125.0,
+   "line": 173.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 5,
+   "windy": false,
+   "label": "Malik Willis Under 173.5 Pass yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.7908,
+   "p": 0.5145,
+   "agree": true,
+   "why": "Typical game 125.0 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 125.0 vs the line of 173.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "pro",
+     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
     },
     {
      "dir": "con",
@@ -12334,6 +12278,45 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "proj": 125.0,
+   "line": 170.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 5,
+   "windy": false,
+   "label": "Malik Willis Under 170.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.7761,
+   "p": 0.5138,
+   "agree": true,
+   "why": "Typical game 125.0 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 125.0 vs the line of 170.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "pro",
+     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -12947,45 +12930,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 4.2 vs the line of 4.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Savion Williams",
-   "team": "GB",
-   "proj": 17.6,
-   "line": 23.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Savion Williams Under 23.5 Rec yds",
-   "odds": -115.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5063,
-   "p_model": 0.6253,
-   "p": 0.5123,
-   "agree": true,
-   "why": "Typical game 17.6 (8 games, weighted avg 23.3; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 17.6 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -14008,6 +13952,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Savion Williams",
+   "team": "GB",
+   "proj": 19.9,
+   "line": 23.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Savion Williams Under 23.5 Rec yds",
+   "odds": -115.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5063,
+   "p_model": 0.5766,
+   "p": 0.5098,
+   "agree": true,
+   "why": "Typical game 19.9 (8 games, weighted avg 23.3)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 19.9 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "DET @ MIN",
    "game_id": "401873138",
    "day": "Sunday",
@@ -14213,39 +14192,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 55.5",
-   "odds": -103.0,
-   "eligible": true,
-   "p_market": 0.4848,
-   "p_model": 0.5342,
-   "p": 0.5095,
-   "agree": true,
-   "why": "Model total: 54.4",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 10 mph at kickoff (gusts to 19) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
     }
    ]
   },
@@ -15362,6 +15308,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jordan Love",
+   "team": "GB",
+   "proj": 311.7,
+   "line": 279.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jordan Love Over 279.5 Pass yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.6278,
+   "p": 0.5084,
+   "agree": true,
+   "why": "Typical game 311.7 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 311.7 vs the line of 279.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -15496,28 +15477,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "BUF -3",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.4359,
-   "p": 0.5082,
-   "agree": false,
-   "why": "Model margin: BUF +1.0",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -16012,6 +15971,32 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 37.2 vs the line of 34.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 55.5",
+   "odds": -103.0,
+   "eligible": true,
+   "p_market": 0.4848,
+   "p_model": 0.5301,
+   "p": 0.5075,
+   "agree": true,
+   "why": "Model total: 54.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
     }
    ]
   },
@@ -17040,45 +17025,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "proj": 66.4,
-   "line": 85.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Matthew Golden Under 85.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.632,
-   "p": 0.5066,
-   "agree": true,
-   "why": "Typical game 66.4 (13 games, weighted avg 89.4; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 66.4 vs the line of 85.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -17594,45 +17540,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "proj": 66.4,
-   "line": 84.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Matthew Golden Under 84.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6253,
-   "p": 0.5063,
-   "agree": true,
-   "why": "Typical game 66.4 (13 games, weighted avg 89.4; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 66.4 vs the line of 84.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -17772,6 +17679,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 275.8 vs the line of 246.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jordan Love",
+   "team": "GB",
+   "proj": 311.7,
+   "line": 280.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jordan Love Over 280.5 Pass yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.6239,
+   "p": 0.5062,
+   "agree": true,
+   "why": "Typical game 311.7 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 311.7 vs the line of 280.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -17977,33 +17919,29 @@
    "game_id": "401873133",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Christian Watson",
+   "player": "Jordan Love",
    "team": "GB",
-   "proj": 62.3,
-   "line": 80.5,
+   "proj": 311.7,
+   "line": 281.5,
    "snap_note": null,
    "role_change": null,
-   "stat": "receiving_yards",
+   "stat": "passing_yards",
    "missed": 0,
-   "windy": true,
-   "label": "Christian Watson Under 80.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
+   "windy": false,
+   "label": "Jordan Love Over 281.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.6205,
+   "p_model": 0.6201,
    "p": 0.506,
    "agree": true,
-   "why": "Typical game 62.3 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 311.7 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points)",
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 62.3 vs the line of 80.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 311.7 vs the line of 281.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -19176,45 +19114,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jonnu Smith",
-   "team": "GB",
-   "proj": 10.8,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jonnu Smith Under 14.5 Rec yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5651,
-   "p": 0.5053,
-   "agree": true,
-   "why": "Typical game 10.8 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 10.8 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -19424,45 +19323,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 41.0 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Savion Williams",
-   "team": "GB",
-   "proj": 17.6,
-   "line": 22.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Savion Williams Under 22.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6048,
-   "p": 0.5052,
-   "agree": true,
-   "why": "Typical game 17.6 (8 games, weighted avg 23.3; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 17.6 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -20415,36 +20275,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.514,
-   "p": 0.5043,
-   "agree": true,
-   "why": "Model total: 42.0",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Wind about 15 mph at kickoff (gusts to 32) makes passing and kicking harder."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "pro",
-     "text": "MIA Ollie Gordon II is questionable (49% of carries), which could cost MIA points."
-    }
-   ]
-  },
-  {
    "game": "NYJ @ ARI",
    "game_id": "401873135",
    "day": "Sunday",
@@ -20546,45 +20376,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 10.4 vs the line of 10.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Savion Williams",
-   "team": "GB",
-   "proj": 17.6,
-   "line": 21.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Savion Williams Under 21.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5839,
-   "p": 0.5042,
-   "agree": true,
-   "why": "Typical game 17.6 (8 games, weighted avg 23.3; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 17.6 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -20808,45 +20599,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 175.5 vs the line of 200.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "proj": 12.4,
-   "line": 17.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Josh Jacobs Under 17.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5826,
-   "p": 0.5041,
-   "agree": true,
-   "why": "Typical game 12.4 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 12.4 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -21113,6 +20865,41 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jonnu Smith",
+   "team": "GB",
+   "proj": 12.2,
+   "line": 14.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jonnu Smith Under 14.5 Rec yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.54,
+   "p": 0.504,
+   "agree": true,
+   "why": "Typical game 12.2 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 12.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -21481,45 +21268,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian Watson",
-   "team": "GB",
-   "proj": 62.3,
-   "line": 79.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Christian Watson Under 79.5 Rec yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.614,
-   "p": 0.5037,
-   "agree": true,
-   "why": "Typical game 62.3 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 62.3 vs the line of 79.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYJ @ ARI",
    "game_id": "401873135",
    "day": "Sunday",
@@ -21582,6 +21330,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 38.8 vs the line of 42.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "proj": 75.3,
+   "line": 85.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Matthew Golden Under 85.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5715,
+   "p": 0.5036,
+   "agree": true,
+   "why": "Typical game 75.3 (13 games, weighted avg 89.4)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 75.3 vs the line of 85.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -22042,6 +21825,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian Watson",
+   "team": "GB",
+   "proj": 70.7,
+   "line": 80.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian Watson Under 80.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5659,
+   "p": 0.5033,
+   "agree": true,
+   "why": "Typical game 70.7 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 70.7 vs the line of 80.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -22378,6 +22196,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 36.8 vs the line of 27.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "proj": 75.3,
+   "line": 84.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Matthew Golden Under 84.5 Rec yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5646,
+   "p": 0.5032,
+   "agree": true,
+   "why": "Typical game 75.3 (13 games, weighted avg 89.4)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 75.3 vs the line of 84.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -23176,6 +23029,76 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 272.8 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Savion Williams",
+   "team": "GB",
+   "proj": 19.9,
+   "line": 22.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Savion Williams Under 22.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5554,
+   "p": 0.5028,
+   "agree": true,
+   "why": "Typical game 19.9 (8 games, weighted avg 23.3)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 19.9 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "proj": 14.0,
+   "line": 17.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Josh Jacobs Under 17.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5562,
+   "p": 0.5028,
+   "agree": true,
+   "why": "Typical game 14.0 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 14.0 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24216,6 +24139,39 @@
    ]
   },
   {
+   "game": "SEA @ PHI",
+   "game_id": "401873125",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Over 39.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4913,
+   "p_model": 0.5132,
+   "p": 0.5023,
+   "agree": true,
+   "why": "Model total: 39.9",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 43.5 to 39.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -25252,6 +25208,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "proj": 75.3,
+   "line": 81.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Matthew Golden Over 81.5 Rec yds",
+   "odds": -114.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5042,
+   "p_model": 0.4563,
+   "p": 0.5018,
+   "agree": false,
+   "why": "Typical game 75.3 (13 games, weighted avg 89.4)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 75.3 vs the line of 81.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -25395,6 +25386,41 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Savion Williams",
+   "team": "GB",
+   "proj": 19.9,
+   "line": 21.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Savion Williams Under 21.5 Rec yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5341,
+   "p": 0.5017,
+   "agree": true,
+   "why": "Typical game 19.9 (8 games, weighted avg 23.3)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 19.9 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -25584,45 +25610,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 66.5 vs the line of 71.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jonnu Smith",
-   "team": "GB",
-   "proj": 10.8,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jonnu Smith Under 12.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5302,
-   "p": 0.5015,
-   "agree": true,
-   "why": "Typical game 10.8 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 10.8 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -26104,84 +26091,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "proj": 66.4,
-   "line": 81.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Matthew Golden Under 81.5 Rec yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.6051,
-   "p": 0.5013,
-   "agree": true,
-   "why": "Typical game 66.4 (13 games, weighted avg 89.4; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 66.4 vs the line of 81.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jordan Love",
-   "team": "GB",
-   "proj": 274.9,
-   "line": 281.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jordan Love Under 281.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5268,
-   "p": 0.5013,
-   "agree": true,
-   "why": "Typical game 274.9 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 274.9 vs the line of 281.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -26638,84 +26547,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jordan Love",
-   "team": "GB",
-   "proj": 274.9,
-   "line": 279.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jordan Love Over 279.5 Pass yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.4813,
-   "p": 0.5011,
-   "agree": false,
-   "why": "Typical game 274.9 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 274.9 vs the line of 279.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jordan Love",
-   "team": "GB",
-   "proj": 274.9,
-   "line": 280.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jordan Love Under 280.5 Pass yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5227,
-   "p": 0.5011,
-   "agree": true,
-   "why": "Typical game 274.9 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 274.9 vs the line of 280.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -26982,6 +26813,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian Watson",
+   "team": "GB",
+   "proj": 70.7,
+   "line": 79.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian Watson Under 79.5 Rec yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.5592,
+   "p": 0.501,
+   "agree": true,
+   "why": "Typical game 70.7 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 70.7 vs the line of 79.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -27157,45 +27023,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 37.2 vs the line of 35.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "proj": 12.4,
-   "line": 18.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Josh Jacobs Under 18.5 Rec yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5985,
-   "p": 0.5009,
-   "agree": true,
-   "why": "Typical game 12.4 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 12.4 vs the line of 18.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -28314,6 +28141,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "proj": 14.0,
+   "line": 18.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Josh Jacobs Over 18.5 Rec yds",
+   "odds": -114.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5042,
+   "p_model": 0.4278,
+   "p": 0.5004,
+   "agree": false,
+   "why": "Typical game 14.0 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 14.0 vs the line of 18.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -28706,6 +28568,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 50.0 vs the line of 50.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jonnu Smith",
+   "team": "GB",
+   "proj": 12.2,
+   "line": 12.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jonnu Smith Under 12.5 Rec yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5049,
+   "p": 0.5002,
+   "agree": true,
+   "why": "Typical game 12.2 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 12.2 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -29927,6 +29824,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jonnu Smith",
+   "team": "GB",
+   "proj": 12.2,
+   "line": 12.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jonnu Smith Over 12.5 Rec yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4951,
+   "p": 0.4998,
+   "agree": false,
+   "why": "Typical game 12.2 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 12.2 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -30260,6 +30192,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 22.0 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "proj": 14.0,
+   "line": 18.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Josh Jacobs Under 18.5 Rec yds",
+   "odds": -110.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4958,
+   "p_model": 0.5722,
+   "p": 0.4996,
+   "agree": true,
+   "why": "Typical game 14.0 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 14.0 vs the line of 18.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -31244,45 +31211,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "proj": 12.4,
-   "line": 18.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Josh Jacobs Over 18.5 Rec yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4015,
-   "p": 0.4991,
-   "agree": false,
-   "why": "Typical game 12.4 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 12.4 vs the line of 18.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -31479,6 +31407,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 49.5 vs the line of 60.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian Watson",
+   "team": "GB",
+   "proj": 70.7,
+   "line": 79.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian Watson Over 79.5 Rec yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.4408,
+   "p": 0.499,
+   "agree": false,
+   "why": "Typical game 70.7 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 70.7 vs the line of 79.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -31693,84 +31656,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 205.3 vs the line of 211.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jordan Love",
-   "team": "GB",
-   "proj": 274.9,
-   "line": 279.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jordan Love Under 279.5 Pass yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.5187,
-   "p": 0.4989,
-   "agree": true,
-   "why": "Typical game 274.9 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 274.9 vs the line of 279.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jordan Love",
-   "team": "GB",
-   "proj": 274.9,
-   "line": 280.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jordan Love Over 280.5 Pass yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4773,
-   "p": 0.4989,
-   "agree": false,
-   "why": "Typical game 274.9 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 274.9 vs the line of 280.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -32308,84 +32193,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "proj": 66.4,
-   "line": 81.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Matthew Golden Over 81.5 Rec yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.3949,
-   "p": 0.4987,
-   "agree": false,
-   "why": "Typical game 66.4 (13 games, weighted avg 89.4; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 66.4 vs the line of 81.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jordan Love",
-   "team": "GB",
-   "proj": 274.9,
-   "line": 281.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jordan Love Over 281.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4732,
-   "p": 0.4987,
-   "agree": false,
-   "why": "Typical game 274.9 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 274.9 vs the line of 281.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -32859,45 +32666,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jonnu Smith",
-   "team": "GB",
-   "proj": 10.8,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jonnu Smith Over 12.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4698,
-   "p": 0.4985,
-   "agree": false,
-   "why": "Typical game 10.8 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 10.8 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -33122,6 +32890,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 80.4 vs the line of 77.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Savion Williams",
+   "team": "GB",
+   "proj": 19.9,
+   "line": 21.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Savion Williams Over 21.5 Rec yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4659,
+   "p": 0.4983,
+   "agree": false,
+   "why": "Typical game 19.9 (8 games, weighted avg 23.3)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 19.9 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -33416,6 +33219,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 297.6 vs the line of 306.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "proj": 75.3,
+   "line": 81.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Matthew Golden Under 81.5 Rec yds",
+   "odds": -110.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4958,
+   "p_model": 0.5437,
+   "p": 0.4982,
+   "agree": true,
+   "why": "Typical game 75.3 (13 games, weighted avg 89.4)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 75.3 vs the line of 81.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -34235,6 +34073,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SEA @ PHI",
+   "game_id": "401873125",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Under 39.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5087,
+   "p_model": 0.4868,
+   "p": 0.4977,
+   "agree": false,
+   "why": "Model total: 39.9",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 43.5 to 39.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -35380,6 +35251,76 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Savion Williams",
+   "team": "GB",
+   "proj": 19.9,
+   "line": 22.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Savion Williams Over 22.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4446,
+   "p": 0.4972,
+   "agree": false,
+   "why": "Typical game 19.9 (8 games, weighted avg 23.3)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 19.9 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "proj": 14.0,
+   "line": 17.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Josh Jacobs Over 17.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4438,
+   "p": 0.4972,
+   "agree": false,
+   "why": "Typical game 14.0 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 14.0 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -36122,6 +36063,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "proj": 75.3,
+   "line": 84.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Matthew Golden Over 84.5 Rec yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4354,
+   "p": 0.4968,
+   "agree": false,
+   "why": "Typical game 75.3 (13 games, weighted avg 89.4)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 75.3 vs the line of 84.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -36370,6 +36346,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 57.1 vs the line of 64.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian Watson",
+   "team": "GB",
+   "proj": 70.7,
+   "line": 80.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian Watson Over 80.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4341,
+   "p": 0.4967,
+   "agree": false,
+   "why": "Typical game 70.7 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 70.7 vs the line of 80.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -36816,6 +36827,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "proj": 75.3,
+   "line": 85.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Matthew Golden Over 85.5 Rec yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4285,
+   "p": 0.4964,
+   "agree": false,
+   "why": "Typical game 75.3 (13 games, weighted avg 89.4)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 75.3 vs the line of 85.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -37039,45 +37085,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 42.9 vs the line of 51.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian Watson",
-   "team": "GB",
-   "proj": 62.3,
-   "line": 79.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Christian Watson Over 79.5 Rec yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.386,
-   "p": 0.4963,
-   "agree": false,
-   "why": "Typical game 62.3 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 62.3 vs the line of 79.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -37558,6 +37565,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jonnu Smith",
+   "team": "GB",
+   "proj": 12.2,
+   "line": 14.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jonnu Smith Over 14.5 Rec yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.46,
+   "p": 0.496,
+   "agree": false,
+   "why": "Typical game 12.2 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 12.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -37662,45 +37704,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 175.5 vs the line of 200.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "proj": 12.4,
-   "line": 17.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Josh Jacobs Over 17.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4174,
-   "p": 0.4959,
-   "agree": false,
-   "why": "Typical game 12.4 (5 games, weighted avg 16.4; last 3 games 7.7 vs 18.2 season (cold streak, not weighted extra); -6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 12.4 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -37898,45 +37901,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Savion Williams",
-   "team": "GB",
-   "proj": 17.6,
-   "line": 21.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Savion Williams Over 21.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4161,
-   "p": 0.4958,
-   "agree": false,
-   "why": "Typical game 17.6 (8 games, weighted avg 23.3; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 17.6 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -38118,36 +38082,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.486,
-   "p": 0.4957,
-   "agree": false,
-   "why": "Model total: 42.0",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Wind about 15 mph at kickoff (gusts to 32) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "MIA Ollie Gordon II is questionable (49% of carries), which could cost MIA points."
     }
    ]
   },
@@ -39166,45 +39100,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Savion Williams",
-   "team": "GB",
-   "proj": 17.6,
-   "line": 22.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Savion Williams Over 22.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3952,
-   "p": 0.4948,
-   "agree": false,
-   "why": "Typical game 17.6 (8 games, weighted avg 23.3; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 17.6 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -39310,45 +39205,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 26.4 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jonnu Smith",
-   "team": "GB",
-   "proj": 10.8,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Jonnu Smith Over 14.5 Rec yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4349,
-   "p": 0.4947,
-   "agree": false,
-   "why": "Typical game 10.8 (5 games, weighted avg 16.4; -16% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 10.8 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -40443,33 +40299,29 @@
    "game_id": "401873133",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Christian Watson",
+   "player": "Jordan Love",
    "team": "GB",
-   "proj": 62.3,
-   "line": 80.5,
+   "proj": 311.7,
+   "line": 281.5,
    "snap_note": null,
    "role_change": null,
-   "stat": "receiving_yards",
+   "stat": "passing_yards",
    "missed": 0,
-   "windy": true,
-   "label": "Christian Watson Over 80.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
+   "windy": false,
+   "label": "Jordan Love Under 281.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.3795,
+   "p_model": 0.3799,
    "p": 0.494,
    "agree": false,
-   "why": "Typical game 62.3 (13 games, weighted avg 83.9; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 311.7 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points)",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 62.3 vs the line of 80.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 311.7 vs the line of 281.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -40783,6 +40635,41 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jordan Love",
+   "team": "GB",
+   "proj": 311.7,
+   "line": 280.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jordan Love Under 280.5 Pass yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.3761,
+   "p": 0.4938,
+   "agree": false,
+   "why": "Typical game 311.7 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 311.7 vs the line of 280.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
@@ -40895,45 +40782,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 19.1 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "proj": 66.4,
-   "line": 84.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Matthew Golden Over 84.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3747,
-   "p": 0.4937,
-   "agree": false,
-   "why": "Typical game 66.4 (13 games, weighted avg 89.4; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 66.4 vs the line of 84.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -41441,45 +41289,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 41.5 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "proj": 66.4,
-   "line": 85.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Matthew Golden Over 85.5 Rec yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.368,
-   "p": 0.4934,
-   "agree": false,
-   "why": "Typical game 66.4 (13 games, weighted avg 89.4; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 66.4 vs the line of 85.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -42560,6 +42369,32 @@
    ]
   },
   {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 55.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5152,
+   "p_model": 0.4699,
+   "p": 0.4925,
+   "agree": false,
+   "why": "Model total: 54.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
+    }
+   ]
+  },
+  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -43045,28 +42880,6 @@
    ]
   },
   {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "CHI +3",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.5641,
-   "p": 0.4918,
-   "agree": true,
-   "why": "Model margin: BUF +1.0",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "ATL @ WAS",
    "game_id": "401873127",
    "day": "Sunday",
@@ -43243,6 +43056,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 30.7 vs the line of 26.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Jordan Love",
+   "team": "GB",
+   "proj": 311.7,
+   "line": 279.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jordan Love Under 279.5 Pass yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.3722,
+   "p": 0.4916,
+   "agree": false,
+   "why": "Typical game 311.7 (13 games, weighted avg 281.9; +10% from matchup and usage, mostly the team's Vegas implied points)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 311.7 vs the line of 279.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -44277,39 +44125,6 @@
    ]
   },
   {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 55.5",
-   "odds": -117.0,
-   "eligible": true,
-   "p_market": 0.5152,
-   "p_model": 0.4658,
-   "p": 0.4905,
-   "agree": false,
-   "why": "Model total: 54.4",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 10 mph at kickoff (gusts to 19) makes passing and kicking harder."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
-    }
-   ]
-  },
-  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -44555,6 +44370,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 34.5 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Savion Williams",
+   "team": "GB",
+   "proj": 19.9,
+   "line": 23.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "receiving_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Savion Williams Over 23.5 Rec yds",
+   "odds": -109.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4937,
+   "p_model": 0.4234,
+   "p": 0.4902,
+   "agree": false,
+   "why": "Typical game 19.9 (8 games, weighted avg 23.3)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 19.9 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -45689,45 +45539,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Savion Williams",
-   "team": "GB",
-   "proj": 17.6,
-   "line": 23.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Savion Williams Over 23.5 Rec yds",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4937,
-   "p_model": 0.3747,
-   "p": 0.4877,
-   "agree": false,
-   "why": "Typical game 17.6 (8 games, weighted avg 23.3; wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 17.6 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -46264,6 +46075,45 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "proj": 125.0,
+   "line": 170.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 5,
+   "windy": false,
+   "label": "Malik Willis Over 170.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.2239,
+   "p": 0.4862,
+   "agree": false,
+   "why": "Typical game 125.0 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 125.0 vs the line of 170.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "ATL @ WAS",
    "game_id": "401873127",
    "day": "Sunday",
@@ -46530,6 +46380,45 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "proj": 125.0,
+   "line": 173.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 5,
+   "windy": false,
+   "label": "Malik Willis Over 173.5 Pass yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.2092,
+   "p": 0.4855,
+   "agree": false,
+   "why": "Typical game 125.0 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 125.0 vs the line of 173.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "CLE @ NYG",
    "game_id": "401873130",
    "day": "Sunday",
@@ -46603,6 +46492,45 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "proj": 125.0,
+   "line": 175.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 5,
+   "windy": false,
+   "label": "Malik Willis Over 175.5 Pass yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.1997,
+   "p": 0.485,
+   "agree": false,
+   "why": "Typical game 125.0 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 125.0 vs the line of 175.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -47091,45 +47019,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "proj": 110.3,
-   "line": 170.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 5,
-   "windy": true,
-   "label": "Malik Willis Over 170.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.1573,
-   "p": 0.4829,
-   "agree": false,
-   "why": "Typical game 110.3 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here); wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 110.3 vs the line of 170.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
-    },
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    }
-   ]
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -47165,84 +47054,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "proj": 110.3,
-   "line": 173.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 5,
-   "windy": true,
-   "label": "Malik Willis Over 173.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.1456,
-   "p": 0.4823,
-   "agree": false,
-   "why": "Typical game 110.3 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here); wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 110.3 vs the line of 173.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
-    },
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "proj": 110.3,
-   "line": 175.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 5,
-   "windy": true,
-   "label": "Malik Willis Over 175.5 Pass yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.1381,
-   "p": 0.4819,
-   "agree": false,
-   "why": "Typical game 110.3 (8 games, weighted avg 171.1; -6% from matchup and usage, mostly team pace; back after missing 5 games: players returning from 2+ missed games have beaten their usual number only 35% of the time since 2016 (-22% here); wind 15 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 110.3 vs the line of 175.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "He's back after missing 5 games. Since 2016, players returning from 2+ missed games beat their usual number only about 35% of the time (rust, or eased back in)."
-    },
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
     }
    ]
   },
@@ -47359,6 +47170,28 @@
    ]
   },
   {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "TEN ML",
+   "odds": 100.0,
+   "eligible": true,
+   "p_market": 0.4802,
+   "p_model": 0.5056,
+   "p": 0.4814,
+   "agree": true,
+   "why": "Model win chance: TEN 51%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
    "game": "NYJ @ ARI",
    "game_id": "401873135",
    "day": "Sunday",
@@ -47460,6 +47293,28 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 3.0 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "BUF -3.5",
+   "odds": -102.0,
+   "eligible": true,
+   "p_market": 0.4836,
+   "p_model": 0.4202,
+   "p": 0.4804,
+   "agree": false,
+   "why": "Model margin: BUF +1.0",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
     }
    ]
   },
@@ -47600,28 +47455,6 @@
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
-   "kind": "moneyline",
-   "label": "TEN ML",
-   "odds": 101.0,
-   "eligible": true,
-   "p_market": 0.478,
-   "p_model": 0.5056,
-   "p": 0.4793,
-   "agree": true,
-   "why": "Model win chance: TEN 51%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
-    }
-   ]
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
    "kind": "prop",
    "player": "Elic Ayomanor",
    "team": "TEN",
@@ -47650,6 +47483,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 47%."
+    }
+   ]
+  },
+  {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.4633,
+   "p": 0.4789,
+   "agree": false,
+   "why": "Model total: 40.3",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -47731,39 +47597,6 @@
    ]
   },
   {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.4623,
-   "p": 0.4784,
-   "agree": false,
-   "why": "Model total: 40.3",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -47830,39 +47663,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 84.4 vs the line of 97.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 39.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.4654,
-   "p": 0.4778,
-   "agree": false,
-   "why": "Model total: 40.6",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this (another trend points the other way)"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this (another trend points the other way) since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 10 mph at kickoff (gusts to 28) makes passing and kicking harder."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 39.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -48228,36 +48028,6 @@
    ]
   },
   {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "total",
-   "label": "Over 37.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.4588,
-   "p": 0.4745,
-   "agree": false,
-   "why": "Model total: 36.1",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Wind about 22 mph at kickoff (gusts to 46) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 37.5 since it opened: bettors are leaning under."
-    }
-   ]
-  },
-  {
    "game": "JAX @ HOU",
    "game_id": "401873132",
    "day": "Sunday",
@@ -48293,6 +48063,36 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Over 37.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4568,
+   "p": 0.4735,
+   "agree": false,
+   "why": "Model total: 36.1",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Wind about 22 mph at kickoff (gusts to 45) makes passing and kicking harder."
+    },
+    {
+     "dir": "con",
+     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 37.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -48532,39 +48332,6 @@
    ]
   },
   {
-   "game": "SEA @ PHI",
-   "game_id": "401873125",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Under 38.5",
-   "odds": -102.0,
-   "eligible": true,
-   "p_market": 0.4826,
-   "p_model": 0.4566,
-   "p": 0.4696,
-   "agree": false,
-   "why": "Model total: 39.9",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 43.5 to 38.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects 39.9 total points vs the line of 38.5, which goes against it."
-    }
-   ]
-  },
-  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -48600,6 +48367,36 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.4389,
+   "p": 0.4667,
+   "agree": false,
+   "why": "Model total: 44.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects 44.5 total points vs the line of 42.5, which goes against it."
+    },
+    {
+     "dir": "pro",
+     "text": "MIA Ollie Gordon II is questionable (49% of carries), which could cost MIA points."
+    }
+   ]
+  },
+  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -48631,6 +48428,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 47%."
+    }
+   ]
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 39.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4418,
+   "p": 0.466,
+   "agree": false,
+   "why": "Model total: 41.4",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 39.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects 41.4 total points vs the line of 39.5, which goes against it."
     }
    ]
   },
@@ -48817,6 +48647,39 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 2.2 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4181,
+   "p": 0.4629,
+   "agree": false,
+   "why": "Model total: 44.2",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects 44.2 total points vs the line of 41.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -49040,39 +48903,6 @@
    ]
   },
   {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.408,
-   "p": 0.4578,
-   "agree": false,
-   "why": "Model total: 44.6",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects 44.6 total points vs the line of 41.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -49216,6 +49046,36 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 3.0 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Over 55.5",
+   "odds": -116.0,
+   "eligible": true,
+   "p_market": 0.5142,
+   "p_model": 0.3918,
+   "p": 0.453,
+   "agree": false,
+   "why": "Model total: 51.9",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 51.9 total points vs the line of 55.5, which goes against it."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 51.5 to 55.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -50230,36 +50090,6 @@
    ]
   },
   {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Over 56.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.363,
-   "p": 0.4353,
-   "agree": false,
-   "why": "Model total: 51.9",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 51.9 total points vs the line of 56.5, which goes against it."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 51.5 to 56.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "DAL @ LA",
    "game_id": "401873136",
    "day": "Sunday",
@@ -50582,36 +50412,6 @@
    ]
   },
   {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "CLE ML",
-   "odds": 127.0,
-   "eligible": true,
-   "p_market": 0.4234,
-   "p_model": 0.4901,
-   "p": 0.4267,
-   "agree": false,
-   "why": "Model win chance: CLE 49%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 42% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CLE since it opened (NYG -4.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "CLE Denzel Boston is questionable (16% of targets). That hurts your side."
-    }
-   ]
-  },
-  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -50724,6 +50524,36 @@
    ]
   },
   {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "CLE ML",
+   "odds": 127.0,
+   "eligible": true,
+   "p_market": 0.4227,
+   "p_model": 0.4901,
+   "p": 0.4261,
+   "agree": false,
+   "why": "Model win chance: CLE 49%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 42% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CLE since it opened (NYG -4.5 to -3)."
+    },
+    {
+     "dir": "con",
+     "text": "CLE Denzel Boston is questionable (16% of targets). That hurts your side."
+    }
+   ]
+  },
+  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -50801,6 +50631,39 @@
    ]
   },
   {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 48.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4892,
+   "p_model": 0.3579,
+   "p": 0.4235,
+   "agree": false,
+   "why": "Model total: 43.7",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 43.7 total points vs the line of 48.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "History is against it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "Wind about 11 mph at kickoff (gusts to 21) makes passing and kicking harder."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -50874,39 +50737,6 @@
     {
      "dir": "pro",
      "text": "His snap share is 59% the last 2 games vs 33% before."
-    }
-   ]
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 48.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4892,
-   "p_model": 0.3511,
-   "p": 0.4201,
-   "agree": false,
-   "why": "Model total: 43.5",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 43.5 total points vs the line of 48.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 12 mph at kickoff (gusts to 22) makes passing and kicking harder."
     }
    ]
   },
@@ -52186,28 +52016,6 @@
    ]
   },
   {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "moneyline",
-   "label": "CHI ML",
-   "odds": 145.0,
-   "eligible": true,
-   "p_market": 0.3923,
-   "p_model": 0.4684,
-   "p": 0.3961,
-   "agree": false,
-   "why": "Model win chance: CHI 47%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 39% of the time."
-    }
-   ]
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -52516,6 +52324,28 @@
    ]
   },
   {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "moneyline",
+   "label": "CHI ML",
+   "odds": 152.0,
+   "eligible": true,
+   "p_market": 0.3812,
+   "p_model": 0.4684,
+   "p": 0.3856,
+   "agree": false,
+   "why": "Model win chance: CHI 47%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 38% of the time."
+    }
+   ]
+  },
+  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -52593,6 +52423,28 @@
    ]
   },
   {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "CAR ML",
+   "odds": 156.0,
+   "eligible": true,
+   "p_market": 0.3752,
+   "p_model": 0.4308,
+   "p": 0.378,
+   "agree": false,
+   "why": "Model win chance: CAR 43%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 38% of the time."
+    }
+   ]
+  },
+  {
    "game": "DET @ MIN",
    "game_id": "401873138",
    "day": "Sunday",
@@ -52624,28 +52476,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 0.9 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "CAR ML",
-   "odds": 158.0,
-   "eligible": true,
-   "p_market": 0.3721,
-   "p_model": 0.4308,
-   "p": 0.3751,
-   "agree": false,
-   "why": "Model win chance: CAR 43%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 37% of the time."
     }
    ]
   },
@@ -52762,11 +52592,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "JAX ML",
-   "odds": 172.0,
+   "odds": 171.0,
    "eligible": true,
-   "p_market": 0.3532,
+   "p_market": 0.3544,
    "p_model": 0.4249,
-   "p": 0.3568,
+   "p": 0.3579,
    "agree": false,
    "why": "Model win chance: JAX 42%",
    "history": null,
@@ -53041,11 +52871,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ATL ML",
-   "odds": 210.0,
+   "odds": 211.0,
    "eligible": true,
-   "p_market": 0.3101,
+   "p_market": 0.309,
    "p_model": 0.3218,
-   "p": 0.3107,
+   "p": 0.3096,
    "agree": false,
    "why": "Model win chance: ATL 32%",
    "history": null,
@@ -53101,11 +52931,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "LV ML",
-   "odds": 248.0,
+   "odds": 249.0,
    "eligible": true,
-   "p_market": 0.2762,
+   "p_market": 0.2755,
    "p_model": 0.2732,
-   "p": 0.276,
+   "p": 0.2753,
    "agree": false,
    "why": "Model win chance: LV 27%",
    "history": null,
@@ -53131,11 +52961,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 439.0,
+   "odds": 443.0,
    "eligible": true,
-   "p_market": 0.1784,
+   "p_market": 0.1771,
    "p_model": 0.2784,
-   "p": 0.1834,
+   "p": 0.1821,
    "agree": false,
    "why": "Model win chance: NE 28%",
    "history": null,
@@ -53161,11 +52991,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "PHI ML",
-   "odds": 516.0,
+   "odds": 528.0,
    "eligible": true,
-   "p_market": 0.156,
+   "p_market": 0.1531,
    "p_model": 0.1662,
-   "p": 0.1565,
+   "p": 0.1537,
    "agree": false,
    "why": "Model win chance: PHI 17%",
    "history": null,
@@ -53173,7 +53003,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 16% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 15% of the time."
     },
     {
      "dir": "con",
@@ -53193,9 +53023,9 @@
    "label": "MIA ML",
    "odds": 650.0,
    "eligible": true,
-   "p_market": 0.128,
+   "p_market": 0.1281,
    "p_model": 0.2537,
-   "p": 0.1343,
+   "p": 0.1344,
    "agree": false,
    "why": "Model win chance: MIA 25%",
    "history": null,
