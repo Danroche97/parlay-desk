@@ -7,13 +7,13 @@ const pct = p => `${Math.round(p * 100)}%`;
 const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
-let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null;
+let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null;
 const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Saturday', 'Sunday', 'Monday'], kind: 'all', hideAvoid: true};
 const save = () => localStorage.setItem('pd-filters2', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
-  [SLATE, RECORD, RESEARCH, TRENDS] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json')]);
+  [SLATE, RECORD, RESEARCH, TRENDS, PROPRES] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json'), get('data/prop-research.json')]);
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
   // Weeks with Saturday games put them in the parlay: switch Saturday on once per week.
   const wk = `${SLATE.season}-${SLATE.week}`;
@@ -310,6 +310,42 @@ function viewResearch() {
   ${viewSituations()}`;
 }
 
+const STAT_COLS = [['receiving_yards', 'Rec yds'], ['receptions', 'Catches'], ['rushing_yards', 'Rush yds'], ['passing_yards', 'Pass yds']];
+
+function propsAbout() {
+  const R = PROPRES;
+  const steps = `<ol class="small">
+    <li><b>Lines:</b> over/under prices from DraftKings, FanDuel, BetMGM and Caesars (The Odds API). The best-priced book wins. Pulled Sunday mornings, and Saturday mornings in weeks with Saturday games.</li>
+    <li><b>Recent form:</b> his average this season, with each game counting half as much as one 6 games newer. A shorter memory ("he's hot") predicted worse in testing, so streaks are shown but not weighted extra.</li>
+    <li><b>Snap counts:</b> half the guess is his production per snap × his snap share over the last 2 games, so a role change shows up right away.</li>
+    <li><b>Matchup and usage:</b> a few extra inputs per stat, each kept only if it made the guess better in two seasons it wasn't fit on (table below). They move a typical guess by under 10%.</li>
+    <li><b>Teammates out:</b> if a teammate is out and he has played without him, half the guess is his numbers in those games.</li>
+    <li><b>Spread of outcomes:</b> player games swing a lot, and most land below the average (a few big games pull it up). The guess is scaled so its chances match how often props of each kind have really hit.</li>
+    <li><b>Hit chance</b> is 95% the sportsbook's (cut removed), 5% this model. There's no free history of real prop lines, so the model can't be tested the way game lines are.</li></ol>`;
+  if (!R || !R.tests) return `<div class="card"><h3 style="margin-top:0">Player props: what goes in</h3>${steps}</div>`;
+  const used = {};
+  (R.chosen || []).forEach(c => c.features.forEach(f => { used[c.stat + '|' + f] = 1; }));
+  const feats = [...new Set(R.tests.map(t => t.feature))];
+  const cell = (f, st) => {
+    const t = R.tests.find(x => x.feature === f && x.stat === st);
+    if (!t) return '<td class="muted">–</td>';
+    if (used[st + '|' + f]) return '<td class="hit">✓ used</td>';
+    const folds = ['A', 'B'].filter(k => t[k]);
+    const helps = folds.length && folds.every(k => t[k].gain_pct > 0 && t[k].lean_hit > 0.5);
+    return helps ? '<td>small help</td>' : '<td class="muted">no</td>';
+  };
+  const label = f => esc(R.tests.find(t => t.feature === f).label);
+  const best = st => { const c = (R.chosen || []).find(x => x.stat === st && x.fold === 'B'); return c ? `<td class="n">${pct(c.lean_hit)}</td>` : '<td></td>'; };
+  return `<div class="card"><h3 style="margin-top:0">Player props: what goes in</h3>${steps}</div>
+  <div class="card"><h3 style="margin-top:0">What I tested for props</h3>
+  <p class="small">Every player game from week 4 on, 2024 to now (${R.rows.toLocaleString()} player-stat games), replayed with only what was known before kickoff. Each input was fit on earlier seasons and scored on a later one (2025, then 2026). <b>Used</b> = kept because it helped in both. <b>Small help</b> = helped a little alone but added nothing with the others. <b>No</b> = didn't help in both.</p>
+  <div class="scroll"><table class="small"><tr><th>Input</th>${STAT_COLS.map(([, t]) => `<th>${t}</th>`).join('')}</tr>
+  ${feats.map(f => `<tr><td>${label(f)}</td>${STAT_COLS.map(([s]) => cell(f, s)).join('')}</tr>`).join('')}
+  <tr><td><b>Lean right, 2026</b></td>${STAT_COLS.map(([s]) => best(s)).join('')}</tr></table></div>
+  <p class="small muted">"Lean right" is how often the real number landed on the side the extra inputs pointed, in the 40% of games where they leaned hardest, against a stand-in line built from his recent form. Real sportsbook lines already price in a lot of this (team totals, volume, injuries), so expect much less against them. That's why it still gets only a 5% say.</p>
+  <p class="small muted">Not in the free data: routes run after 2025 (tested on 2024-25: per-route production didn't help yards, helped catches a little), true slot alignment, cornerback matchups.</p></div>`;
+}
+
 function viewAbout() {
   const p = SLATE.params;
   return `<div class="card"><h3 style="margin-top:0">What goes into it</h3>
@@ -325,9 +361,10 @@ function viewAbout() {
     <li><b>Blitz:</b> FTN charting via nflverse counts blitzers on every dropback: how often each defense blitzes (a steady habit), and each QB's numbers when blitzed (shown, but it doesn't predict well).</li>
     <li><b>QB tendencies:</b> share of targets to WR/TE/RB, over the middle (where slot receivers and TEs work; the free data has no slot alignment, so this is the closest stand-in), and 20+ yards downfield.</li>
     <li><b>Defense by position:</b> yards per game allowed to WRs, TEs and RBs.</li>
-    <li><b>Player props</b> (optional): The Odds API. Projection = a steady recent average blended with per-snap production × recent snap share, adjusted for what the opponent allows to the position and for teammates being out. Calibrated so its chances match how often props have really hit, but it can't be tested against real prop lines (no free history), so it only gets a 5% say.</li>
+    <li><b>Player props:</b> see the next card.</li>
   </ul>
   <p class="small muted">Stats through Week ${SLATE.data_through_week}. Props: ${esc(SLATE.props)}.</p></div>
+  ${propsAbout()}
   <div class="card small"><b>Reality check.</b> An 8-leg parlay where every leg is 58% hits about 1 week in 80. Each leg is a coin flip with a slight lean. The goal is fewer bad legs, not certainty. Bet only what you're fine losing.</div>`;
 }
 

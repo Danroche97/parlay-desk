@@ -1,0 +1,60 @@
+{
+ "receiving_yards": {
+  "features": [
+   "volume",
+   "opp_pos"
+  ],
+  "a0": 0.9204,
+  "a": 0.9347,
+  "b": [
+   0.90558,
+   0.14733
+  ],
+  "n": 4144
+ },
+ "receptions": {
+  "features": [
+   "opp_pos",
+   "volume",
+   "adot"
+  ],
+  "a0": 0.9256,
+  "a": 0.8837,
+  "b": [
+   0.17308,
+   0.53851,
+   0.00638
+  ],
+  "n": 4065
+ },
+ "rushing_yards": {
+  "features": [
+   "spread",
+   "opp_pass_epa"
+  ],
+  "a0": 0.9366,
+  "a": 0.9331,
+  "b": [
+   0.00623,
+   0.4374
+  ],
+  "n": 1662
+ },
+ "passing_yards": {
+  "features": [
+   "implied",
+   "team_plays",
+   "is_home",
+   "opp_hit_rate"
+  ],
+  "a0": 0.9658,
+  "a": 1.5081,
+  "b": [
+   0.0086,
+   -0.01233,
+   0.02998,
+   -0.32811
+  ],
+  "n": 1006
+ }
+}

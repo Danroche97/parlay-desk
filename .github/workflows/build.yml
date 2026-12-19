@@ -36,7 +36,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Refit model
         if: github.event.schedule == '37 11 * * 2' || inputs.backtest
-        run: python pipeline/backtest.py
+        run: |
+          python pipeline/backtest.py
+          REBUILD=1 python pipeline/prop_research.py
       - name: Build slate
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}

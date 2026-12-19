@@ -1,0 +1,1415 @@
+{
+ "rows": 19308,
+ "tests": [
+  {
+   "stat": "receiving_yards",
+   "feature": "opp_pos",
+   "label": "Opponent vs this position (what it allows per game)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.89,
+    "gain_pct": -0.04,
+    "coef": [
+     0.211
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.556
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.35,
+    "gain_pct": 0.08,
+    "coef": [
+     0.135
+    ],
+    "lean_n": 444,
+    "lean_hit": 0.493
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "volume",
+   "label": "Volume: share of team targets/carries x team's usual plays",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.78,
+    "gain_pct": 0.39,
+    "coef": [
+     0.613
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.566
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.25,
+    "gain_pct": 0.49,
+    "coef": [
+     0.898
+    ],
+    "lean_n": 444,
+    "lean_hit": 0.556
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "routes",
+   "label": "Routes run: per-route production x recent route share (2024-25 only)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.89,
+    "gain_pct": -0.05,
+    "coef": [
+     -0.057
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.483
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "opp_pass_epa",
+   "label": "Opponent pass defense (EPA per dropback allowed)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.87,
+    "gain_pct": 0.01,
+    "coef": [
+     0.098
+    ],
+    "lean_n": 590,
+    "lean_hit": 0.571
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.37,
+    "gain_pct": 0.04,
+    "coef": [
+     0.062
+    ],
+    "lean_n": 447,
+    "lean_hit": 0.544
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "opp_rush_epa",
+   "label": "Opponent run defense (EPA per carry allowed)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.93,
+    "gain_pct": -0.2,
+    "coef": [
+     -0.215
+    ],
+    "lean_n": 590,
+    "lean_hit": 0.493
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.39,
+    "gain_pct": -0.07,
+    "coef": [
+     -0.149
+    ],
+    "lean_n": 444,
+    "lean_hit": 0.473
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "opp_hit_rate",
+   "label": "Opponent pass rush (QB hit/sack rate)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.88,
+    "gain_pct": -0.01,
+    "coef": [
+     -0.152
+    ],
+    "lean_n": 591,
+    "lean_hit": 0.523
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.37,
+    "gain_pct": 0.04,
+    "coef": [
+     -0.193
+    ],
+    "lean_n": 447,
+    "lean_hit": 0.539
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "implied",
+   "label": "Vegas implied team total",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.91,
+    "gain_pct": -0.13,
+    "coef": [
+     -0.003
+    ],
+    "lean_n": 635,
+    "lean_hit": 0.436
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.37,
+    "gain_pct": 0.01,
+    "coef": [
+     0.0
+    ],
+    "lean_n": 451,
+    "lean_hit": 0.51
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "spread",
+   "label": "Point spread (game script: favored or not)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.92,
+    "gain_pct": -0.18,
+    "coef": [
+     -0.003
+    ],
+    "lean_n": 617,
+    "lean_hit": 0.447
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.39,
+    "gain_pct": -0.05,
+    "coef": [
+     -0.001
+    ],
+    "lean_n": 485,
+    "lean_hit": 0.489
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "wind15",
+   "label": "Wind 15+ mph outdoors",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.8,
+    "gain_pct": 0.32,
+    "coef": [
+     -0.083
+    ],
+    "lean_n": 1469,
+    "lean_hit": 0.522
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.44,
+    "gain_pct": -0.25,
+    "coef": [
+     -0.142
+    ],
+    "lean_n": 1106,
+    "lean_hit": 0.5
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "is_home",
+   "label": "Home game",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.87,
+    "gain_pct": 0.03,
+    "coef": [
+     0.015
+    ],
+    "lean_n": 1190,
+    "lean_hit": 0.519
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.38,
+    "gain_pct": 0.0,
+    "coef": [
+     0.001
+    ],
+    "lean_n": 820,
+    "lean_hit": 0.521
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "team_plays",
+   "label": "Team pace (plays per game)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.94,
+    "gain_pct": -0.27,
+    "coef": [
+     -0.01
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.51
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.31,
+    "gain_pct": 0.24,
+    "coef": [
+     -0.007
+    ],
+    "lean_n": 445,
+    "lean_hit": 0.539
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "adot",
+   "label": "Depth of target (aDOT)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.88,
+    "gain_pct": 0.0,
+    "coef": [
+     0.0
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.5
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.39,
+    "gain_pct": -0.05,
+    "coef": [
+     -0.002
+    ],
+    "lean_n": 444,
+    "lean_hit": 0.505
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "wopr",
+   "label": "WOPR (target share + air-yard share)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.83,
+    "gain_pct": 0.19,
+    "coef": [
+     0.074
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.554
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "tgt_trend",
+   "label": "Target share last 2 games vs usual",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.92,
+    "gain_pct": -0.16,
+    "coef": [
+     -0.876
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.502
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.36,
+    "gain_pct": 0.08,
+    "coef": [
+     -0.492
+    ],
+    "lean_n": 444,
+    "lean_hit": 0.559
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "opp_pos",
+   "label": "Opponent vs this position (what it allows per game)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.73,
+    "gain_pct": 0.17,
+    "coef": [
+     0.123
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.551
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.4,
+    "coef": [
+     0.15
+    ],
+    "lean_n": 428,
+    "lean_hit": 0.551
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "volume",
+   "label": "Volume: share of team targets/carries x team's usual plays",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.1,
+    "coef": [
+     0.58
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.519
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.34,
+    "coef": [
+     0.565
+    ],
+    "lean_n": 426,
+    "lean_hit": 0.538
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "routes",
+   "label": "Routes run: per-route production x recent route share (2024-25 only)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.73,
+    "gain_pct": 0.36,
+    "coef": [
+     0.215
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.544
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "opp_pass_epa",
+   "label": "Opponent pass defense (EPA per dropback allowed)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.02,
+    "coef": [
+     0.032
+    ],
+    "lean_n": 590,
+    "lean_hit": 0.512
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": -0.01,
+    "coef": [
+     0.037
+    ],
+    "lean_n": 426,
+    "lean_hit": 0.495
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "opp_rush_epa",
+   "label": "Opponent run defense (EPA per carry allowed)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.12,
+    "coef": [
+     -0.335
+    ],
+    "lean_n": 590,
+    "lean_hit": 0.527
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": -0.0,
+    "coef": [
+     -0.226
+    ],
+    "lean_n": 429,
+    "lean_hit": 0.531
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "opp_hit_rate",
+   "label": "Opponent pass rush (QB hit/sack rate)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": 0.01,
+    "coef": [
+     0.048
+    ],
+    "lean_n": 589,
+    "lean_hit": 0.496
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.01,
+    "coef": [
+     0.022
+    ],
+    "lean_n": 426,
+    "lean_hit": 0.495
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "implied",
+   "label": "Vegas implied team total",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": 0.04,
+    "coef": [
+     0.002
+    ],
+    "lean_n": 589,
+    "lean_hit": 0.535
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.01,
+    "coef": [
+     0.003
+    ],
+    "lean_n": 457,
+    "lean_hit": 0.532
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "spread",
+   "label": "Point spread (game script: favored or not)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.13,
+    "coef": [
+     -0.003
+    ],
+    "lean_n": 634,
+    "lean_hit": 0.478
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": -0.01,
+    "coef": [
+     -0.001
+    ],
+    "lean_n": 464,
+    "lean_hit": 0.47
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "wind15",
+   "label": "Wind 15+ mph outdoors",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.03,
+    "coef": [
+     0.008
+    ],
+    "lean_n": 1470,
+    "lean_hit": 0.482
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.79,
+    "gain_pct": -0.23,
+    "coef": [
+     -0.119
+    ],
+    "lean_n": 1065,
+    "lean_hit": 0.5
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "is_home",
+   "label": "Home game",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.01,
+    "coef": [
+     0.033
+    ],
+    "lean_n": 1328,
+    "lean_hit": 0.497
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.05,
+    "coef": [
+     0.017
+    ],
+    "lean_n": 834,
+    "lean_hit": 0.517
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "team_plays",
+   "label": "Team pace (plays per game)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.09,
+    "coef": [
+     -0.012
+    ],
+    "lean_n": 591,
+    "lean_hit": 0.525
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.76,
+    "gain_pct": 1.08,
+    "coef": [
+     -0.01
+    ],
+    "lean_n": 426,
+    "lean_hit": 0.592
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "adot",
+   "label": "Depth of target (aDOT)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.73,
+    "gain_pct": 0.1,
+    "coef": [
+     0.01
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.537
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.3,
+    "coef": [
+     0.007
+    ],
+    "lean_n": 426,
+    "lean_hit": 0.549
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "wopr",
+   "label": "WOPR (target share + air-yard share)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.73,
+    "gain_pct": 0.12,
+    "coef": [
+     0.117
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.526
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "tgt_trend",
+   "label": "Target share last 2 games vs usual",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.04,
+    "coef": [
+     -0.293
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.507
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.02,
+    "coef": [
+     -0.159
+    ],
+    "lean_n": 426,
+    "lean_hit": 0.531
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "opp_pos",
+   "label": "Opponent vs this position (what it allows per game)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.94,
+    "gain_pct": -0.42,
+    "coef": [
+     0.363
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.492
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.11,
+    "gain_pct": 1.45,
+    "coef": [
+     0.265
+    ],
+    "lean_n": 166,
+    "lean_hit": 0.584
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "volume",
+   "label": "Volume: share of team targets/carries x team's usual plays",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.63,
+    "gain_pct": 0.76,
+    "coef": [
+     0.721
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.587
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.75,
+    "gain_pct": -0.97,
+    "coef": [
+     0.798
+    ],
+    "lean_n": 164,
+    "lean_hit": 0.506
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "opp_pass_epa",
+   "label": "Opponent pass defense (EPA per dropback allowed)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.7,
+    "gain_pct": 0.48,
+    "coef": [
+     0.387
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.567
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.25,
+    "gain_pct": 0.91,
+    "coef": [
+     0.459
+    ],
+    "lean_n": 165,
+    "lean_hit": 0.558
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "opp_rush_epa",
+   "label": "Opponent run defense (EPA per carry allowed)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.77,
+    "gain_pct": 0.22,
+    "coef": [
+     0.555
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.528
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.48,
+    "gain_pct": 0.06,
+    "coef": [
+     0.448
+    ],
+    "lean_n": 165,
+    "lean_hit": 0.539
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "opp_hit_rate",
+   "label": "Opponent pass rush (QB hit/sack rate)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.92,
+    "gain_pct": -0.37,
+    "coef": [
+     -2.585
+    ],
+    "lean_n": 255,
+    "lean_hit": 0.533
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.44,
+    "gain_pct": 0.21,
+    "coef": [
+     -1.747
+    ],
+    "lean_n": 164,
+    "lean_hit": 0.524
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "implied",
+   "label": "Vegas implied team total",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.69,
+    "gain_pct": 0.52,
+    "coef": [
+     0.017
+    ],
+    "lean_n": 275,
+    "lean_hit": 0.542
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.58,
+    "gain_pct": -0.33,
+    "coef": [
+     0.013
+    ],
+    "lean_n": 170,
+    "lean_hit": 0.453
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "spread",
+   "label": "Point spread (game script: favored or not)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.64,
+    "gain_pct": 0.73,
+    "coef": [
+     0.011
+    ],
+    "lean_n": 255,
+    "lean_hit": 0.545
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.37,
+    "gain_pct": 0.48,
+    "coef": [
+     0.009
+    ],
+    "lean_n": 169,
+    "lean_hit": 0.538
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "wind15",
+   "label": "Wind 15+ mph outdoors",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.77,
+    "gain_pct": 0.23,
+    "coef": [
+     0.09
+    ],
+    "lean_n": 634,
+    "lean_hit": 0.509
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.44,
+    "gain_pct": 0.22,
+    "coef": [
+     0.114
+    ],
+    "lean_n": 410,
+    "lean_hit": 0.5
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "is_home",
+   "label": "Home game",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.89,
+    "gain_pct": -0.23,
+    "coef": [
+     -0.028
+    ],
+    "lean_n": 486,
+    "lean_hit": 0.486
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.49,
+    "gain_pct": 0.03,
+    "coef": [
+     0.018
+    ],
+    "lean_n": 282,
+    "lean_hit": 0.511
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "team_plays",
+   "label": "Team pace (plays per game)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.87,
+    "gain_pct": -0.15,
+    "coef": [
+     0.003
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.465
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.43,
+    "gain_pct": 0.22,
+    "coef": [
+     -0.007
+    ],
+    "lean_n": 165,
+    "lean_hit": 0.57
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "opp_pos",
+   "label": "Opponent vs this position (what it allows per game)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 60.29,
+    "gain_pct": 1.88,
+    "coef": [
+     0.282
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.64
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.25,
+    "gain_pct": -0.29,
+    "coef": [
+     0.358
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.519
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "volume",
+   "label": "Volume: share of team targets/carries x team's usual plays",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.45,
+    "gain_pct": -0.01,
+    "coef": [
+     0.033
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.56
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.03,
+    "gain_pct": 0.06,
+    "coef": [
+     -0.11
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.509
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "opp_pass_epa",
+   "label": "Opponent pass defense (EPA per dropback allowed)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.53,
+    "gain_pct": -0.13,
+    "coef": [
+     -0.044
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.393
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.03,
+    "gain_pct": 0.06,
+    "coef": [
+     0.157
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.557
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "opp_rush_epa",
+   "label": "Opponent run defense (EPA per carry allowed)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.45,
+    "gain_pct": -0.0,
+    "coef": [
+     0.005
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.48
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.12,
+    "gain_pct": -0.08,
+    "coef": [
+     -0.032
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.425
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "opp_hit_rate",
+   "label": "Opponent pass rush (QB hit/sack rate)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.41,
+    "gain_pct": 0.07,
+    "coef": [
+     -0.36
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.547
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 61.85,
+    "gain_pct": 0.35,
+    "coef": [
+     -0.548
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.585
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "implied",
+   "label": "Vegas implied team total",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 60.9,
+    "gain_pct": 0.9,
+    "coef": [
+     0.007
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.587
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 61.87,
+    "gain_pct": 0.32,
+    "coef": [
+     0.009
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.585
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "spread",
+   "label": "Point spread (game script: favored or not)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.34,
+    "gain_pct": 0.17,
+    "coef": [
+     0.002
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.567
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.06,
+    "gain_pct": 0.01,
+    "coef": [
+     0.002
+    ],
+    "lean_n": 109,
+    "lean_hit": 0.532
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "wind15",
+   "label": "Wind 15+ mph outdoors",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 60.55,
+    "gain_pct": 1.46,
+    "coef": [
+     -0.156
+    ],
+    "lean_n": 371,
+    "lean_hit": 0.536
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.13,
+    "gain_pct": -0.09,
+    "coef": [
+     -0.154
+    ],
+    "lean_n": 261,
+    "lean_hit": 0.498
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "is_home",
+   "label": "Home game",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.27,
+    "gain_pct": 0.3,
+    "coef": [
+     0.02
+    ],
+    "lean_n": 292,
+    "lean_hit": 0.538
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 61.64,
+    "gain_pct": 0.69,
+    "coef": [
+     0.036
+    ],
+    "lean_n": 181,
+    "lean_hit": 0.547
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "team_plays",
+   "label": "Team pace (plays per game)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.11,
+    "gain_pct": 0.56,
+    "coef": [
+     -0.011
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.533
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 61.69,
+    "gain_pct": 0.62,
+    "coef": [
+     -0.01
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.557
+   }
+  }
+ ],
+ "chosen": [
+  {
+   "stat": "receiving_yards",
+   "fold": "A",
+   "features": [
+    "volume",
+    "opp_pos"
+   ],
+   "n": 1469,
+   "mae_plain": 24.88,
+   "mae_with": 24.79,
+   "gain_pct": 0.34,
+   "coef": [
+    0.616,
+    0.213
+   ],
+   "lean_n": 588,
+   "lean_hit": 0.583
+  },
+  {
+   "stat": "receiving_yards",
+   "fold": "B",
+   "features": [
+    "volume",
+    "opp_pos"
+   ],
+   "n": 1106,
+   "mae_plain": 26.38,
+   "mae_with": 26.22,
+   "gain_pct": 0.6,
+   "coef": [
+    0.891,
+    0.13
+   ],
+   "lean_n": 444,
+   "lean_hit": 0.572
+  },
+  {
+   "stat": "receptions",
+   "fold": "A",
+   "features": [
+    "opp_pos",
+    "volume",
+    "adot"
+   ],
+   "n": 1470,
+   "mae_plain": 1.74,
+   "mae_with": 1.73,
+   "gain_pct": 0.18,
+   "coef": [
+    0.119,
+    0.542,
+    0.01
+   ],
+   "lean_n": 588,
+   "lean_hit": 0.548
+  },
+  {
+   "stat": "receptions",
+   "fold": "B",
+   "features": [
+    "opp_pos",
+    "volume",
+    "adot"
+   ],
+   "n": 1065,
+   "mae_plain": 1.78,
+   "mae_with": 1.76,
+   "gain_pct": 0.99,
+   "coef": [
+    0.141,
+    0.536,
+    0.006
+   ],
+   "lean_n": 426,
+   "lean_hit": 0.594
+  },
+  {
+   "stat": "rushing_yards",
+   "fold": "A",
+   "features": [
+    "spread",
+    "opp_pass_epa"
+   ],
+   "n": 634,
+   "mae_plain": 25.83,
+   "mae_with": 25.6,
+   "gain_pct": 0.89,
+   "coef": [
+    0.01,
+    0.247
+   ],
+   "lean_n": 254,
+   "lean_hit": 0.571
+  },
+  {
+   "stat": "rushing_yards",
+   "fold": "B",
+   "features": [
+    "spread",
+    "opp_pass_epa"
+   ],
+   "n": 410,
+   "mae_plain": 26.49,
+   "mae_with": 26.16,
+   "gain_pct": 1.26,
+   "coef": [
+    0.007,
+    0.342
+   ],
+   "lean_n": 164,
+   "lean_hit": 0.579
+  },
+  {
+   "stat": "passing_yards",
+   "fold": "A",
+   "features": [
+    "implied",
+    "team_plays",
+    "is_home",
+    "opp_hit_rate"
+   ],
+   "n": 371,
+   "mae_plain": 61.45,
+   "mae_with": 60.35,
+   "gain_pct": 1.79,
+   "coef": [
+    0.007,
+    -0.012,
+    0.01,
+    -0.173
+   ],
+   "lean_n": 150,
+   "lean_hit": 0.587
+  },
+  {
+   "stat": "passing_yards",
+   "fold": "B",
+   "features": [
+    "implied",
+    "team_plays",
+    "is_home",
+    "opp_hit_rate"
+   ],
+   "n": 261,
+   "mae_plain": 62.07,
+   "mae_with": 61.12,
+   "gain_pct": 1.54,
+   "coef": [
+    0.009,
+    -0.011,
+    0.023,
+    -0.333
+   ],
+   "lean_n": 106,
+   "lean_hit": 0.632
+  }
+ ]
+}

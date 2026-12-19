@@ -76,3 +76,5 @@ ul.points .ic { font-weight: 800; width: 16px; flex: none; }
 ul.points li.pro .ic { color: var(--good); }
 ul.points li.con .ic { color: var(--bad); }
 details summary { color: var(--ink); }
+.scroll { overflow-x: auto; }
+.scroll table td:first-child { min-width: 9em; }

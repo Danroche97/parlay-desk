@@ -108,9 +108,95 @@ HALF_LIFE = 6  # games; tested in pipeline/research.py: shorter "hot hand" weigh
 CALIB = {"receptions": (0.80, 1.2), "receiving_yards": (0.84, 1.4), "rushing_yards": (0.90, 1.2), "passing_yards": (1.0, 1.0)}
 
 
-def project(players, pid, stat, opp, pos, S, bump=None):
+MODEL_PATH = os.path.join(sources.ROOT, "data", "prop-model.json")
+MODEL = json.load(open(MODEL_PATH)) if os.path.exists(MODEL_PATH) else {}
+# plain-English names for the "why" text
+FEAT_TEXT = {
+    "volume": "his usual share of the team's targets/carries x how often the team throws/runs",
+    "opp_pos": "what the defense allows to his position",
+    "adot": "how far downfield he's targeted",
+    "spread": "game script (favorites run more)",
+    "opp_pass_epa": "the opponent's pass defense",
+    "implied": "the team's Vegas implied points",
+    "team_plays": "team pace",
+    "is_home": "home field",
+    "opp_hit_rate": "the opponent's pass rush",
+}
+
+
+def context(S):
+    """Team volume and opponent defense going into next week, same math as prop_research."""
+    import prop_research as R
+    if not len(S.p):
+        return {}
+    off, dfn = R.team_weeks(S.p)
+    nxt = int(S.p.week.max()) + 1
+    ctx = {"off": {}, "def": {}, "weekly": off}
+    for t, x in off.groupby("team"):
+        x = x.set_index("week").sort_index()
+        ctx["off"][t] = {c: R.prior(x[c], [nxt])[0] for c in ("tm_db", "tm_car", "tm_plays")}
+    league = {c: dfn.groupby("week")[c].mean().mean() for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate")}
+    for t, x in dfn.groupby("team"):
+        x = x.set_index("week").sort_index()
+        ctx["def"][t] = {c: R.prior(x[c], [nxt], hl=10)[0] - league[c] for c in league}
+    return ctx
+
+
+def _features(g, stat, ctx, team, opp, f_opp, game):
+    """The inputs prop_research tested, for one player going into this game."""
+    wk = ctx.get("weekly")
+    if wk is None:
+        return {}
+    h = g.merge(wk[["game_id", "team", "tm_db", "tm_car"]], on=["game_id", "team"], how="left")
+    wt = 0.5 ** ((len(h) - 1 - np.arange(len(h))) / HALF_LIFE)
+    W = lambda c: float((h[c].fillna(0).values * wt).sum() / wt.sum()) if c in h else 0.0
+    vol = ctx["off"].get(team, {})
+    dd = ctx["def"].get(opp, {})
+    L = game.get("lines") or {}
+    home = team == game["home"]
+    hs = L.get("home_spread") if home else L.get("away_spread")
+    spread = -hs if hs is not None else None  # + = this team favored
+    f = {"opp_pos": f_opp - 1, "is_home": int(home), "team_plays": vol.get("tm_plays"),
+         "opp_pass_epa": dd.get("def_pass_epa"), "opp_hit_rate": dd.get("def_hit_rate"), "spread": spread,
+         "implied": (L["total"] / 2 + spread / 2) if L.get("total") and spread is not None else None}
+    tgt_sh = W("targets") / max(1e-6, W("tm_db"))
+    if stat == "receiving_yards":
+        f["volume"] = tgt_sh * vol.get("tm_db", np.nan) * W("receiving_yards") / max(1e-6, W("targets"))
+    elif stat == "receptions":
+        f["volume"] = tgt_sh * vol.get("tm_db", np.nan) * W("receptions") / max(1e-6, W("targets"))
+    elif stat == "rushing_yards":
+        f["volume"] = W("carries") / max(1e-6, W("tm_car")) * vol.get("tm_car", np.nan) * W("rushing_yards") / max(1e-6, W("carries"))
+    if stat in ("receiving_yards", "receptions"):
+        f["adot"] = W("receiving_air_yards") / max(1e-6, W("targets"))
+    return f
+
+
+def _multiplier(stat, plain, feats):
+    """How much the tested metrics move the plain projection (capped at +-25%)."""
+    m = MODEL.get(stat)
+    if not m or plain <= 0:
+        return 1.0, None
+    x = []
+    for name in m["features"]:
+        v = feats.get(name)
+        if v is None or not np.isfinite(v):
+            return 1.0, None
+        x.append(float(np.log(max(v, 0.5) / max(plain, 0.5))) if name == "volume" else float(v))
+    mult = (m["a"] + sum(b * xi for b, xi in zip(m["b"], x))) / m["a0"]
+    mult = float(np.clip(mult, 0.75, 1.25))
+    # the input that moved it most, for the "why"
+    parts = [(abs(b * xi), FEAT_TEXT[n], b * xi) for n, b, xi in zip(m["features"], m["b"], x) if n != "implied"]
+    if "implied" in m["features"]:  # implied points are judged against a typical 22
+        i = m["features"].index("implied")
+        parts.append((abs(m["b"][i] * (x[i] - 22)), FEAT_TEXT["implied"], m["b"][i] * (x[i] - 22)))
+    top = max(parts) if parts else None
+    return mult, top
+
+
+def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
     """Projection = half recent-weighted average, half (per-snap rate x snap share
-    over the last 2 games), then opponent and teammate adjustments."""
+    over the last 2 games), then the tested adjustments (data/prop-model.json,
+    from pipeline/prop_research.py) and teammates being out."""
     g = players[players.player_id == pid].sort_values("week")
     vals = g[stat].fillna(0).values.astype(float)
     if len(vals) < 3:
@@ -132,14 +218,18 @@ def project(players, pid, stat, opp, pos, S, bump=None):
             mean = 0.5 * avg + 0.5 * rate * recent
             if abs(recent - sn.offense_pct.mean()) >= 0.1:
                 why.append(f"snap share {recent:.0%} last 2 games vs {sn.offense_pct.mean():.0%} season")
-    # opponent: yards allowed to the position vs league, pulled halfway to average
-    if stat != "receptions":
-        pl = players
-        allowed = pl[pl.position == pos].groupby(["opponent_team", "game_id"])[stat].sum().groupby("opponent_team").mean()
-        if opp in allowed.index and allowed.mean() > 0:
-            f = 1 + 0.5 * (allowed[opp] / allowed.mean() - 1)
-            mean *= f
-            why.append(f"{opp} allows {allowed[opp]:.0f} {pos} {stat.replace('_', ' ')}/game vs {allowed.mean():.0f} avg (x{f:.2f})")
+    # opponent: what it allows to the position vs league
+    allowed = players[players.position == pos].groupby(["opponent_team", "game_id"])[stat].sum().groupby("opponent_team").mean()
+    f_opp = float(allowed[opp] / allowed.mean()) if opp in allowed.index and allowed.mean() > 0 else 1.0
+    feats = _features(g, stat, ctx, players[players.player_id == pid].team.iloc[-1], opp, f_opp, game) if ctx and game else {}
+    mult, top = _multiplier(stat, mean, feats)
+    if top is None and stat != "receptions":  # no tested model available: the old halfway opponent nudge
+        mult = 1 + 0.5 * (f_opp - 1)
+    mean *= mult
+    if abs(mult - 1) >= 0.03:
+        why.append(f"{'+' if mult > 1 else '-'}{abs(mult - 1):.0%} from matchup and usage" + (f", mostly {top[1]}" if top else ""))
+    if abs(f_opp - 1) >= 0.15:
+        why.append(f"{opp} allows {allowed[opp]:.1f} {stat.replace('_', ' ')} per game to {pos}s vs {allowed.mean():.1f} average")
     if bump is not None:
         mean = 0.5 * mean + 0.5 * bump[0]
         why.append(bump[1])
@@ -153,6 +243,7 @@ def build(games, players, S, week, sd_total):
     data, status = fetch(games)
     if not data:
         return [], status
+    ctx = context(S)
     legs = []
     byid = {g["id"]: g for g in games}
     for gid, ev in (data.get("events") or {}).items():
@@ -177,7 +268,7 @@ def build(games, players, S, week, sd_total):
                 for m in n["mates"]:
                     if _norm(m["name"]) == _norm(who) and stat in m:
                         bump = (m[stat][1], f"Without {n['out']} ({n['games_missed']} games): {m[stat][1]} vs {m[stat][0]} with him")
-            pr = project(players, pid, stat, opp, pos, S, bump)
+            pr = project(players, pid, stat, opp, pos, S, bump, ctx, g)
             if not pr:
                 continue
             mean, sd, why = pr
