@@ -126,6 +126,16 @@ FEAT_TEXT = {
 }
 
 
+FACTORS_PATH = os.path.join(sources.ROOT, "data", "factors-research.json")
+RETURNING = (json.load(open(FACTORS_PATH)).get("apply") or {}).get("returning_2plus") if os.path.exists(FACTORS_PATH) else None
+
+
+def missed_games(players, g, team):
+    """Team games since his last game (byes don't count): he's coming back if this is 1+."""
+    weeks = set(players[players.team == team].week.unique())
+    return sum(1 for w in weeks if w > g.week.max())
+
+
 QB_PATH = os.path.join(sources.ROOT, "data", "qb-research.json")
 QB_APPLY = (json.load(open(QB_PATH)).get("apply") or {}) if os.path.exists(QB_PATH) else {}
 
@@ -281,6 +291,11 @@ def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
     if abs(f_opp - 1) >= 0.15:
         why.append(f"{opp} allows {allowed[opp]:.1f} {stat.replace('_', ' ')} per game to {pos}s vs {allowed.mean():.1f} average")
     team = players[players.player_id == pid].team.iloc[-1]
+    missed = missed_games(players, g, team)
+    if RETURNING and missed >= 2:
+        mean *= RETURNING["factor"]
+        why.append(f"back after missing {missed} games: players returning from 2+ missed games have beaten their usual number only "
+                   f"{RETURNING['over_rate']:.0%} of the time since 2016 (-{1 - RETURNING['factor']:.0%} here)")
     rk = (ctx or {}).get("ranks", {})
     if stat == "rushing_yards" and pos == "RB" and team in rk and opp in rk:
         why.append(f"run blocking: {team} line ranks {rk[team]['line']} of 32 in line yards per run; {opp} run defense ranks {rk[opp]['run_d']} (1 = stingiest)")
@@ -292,7 +307,7 @@ def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
         mean = 0.5 * mean + 0.5 * bump[0]
         why.append(bump[1])
     c, k = CALIB.get(stat, (0.9, 1.3))
-    return mean * c, sd * k, why
+    return mean * c, sd * k, why, missed
 
 
 # A line this far from his projection means the books expect a different role than his
@@ -353,7 +368,7 @@ def build(games, players, S, week, sd_total):
             pr = project(players, pid, stat, opp, pos, S, bump, ctx, g)
             if not pr:
                 continue
-            mean, sd, why = pr
+            mean, sd, why, missed = pr
             p_over_mkt = no_vig(o["over"], o["under"])[0]
             p_over = 1 - norm_cdf((point - mean) / sd)
             role = role_change(stat, mean, point, g, team, pos)
@@ -365,7 +380,7 @@ def build(games, players, S, week, sd_total):
                 snap_note = {"before": sl[0], "now": sl[1]} if sl and sl[2] >= 4 and abs(sl[1] - sl[0]) >= 0.1 else None
                 legs.append({"game": f"{g['away']} @ {g['home']}", "game_id": gid, "day": g["day"], "kind": "prop",
                              "player": who, "team": team, "proj": round(mean, 1), "line": point, "snap_note": snap_note,
-                             "role_change": role, "stat": stat,
+                             "role_change": role, "stat": stat, "missed": missed,
                              "label": f"{who} {side} {point:g} {label}", "odds": float(odds), "book": o["book"],
                              "eligible": odds >= -150, "p_market": round(pm, 4), "p_model": round(pmod, 4),
                              "p": round(p, 4), "agree": pmod >= 0.5,

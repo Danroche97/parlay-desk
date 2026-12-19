@@ -429,7 +429,7 @@ def main():
         }
 
         div = bool(row is not None and row.div_game == 1)
-        history = trends.notes_for(L, wx, roof, div, sit)
+        history = trends.notes_for(L, wx, roof, div, sit, home=home, away=away, hour_et=kick_et.hour)
 
         def hist_tag(kind, label):
             """Does a durable situational trend back this bet or argue against it?"""
@@ -444,6 +444,9 @@ def main():
                     return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: "
                             f"{'unders' if h['lean'] == 'under' else 'overs'} {round(100 * (1 - h['rate'] if h['lean'] == 'under' else h['rate']))}% in spots like this"
                             + (" (another trend points the other way)" if others else "")}
+                if kind == "spread" and h["key"] == "west_early":
+                    agree = label.split(" ")[0] == away
+                    return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: West Coast teams cover {round(100 * h['rate'])}% at 1 PM ET games"}
                 if kind == "spread" and h["key"].startswith("fav_"):
                     is_fav = line_num(label.split(" ")[-1]) is not None and line_num(label.split(" ")[-1]) < 0
                     agree = is_fav == (h["lean"] == "for")

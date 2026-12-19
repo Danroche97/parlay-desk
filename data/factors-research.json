@@ -1,0 +1,700 @@
+{
+ "games": [
+  {
+   "situation": "Short rest vs rested opponent (3+ fewer days)",
+   "bet": "cover",
+   "all": {
+    "n": 461,
+    "rate": 0.49
+   },
+   "2010-17": {
+    "n": 216,
+    "rate": 0.505
+   },
+   "2018-25": {
+    "n": 245,
+    "rate": 0.478
+   },
+   "edge": false
+  },
+  {
+   "situation": "Coming off a bye vs non-bye opponent",
+   "bet": "cover",
+   "all": {
+    "n": 425,
+    "rate": 0.494
+   },
+   "2010-17": {
+    "n": 218,
+    "rate": 0.518
+   },
+   "2018-25": {
+    "n": 207,
+    "rate": 0.469
+   },
+   "edge": false
+  },
+  {
+   "situation": "Facing a team coming off a bye",
+   "bet": "cover",
+   "all": {
+    "n": 425,
+    "rate": 0.506
+   },
+   "2010-17": {
+    "n": 218,
+    "rate": 0.482
+   },
+   "2018-25": {
+    "n": 207,
+    "rate": 0.531
+   },
+   "edge": false
+  },
+  {
+   "situation": "Rest edge of 2+ days (no byes)",
+   "bet": "cover",
+   "all": {
+    "n": 493,
+    "rate": 0.507
+   },
+   "2010-17": {
+    "n": 223,
+    "rate": 0.498
+   },
+   "2018-25": {
+    "n": 270,
+    "rate": 0.515
+   },
+   "edge": false
+  },
+  {
+   "situation": "Division game, underdog",
+   "bet": "cover",
+   "all": {
+    "n": 1499,
+    "rate": 0.515
+   },
+   "2010-17": {
+    "n": 745,
+    "rate": 0.499
+   },
+   "2018-25": {
+    "n": 754,
+    "rate": 0.531
+   },
+   "edge": false
+  },
+  {
+   "situation": "Division rematch, lost the first meeting",
+   "bet": "cover",
+   "all": {
+    "n": 782,
+    "rate": 0.5
+   },
+   "2010-17": {
+    "n": 406,
+    "rate": 0.5
+   },
+   "2018-25": {
+    "n": 376,
+    "rate": 0.5
+   },
+   "edge": false
+  },
+  {
+   "situation": "West Coast team at an East Coast 1 PM game",
+   "bet": "cover",
+   "all": {
+    "n": 176,
+    "rate": 0.562
+   },
+   "2010-17": {
+    "n": 74,
+    "rate": 0.527
+   },
+   "2018-25": {
+    "n": 102,
+    "rate": 0.588
+   },
+   "edge": true
+  },
+  {
+   "situation": "East Coast team at a West Coast night game",
+   "bet": "cover",
+   "all": {
+    "n": 50,
+    "rate": 0.46
+   },
+   "2010-17": {
+    "n": 15,
+    "rate": 0.4
+   },
+   "2018-25": {
+    "n": 35,
+    "rate": 0.486
+   },
+   "edge": false
+  },
+  {
+   "situation": "After losing by 20+",
+   "bet": "cover",
+   "all": {
+    "n": 740,
+    "rate": 0.526
+   },
+   "2010-17": {
+    "n": 379,
+    "rate": 0.533
+   },
+   "2018-25": {
+    "n": 361,
+    "rate": 0.518
+   },
+   "edge": false
+  },
+  {
+   "situation": "After winning by 20+",
+   "bet": "cover",
+   "all": {
+    "n": 738,
+    "rate": 0.484
+   },
+   "2010-17": {
+    "n": 378,
+    "rate": 0.476
+   },
+   "2018-25": {
+    "n": 360,
+    "rate": 0.492
+   },
+   "edge": false
+  },
+  {
+   "situation": "Third straight road game",
+   "bet": "cover",
+   "all": {
+    "n": 62,
+    "rate": 0.435
+   },
+   "2010-17": {
+    "n": 37,
+    "rate": 0.432
+   },
+   "2018-25": {
+    "n": 25,
+    "rate": 0.44
+   },
+   "edge": false
+  },
+  {
+   "situation": "Home underdog",
+   "bet": "cover",
+   "all": {
+    "n": 1476,
+    "rate": 0.504
+   },
+   "2010-17": {
+    "n": 670,
+    "rate": 0.499
+   },
+   "2018-25": {
+    "n": 806,
+    "rate": 0.509
+   },
+   "edge": false
+  },
+  {
+   "situation": "Denver at home (altitude)",
+   "bet": "cover",
+   "all": {
+    "n": 127,
+    "rate": 0.496
+   },
+   "2010-17": {
+    "n": 61,
+    "rate": 0.475
+   },
+   "2018-25": {
+    "n": 66,
+    "rate": 0.515
+   },
+   "edge": false
+  },
+  {
+   "situation": "Thursday games",
+   "bet": "over",
+   "all": {
+    "n": 266,
+    "rate": 0.508
+   },
+   "2010-17": {
+    "n": 122,
+    "rate": 0.5
+   },
+   "2018-25": {
+    "n": 144,
+    "rate": 0.514
+   },
+   "edge": false
+  },
+  {
+   "situation": "Night games (8 PM ET or later)",
+   "bet": "over",
+   "all": {
+    "n": 799,
+    "rate": 0.474
+   },
+   "2010-17": {
+    "n": 379,
+    "rate": 0.515
+   },
+   "2018-25": {
+    "n": 420,
+    "rate": 0.438
+   },
+   "edge": false
+  },
+  {
+   "situation": "Division games",
+   "bet": "over",
+   "all": {
+    "n": 1520,
+    "rate": 0.478
+   },
+   "2010-17": {
+    "n": 760,
+    "rate": 0.463
+   },
+   "2018-25": {
+    "n": 760,
+    "rate": 0.492
+   },
+   "edge": false
+  },
+  {
+   "situation": "Either team off a bye",
+   "bet": "over",
+   "all": {
+    "n": 470,
+    "rate": 0.483
+   },
+   "2010-17": {
+    "n": 240,
+    "rate": 0.483
+   },
+   "2018-25": {
+    "n": 230,
+    "rate": 0.483
+   },
+   "edge": false
+  },
+  {
+   "situation": "Both teams on short rest",
+   "bet": "over",
+   "all": {
+    "n": 240,
+    "rate": 0.496
+   },
+   "2010-17": {
+    "n": 111,
+    "rate": 0.477
+   },
+   "2018-25": {
+    "n": 129,
+    "rate": 0.512
+   },
+   "edge": false
+  },
+  {
+   "situation": "Late season (week 15+)",
+   "bet": "over",
+   "all": {
+    "n": 837,
+    "rate": 0.496
+   },
+   "2010-17": {
+    "n": 378,
+    "rate": 0.46
+   },
+   "2018-25": {
+    "n": 459,
+    "rate": 0.525
+   },
+   "edge": false
+  }
+ ],
+ "props": [
+  {
+   "group": "Back after missing 1 game",
+   "2016-19": {
+    "n": 229,
+    "over": 0.397,
+    "rel": 0.834
+   },
+   "2020-23": {
+    "n": 315,
+    "over": 0.422,
+    "rel": 0.809
+   },
+   "2024-26": {
+    "n": 156,
+    "over": 0.481,
+    "rel": 0.946
+   },
+   "all": {
+    "n": 700,
+    "over": 0.43,
+    "rel": 0.829
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "Back after missing 2-3 games",
+   "2016-19": {
+    "n": 130,
+    "over": 0.385,
+    "rel": 0.712
+   },
+   "2020-23": {
+    "n": 162,
+    "over": 0.364,
+    "rel": 0.809
+   },
+   "2024-26": {
+    "n": 101,
+    "over": 0.307,
+    "rel": 0.764
+   },
+   "all": {
+    "n": 393,
+    "over": 0.354,
+    "rel": 0.786
+   },
+   "edge": true,
+   "lean": true,
+   "used": true
+  },
+  {
+   "group": "Back after missing 4+ games",
+   "2016-19": {
+    "n": 38,
+    "over": 0.316,
+    "rel": 0.608
+   },
+   "2020-23": {
+    "n": 84,
+    "over": 0.333,
+    "rel": 0.738
+   },
+   "2024-26": {
+    "n": 39,
+    "over": 0.41,
+    "rel": 0.79
+   },
+   "all": {
+    "n": 161,
+    "over": 0.354,
+    "rel": 0.735
+   },
+   "edge": false,
+   "lean": false,
+   "used": true
+  },
+  {
+   "group": "Short rest (Thursday after Sunday)",
+   "2016-19": {
+    "n": 538,
+    "over": 0.53,
+    "rel": 1.079
+   },
+   "2020-23": {
+    "n": 565,
+    "over": 0.506,
+    "rel": 1.004
+   },
+   "2024-26": {
+    "n": 469,
+    "over": 0.51,
+    "rel": 1.016
+   },
+   "all": {
+    "n": 1572,
+    "over": 0.515,
+    "rel": 1.027
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "Off a bye",
+   "2016-19": {
+    "n": 672,
+    "over": 0.473,
+    "rel": 0.945
+   },
+   "2020-23": {
+    "n": 696,
+    "over": 0.463,
+    "rel": 0.947
+   },
+   "2024-26": {
+    "n": 482,
+    "over": 0.523,
+    "rel": 1.041
+   },
+   "all": {
+    "n": 1850,
+    "over": 0.483,
+    "rel": 0.971
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "Night game",
+   "2016-19": {
+    "n": 1755,
+    "over": 0.501,
+    "rel": 1.002
+   },
+   "2020-23": {
+    "n": 1929,
+    "over": 0.474,
+    "rel": 0.952
+   },
+   "2024-26": {
+    "n": 1392,
+    "over": 0.506,
+    "rel": 1.009
+   },
+   "all": {
+    "n": 5076,
+    "over": 0.492,
+    "rel": 0.983
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "Rookie, weeks 4-9",
+   "2016-19": {
+    "n": 355,
+    "over": 0.459,
+    "rel": 0.945
+   },
+   "2020-23": {
+    "n": 353,
+    "over": 0.504,
+    "rel": 1.002
+   },
+   "2024-26": {
+    "n": 235,
+    "over": 0.481,
+    "rel": 0.97
+   },
+   "all": {
+    "n": 943,
+    "over": 0.476,
+    "rel": 0.968
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "Rookie, weeks 10+",
+   "2016-19": {
+    "n": 643,
+    "over": 0.537,
+    "rel": 1.101
+   },
+   "2020-23": {
+    "n": 697,
+    "over": 0.535,
+    "rel": 1.086
+   },
+   "2024-26": {
+    "n": 407,
+    "over": 0.521,
+    "rel": 1.045
+   },
+   "all": {
+    "n": 1747,
+    "over": 0.534,
+    "rel": 1.083
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "Age 30+, weeks 12+",
+   "2016-19": {
+    "n": 703,
+    "over": 0.481,
+    "rel": 0.973
+   },
+   "2020-23": {
+    "n": 657,
+    "over": 0.484,
+    "rel": 0.984
+   },
+   "2024-26": {
+    "n": 443,
+    "over": 0.492,
+    "rel": 0.981
+   },
+   "all": {
+    "n": 1803,
+    "over": 0.483,
+    "rel": 0.977
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "RB age 28+",
+   "2016-19": {
+    "n": 394,
+    "over": 0.452,
+    "rel": 0.909
+   },
+   "2020-23": {
+    "n": 327,
+    "over": 0.505,
+    "rel": 1.005
+   },
+   "2024-26": {
+    "n": 291,
+    "over": 0.474,
+    "rel": 0.949
+   },
+   "all": {
+    "n": 1012,
+    "over": 0.474,
+    "rel": 0.953
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "RB age 28+, weeks 12+",
+   "2016-19": {
+    "n": 181,
+    "over": 0.442,
+    "rel": 0.91
+   },
+   "2020-23": {
+    "n": 165,
+    "over": 0.503,
+    "rel": 1.004
+   },
+   "2024-26": {
+    "n": 128,
+    "over": 0.508,
+    "rel": 1.007
+   },
+   "all": {
+    "n": 474,
+    "over": 0.481,
+    "rel": 0.949
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "WR age 30+",
+   "2016-19": {
+    "n": 521,
+    "over": 0.537,
+    "rel": 1.072
+   },
+   "2020-23": {
+    "n": 494,
+    "over": 0.482,
+    "rel": 0.954
+   },
+   "2024-26": {
+    "n": 367,
+    "over": 0.48,
+    "rel": 0.935
+   },
+   "all": {
+    "n": 1382,
+    "over": 0.501,
+    "rel": 1.0
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "QB age 35+",
+   "2016-19": {
+    "n": 260,
+    "over": 0.485,
+    "rel": 0.986
+   },
+   "2020-23": {
+    "n": 218,
+    "over": 0.514,
+    "rel": 1.009
+   },
+   "2024-26": {
+    "n": 143,
+    "over": 0.455,
+    "rel": 0.95
+   },
+   "all": {
+    "n": 621,
+    "over": 0.491,
+    "rel": 0.986
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "Age 24 or younger",
+   "2016-19": {
+    "n": 1914,
+    "over": 0.492,
+    "rel": 0.982
+   },
+   "2020-23": {
+    "n": 2202,
+    "over": 0.51,
+    "rel": 1.015
+   },
+   "2024-26": {
+    "n": 1206,
+    "over": 0.516,
+    "rel": 1.026
+   },
+   "all": {
+    "n": 5322,
+    "over": 0.505,
+    "rel": 1.006
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  }
+ ],
+ "apply": {
+  "returning_2plus": {
+   "factor": 0.777,
+   "over_rate": 0.354,
+   "n": 554
+  }
+ }
+}

@@ -64,6 +64,8 @@ def situations(games, through_season):
     g["fav_cover"] = np.where(g.fav_home, g.result > g.spread_line, g.result < g.spread_line).astype(float)
     g["fav_cover"] = g.fav_cover.where(g.result != g.spread_line)
     g["home_cover"] = (g.result > g.spread_line).astype(float).where(g.result != g.spread_line)
+    g["away_cover"] = (1 - g.home_cover).where(g.home_cover.notna())
+    west, east = {"SF", "LA", "LAR", "LAC", "SD", "LV", "OAK", "SEA"}, {"NE", "NYJ", "NYG", "BUF", "MIA", "PHI", "PIT", "BAL", "WAS", "CLE", "CIN", "DET", "ATL", "CAR", "TB", "JAX", "IND"}
     outdoor = g.roof.isin(["outdoors", "open"])
     defs = [
         ("wind_0_9", "over", "Outdoor, wind under 10 mph", outdoor & (g.wind < 10)),
@@ -83,6 +85,8 @@ def situations(games, through_season):
         ("fav_7_10", "fav_cover", "Favorites of 7.5-10", (g["size"] > 7) & (g["size"] <= 10)),
         ("fav_10", "fav_cover", "Favorites of 10.5+", g["size"] > 10),
         ("home", "home_cover", "Home teams", g.location != "Neutral"),
+        ("west_early", "away_cover", "West Coast team at an East Coast 1 PM game",
+         g.away_team.isin(west) & g.home_team.isin(east) & (g.gametime.astype(str).str.startswith("13:")) & (g.location != "Neutral")),
     ]
     out = {}
     for key, col, label, mask in defs:
@@ -128,7 +132,11 @@ def persistence(games, through_season):
     return res
 
 
-def notes_for(game_lines, wx, roof, div_game, sit):
+WEST = {"SF", "LA", "LAC", "LV", "SEA"}
+EAST = {"NE", "NYJ", "NYG", "BUF", "MIA", "PHI", "PIT", "BAL", "WAS", "WSH", "CLE", "CIN", "DET", "ATL", "CAR", "TB", "JAX", "IND"}
+
+
+def notes_for(game_lines, wx, roof, div_game, sit, home=None, away=None, hour_et=None):
     """'History says' notes that apply to one upcoming game."""
     out = []
     def add(key, text):
@@ -157,4 +165,6 @@ def notes_for(game_lines, wx, roof, div_game, sit):
         size = abs(hs)
         k = "fav_0_3" if size <= 3 else "fav_3_7" if size <= 7 else "fav_7_10" if size <= 10 else "fav_10"
         add(k, "Favorites of this size have covered {r}% since 2010 ({n} games), so the underdog covered {u}%.")
+    if away in WEST and home in EAST and hour_et == 13:
+        add("west_early", f"West Coast team ({away}) at a 1 PM ET game: since 2010 they've covered " + "{r}% ({n} games; {e}% in 2010-17, {rc}% since). The body-clock worry looks overpriced.")
     return out

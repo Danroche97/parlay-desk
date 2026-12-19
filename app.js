@@ -7,13 +7,14 @@ const pct = p => `${Math.round(p * 100)}%`;
 const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
-let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null, PICKEM = null;
+let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null, PICKEM = null, FACTORS = null;
 const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Saturday', 'Sunday', 'Monday'], kind: 'all', hideAvoid: true};
 const save = () => localStorage.setItem('pd-filters2', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
   [SLATE, RECORD, RESEARCH, TRENDS, PROPRES, PICKEM] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json'), get('data/prop-research.json'), get('data/pickem-params.json')]);
+  FACTORS = await get('data/factors-research.json');
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
   // Weeks with Saturday games put them in the parlay: switch Saturday on once per week.
   const wk = `${SLATE.season}-${SLATE.week}`;
@@ -254,17 +255,35 @@ function viewLuck() {
     <p class="small">The usual advice is to fade lucky teams. Here they've covered more since 2020, but not in 2015-19, so it's on the watch list, not in the numbers.</p></div>`;
 }
 
+function factorsCard() {
+  const F = FACTORS;
+  if (!F) return '';
+  const tag = ok => ok ? '<span class="tag good">Edge</span>' : '<span class="tag neutral">No</span>';
+  const g = F.games.map(r => `<tr><td class="small">${esc(r.situation)}<br><span class="muted">${r.bet === 'over' ? 'over' : 'covers'}, ${r.all.n} games</span></td>
+    <td class="n">${pct(r.all.rate)}</td><td class="n">${pct(r['2010-17'].rate)}</td><td class="n">${pct(r['2018-25'].rate)}</td><td>${tag(r.edge)}</td></tr>`).join('');
+  const p = F.props.map(r => `<tr><td class="small">${esc(r.group)}<br><span class="muted">${r.all.n || 0} player games</span></td>
+    <td class="n">${r.all.over != null ? pct(r.all.over) : '–'}</td>${['2016-19', '2020-23', '2024-26'].map(e => `<td class="n">${r[e].over != null ? pct(r[e].over) : '–'}</td>`).join('')}
+    <td>${r.used ? '<span class="tag good">Used</span>' : r.lean ? '<span class="tag warn">Lean</span>' : '<span class="tag neutral">No</span>'}</td></tr>`).join('');
+  return `<div class="card"><h3 style="margin-top:0">Rest, byes, travel and more (game lines)</h3>
+    <div class="scroll"><table><tr><th></th><th class="n">Hit</th><th class="n">2010-17</th><th class="n">2018+</th><th></th></tr>${g}</table></div>
+    <p class="small muted">Same rule as above. Short rest, byes, rest edges, division dogs, revenge games, bounce-backs after blowouts, three straight road games, home dogs, Denver's altitude, Thursday and night totals: none clear the bar. The market prices them. Rest and travel also made my game model worse when I tried adding them.</p></div>
+  <div class="card"><h3 style="margin-top:0">Injuries, age, rookies, rest (player props)</h3>
+    <div class="scroll"><table><tr><th></th><th class="n">Over</th><th class="n">16-19</th><th class="n">20-23</th><th class="n">24-26</th><th></th></tr>${p}</table></div>
+    <p class="small muted">"Over" = how often he beat his usual number (a typical game is 50%), 2016-2026. An effect counts if it's 47% or less (or 53%+) in every era with 300+ games. Players back after missing 2+ games are the one that passes (the 2-3 and 4+ rows, about 35% together), so the props model trims them about 22%. Back from 1 missed game and rookies late in the season (they keep improving) lean, but not enough to use. Age, short weeks, byes and night games don't matter beyond what his recent games already show.</p></div>`;
+}
+
 function viewSituations() {
   const T = TRENDS;
   if (!T) return '';
   const rows = Object.values(T.situations);
   const p = T.persistence;
-  const lean = s => s.lean ? `<span class="tag good">${s.stat === 'over' ? (s.lean === 'under' ? 'Under' : 'Over') : (s.lean === 'against' ? 'Underdog' : 'Favorite')}</span>` : '<span class="tag neutral">No edge</span>';
+  const lean = s => s.lean ? `<span class="tag good">${s.stat === 'over' ? (s.lean === 'under' ? 'Under' : 'Over') : s.stat === 'away_cover' ? 'West team' : (s.lean === 'against' ? 'Underdog' : 'Favorite')}</span>` : '<span class="tag neutral">No edge</span>';
   return `<div class="card"><h3 style="margin-top:0">Situations vs the closing line, since 2010</h3>
     <table><tr><th></th><th class="n">Hit</th><th class="n">2010-17</th><th class="n">2018+</th><th></th></tr>
-    ${rows.map(s => `<tr><td class="small">${esc(s.label)}<br><span class="muted">${s.stat === 'over' ? 'over' : s.stat === 'fav_cover' ? 'favorite covers' : 'home covers'}, ${s.n} games</span></td>
+    ${rows.map(s => `<tr><td class="small">${esc(s.label)}<br><span class="muted">${s.stat === 'over' ? 'over' : s.stat === 'fav_cover' ? 'favorite covers' : s.stat === 'away_cover' ? 'West Coast team covers' : 'home covers'}, ${s.n} games</span></td>
       <td class="n">${pct(s.rate)}</td><td class="n">${pct(s.early)}</td><td class="n">${pct(s.recent)}</td><td>${lean(s)}</td></tr>`).join('')}</table>
-    <p class="small">An edge needs 53%+ (or 47% or less), 150+ games, and the same lean in both eras. Three pass: <b>moderate wind (10-14 mph) favors the under</b>, <b>favorites of 7.5-10 don't cover enough</b>, and, barely, <b>totals of 38.5-41.5 lean over</b>. The size of the total otherwise doesn't matter: games with a 55 total score about 55 on average, and go over about half the time. Rankings aren't here because the total already prices them: across 2012-2025, games between top-ranked offenses or defenses didn't go over or under the line more than others.</p></div>
+    <p class="small">An edge needs 53%+ (or 47% or less), 150+ games, and the same lean in both eras. Four pass: <b>moderate wind (10-14 mph) favors the under</b>, <b>favorites of 7.5-10 don't cover enough</b>, <b>West Coast teams cover at 1 PM ET games</b> (the body-clock worry looks overpriced; only 175 games, and it was one of about 20 situations I tried, so some of that could be luck), and, barely, <b>totals of 38.5-41.5 lean over</b>. The size of the total otherwise doesn't matter: games with a 55 total score about 55 on average, and go over about half the time. Rankings aren't here because the total already prices them: across 2012-2025, games between top-ranked offenses or defenses didn't go over or under the line more than others.</p></div>
+  ${factorsCard()}
   <div class="card"><h3 style="margin-top:0">Do team betting streaks continue?</h3>
     <table><tr><th>Through Week 9</th><th class="n">Rest of season</th><th class="n">Games</th></tr>
     <tr><td class="small">Covered 65%+</td><td class="n">covered ${pct(p.cover.hot_then)}</td><td class="n">${p.cover.n_hot}</td></tr>
