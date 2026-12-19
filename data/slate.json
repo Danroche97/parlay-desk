@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-19T22:18+00:00",
+ "built": "2026-12-19T23:18+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 1724 prop bets, fetched 3h ago",
+ "props": "cached, 1724 prop bets, fetched 4h ago",
  "games": [
   {
    "id": "401873125",
@@ -45,9 +45,9 @@
    "venue": "Lincoln Financial Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 34.0,
-    "wind": 4.5,
-    "gusts": 9.4,
+    "temp": 33.8,
+    "wind": 4.3,
+    "gusts": 11.4,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -107,6 +107,13 @@
    "injuries": {
     "home": [
      {
+      "name": "Nolan Smith Jr.",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Elbow",
+      "role": ""
+     },
+     {
       "name": "Cole Payton",
       "pos": "QB",
       "status": "Out",
@@ -133,13 +140,6 @@
       "status": "Out",
       "detail": "Shoulder",
       "role": "11% of targets"
-     },
-     {
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Knee",
-      "role": "12% of targets"
      }
     ],
     "away": [
@@ -397,8 +397,8 @@
    "weather": {
     "temp": 31.1,
     "wind": 9.1,
-    "gusts": 23.9,
-    "precip_prob": 10,
+    "gusts": 24.2,
+    "precip_prob": 8,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -414,8 +414,8 @@
     "total": 56.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": -173.0,
-    "away_ml": 146.0,
+    "home_ml": -177.0,
+    "away_ml": 149.0,
     "open": {
      "home_spread": -3.5,
      "total": 51.5
@@ -724,7 +724,7 @@
     "temp": 41.6,
     "wind": 10.6,
     "gusts": 25.7,
-    "precip_prob": 31,
+    "precip_prob": 28,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2004,6 +2004,13 @@
     ],
     "away": [
      {
+      "name": "Tyler Loop",
+      "pos": "PK",
+      "status": "Questionable",
+      "detail": "Groin",
+      "role": ""
+     },
+     {
       "name": "Devontez Walker",
       "pos": "WR",
       "status": "Injured Reserve",
@@ -2029,13 +2036,6 @@
       "pos": "CB",
       "status": "Out",
       "detail": "Concussion",
-      "role": ""
-     },
-     {
-      "name": "Trey Hendrickson",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "detail": "Elbow",
       "role": ""
      }
     ]
@@ -2287,8 +2287,8 @@
     "total": 42.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -303.0,
-    "away_ml": 246.0,
+    "home_ml": -299.0,
+    "away_ml": 244.0,
     "open": {
      "home_spread": -3.5,
      "total": 45.5
@@ -2345,6 +2345,13 @@
    "injuries": {
     "home": [
      {
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "status": "Out",
+      "detail": "Ankle",
+      "role": "62% of carries"
+     },
+     {
       "name": "Justin Skule",
       "pos": "OT",
       "status": "Out",
@@ -2364,13 +2371,6 @@
       "status": "Out",
       "detail": "Ankle",
       "role": ""
-     },
-     {
-      "name": "Bucky Irving",
-      "pos": "RB",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": "62% of carries"
      }
     ],
     "away": [
@@ -2639,8 +2639,8 @@
     "total": 41.5,
     "over_odds": -112.0,
     "under_odds": -107.0,
-    "home_ml": -252.0,
-    "away_ml": 208.0,
+    "home_ml": -253.0,
+    "away_ml": 209.0,
     "open": {
      "home_spread": -3.5,
      "total": 46.5
@@ -3305,7 +3305,7 @@
     "temp": 67.2,
     "wind": 7.5,
     "gusts": 13.0,
-    "precip_prob": 39,
+    "precip_prob": 38,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -4005,8 +4005,8 @@
     "total": 45.5,
     "over_odds": -106.0,
     "under_odds": -113.0,
-    "home_ml": 243.0,
-    "away_ml": -298.0,
+    "home_ml": 242.0,
+    "away_ml": -297.0,
     "open": {
      "home_spread": 4.5,
      "total": 41.5
@@ -4687,8 +4687,8 @@
     "total": 44.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -199.0,
-    "away_ml": 166.0,
+    "home_ml": -201.0,
+    "away_ml": 169.0,
     "open": {
      "home_spread": 1.5,
      "total": 46.5
@@ -5029,8 +5029,8 @@
     "total": 37.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": -592.0,
-    "away_ml": 441.0,
+    "home_ml": -597.0,
+    "away_ml": 444.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
@@ -5393,11 +5393,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -592.0,
+   "odds": -597.0,
    "eligible": false,
-   "p_market": 0.8223,
+   "p_market": 0.8233,
    "p_model": 0.7216,
-   "p": 0.8173,
+   "p": 0.8182,
    "agree": true,
    "why": "Model win chance: KC 72%",
    "history": null,
@@ -5423,11 +5423,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "DEN ML",
-   "odds": -298.0,
+   "odds": -297.0,
    "eligible": false,
-   "p_market": 0.7197,
+   "p_market": 0.719,
    "p_model": 0.7268,
-   "p": 0.7201,
+   "p": 0.7194,
    "agree": true,
    "why": "Model win chance: DEN 73%",
    "history": null,
@@ -5453,11 +5453,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TB ML",
-   "odds": -303.0,
+   "odds": -299.0,
    "eligible": false,
-   "p_market": 0.7223,
+   "p_market": 0.7205,
    "p_model": 0.586,
-   "p": 0.7155,
+   "p": 0.7138,
    "agree": true,
    "why": "Model win chance: TB 59%",
    "history": null,
@@ -5483,11 +5483,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "WAS ML",
-   "odds": -252.0,
+   "odds": -253.0,
    "eligible": false,
-   "p_market": 0.688,
+   "p_market": 0.6889,
    "p_model": 0.6782,
-   "p": 0.6875,
+   "p": 0.6884,
    "agree": true,
    "why": "Model win chance: WAS 68%",
    "history": null,
@@ -6243,6 +6243,36 @@
    ]
   },
   {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "MIN ML",
+   "odds": -201.0,
+   "eligible": false,
+   "p_market": 0.6424,
+   "p_model": 0.52,
+   "p": 0.6363,
+   "agree": true,
+   "why": "Model win chance: MIN 52%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 64% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -4.5)."
+    },
+    {
+     "dir": "con",
+     "text": "MIN T.J. Hockenson is questionable (18% of targets). That hurts your side."
+    }
+   ]
+  },
+  {
    "game": "MIA @ GB",
    "game_id": "401873133",
    "day": "Sunday",
@@ -6281,36 +6311,6 @@
     {
      "dir": "con",
      "text": "His snap share is 40% the last 2 games vs 18% before."
-    }
-   ]
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "MIN ML",
-   "odds": -199.0,
-   "eligible": false,
-   "p_market": 0.639,
-   "p_model": 0.52,
-   "p": 0.6331,
-   "agree": true,
-   "why": "Model win chance: MIN 52%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 64% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -4.5)."
-    },
-    {
-     "dir": "con",
-     "text": "MIN T.J. Hockenson is questionable (18% of targets). That hurts your side."
     }
    ]
   },
@@ -6877,6 +6877,28 @@
    ]
   },
   {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "moneyline",
+   "label": "BUF ML",
+   "odds": -177.0,
+   "eligible": false,
+   "p_market": 0.6141,
+   "p_model": 0.5316,
+   "p": 0.6099,
+   "agree": true,
+   "why": "Model win chance: BUF 53%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 61% of the time."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -7101,28 +7123,6 @@
     {
      "dir": "con",
      "text": "His snap share is 59% the last 2 games vs 33% before."
-    }
-   ]
-  },
-  {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "moneyline",
-   "label": "BUF ML",
-   "odds": -173.0,
-   "eligible": false,
-   "p_market": 0.6092,
-   "p_model": 0.5316,
-   "p": 0.6053,
-   "agree": true,
-   "why": "Model win chance: BUF 53%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 61% of the time."
     }
    ]
   },
@@ -70305,28 +70305,6 @@
    ]
   },
   {
-   "game": "CHI @ BUF",
-   "game_id": "401873126",
-   "day": "Saturday",
-   "kind": "moneyline",
-   "label": "CHI ML",
-   "odds": 146.0,
-   "eligible": true,
-   "p_market": 0.3908,
-   "p_model": 0.4684,
-   "p": 0.3947,
-   "agree": false,
-   "why": "Model win chance: CHI 47%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 39% of the time."
-    }
-   ]
-  },
-  {
    "game": "IND @ TEN",
    "game_id": "401873131",
    "day": "Sunday",
@@ -70551,6 +70529,28 @@
     {
      "dir": "con",
      "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
+    }
+   ]
+  },
+  {
+   "game": "CHI @ BUF",
+   "game_id": "401873126",
+   "day": "Saturday",
+   "kind": "moneyline",
+   "label": "CHI ML",
+   "odds": 149.0,
+   "eligible": true,
+   "p_market": 0.3859,
+   "p_model": 0.4684,
+   "p": 0.3901,
+   "agree": false,
+   "why": "Model win chance: CHI 47%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 39% of the time."
     }
    ]
   },
@@ -71117,36 +71117,6 @@
    ]
   },
   {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "DET ML",
-   "odds": 166.0,
-   "eligible": true,
-   "p_market": 0.361,
-   "p_model": 0.48,
-   "p": 0.3669,
-   "agree": false,
-   "why": "Model win chance: DET 48%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 36% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -4.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "MIN T.J. Hockenson is questionable (18% of targets). That helps your side."
-    }
-   ]
-  },
-  {
    "game": "MIA @ GB",
    "game_id": "401873133",
    "day": "Sunday",
@@ -71185,6 +71155,36 @@
     {
      "dir": "pro",
      "text": "His snap share is 40% the last 2 games vs 18% before."
+    }
+   ]
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "DET ML",
+   "odds": 169.0,
+   "eligible": true,
+   "p_market": 0.3576,
+   "p_model": 0.48,
+   "p": 0.3637,
+   "agree": false,
+   "why": "Model win chance: DET 48%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 36% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -4.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "MIN T.J. Hockenson is questionable (18% of targets). That helps your side."
     }
    ]
   },
@@ -71929,11 +71929,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ATL ML",
-   "odds": 208.0,
+   "odds": 209.0,
    "eligible": true,
-   "p_market": 0.312,
+   "p_market": 0.3111,
    "p_model": 0.3218,
-   "p": 0.3125,
+   "p": 0.3116,
    "agree": false,
    "why": "Model win chance: ATL 32%",
    "history": null,
@@ -71959,11 +71959,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": 246.0,
+   "odds": 244.0,
    "eligible": true,
-   "p_market": 0.2777,
+   "p_market": 0.2795,
    "p_model": 0.414,
-   "p": 0.2845,
+   "p": 0.2862,
    "agree": false,
    "why": "Model win chance: NO 41%",
    "history": null,
@@ -71989,11 +71989,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "LV ML",
-   "odds": 243.0,
+   "odds": 242.0,
    "eligible": true,
-   "p_market": 0.2803,
+   "p_market": 0.281,
    "p_model": 0.2732,
-   "p": 0.2799,
+   "p": 0.2806,
    "agree": false,
    "why": "Model win chance: LV 27%",
    "history": null,
@@ -72019,11 +72019,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 441.0,
+   "odds": 444.0,
    "eligible": true,
-   "p_market": 0.1777,
+   "p_market": 0.1767,
    "p_model": 0.2784,
-   "p": 0.1827,
+   "p": 0.1818,
    "agree": false,
    "why": "Model win chance: NE 28%",
    "history": null,
