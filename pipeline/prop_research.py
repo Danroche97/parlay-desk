@@ -45,6 +45,12 @@ def team_weeks(pbp):
     d = pa.join(ru).reset_index()
     pr = p[p.db == 1].assign(pr=lambda x: x.qb_hit.fillna(0) + x.sack.fillna(0) > 0)
     d = d.merge(pr.groupby(["season", "week", "defteam"]).pr.mean().rename("def_hit_rate").reset_index())
+    # run blocking: adjusted line yards per designed run (see ol_research.py), for and against
+    import ol_research
+    ru = p[(p.play_type == "run") & (p.carry == 1) & p.yards_gained.notna()].assign(aly=lambda x: ol_research.aly(x.yards_gained))
+    d = d.merge(ru.groupby(["season", "week", "defteam"]).aly.mean().rename("def_aly").reset_index(), how="left")
+    d = d.merge(ru.groupby(["season", "week", "posteam"]).aly.mean().rename("off_aly").reset_index()
+                .rename(columns={"posteam": "defteam"}), how="left")
     return off.rename(columns={"posteam": "team", "dropbacks": "tm_db", "carries": "tm_car", "plays": "tm_plays"}), d.rename(columns={"defteam": "team"})
 
 
@@ -113,8 +119,8 @@ def build_rows():
         dv = {}
         for t, x in dfn.groupby("team"):
             x = x.set_index("week").sort_index()
-            dv[t] = {c: dict(zip(weeks, prior(x[c], weeks, hl=10))) for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate")}
-        league = {c: dfn.groupby("week")[c].mean().mean() for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate")}
+            dv[t] = {c: dict(zip(weeks, prior(x[c], weeks, hl=10))) for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate", "def_aly", "off_aly")}
+        league = {c: dfn.groupby("week")[c].mean().mean() for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate", "def_aly", "off_aly")}
 
         # yards allowed to each position, before each week
         allowed = {}
@@ -188,6 +194,9 @@ def build_rows():
                     row["opp_pass_epa"] = dd["def_pass_epa"] - league["def_pass_epa"]
                     row["opp_rush_epa"] = dd["def_rush_epa"] - league["def_rush_epa"]
                     row["opp_hit_rate"] = dd["def_hit_rate"] - league["def_hit_rate"]
+                    row["opp_run_aly"] = dd["def_aly"] - league["def_aly"]
+                    own = {c: dv.get(t, {}).get(c, {}).get(r.week, np.nan) for c in ("off_aly",)}
+                    row["own_line_aly"] = own["off_aly"] - league["off_aly"]
                     row["team_plays"] = vol["tm_plays"]
                     rows.append(row)
         print(season, len(rows))
@@ -197,9 +206,11 @@ def build_rows():
 # Each candidate is turned into a multiplier-style input: log(candidate / plain) for
 # alternative projections, raw value for context numbers.
 RATIO = ("volume", "routes")
-CONTEXT = ("opp_pos", "opp_pass_epa", "opp_rush_epa", "opp_hit_rate", "implied", "spread", "wind15", "is_home",
+CONTEXT = ("opp_run_aly", "own_line_aly", "opp_pos", "opp_pass_epa", "opp_rush_epa", "opp_hit_rate", "implied", "spread", "wind15", "is_home",
            "team_plays", "adot", "wopr", "tgt_trend")
 LABELS = {
+    "opp_run_aly": "Opponent run defense (line yards allowed per run)",
+    "own_line_aly": "His O-line's run blocking (line yards per run)",
     "opp_pos": "Opponent vs this position (what it allows per game)",
     "volume": "Volume: share of team targets/carries x team's usual plays",
     "routes": "Routes run: per-route production x recent route share (2024-25 only)",
@@ -273,7 +284,7 @@ def evaluate(df):
 CHOSEN = {
     "receiving_yards": ["volume", "opp_pos"],
     "receptions": ["opp_pos", "volume", "adot"],
-    "rushing_yards": ["spread", "opp_pass_epa"],
+    "rushing_yards": ["spread", "opp_pass_epa", "opp_run_aly", "own_line_aly"],
     "passing_yards": ["implied", "team_plays", "is_home", "opp_hit_rate"],
 }
 

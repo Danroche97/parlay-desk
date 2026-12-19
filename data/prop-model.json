@@ -30,13 +30,17 @@
  "rushing_yards": {
   "features": [
    "spread",
-   "opp_pass_epa"
+   "opp_pass_epa",
+   "opp_run_aly",
+   "own_line_aly"
   ],
   "a0": 0.9366,
-  "a": 0.9331,
+  "a": 0.9421,
   "b": [
-   0.00623,
-   0.4374
+   0.00697,
+   0.32447,
+   0.15879,
+   -0.10014
   ],
   "n": 1662
  },

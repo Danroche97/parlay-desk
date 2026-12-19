@@ -1,0 +1,406 @@
+{
+ "2016-19": {
+  "line (offense ALY)": {
+   "bottom20": {
+    "n": 399,
+    "rel": 1.078,
+    "over": 0.546
+   },
+   "top20": {
+    "n": 399,
+    "rel": 0.933,
+    "over": 0.469
+   }
+  },
+  "run defense (ALY allowed)": {
+   "bottom20": {
+    "n": 399,
+    "rel": 0.888,
+    "over": 0.424
+   },
+   "top20": {
+    "n": 399,
+    "rel": 1.14,
+    "over": 0.586
+   }
+  },
+  "matchup (both)": {
+   "bottom20": {
+    "n": 399,
+    "rel": 0.921,
+    "over": 0.454
+   },
+   "top20": {
+    "n": 399,
+    "rel": 0.958,
+    "over": 0.484
+   }
+  },
+  "line stuff rate": {
+   "bottom20": {
+    "n": 399,
+    "rel": 0.955,
+    "over": 0.474
+   },
+   "top20": {
+    "n": 399,
+    "rel": 1.041,
+    "over": 0.529
+   }
+  },
+  "defense stuff rate": {
+   "bottom20": {
+    "n": 399,
+    "rel": 1.114,
+    "over": 0.571
+   },
+   "top20": {
+    "n": 399,
+    "rel": 0.926,
+    "over": 0.449
+   }
+  },
+  "ol_out": {
+   "0 out": {
+    "n": 852,
+    "rel": 1.002,
+    "over": 0.501
+   },
+   "1 out": {
+    "n": 850,
+    "rel": 0.991,
+    "over": 0.498
+   },
+   "2+ out": {
+    "n": 289,
+    "rel": 1.017,
+    "over": 0.505
+   }
+  },
+  "ol_change": {
+   "healthier than usual": {
+    "n": 302,
+    "rel": 1.095,
+    "over": 0.533
+   },
+   "same": {
+    "n": 1370,
+    "rel": 0.978,
+    "over": 0.489
+   },
+   "1 more out than usual": {
+    "n": 270,
+    "rel": 1.078,
+    "over": 0.541
+   },
+   "2+ more out": {
+    "n": 49,
+    "rel": 0.905,
+    "over": 0.388
+   }
+  }
+ },
+ "2020-23": {
+  "line (offense ALY)": {
+   "bottom20": {
+    "n": 431,
+    "rel": 1.076,
+    "over": 0.538
+   },
+   "top20": {
+    "n": 432,
+    "rel": 0.915,
+    "over": 0.431
+   }
+  },
+  "run defense (ALY allowed)": {
+   "bottom20": {
+    "n": 432,
+    "rel": 0.861,
+    "over": 0.41
+   },
+   "top20": {
+    "n": 431,
+    "rel": 1.175,
+    "over": 0.608
+   }
+  },
+  "matchup (both)": {
+   "bottom20": {
+    "n": 431,
+    "rel": 0.919,
+    "over": 0.469
+   },
+   "top20": {
+    "n": 431,
+    "rel": 1.008,
+    "over": 0.508
+   }
+  },
+  "line stuff rate": {
+   "bottom20": {
+    "n": 431,
+    "rel": 0.974,
+    "over": 0.473
+   },
+   "top20": {
+    "n": 432,
+    "rel": 1.005,
+    "over": 0.505
+   }
+  },
+  "defense stuff rate": {
+   "bottom20": {
+    "n": 431,
+    "rel": 1.076,
+    "over": 0.555
+   },
+   "top20": {
+    "n": 432,
+    "rel": 0.942,
+    "over": 0.463
+   }
+  },
+  "ol_out": {
+   "0 out": {
+    "n": 754,
+    "rel": 1.02,
+    "over": 0.511
+   },
+   "1 out": {
+    "n": 905,
+    "rel": 0.975,
+    "over": 0.487
+   },
+   "2+ out": {
+    "n": 493,
+    "rel": 1.008,
+    "over": 0.509
+   }
+  },
+  "ol_change": {
+   "healthier than usual": {
+    "n": 330,
+    "rel": 1.01,
+    "over": 0.509
+   },
+   "same": {
+    "n": 1441,
+    "rel": 1.009,
+    "over": 0.505
+   },
+   "1 more out than usual": {
+    "n": 330,
+    "rel": 0.92,
+    "over": 0.464
+   },
+   "2+ more out": {
+    "n": 51,
+    "rel": 1.097,
+    "over": 0.569
+   }
+  }
+ },
+ "2024-26": {
+  "line (offense ALY)": {
+   "bottom20": {
+    "n": 292,
+    "rel": 1.007,
+    "over": 0.503
+   },
+   "top20": {
+    "n": 292,
+    "rel": 0.936,
+    "over": 0.462
+   }
+  },
+  "run defense (ALY allowed)": {
+   "bottom20": {
+    "n": 291,
+    "rel": 0.907,
+    "over": 0.457
+   },
+   "top20": {
+    "n": 291,
+    "rel": 1.039,
+    "over": 0.512
+   }
+  },
+  "matchup (both)": {
+   "bottom20": {
+    "n": 291,
+    "rel": 0.986,
+    "over": 0.491
+   },
+   "top20": {
+    "n": 291,
+    "rel": 1.022,
+    "over": 0.509
+   }
+  },
+  "line stuff rate": {
+   "bottom20": {
+    "n": 292,
+    "rel": 0.942,
+    "over": 0.476
+   },
+   "top20": {
+    "n": 291,
+    "rel": 1.011,
+    "over": 0.505
+   }
+  },
+  "defense stuff rate": {
+   "bottom20": {
+    "n": 291,
+    "rel": 1.064,
+    "over": 0.529
+   },
+   "top20": {
+    "n": 291,
+    "rel": 0.97,
+    "over": 0.488
+   }
+  },
+  "ol_out": {
+   "0 out": {
+    "n": 617,
+    "rel": 1.021,
+    "over": 0.511
+   },
+   "1 out": {
+    "n": 572,
+    "rel": 0.977,
+    "over": 0.488
+   },
+   "2+ out": {
+    "n": 263,
+    "rel": 1.006,
+    "over": 0.502
+   }
+  },
+  "ol_change": {
+   "healthier than usual": {
+    "n": 196,
+    "rel": 1.034,
+    "over": 0.51
+   },
+   "same": {
+    "n": 973,
+    "rel": 0.987,
+    "over": 0.491
+   },
+   "1 more out than usual": {
+    "n": 243,
+    "rel": 1.097,
+    "over": 0.543
+   },
+   "2+ more out": {
+    "n": 40,
+    "rel": 0.852,
+    "over": 0.4
+   }
+  }
+ },
+ "all": {
+  "line (offense ALY)": {
+   "bottom20": {
+    "n": 1121,
+    "rel": 1.055,
+    "over": 0.525
+   },
+   "top20": {
+    "n": 1121,
+    "rel": 0.923,
+    "over": 0.451
+   }
+  },
+  "run defense (ALY allowed)": {
+   "bottom20": {
+    "n": 1121,
+    "rel": 0.871,
+    "over": 0.419
+   },
+   "top20": {
+    "n": 1122,
+    "rel": 1.12,
+    "over": 0.568
+   }
+  },
+  "matchup (both)": {
+   "bottom20": {
+    "n": 1122,
+    "rel": 0.936,
+    "over": 0.471
+   },
+   "top20": {
+    "n": 1122,
+    "rel": 1.009,
+    "over": 0.509
+   }
+  },
+  "line stuff rate": {
+   "bottom20": {
+    "n": 1122,
+    "rel": 0.96,
+    "over": 0.475
+   },
+   "top20": {
+    "n": 1121,
+    "rel": 1.015,
+    "over": 0.51
+   }
+  },
+  "defense stuff rate": {
+   "bottom20": {
+    "n": 1122,
+    "rel": 1.083,
+    "over": 0.549
+   },
+   "top20": {
+    "n": 1121,
+    "rel": 0.936,
+    "over": 0.462
+   }
+  },
+  "ol_out": {
+   "0 out": {
+    "n": 2223,
+    "rel": 1.01,
+    "over": 0.507
+   },
+   "1 out": {
+    "n": 2327,
+    "rel": 0.98,
+    "over": 0.49
+   },
+   "2+ out": {
+    "n": 1045,
+    "rel": 1.008,
+    "over": 0.509
+   }
+  },
+  "ol_change": {
+   "healthier than usual": {
+    "n": 828,
+    "rel": 1.04,
+    "over": 0.516
+   },
+   "same": {
+    "n": 3784,
+    "rel": 0.991,
+    "over": 0.496
+   },
+   "1 more out than usual": {
+    "n": 843,
+    "rel": 1.014,
+    "over": 0.511
+   },
+   "2+ more out": {
+    "n": 140,
+    "rel": 0.944,
+    "over": 0.471
+   }
+  }
+ }
+}

@@ -73,6 +73,60 @@
   },
   {
    "stat": "receiving_yards",
+   "feature": "opp_run_aly",
+   "label": "Opponent run defense (line yards allowed per run)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.89,
+    "gain_pct": -0.05,
+    "coef": [
+     -0.061
+    ],
+    "lean_n": 593,
+    "lean_hit": 0.497
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.41,
+    "gain_pct": -0.12,
+    "coef": [
+     -0.056
+    ],
+    "lean_n": 445,
+    "lean_hit": 0.458
+   }
+  },
+  {
+   "stat": "receiving_yards",
+   "feature": "own_line_aly",
+   "label": "His O-line's run blocking (line yards per run)",
+   "A": {
+    "n": 1469,
+    "mae_plain": 24.88,
+    "mae_with": 24.88,
+    "gain_pct": 0.01,
+    "coef": [
+     0.034
+    ],
+    "lean_n": 589,
+    "lean_hit": 0.494
+   },
+   "B": {
+    "n": 1106,
+    "mae_plain": 26.38,
+    "mae_with": 26.39,
+    "gain_pct": -0.06,
+    "coef": [
+     0.025
+    ],
+    "lean_n": 447,
+    "lean_hit": 0.479
+   }
+  },
+  {
+   "stat": "receiving_yards",
    "feature": "opp_pass_epa",
    "label": "Opponent pass defense (EPA per dropback allowed)",
    "A": {
@@ -429,6 +483,60 @@
   },
   {
    "stat": "receptions",
+   "feature": "opp_run_aly",
+   "label": "Opponent run defense (line yards allowed per run)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.07,
+    "coef": [
+     -0.093
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.529
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": 0.08,
+    "coef": [
+     -0.059
+    ],
+    "lean_n": 427,
+    "lean_hit": 0.525
+   }
+  },
+  {
+   "stat": "receptions",
+   "feature": "own_line_aly",
+   "label": "His O-line's run blocking (line yards per run)",
+   "A": {
+    "n": 1470,
+    "mae_plain": 1.74,
+    "mae_with": 1.74,
+    "gain_pct": -0.03,
+    "coef": [
+     0.026
+    ],
+    "lean_n": 588,
+    "lean_hit": 0.507
+   },
+   "B": {
+    "n": 1065,
+    "mae_plain": 1.78,
+    "mae_with": 1.78,
+    "gain_pct": -0.03,
+    "coef": [
+     -0.021
+    ],
+    "lean_n": 429,
+    "lean_hit": 0.492
+   }
+  },
+  {
+   "stat": "receptions",
    "feature": "opp_pass_epa",
    "label": "Opponent pass defense (EPA per dropback allowed)",
    "A": {
@@ -769,6 +877,60 @@
   },
   {
    "stat": "rushing_yards",
+   "feature": "opp_run_aly",
+   "label": "Opponent run defense (line yards allowed per run)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.85,
+    "gain_pct": -0.08,
+    "coef": [
+     0.198
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.5
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.27,
+    "gain_pct": 0.83,
+    "coef": [
+     0.161
+    ],
+    "lean_n": 165,
+    "lean_hit": 0.594
+   }
+  },
+  {
+   "stat": "rushing_yards",
+   "feature": "own_line_aly",
+   "label": "His O-line's run blocking (line yards per run)",
+   "A": {
+    "n": 634,
+    "mae_plain": 25.83,
+    "mae_with": 25.85,
+    "gain_pct": -0.08,
+    "coef": [
+     0.033
+    ],
+    "lean_n": 254,
+    "lean_hit": 0.453
+   },
+   "B": {
+    "n": 410,
+    "mae_plain": 26.49,
+    "mae_with": 26.44,
+    "gain_pct": 0.19,
+    "coef": [
+     -0.053
+    ],
+    "lean_n": 165,
+    "lean_hit": 0.552
+   }
+  },
+  {
+   "stat": "rushing_yards",
    "feature": "opp_pass_epa",
    "label": "Opponent pass defense (EPA per dropback allowed)",
    "A": {
@@ -1035,6 +1197,60 @@
     ],
     "lean_n": 106,
     "lean_hit": 0.509
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "opp_run_aly",
+   "label": "Opponent run defense (line yards allowed per run)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.52,
+    "gain_pct": -0.12,
+    "coef": [
+     -0.034
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.453
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.07,
+    "gain_pct": 0.0,
+    "coef": [
+     -0.0
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.528
+   }
+  },
+  {
+   "stat": "passing_yards",
+   "feature": "own_line_aly",
+   "label": "His O-line's run blocking (line yards per run)",
+   "A": {
+    "n": 371,
+    "mae_plain": 61.45,
+    "mae_with": 61.41,
+    "gain_pct": 0.06,
+    "coef": [
+     0.07
+    ],
+    "lean_n": 150,
+    "lean_hit": 0.493
+   },
+   "B": {
+    "n": 261,
+    "mae_plain": 62.07,
+    "mae_with": 62.45,
+    "gain_pct": -0.61,
+    "coef": [
+     0.068
+    ],
+    "lean_n": 106,
+    "lean_hit": 0.519
    }
   },
   {
@@ -1336,15 +1552,19 @@
    "fold": "A",
    "features": [
     "spread",
-    "opp_pass_epa"
+    "opp_pass_epa",
+    "opp_run_aly",
+    "own_line_aly"
    ],
    "n": 634,
    "mae_plain": 25.83,
-   "mae_with": 25.6,
-   "gain_pct": 0.89,
+   "mae_with": 25.64,
+   "gain_pct": 0.73,
    "coef": [
     0.01,
-    0.247
+    0.15,
+    0.164,
+    -0.013
    ],
    "lean_n": 254,
    "lean_hit": 0.571
@@ -1354,18 +1574,22 @@
    "fold": "B",
    "features": [
     "spread",
-    "opp_pass_epa"
+    "opp_pass_epa",
+    "opp_run_aly",
+    "own_line_aly"
    ],
    "n": 410,
    "mae_plain": 26.49,
-   "mae_with": 26.16,
-   "gain_pct": 1.26,
+   "mae_with": 26.01,
+   "gain_pct": 1.83,
    "coef": [
-    0.007,
-    0.342
+    0.008,
+    0.265,
+    0.136,
+    -0.069
    ],
    "lean_n": 164,
-   "lean_hit": 0.579
+   "lean_hit": 0.604
   },
   {
    "stat": "passing_yards",

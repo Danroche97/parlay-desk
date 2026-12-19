@@ -121,6 +121,8 @@ FEAT_TEXT = {
     "team_plays": "team pace",
     "is_home": "home field",
     "opp_hit_rate": "the opponent's pass rush",
+    "opp_run_aly": "the opponent's run defense (line yards allowed)",
+    "own_line_aly": "his O-line's run blocking (a strong line is already in his average, and then some)",
 }
 
 
@@ -178,10 +180,13 @@ def context(S):
     for t, x in off.groupby("team"):
         x = x.set_index("week").sort_index()
         ctx["off"][t] = {c: R.prior(x[c], [nxt])[0] for c in ("tm_db", "tm_car", "tm_plays")}
-    league = {c: dfn.groupby("week")[c].mean().mean() for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate")}
+    league = {c: dfn.groupby("week")[c].mean().mean() for c in ("def_pass_epa", "def_rush_epa", "def_hit_rate", "def_aly", "off_aly")}
     for t, x in dfn.groupby("team"):
         x = x.set_index("week").sort_index()
         ctx["def"][t] = {c: R.prior(x[c], [nxt], hl=10)[0] - league[c] for c in league}
+    d = pd.DataFrame(ctx["def"]).T
+    ctx["ranks"] = {t: {"line": int(d.off_aly.rank(ascending=False)[t]), "run_d": int(d.def_aly.rank()[t])}
+                    for t in d.index if pd.notna(d.off_aly[t]) and pd.notna(d.def_aly[t])}
     return ctx
 
 
@@ -201,6 +206,7 @@ def _features(g, stat, ctx, team, opp, f_opp, game):
     spread = -hs if hs is not None else None  # + = this team favored
     f = {"opp_pos": f_opp - 1, "is_home": int(home), "team_plays": vol.get("tm_plays"),
          "opp_pass_epa": dd.get("def_pass_epa"), "opp_hit_rate": dd.get("def_hit_rate"), "spread": spread,
+         "opp_run_aly": dd.get("def_aly"), "own_line_aly": ctx["def"].get(team, {}).get("off_aly"),
          "implied": (L["total"] / 2 + spread / 2) if L.get("total") and spread is not None else None}
     tgt_sh = W("targets") / max(1e-6, W("tm_db"))
     if stat == "receiving_yards":
@@ -232,7 +238,8 @@ def _multiplier(stat, plain, feats):
     if "implied" in m["features"]:  # implied points are judged against a typical 22
         i = m["features"].index("implied")
         parts.append((abs(m["b"][i] * (x[i] - 22)), FEAT_TEXT["implied"], m["b"][i] * (x[i] - 22)))
-    top = max(parts) if parts else None
+    same = [x for x in parts if (x[2] > 0) == (mult > 1)]  # explain with an input that pushed the same way
+    top = max(same) if same else None
     return mult, top
 
 
@@ -266,7 +273,7 @@ def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
     f_opp = float(allowed[opp] / allowed.mean()) if opp in allowed.index and allowed.mean() > 0 else 1.0
     feats = _features(g, stat, ctx, players[players.player_id == pid].team.iloc[-1], opp, f_opp, game) if ctx and game else {}
     mult, top = _multiplier(stat, mean, feats)
-    if top is None and stat != "receptions":  # no tested model available: the old halfway opponent nudge
+    if top is None and stat != "receptions" and not MODEL.get(stat):  # no tested model: the old halfway opponent nudge
         mult = 1 + 0.5 * (f_opp - 1)
     mean *= mult
     if abs(mult - 1) >= 0.03:
@@ -274,6 +281,9 @@ def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
     if abs(f_opp - 1) >= 0.15:
         why.append(f"{opp} allows {allowed[opp]:.1f} {stat.replace('_', ' ')} per game to {pos}s vs {allowed.mean():.1f} average")
     team = players[players.player_id == pid].team.iloc[-1]
+    rk = (ctx or {}).get("ranks", {})
+    if stat == "rushing_yards" and pos == "RB" and team in rk and opp in rk:
+        why.append(f"run blocking: {team} line ranks {rk[team]['line']} of 32 in line yards per run; {opp} run defense ranks {rk[opp]['run_d']} (1 = stingiest)")
     bf, bwhy = backup_factor(g, stat, pos, team, game, (ctx or {}).get("qb"))
     if bwhy:
         mean *= bf
