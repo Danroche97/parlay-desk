@@ -120,7 +120,17 @@ def prop_bet(leg, game):
         pts.append({"dir": "con", "weight": (0.5 - pm) * 40, "text": f"The odds imply it hits only about {_pct(pm)} of the time."})
     else:
         pts.append({"dir": "con", "weight": 0.8, "text": f"It's close to a coin flip: the odds imply about {_pct(pm)}."})
-    if leg.get("proj") is not None:
+    role = leg.get("role_change")
+    if role:
+        if role["way"] == "up":
+            t = (f"New role: the line ({leg['line']:g}) is far above what he usually does (about {leg['proj']:.1f}), so the books expect a much bigger role"
+                 + (f", likely because {role['because']}." if role.get("because") else ".")
+                 + " His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone.")
+        else:
+            t = (f"Smaller role? The line ({leg['line']:g}) is far below what he usually does (about {leg['proj']:.1f}), so the books expect him limited"
+                 " (injury, snap count or a depth-chart change). My model sits this one out: the hit chance is the odds alone.")
+        pts.append({"dir": "con", "weight": 1.0, "text": t})
+    elif leg.get("proj") is not None:
         d = "pro" if (leg["proj"] > leg["line"]) == over else "con"
         pts.append({"dir": d, "weight": min(4, abs(pmod - 0.5) * 12),
                     "text": f"In a typical game he gets about {leg['proj']:.1f} vs the line of {leg['line']:g}. My props model is untested against real prop lines, so treat this lightly."})
@@ -134,9 +144,14 @@ def prop_bet(leg, game):
     for n in game.get("next_man_up", []):
         for m in n["mates"]:
             if m["name"] == name:
-                up = m["targets"][1] > m["targets"][0] or m["carries"][1] > m["carries"][0]
+                if leg.get("stat") == "rushing_yards" and "rushing_yards" in m:
+                    up = m["carries"][1] > m["carries"][0]
+                    t = f"Without {n['out']}, he's averaged {m['carries'][1]} carries and {m['rushing_yards'][1]} rush yds vs {m['carries'][0]} and {m['rushing_yards'][0]} with him."
+                else:
+                    up = m["targets"][1] > m["targets"][0]
+                    t = f"Without {n['out']}, he's averaged {m['targets'][1]} targets and {m['receiving_yards'][1]} rec yds vs {m['targets'][0]} and {m['receiving_yards'][0]} with him."
                 d = "pro" if up == over else "con"
-                pts.append({"dir": d, "weight": 2.5, "text": f"Without {n['out']}, he's averaged {m['targets'][1]} targets and {m['receiving_yards'][1]} rec yds vs {m['targets'][0]} and {m['receiving_yards'][0]} with him."})
+                pts.append({"dir": d, "weight": 2.5, "text": t})
     if leg.get("snap_note"):
         d = "pro" if (leg["snap_note"]["now"] > leg["snap_note"]["before"]) == over else "con"
         pts.append({"dir": d, "weight": 1.5, "text": f"His snap share is {_pct(leg['snap_note']['now'])} the last 2 games vs {_pct(leg['snap_note']['before'])} before."})

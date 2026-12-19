@@ -295,6 +295,29 @@ def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
     return mean * c, sd * k, why
 
 
+# A line this far from his projection means the books expect a different role than his
+# history shows (usually a teammate out). The model only knows the old role, so it sits out.
+ROLE_GAP = {"receiving_yards": 20, "receptions": 1.5, "rushing_yards": 25, "passing_yards": 60}
+
+
+def role_change(stat, mean, line, game, team, pos):
+    gap = ROLE_GAP.get(stat, 20)
+    if line >= max(1.75 * mean, mean + gap):
+        way = "up"
+    elif line <= 0.55 * mean and mean - line >= gap:
+        way = "down"
+    else:
+        return None
+    side = "home" if team == game["home"] else "away"
+    why = None
+    if way == "up":  # a same-position teammate out is the usual reason
+        for i in (game.get("injuries") or {}).get(side, []):
+            if i.get("pos") == pos and i.get("status") in ("Out", "Doubtful") and i.get("role"):
+                why = f"{i['name']} ({i['role']}) is {i['status'].lower()}"
+                break
+    return {"way": way, "because": why}
+
+
 def build(games, players, S, week, sd_total):
     if players is None:
         return [], "off (no player data)"
@@ -333,12 +356,16 @@ def build(games, players, S, week, sd_total):
             mean, sd, why = pr
             p_over_mkt = no_vig(o["over"], o["under"])[0]
             p_over = 1 - norm_cdf((point - mean) / sd)
+            role = role_change(stat, mean, point, g, team, pos)
+            if role:  # model sits out: hit chance is the market's alone
+                p_over = p_over_mkt
             for side, odds, pm, pmod in (("Over", o["over"], p_over_mkt, p_over), ("Under", o["under"], 1 - p_over_mkt, 1 - p_over)):
                 p = (1 - W) * pm + W * pmod
                 sl = S.snap_line(pid)
                 snap_note = {"before": sl[0], "now": sl[1]} if sl and sl[2] >= 4 and abs(sl[1] - sl[0]) >= 0.1 else None
                 legs.append({"game": f"{g['away']} @ {g['home']}", "game_id": gid, "day": g["day"], "kind": "prop",
                              "player": who, "team": team, "proj": round(mean, 1), "line": point, "snap_note": snap_note,
+                             "role_change": role, "stat": stat,
                              "label": f"{who} {side} {point:g} {label}", "odds": float(odds), "book": o["book"],
                              "eligible": odds >= -150, "p_market": round(pm, 4), "p_model": round(pmod, 4),
                              "p": round(p, 4), "agree": pmod >= 0.5,
