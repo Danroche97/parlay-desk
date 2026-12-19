@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-19T19:05+00:00",
+ "built": "2026-12-19T19:10+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "fresh, 1724 prop bets, fetched 0h ago",
+ "props": "cached, 1724 prop bets, fetched 0h ago",
  "games": [
   {
    "id": "401873125",
@@ -5019,7 +5019,7 @@
     "total": 37.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": -594.0,
+    "home_ml": -595.0,
     "away_ml": 443.0,
     "open": {
      "home_spread": -2.5,
@@ -5420,9 +5420,9 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -594.0,
+   "odds": -595.0,
    "eligible": false,
-   "p_market": 0.8229,
+   "p_market": 0.823,
    "p_model": 0.7216,
    "p": 0.8179,
    "agree": true,
@@ -72216,7 +72216,7 @@
    "label": "NE ML",
    "odds": 443.0,
    "eligible": true,
-   "p_market": 0.1771,
+   "p_market": 0.177,
    "p_model": 0.2784,
    "p": 0.1821,
    "agree": false,
