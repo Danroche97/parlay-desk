@@ -6,7 +6,11 @@ allows to his position and by teammates being out.
 
 Credits: one call per game, 4 markets each, so about 60 credits for a Sunday
 slate. The free plan has 500 a month, so props are only fetched when
-FETCH_PROPS=1 (the Sunday-morning run sets it) and reused from data/props-raw.json otherwise.
+FETCH_PROPS is set, and reused from data/props-raw.json otherwise:
+  FETCH_PROPS=1    every parlay game (Sat/Sun/Mon) that hasn't kicked off (Sunday-morning run)
+  FETCH_PROPS=sat  the same, but only in weeks with a Saturday game still to play
+                   (Saturday-morning run, late season); otherwise no credits are spent
+Late in the season the parlay covers Saturday and Sunday games, so Saturday counts.
 """
 import json
 import os
@@ -35,14 +39,33 @@ def _norm(n):
     return re.sub(r"\b(jr|sr|ii|iii|iv|v)\b", "", n).strip()
 
 
+PARLAY_DAYS = ("Saturday", "Sunday", "Monday")
+
+
+def _upcoming(games):
+    now = time.time()
+    return [g for g in games if g["day"] in PARLAY_DAYS
+            and pd.Timestamp(g["kickoff"]).timestamp() > now]
+
+
 def fetch(games):
-    if os.environ.get("FETCH_PROPS") != "1" and os.path.exists(CACHE):
-        return json.load(open(CACHE)), "cached"
+    mode = os.environ.get("FETCH_PROPS", "0")
+    cached = json.load(open(CACHE)) if os.path.exists(CACHE) else None
+    upcoming = _upcoming(games)
+    if mode == "sat" and not any(g["day"] == "Saturday" for g in upcoming):
+        print("no Saturday games to play: skipping the Saturday props pull")
+        mode = "0"
+    if mode not in ("1", "sat"):
+        return cached, "cached"
     if not os.environ.get("ODDS_API_KEY"):
-        return None, "off (no ODDS_API_KEY)"
+        return cached, "off (no ODDS_API_KEY)"
     events = sources.odds_api("sports/americanfootball_nfl/events") or []
-    want = {(g["home_name"], g["away_name"]): g for g in games if g["day"] in ("Sunday", "Monday")}
-    out = {}
+    want = {(g["home_name"], g["away_name"]): g for g in upcoming}
+    on_slate = {g["id"] for g in games}
+    # keep earlier pulls for games on this slate (e.g. Saturday's after it kicks off)
+    out = {k: v for k, v in ((cached or {}).get("events") or {}).items() if k in on_slate}
+    pulled = (cached or {}).get("pulled", {})
+    pulled = {k: v for k, v in pulled.items() if k in on_slate}
     for e in events:
         g = want.get((e["home_team"], e["away_team"]))
         if not g:
@@ -51,11 +74,12 @@ def fetch(games):
             out[g["id"]] = sources.odds_api(f"sports/americanfootball_nfl/events/{e['id']}/odds",
                                             regions="us", markets=",".join(MARKETS), oddsFormat="american",
                                             bookmakers=",".join(BOOKS))
+            pulled[g["id"]] = time.time()
         except Exception as ex:
             print("props fetch failed for", g["name"], ex)
-    os.makedirs(sources.CACHE, exist_ok=True)
-    json.dump({"fetched": time.time(), "events": out}, open(CACHE, "w"))
-    return {"fetched": time.time(), "events": out}, "fresh"
+    data = {"fetched": time.time(), "pulled": pulled, "events": out}
+    json.dump(data, open(CACHE, "w"))
+    return data, "fresh"
 
 
 def offers(event):
@@ -169,5 +193,8 @@ def build(games, players, S, week, sd_total):
                              "eligible": odds >= -150, "p_market": round(pm, 4), "p_model": round(pmod, 4),
                              "p": round(p, 4), "agree": pmod >= 0.5,
                              "why": f"Typical game {mean:.1f} ({'; '.join(why)})"})
-    age = (time.time() - data.get("fetched", time.time())) / 3600
+    # age of the stalest pull among games still to play
+    up = [data.get("pulled", {}).get(g["id"]) for g in _upcoming(games) if g["id"] in (data.get("events") or {})]
+    up = [t for t in up if t] or [data.get("fetched", time.time())]
+    age = (time.time() - min(up)) / 3600
     return legs, f"{status}, {len(legs)} prop bets, fetched {age:.0f}h ago"

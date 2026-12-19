@@ -36,7 +36,7 @@ python3 -m http.server         # open http://localhost:8000
 
 ### Player props
 
-Get a free key at the-odds-api.com, then add it in the repo's Settings → Secrets and variables → Actions as `ODDS_API_KEY`. Props are fetched once on Sunday mornings (about 60 of the 500 monthly credits per week), or by running the Action by hand with "Fetch player props" ticked.
+Get a free key at the-odds-api.com, then add it in the repo's Settings → Secrets and variables → Actions as `ODDS_API_KEY`. Props are fetched on Sunday mornings, and on Saturday mornings in weeks that have Saturday games (late season, when the parlay covers Saturday too). Each pull is about 60 of the 500 monthly credits. You can also pull by hand: run the Action with "Fetch player props" ticked.
 
 ## The model, briefly
 

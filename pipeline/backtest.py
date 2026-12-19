@@ -173,12 +173,13 @@ def evaluate(bt, sd_total, sd_margin):
     tot = {th: disagree("proj_total", "total_line", "total", th) for th in (2, 3, 4, 5)}
     spr = {th: disagree("proj_margin", "spread_line", "margin", th) for th in (2, 3, 4, 5)}
 
-    # The weekly game: one leg from a Sunday/Monday game, -150 or better.
+    # The weekly game: one leg from a Saturday/Sunday/Monday game, -150 or better
+    # (Saturday games only happen late in the season, and then they're in the parlay).
     weekly = []
     for (season, week), grp in bt.groupby(["season", "week"]):
         legs = []
         for r in grp.itertuples():
-            if r.weekday not in ("Sunday", "Monday"):
+            if r.weekday not in ("Saturday", "Sunday", "Monday"):
                 continue
             for leg in legs_for(r, sd_total, sd_margin, w):
                 if eligible(leg["odds"]):

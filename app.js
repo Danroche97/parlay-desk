@@ -8,13 +8,19 @@ const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
 let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null;
-const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Sunday', 'Monday'], kind: 'all', hideAvoid: true};
+const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Saturday', 'Sunday', 'Monday'], kind: 'all', hideAvoid: true};
 const save = () => localStorage.setItem('pd-filters2', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
   [SLATE, RECORD, RESEARCH, TRENDS] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json')]);
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
+  // Weeks with Saturday games put them in the parlay: switch Saturday on once per week.
+  const wk = `${SLATE.season}-${SLATE.week}`;
+  if (SLATE.games.some(g => g.day === 'Saturday') && state.satWeek !== wk) {
+    if (!state.days.includes('Saturday')) state.days.push('Saturday');
+    state.satWeek = wk; save();
+  }
   const built = new Date(SLATE.built);
   $('#sub').textContent = `Week ${SLATE.week}, ${SLATE.season} · updated ${built.toLocaleString([], {weekday: 'short', hour: 'numeric', minute: '2-digit'})}`;
   route();
@@ -84,9 +90,9 @@ function viewLeg() {
   const why = () => {
     const of = SLATE.legs.filter(l => (state.kind === 'all' || l.kind === state.kind) && !started(l.game_id));
     const name = state.kind === 'prop' ? 'player props' : 'bets';
-    if (!of.length) return state.kind === 'prop' ? 'No player props right now. They are pulled for Sunday and Monday games only, and drop off once a game starts.' : 'No bets left on this slate.';
+    if (!of.length) return state.kind === 'prop' ? 'No player props right now. They are pulled Sunday mornings (and Saturday mornings in weeks with Saturday games), and drop off once a game starts.' : 'No bets left on this slate.';
     const days = of.filter(l => state.days.includes(l.day));
-    if (!days.length) return `No ${name} for ${state.days.join(' or ') || 'the days picked'}.${state.kind === 'prop' ? ' Props are pulled for Sunday and Monday games only.' : ''} Tap a day above.`;
+    if (!days.length) return `No ${name} for ${state.days.join(' or ') || 'the days picked'}.Tap a day above.`;
     const ok = days.filter(l => l.eligible);
     if (!ok.length) return `All ${days.length} ${name} on these days are worse than -150, so they don't qualify.`;
     return `All ${ok.length} qualifying ${name} on these days are rated "Avoid". Tap Hide "Avoid" to see them.`;
@@ -213,7 +219,7 @@ function viewRecord() {
   if (!R) return '<p class="empty">No backtest yet.</p>';
   const p = R.params;
   return `<div class="card"><h3 style="margin-top:0">If you'd used this every week</h3>
-    <p>Taking the top leg each week (Sunday/Monday games, -150 or better), replayed with only what was known before each game: <b>${R.weekly_hits} of ${R.weekly_n}</b> hit.
+    <p>Taking the top leg each week (Saturday/Sunday/Monday games, -150 or better), replayed with only what was known before each game: <b>${R.weekly_hits} of ${R.weekly_n}</b> hit.
     Taking the likeliest leg by the market's odds alone: <b>${R.market_pick_hits} of ${R.weekly_n}</b>.</p>
     <p class="small muted">${p.games} games from the last two seasons. Refit ${esc(p.fitted)}.</p></div>
   <div class="card"><h3 style="margin-top:0">How sharp is the model?</h3>

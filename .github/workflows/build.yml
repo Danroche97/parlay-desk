@@ -3,6 +3,7 @@ name: Build slate
 on:
   schedule:
     - cron: "17 13 * * 2-6"   # Tue-Sat morning: lines, injuries, forecast
+    - cron: "7 15 * * 6"      # Saturday 10 AM ET: player props, only in weeks with Saturday games
     - cron: "7 15 * * 0"      # Sunday 10 AM ET: also fetch player props
     - cron: "47 16 * * 0"     # Sunday after the 11:30 ET inactives
     - cron: "7 21 * * 1"      # Monday afternoon, for the Monday game
@@ -39,7 +40,7 @@ jobs:
       - name: Build slate
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          FETCH_PROPS: ${{ (github.event.schedule == '7 15 * * 0' || inputs.props) && '1' || '0' }}
+          FETCH_PROPS: ${{ (github.event.schedule == '7 15 * * 0' || inputs.props) && '1' || (github.event.schedule == '7 15 * * 6' && 'sat' || '0') }}
         run: python pipeline/build.py
       - name: Commit data
         run: |
