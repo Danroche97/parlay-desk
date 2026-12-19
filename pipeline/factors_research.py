@@ -19,6 +19,24 @@ import sources
 
 PACIFIC = {"SF", "LA", "LAR", "LAC", "SD", "LV", "OAK", "SEA"}
 EASTERN = {"NE", "NYJ", "NYG", "BUF", "MIA", "PHI", "PIT", "BAL", "WAS", "CLE", "CIN", "DET", "ATL", "CAR", "TB", "JAX", "IND"}
+INTL = {"Wembley Stadium", "Tottenham Stadium", "Tottenham Hotspur Stadium", "Azteca Stadium", "Estadio Banorte", "Twickenham Stadium",
+        "Allianz Arena", "FC Bayern Munich Stadium", "Deutsche Bank Park", "Rogers Centre", "Arena Corinthians", "Maracana Stadium",
+        "Melbourne Cricket Ground", "Stade de France", "Bernabeu", "Croke Park"}
+
+
+def records(g):
+    """(season, team, week) -> (wins, losses) before that game, ties as half."""
+    rows = []
+    for side, other, sign in (("home", "away", 1), ("away", "home", -1)):
+        rows.append(pd.DataFrame({"season": g.season, "week": g.week, "team": g[f"{side}_team"], "m": sign * g.result}))
+    t = pd.concat(rows).dropna().sort_values(["team", "season", "week"])
+    t["w"] = (t.m > 0) + 0.5 * (t.m == 0)
+    t["l"] = (t.m < 0) + 0.5 * (t.m == 0)
+    grp = t.groupby(["team", "season"])
+    t["w_before"], t["l_before"] = grp.w.cumsum() - t.w, grp.l.cumsum() - t.l
+    return {(r.season, r.team, r.week): (r.w_before, r.l_before) for r in t.itertuples()}
+
+
 ERAS_G = {"2010-17": (2010, 2017), "2018-25": (2018, 2025)}
 ERAS_P = {"2016-19": (2016, 2019), "2020-23": (2020, 2023), "2024-26": (2024, 2026)}
 
@@ -35,8 +53,14 @@ def team_rows():
             "is_home": side == "home", "neutral": g.location == "Neutral",
             "margin": sign * g.result, "spread": -sign * g.spread_line,  # team's spread (- = favored)
             "rest": g[f"{side}_rest"], "opp_rest": g[f"{other}_rest"], "div": g.div_game == 1,
-            "total": g.total, "total_line": g.total_line, "hour": g.hour, "weekday": g.weekday, "roof": g.roof}))
+            "total": g.total, "total_line": g.total_line, "hour": g.hour, "weekday": g.weekday, "roof": g.roof,
+            "intl": g.stadium.isin(INTL), "turf": g.surface.str.strip().ne("grass") & g.surface.notna()}))
     t = pd.concat(rows).sort_values(["team", "season", "week"])
+    rec = records(g)
+    wl = [rec.get((s_, t_, w_), (0, 0)) for s_, t_, w_ in zip(t.season, t.team, t.week)]
+    owl = [rec.get((s_, t_, w_), (0, 0)) for s_, t_, w_ in zip(t.season, t.opp, t.week)]
+    t["wins"], t["losses"] = [a for a, _ in wl], [b for _, b in wl]
+    t["opp_wins"], t["opp_losses"] = [a for a, _ in owl], [b for _, b in owl]
     t["cover"] = np.where(t.margin + t.spread > 0, 1.0, np.where(t.margin + t.spread < 0, 0.0, np.nan))
     t["over"] = np.where(t.total > t.total_line, 1.0, np.where(t.total < t.total_line, 0.0, np.nan))
     # previous game, same season
@@ -76,6 +100,13 @@ def game_tests(t):
         ("Third straight road game", ~t.is_home & (t.prev_home == False) & (t.prev2_home == False) & ~t.neutral, "cover"),
         ("Home underdog", t.is_home & (t.spread > 0) & ~t.neutral, "cover"),
         ("Denver at home (altitude)", (t.team == "DEN") & t.is_home, "cover"),
+        ("International game, favorite", t.intl & (t.spread < 0), "cover"),
+        ("Lost season: 2 or fewer wins, week 10+", (t.week >= 10) & (t.wins <= 2), "cover"),
+        ("Lost season: 4 or fewer wins, week 14+", (t.week >= 14) & (t.wins <= 4), "cover"),
+        ("Lost-season team vs a winning team, week 12+", (t.week >= 12) & (t.wins <= 3) & (t.opp_wins > t.opp_losses), "cover"),
+        ("Week 18, team with 12+ wins (may rest starters)", (t.week >= 17) & (t.season >= 2021) & (t.week == 18) & (t.wins >= 12)
+         | (t.season < 2021) & (t.week == 17) & (t.wins >= 12), "cover"),
+        ("Road team on artificial turf", ~t.is_home & t.turf, "cover"),
     ]
     tot = t[t.is_home | t.neutral].drop_duplicates("game_id")  # one row per game for totals
     tsits = [
@@ -85,6 +116,10 @@ def game_tests(t):
         ("Either team off a bye", (tot.rest >= 13) | (tot.opp_rest >= 13), "over"),
         ("Both teams on short rest", (tot.rest <= 4) & (tot.opp_rest <= 4), "over"),
         ("Late season (week 15+)", tot.week >= 15, "over"),
+        ("International games", tot.intl, "over"),
+        ("Artificial turf", tot.turf, "over"),
+        ("Grass", ~tot.turf, "over"),
+        ("A lost-season team (4 or fewer wins), week 14+", (tot.week >= 14) & ((tot.wins <= 4) | (tot.opp_wins <= 4)), "over"),
     ]
     out = []
     for name, mask, col in [(n, m, c) for n, m, c in sits] + [(n, m, c) for n, m, c in tsits]:
@@ -115,9 +150,12 @@ def player_rows():
     g = sources.games()
     g = g[g.game_type == "REG"]
     info = {}
+    rec = records(g[g.result.notna()])
     for side, other in (("home", "away"), ("away", "home")):
-        for gid, t, rest, day, gt in zip(g.game_id, g[f"{side}_team"], g[f"{side}_rest"], g.gameday, g.gametime):
-            info[(gid, t)] = (rest, pd.Timestamp(day), gt)
+        for gid, t, rest, day, gt, sf, st, se, wk in zip(g.game_id, g[f"{side}_team"], g[f"{side}_rest"], g.gameday, g.gametime,
+                                                      g.surface, g.stadium, g.season, g.week):
+            info[(gid, t)] = (rest, pd.Timestamp(day), gt, isinstance(sf, str) and sf.strip() != "grass", st in INTL,
+                              rec.get((se, t, wk), (np.nan, np.nan))[0])
     out = []
     for season in range(2016, 2027):
         pw = sources.player_weeks(season)
@@ -139,13 +177,13 @@ def player_rows():
                 if plain < FLOOR[stat]:
                     continue
                 tw = [w for w in team_weeks.get(r.team, []) if h.week.iloc[-1] < w < r.week]
-                rest, day, gt = info.get((r.game_id, r.team), (np.nan, None, None))
+                rest, day, gt, turf, intl, wins = info.get((r.game_id, r.team), (np.nan, None, None, None, False, np.nan))
                 b = born.get(pid)
                 out.append({"season": season, "week": int(r.week), "pid": pid, "pos": pos, "stat": stat, "plain": plain,
                             "actual": float(r[stat]) if pd.notna(r[stat]) else 0.0, "missed": len(tw),
                             "age": (day - b).days / 365.25 if day is not None and pd.notna(b) else np.nan,
                             "rookie": rookie.get(pid) == season, "rest": rest,
-                            "night": isinstance(gt, str) and gt >= "19:00"})
+                            "night": isinstance(gt, str) and gt >= "19:00", "turf": turf, "intl": intl, "wins": wins})
         print(season, len(out))
     return pd.DataFrame(out)
 
@@ -167,6 +205,13 @@ def prop_tests(d):
         ("WR age 30+", lambda x: (x.pos == "WR") & (x.age >= 30)),
         ("QB age 35+", lambda x: (x.pos == "QB") & (x.age >= 35)),
         ("Age 24 or younger", lambda x: x.age <= 24),
+        ("On artificial turf", lambda x: x.turf == True),
+        ("On grass", lambda x: x.turf == False),
+        ("WR on turf", lambda x: (x.pos == "WR") & (x.turf == True)),
+        ("RB on turf", lambda x: (x.pos == "RB") & (x.turf == True)),
+        ("International game", lambda x: x.intl == True),
+        ("Lost season (4 or fewer wins), week 12+", lambda x: (x.week >= 12) & (x.wins <= 4)),
+        ("Lost season (2 or fewer wins), week 10+", lambda x: (x.week >= 10) & (x.wins <= 2)),
     ]
     for name, f in groups:
         res = {"group": name}

@@ -222,6 +222,108 @@
    "edge": false
   },
   {
+   "situation": "International game, favorite",
+   "bet": "cover",
+   "all": {
+    "n": 48,
+    "rate": 0.667
+   },
+   "2010-17": {
+    "n": 23,
+    "rate": 0.739
+   },
+   "2018-25": {
+    "n": 25,
+    "rate": 0.6
+   },
+   "edge": false
+  },
+  {
+   "situation": "Lost season: 2 or fewer wins, week 10+",
+   "bet": "cover",
+   "all": {
+    "n": 374,
+    "rate": 0.508
+   },
+   "2010-17": {
+    "n": 197,
+    "rate": 0.477
+   },
+   "2018-25": {
+    "n": 177,
+    "rate": 0.542
+   },
+   "edge": false
+  },
+  {
+   "situation": "Lost season: 4 or fewer wins, week 14+",
+   "bet": "cover",
+   "all": {
+    "n": 465,
+    "rate": 0.486
+   },
+   "2010-17": {
+    "n": 220,
+    "rate": 0.486
+   },
+   "2018-25": {
+    "n": 245,
+    "rate": 0.486
+   },
+   "edge": false
+  },
+  {
+   "situation": "Lost-season team vs a winning team, week 12+",
+   "bet": "cover",
+   "all": {
+    "n": 199,
+    "rate": 0.528
+   },
+   "2010-17": {
+    "n": 95,
+    "rate": 0.537
+   },
+   "2018-25": {
+    "n": 104,
+    "rate": 0.519
+   },
+   "edge": false
+  },
+  {
+   "situation": "Week 18, team with 12+ wins (may rest starters)",
+   "bet": "cover",
+   "all": {
+    "n": 54,
+    "rate": 0.537
+   },
+   "2010-17": {
+    "n": 22,
+    "rate": 0.5
+   },
+   "2018-25": {
+    "n": 32,
+    "rate": 0.562
+   },
+   "edge": false
+  },
+  {
+   "situation": "Road team on artificial turf",
+   "bet": "cover",
+   "all": {
+    "n": 1748,
+    "rate": 0.491
+   },
+   "2010-17": {
+    "n": 864,
+    "rate": 0.464
+   },
+   "2018-25": {
+    "n": 884,
+    "rate": 0.518
+   },
+   "edge": false
+  },
+  {
    "situation": "Thursday games",
    "bet": "over",
    "all": {
@@ -320,6 +422,74 @@
    "2018-25": {
     "n": 459,
     "rate": 0.525
+   },
+   "edge": false
+  },
+  {
+   "situation": "International games",
+   "bet": "over",
+   "all": {
+    "n": 49,
+    "rate": 0.469
+   },
+   "2010-17": {
+    "n": 24,
+    "rate": 0.583
+   },
+   "2018-25": {
+    "n": 25,
+    "rate": 0.36
+   },
+   "edge": false
+  },
+  {
+   "situation": "Artificial turf",
+   "bet": "over",
+   "all": {
+    "n": 1776,
+    "rate": 0.513
+   },
+   "2010-17": {
+    "n": 879,
+    "rate": 0.526
+   },
+   "2018-25": {
+    "n": 897,
+    "rate": 0.501
+   },
+   "edge": false
+  },
+  {
+   "situation": "Grass",
+   "bet": "over",
+   "all": {
+    "n": 2358,
+    "rate": 0.483
+   },
+   "2010-17": {
+    "n": 1148,
+    "rate": 0.486
+   },
+   "2018-25": {
+    "n": 1210,
+    "rate": 0.479
+   },
+   "edge": false
+  },
+  {
+   "situation": "A lost-season team (4 or fewer wins), week 14+",
+   "bet": "over",
+   "all": {
+    "n": 413,
+    "rate": 0.513
+   },
+   "2010-17": {
+    "n": 194,
+    "rate": 0.443
+   },
+   "2018-25": {
+    "n": 219,
+    "rate": 0.575
    },
    "edge": false
   }
@@ -684,6 +854,188 @@
     "n": 5322,
     "over": 0.505,
     "rel": 1.006
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "On artificial turf",
+   "2016-19": {
+    "n": 3451,
+    "over": 0.503,
+    "rel": 1.003
+   },
+   "2020-23": {
+    "n": 4137,
+    "over": 0.508,
+    "rel": 1.011
+   },
+   "2024-26": {
+    "n": 2173,
+    "over": 0.517,
+    "rel": 1.029
+   },
+   "all": {
+    "n": 9761,
+    "over": 0.508,
+    "rel": 1.01
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "On grass",
+   "2016-19": {
+    "n": 5033,
+    "over": 0.498,
+    "rel": 0.992
+   },
+   "2020-23": {
+    "n": 5091,
+    "over": 0.493,
+    "rel": 0.99
+   },
+   "2024-26": {
+    "n": 3996,
+    "over": 0.491,
+    "rel": 0.987
+   },
+   "all": {
+    "n": 14120,
+    "over": 0.494,
+    "rel": 0.991
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "WR on turf",
+   "2016-19": {
+    "n": 1556,
+    "over": 0.51,
+    "rel": 1.021
+   },
+   "2020-23": {
+    "n": 1939,
+    "over": 0.504,
+    "rel": 1.009
+   },
+   "2024-26": {
+    "n": 969,
+    "over": 0.516,
+    "rel": 1.032
+   },
+   "all": {
+    "n": 4464,
+    "over": 0.509,
+    "rel": 1.012
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "RB on turf",
+   "2016-19": {
+    "n": 790,
+    "over": 0.505,
+    "rel": 1.009
+   },
+   "2020-23": {
+    "n": 955,
+    "over": 0.503,
+    "rel": 1.004
+   },
+   "2024-26": {
+    "n": 520,
+    "over": 0.523,
+    "rel": 1.046
+   },
+   "all": {
+    "n": 2265,
+    "over": 0.507,
+    "rel": 1.015
+   },
+   "edge": false,
+   "lean": true,
+   "used": false
+  },
+  {
+   "group": "International game",
+   "2016-19": {
+    "n": 155,
+    "over": 0.529,
+    "rel": 1.082
+   },
+   "2020-23": {
+    "n": 122,
+    "over": 0.484,
+    "rel": 0.985
+   },
+   "2024-26": {
+    "n": 121,
+    "over": 0.471,
+    "rel": 0.945
+   },
+   "all": {
+    "n": 398,
+    "over": 0.5,
+    "rel": 1.003
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "Lost season (4 or fewer wins), week 12+",
+   "2016-19": {
+    "n": 921,
+    "over": 0.494,
+    "rel": 0.984
+   },
+   "2020-23": {
+    "n": 938,
+    "over": 0.503,
+    "rel": 1.003
+   },
+   "2024-26": {
+    "n": 773,
+    "over": 0.521,
+    "rel": 1.031
+   },
+   "all": {
+    "n": 2632,
+    "over": 0.506,
+    "rel": 1.009
+   },
+   "edge": false,
+   "lean": false,
+   "used": false
+  },
+  {
+   "group": "Lost season (2 or fewer wins), week 10+",
+   "2016-19": {
+    "n": 388,
+    "over": 0.508,
+    "rel": 1.012
+   },
+   "2020-23": {
+    "n": 381,
+    "over": 0.499,
+    "rel": 0.998
+   },
+   "2024-26": {
+    "n": 343,
+    "over": 0.496,
+    "rel": 0.988
+   },
+   "all": {
+    "n": 1112,
+    "over": 0.502,
+    "rel": 1.002
    },
    "edge": false,
    "lean": false,
