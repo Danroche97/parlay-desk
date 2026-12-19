@@ -81,6 +81,16 @@ function viewLeg() {
   const started = id => new Date(gameById(id)?.kickoff) < new Date();
   legs = legs.filter(l => !started(l.game_id));
   const top = legs[0];
+  const why = () => {
+    const of = SLATE.legs.filter(l => (state.kind === 'all' || l.kind === state.kind) && !started(l.game_id));
+    const name = state.kind === 'prop' ? 'player props' : 'bets';
+    if (!of.length) return state.kind === 'prop' ? 'No player props right now. They are pulled for Sunday and Monday games only, and drop off once a game starts.' : 'No bets left on this slate.';
+    const days = of.filter(l => state.days.includes(l.day));
+    if (!days.length) return `No ${name} for ${state.days.join(' or ') || 'the days picked'}.${state.kind === 'prop' ? ' Props are pulled for Sunday and Monday games only.' : ''} Tap a day above.`;
+    const ok = days.filter(l => l.eligible);
+    if (!ok.length) return `All ${days.length} ${name} on these days are worse than -150, so they don't qualify.`;
+    return `All ${ok.length} qualifying ${name} on these days are rated "Avoid". Tap Hide "Avoid" to see them.`;
+  };
   const propsNote = SLATE.props && SLATE.props.startsWith('off') ? `<p class="small muted">Player props are off. Add an Odds API key to turn them on (see How it works).</p>` : '';
   return `
   <div class="callout"><b>Hit chance</b> = how often a bet like this wins. 57% means it wins about 6 times in 10 and loses about 4. Every bet here is <b>-150 or better</b>, and at that price even the best one tops out near 60%. Use this to dodge bad picks, not to find a lock.</div>
@@ -88,7 +98,7 @@ function viewLeg() {
   <div class="chips">${kinds.map(([k, t]) => `<button class="chip ${state.kind === k ? 'on' : ''}" data-kind="${k}">${t}</button>`).join('')}
     <button class="chip ${state.hideAvoid ? 'on' : ''}" data-dis="1">Hide "Avoid"</button></div>
   ${propsNote}
-  ${top ? legCard(top, true) : '<p class="empty">No qualifying bets for these filters.</p>'}
+  ${top ? legCard(top, true) : `<p class="empty">${why()}</p>`}
   ${legs.slice(1, 30).map(l => legCard(l)).join('')}
   <details class="small muted"><summary>Where hit chance comes from</summary>
     <p>It starts from the betting odds: Vegas's price, with the bookmaker's cut removed, is the best single guess at how often a bet wins. Then my model gets a say where it has earned one in testing: ${weights()}. So on over/unders it's half Vegas, half model; on spreads, moneylines and props it's almost all Vegas.</p></details>`;

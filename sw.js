@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION when app files change so phones pick up the update.
-const VERSION = 'v7';
+const VERSION = 'v8';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg'];
 
 self.addEventListener('install', e => {
