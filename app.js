@@ -46,6 +46,15 @@ const VERDICT = {'Good bet': 'good', 'Fair': 'warn', 'Avoid': 'bad'};
 const inTen = p => Math.round(p * 10);
 const chanceWords = p => `wins about ${inTen(p)} times in 10`;
 
+// the model's own chance, and how much say it gets in hit chance
+const modelSay = l => l.kind === 'total' ? (SLATE.params.blend_weights?.total ?? 0.5) : l.kind === 'prop' ? 0.05 : (SLATE.params.blend_weights?.spread ?? 0.05);
+const modelTag = l => {
+  if (l.role_change) return '<span class="mdl">Model: sits out</span>';
+  const d = l.p_model - l.p_market;
+  const cls = Math.abs(d) >= 0.05 ? (d > 0 ? 'up' : 'down') : '';
+  return `<span class="mdl ${cls}">Model ${pct(l.p_model)}</span>`;
+};
+
 function legCard(l, hero) {
   const first = (l.points || [])[0];
   return `<a class="card leg ${hero ? 'hero' : ''}" href="#bet/${legKey(l)}">
@@ -53,7 +62,7 @@ function legCard(l, hero) {
     <div class="row"><div class="grow">
       <div class="lbl">${esc(l.label)} <span class="odds">${odds(l.odds)}</span></div>
       <div class="game">${esc(l.game)} · ${esc(l.day)}</div>
-    </div><div class="pct">${pct(l.p)}<small>hit chance</small></div></div>
+    </div><div class="pct">${pct(l.p)}<small>hit chance</small>${modelTag(l)}</div></div>
     <div class="bar-p"><i style="width:${(l.p * 100).toFixed(1)}%"></i></div>
     <div><span class="tag ${VERDICT[l.verdict] || 'neutral'}">${esc(l.verdict || '')}</span></div>
     ${first ? `<p class="small" style="margin:6px 0 0">${first.dir === 'pro' ? '✓' : '✗'} ${esc(first.text)}</p>` : ''}
@@ -72,7 +81,15 @@ function viewBet(key) {
     <div class="lbl" style="font-size:20px;font-weight:750;margin:4px 0">${esc(l.label)} <span class="odds">${odds(l.odds)}</span></div>
     <div class="verdict-big ${VERDICT[l.verdict] || ''}">${esc(l.verdict)}</div>
     <div class="row" style="margin-top:10px"><div class="pct" style="text-align:left">${pct(l.p)}<small>hit chance</small></div>
-      <div class="grow small">This bet ${chanceWords(l.p)}, by our best estimate. Vegas's odds alone say ${pct(l.p_market)}${l.kind === 'prop' ? '' : `; my model says ${pct(l.p_model)}`}.</div></div>
+      <div class="grow small">This bet ${chanceWords(l.p)}, by our best estimate.</div></div>
+    <div class="opinions">
+      <div><b>${pct(l.p_market)}</b><small>Sportsbook odds alone</small></div>
+      <div><b>${l.role_change ? '–' : pct(l.p_model)}</b><small>My model alone</small></div>
+      <div><b>${pct(modelSay(l))}</b><small>Model's say in hit chance</small></div>
+    </div>
+    <p class="small muted" style="margin:4px 0 0">${l.role_change ? 'The model sits this one out: the line points to a role his history doesn\'t cover.'
+      : Math.abs(l.p_model - l.p_market) >= 0.05 ? `The model ${l.p_model > l.p_market ? 'likes this more' : 'likes this less'} than the books do.${modelSay(l) < 0.2 ? ' It only gets a small say here because it can\'t be proven against real lines, so read it as a second opinion.' : ''}`
+      : 'The model and the books roughly agree.'}</p>
     <h3>Why</h3>
     <ul class="points">${pts || '<li>Nothing stands out either way.</li>'}</ul>
   </div>
@@ -406,7 +423,8 @@ function viewAbout() {
     <li><b>Defense by position:</b> yards per game allowed to WRs, TEs and RBs.</li>
     <li><b>Player props:</b> see the next card.</li>
   </ul>
-  <p class="small muted">Stats through Week ${SLATE.data_through_week}. Props: ${esc(SLATE.props)}.</p></div>
+  <p class="small muted">Stats through Week ${SLATE.data_through_week}. Props: ${esc(SLATE.props)}.</p>
+  <p class="small muted"><b>How often it updates:</b> game lines, injuries, weather and the model rerun every hour, every 30 minutes on Thursday, Saturday and Monday afternoons, and every 20 minutes on Sundays from 10 AM to 7 PM ET. That's free. Player-prop prices only refresh Saturday and Sunday at 10 AM ET (they cost Odds API credits), but every rerun re-checks those props against the latest injuries and weather. A change to the model goes live within a few minutes. GitHub sometimes runs scheduled jobs late, so the "updated" time up top is the real one.</p></div>
   ${propsAbout()}
   <div class="card small"><b>Reality check.</b> An 8-leg parlay where every leg is 58% hits about 1 week in 80. Each leg is a coin flip with a slight lean. The goal is fewer bad legs, not certainty. Bet only what you're fine losing.</div>`;
 }
