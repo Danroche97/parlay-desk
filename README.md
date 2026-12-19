@@ -23,7 +23,7 @@ It doesn't promise winners. At -150, even the safest leg hits about 58% of the t
 
 ## How it runs
 
-`.github/workflows/build.yml` runs Tuesday to Saturday mornings, twice on Sunday (before and after inactives) and Monday afternoon. It writes `data/slate.json`, and the app (plain HTML/JS, no build step) reads it. Tuesdays it also refits the model (`data/model-params.json`, `data/track-record.json`) and the prop inputs (`pipeline/prop_research.py` → `data/prop-model.json`, `data/prop-research.json`).
+`.github/workflows/build.yml` runs Tuesday to Saturday mornings, twice on Sunday (before and after inactives) and Monday afternoon. It writes `data/slate.json`, and the app (plain HTML/JS, no build step) reads it. Tuesdays it also refits the model (`data/model-params.json`, `data/track-record.json`) and the prop inputs (`pipeline/prop_research.py` → `data/prop-model.json`, `data/prop-research.json`). The backup-QB effect on receivers comes from `pipeline/qb_research.py` (2016 on, run by hand) → `data/qb-research.json`.
 
 Run it locally:
 

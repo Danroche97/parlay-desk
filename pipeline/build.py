@@ -498,6 +498,8 @@ def main():
             "kickoff": kick.isoformat(), "kickoff_et": kick_et.strftime("%a %b %-d, %-I:%M %p ET"), "day": day,
             "venue": vname, "roof": roof, "weather": wx, "lines": L,
             "projection": {k: round(v, 1) for k, v in proj.items()},
+            "qbs": {t: {"id": starters[t], "usual": R.usual_qb.get(t), "name": qb_names.get(starters[t]),
+                        "usual_name": qb_names.get(R.usual_qb.get(t))} for t in (home, away)},
             "total_verdict": verdict, "total_why": [{"text": t, "pts": round(p, 1)} for t, p in total_why],
             "injuries": injuries, "next_man_up": nmu, "notes": notes,
             "history": history, "division": div, "luck": {home: luck.get(home), away: luck.get(away)}, "records": {home: records.get(home), away: records.get(away)},

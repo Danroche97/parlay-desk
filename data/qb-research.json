@@ -1,0 +1,322 @@
+{
+ "receiving_yards": {
+  "2016-19": {
+   "normal": {
+    "n": 4957,
+    "median_ratio": 0.807,
+    "mean_ratio": 0.956,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 802,
+    "median_ratio": 0.707,
+    "mean_ratio": 0.853,
+    "over_rate": 0.439,
+    "rel_median": 0.875
+   }
+  },
+  "2020-23": {
+   "normal": {
+    "n": 4958,
+    "median_ratio": 0.828,
+    "mean_ratio": 0.953,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 1137,
+    "median_ratio": 0.724,
+    "mean_ratio": 0.864,
+    "over_rate": 0.437,
+    "rel_median": 0.875
+   }
+  },
+  "2024-26": {
+   "normal": {
+    "n": 3216,
+    "median_ratio": 0.807,
+    "mean_ratio": 0.958,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 737,
+    "median_ratio": 0.829,
+    "mean_ratio": 0.959,
+    "over_rate": 0.509,
+    "rel_median": 1.027
+   }
+  },
+  "all": {
+   "normal": {
+    "n": 13131,
+    "median_ratio": 0.813,
+    "mean_ratio": 0.955,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 2676,
+    "median_ratio": 0.745,
+    "mean_ratio": 0.887,
+    "over_rate": 0.459,
+    "rel_median": 0.917
+   }
+  },
+  "pos_WR": {
+   "n": 1827,
+   "median_ratio": 0.737,
+   "mean_ratio": 0.879,
+   "over_rate": 0.44,
+   "rel_median": 0.876
+  },
+  "pos_TE": {
+   "n": 609,
+   "median_ratio": 0.845,
+   "mean_ratio": 0.966,
+   "over_rate": 0.517,
+   "rel_median": 1.029
+  },
+  "pos_RB": {
+   "n": 240,
+   "median_ratio": 0.589,
+   "mean_ratio": 0.745,
+   "over_rate": 0.45,
+   "rel_median": 0.909
+  },
+  "role_top": {
+   "n": 372,
+   "median_ratio": 0.761,
+   "mean_ratio": 0.877,
+   "over_rate": 0.465,
+   "rel_median": 0.937
+  },
+  "role_other": {
+   "n": 2304,
+   "median_ratio": 0.742,
+   "mean_ratio": 0.888,
+   "over_rate": 0.458,
+   "rel_median": 0.913
+  },
+  "gap_big": {
+   "n": 657,
+   "median_ratio": 0.673,
+   "mean_ratio": 0.807,
+   "over_rate": 0.408,
+   "rel_median": 0.828
+  },
+  "gap_small": {
+   "n": 1658,
+   "median_ratio": 0.805,
+   "mean_ratio": 0.946,
+   "over_rate": 0.495,
+   "rel_median": 0.991
+  },
+  "no_history": {
+   "n": 352,
+   "median_ratio": 0.621,
+   "mean_ratio": 0.751,
+   "over_rate": 0.381,
+   "rel_median": 0.764
+  },
+  "first_start": {
+   "n": 834,
+   "median_ratio": 0.684,
+   "mean_ratio": 0.829,
+   "over_rate": 0.426,
+   "rel_median": 0.842
+  },
+  "later_start": {
+   "n": 1842,
+   "median_ratio": 0.775,
+   "mean_ratio": 0.912,
+   "over_rate": 0.474,
+   "rel_median": 0.953
+  }
+ },
+ "receptions": {
+  "2016-19": {
+   "normal": {
+    "n": 4720,
+    "median_ratio": 0.866,
+    "mean_ratio": 0.95,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 794,
+    "median_ratio": 0.766,
+    "mean_ratio": 0.855,
+    "over_rate": 0.443,
+    "rel_median": 0.884
+   }
+  },
+  "2020-23": {
+   "normal": {
+    "n": 4815,
+    "median_ratio": 0.879,
+    "mean_ratio": 0.948,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 1102,
+    "median_ratio": 0.84,
+    "mean_ratio": 0.916,
+    "over_rate": 0.479,
+    "rel_median": 0.956
+   }
+  },
+  "2024-26": {
+   "normal": {
+    "n": 3188,
+    "median_ratio": 0.878,
+    "mean_ratio": 0.951,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 758,
+    "median_ratio": 0.822,
+    "mean_ratio": 0.91,
+    "over_rate": 0.472,
+    "rel_median": 0.936
+   }
+  },
+  "all": {
+   "normal": {
+    "n": 12723,
+    "median_ratio": 0.874,
+    "mean_ratio": 0.949,
+    "over_rate": 0.5,
+    "rel_median": 1.0
+   },
+   "backup": {
+    "n": 2654,
+    "median_ratio": 0.815,
+    "mean_ratio": 0.896,
+    "over_rate": 0.466,
+    "rel_median": 0.933
+   }
+  },
+  "pos_WR": {
+   "n": 1567,
+   "median_ratio": 0.813,
+   "mean_ratio": 0.896,
+   "over_rate": 0.451,
+   "rel_median": 0.903
+  },
+  "pos_TE": {
+   "n": 583,
+   "median_ratio": 0.903,
+   "mean_ratio": 0.956,
+   "over_rate": 0.515,
+   "rel_median": 1.023
+  },
+  "pos_RB": {
+   "n": 504,
+   "median_ratio": 0.721,
+   "mean_ratio": 0.828,
+   "over_rate": 0.448,
+   "rel_median": 0.923
+  },
+  "role_top": {
+   "n": 372,
+   "median_ratio": 0.843,
+   "mean_ratio": 0.883,
+   "over_rate": 0.478,
+   "rel_median": 0.965
+  },
+  "role_other": {
+   "n": 2282,
+   "median_ratio": 0.801,
+   "mean_ratio": 0.898,
+   "over_rate": 0.465,
+   "rel_median": 0.916
+  },
+  "gap_big": {
+   "n": 633,
+   "median_ratio": 0.785,
+   "mean_ratio": 0.852,
+   "over_rate": 0.439,
+   "rel_median": 0.898
+  },
+  "gap_small": {
+   "n": 1676,
+   "median_ratio": 0.852,
+   "mean_ratio": 0.93,
+   "over_rate": 0.487,
+   "rel_median": 0.975
+  },
+  "no_history": {
+   "n": 338,
+   "median_ratio": 0.734,
+   "mean_ratio": 0.799,
+   "over_rate": 0.408,
+   "rel_median": 0.839
+  },
+  "first_start": {
+   "n": 818,
+   "median_ratio": 0.806,
+   "mean_ratio": 0.873,
+   "over_rate": 0.465,
+   "rel_median": 0.922
+  },
+  "later_start": {
+   "n": 1836,
+   "median_ratio": 0.819,
+   "mean_ratio": 0.906,
+   "over_rate": 0.467,
+   "rel_median": 0.937
+  }
+ },
+ "apply": {
+  "receiving_yards": {
+   "factor": 0.801,
+   "eras": [
+    {
+     "era": "2016-19",
+     "n": 338,
+     "rel": 0.838,
+     "over_rate": 0.411
+    },
+    {
+     "era": "2020-23",
+     "n": 297,
+     "rel": 0.721,
+     "over_rate": 0.323
+    },
+    {
+     "era": "2024-26",
+     "n": 162,
+     "rel": 0.87,
+     "over_rate": 0.438
+    }
+   ]
+  },
+  "receptions": {
+   "factor": 0.863,
+   "eras": [
+    {
+     "era": "2016-19",
+     "n": 345,
+     "rel": 0.854,
+     "over_rate": 0.432
+    },
+    {
+     "era": "2020-23",
+     "n": 280,
+     "rel": 0.864,
+     "over_rate": 0.414
+    },
+    {
+     "era": "2024-26",
+     "n": 154,
+     "rel": 0.882,
+     "over_rate": 0.416
+    }
+   ]
+  }
+ }
+}

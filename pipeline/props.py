@@ -124,6 +124,49 @@ FEAT_TEXT = {
 }
 
 
+QB_PATH = os.path.join(sources.ROOT, "data", "qb-research.json")
+QB_APPLY = (json.load(open(QB_PATH)).get("apply") or {}) if os.path.exists(QB_PATH) else {}
+
+
+def qb_context(season):
+    """QB EPA per dropback over 3 seasons, and each game's starter, as in qb_research."""
+    import qb_research as Q
+    pws = [x for x in (sources.player_weeks(s) for s in (season - 2, season - 1, season)) if x is not None]
+    if not pws:
+        return None
+    qe = Q.qb_epa(pd.concat(pws))
+    rate = {}
+    for pid, x in qe.groupby("player_id"):
+        n = x.n.sum()
+        rate[pid] = float(x.epa.sum() / n) if n >= Q.MIN_DROPBACKS else None
+    g = sources.games()
+    g = g[g.season == season]
+    start = {}
+    for side in ("home", "away"):
+        start.update({(gid, t): q for gid, t, q in zip(g.game_id, g[f"{side}_team"], g[f"{side}_qb_id"])})
+    return {"rate": rate, "start": start, "weak_gap": Q.WEAK_GAP}
+
+
+def backup_factor(g, stat, pos, team, game, qctx):
+    """(multiplier, reason) when a clearly weaker QB starts for a WR/RB's team."""
+    a = QB_APPLY.get(stat)
+    q = (game or {}).get("qbs", {}).get(team)
+    if not a or not q or not qctx or pos not in ("WR", "RB") or not q.get("id") or q["id"] == q.get("usual"):
+        return 1.0, None
+    r_new, r_old = qctx["rate"].get(q["id"]), qctx["rate"].get(q["usual"])
+    if r_new is not None and (r_old is None or r_old - r_new < qctx["weak_gap"]):
+        return 1.0, None  # backup about as good: no consistent effect in testing
+    # his recent games already played with this QB count against the drop
+    wt = 0.5 ** ((len(g) - 1 - np.arange(len(g))) / HALF_LIFE)
+    with_usual = np.array([qctx["start"].get((gid, team)) == q["usual"] for gid in g.game_id], dtype=float)
+    share = float((with_usual * wt).sum() / wt.sum())
+    f = 1 - (1 - a["factor"]) * share
+    if f > 0.98:
+        return 1.0, None
+    who = q.get("name") or "a backup"
+    return f, f"{who} starting for {q.get('usual_name') or 'the usual QB'}: WRs/RBs have done about {1 - a['factor']:.0%} worse with a clearly weaker backup (-{1 - f:.0%} here)"
+
+
 def context(S):
     """Team volume and opponent defense going into next week, same math as prop_research."""
     import prop_research as R
@@ -230,6 +273,11 @@ def project(players, pid, stat, opp, pos, S, bump=None, ctx=None, game=None):
         why.append(f"{'+' if mult > 1 else '-'}{abs(mult - 1):.0%} from matchup and usage" + (f", mostly {top[1]}" if top else ""))
     if abs(f_opp - 1) >= 0.15:
         why.append(f"{opp} allows {allowed[opp]:.1f} {stat.replace('_', ' ')} per game to {pos}s vs {allowed.mean():.1f} average")
+    team = players[players.player_id == pid].team.iloc[-1]
+    bf, bwhy = backup_factor(g, stat, pos, team, game, (ctx or {}).get("qb"))
+    if bwhy:
+        mean *= bf
+        why.append(bwhy)
     if bump is not None:
         mean = 0.5 * mean + 0.5 * bump[0]
         why.append(bump[1])
@@ -244,6 +292,7 @@ def build(games, players, S, week, sd_total):
     if not data:
         return [], status
     ctx = context(S)
+    ctx["qb"] = qb_context(int(players.season.max()))
     legs = []
     byid = {g["id"]: g for g in games}
     for gid, ev in (data.get("events") or {}).items():
