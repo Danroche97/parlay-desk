@@ -297,6 +297,7 @@ def main():
     records = trends.team_records(games, season)
     luck = team_luck(tg, season)
     sit = trends.situations(games, season - 1)
+    new_coach = trends.new_coaches(games, season)
     with open(os.path.join(ROOT, "data", "trends.json"), "w") as f:
         json.dump({"situations": sit, "persistence": trends.persistence(games, season - 1)}, f, indent=1)
     qb_names = pbp_all.dropna(subset=["passer_player_id"]).groupby("passer_player_id").passer_player_name.last().to_dict()
@@ -429,7 +430,7 @@ def main():
         }
 
         div = bool(row is not None and row.div_game == 1)
-        history = trends.notes_for(L, wx, roof, div, sit, home=home, away=away, hour_et=kick_et.hour)
+        history = trends.notes_for(L, wx, roof, div, sit, home=home, away=away, hour_et=kick_et.hour, new_coach=new_coach)
 
         def hist_tag(kind, label):
             """Does a durable situational trend back this bet or argue against it?"""
@@ -444,6 +445,10 @@ def main():
                     return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: "
                             f"{'unders' if h['lean'] == 'under' else 'overs'} {round(100 * (1 - h['rate'] if h['lean'] == 'under' else h['rate']))}% in spots like this"
                             + (" (another trend points the other way)" if others else "")}
+                if kind == "spread" and h["key"] == "new_coach":
+                    team_nc = next((t for t in (home, away) if t in new_coach), None)
+                    agree = label.split(" ")[0] == team_nc
+                    return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: teams after a mid-season coaching change cover {round(100 * h['rate'])}%"}
                 if kind == "spread" and h["key"] == "west_early":
                     agree = label.split(" ")[0] == away
                     return {"agree": agree, "text": f"History {'agrees' if agree else 'disagrees'}: West Coast teams cover {round(100 * h['rate'])}% at 1 PM ET games"}

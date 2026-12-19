@@ -1,0 +1,419 @@
+{
+ "games": [
+  {
+   "situation": "New head coach: first game",
+   "bet": "cover",
+   "all": {
+    "n": 28,
+    "rate": 0.643
+   },
+   "2010-17": {
+    "n": 14,
+    "rate": 0.571
+   },
+   "2018-25": {
+    "n": 14,
+    "rate": 0.714
+   },
+   "edge": false
+  },
+  {
+   "situation": "New head coach: first 3 games",
+   "bet": "cover",
+   "all": {
+    "n": 76,
+    "rate": 0.592
+   },
+   "2010-17": {
+    "n": 35,
+    "rate": 0.6
+   },
+   "2018-25": {
+    "n": 41,
+    "rate": 0.585
+   },
+   "edge": false
+  },
+  {
+   "situation": "New head coach: rest of season",
+   "bet": "cover",
+   "all": {
+    "n": 168,
+    "rate": 0.548
+   },
+   "2010-17": {
+    "n": 62,
+    "rate": 0.565
+   },
+   "2018-25": {
+    "n": 106,
+    "rate": 0.538
+   },
+   "edge": true
+  },
+  {
+   "situation": "Over-friendly crew (top third, prior 2 seasons)",
+   "bet": "over",
+   "all": {
+    "n": 1053,
+    "rate": 0.477
+   },
+   "2010-17": {
+    "n": 475,
+    "rate": 0.476
+   },
+   "2018-25": {
+    "n": 578,
+    "rate": 0.478
+   },
+   "edge": false
+  },
+  {
+   "situation": "Under-friendly crew (bottom third, prior 2 seasons)",
+   "bet": "over",
+   "all": {
+    "n": 1003,
+    "rate": 0.508
+   },
+   "2010-17": {
+    "n": 306,
+    "rate": 0.523
+   },
+   "2018-25": {
+    "n": 697,
+    "rate": 0.502
+   },
+   "edge": false
+  }
+ ],
+ "props": [
+  {
+   "group": "Receivers, wind 15+ mph outdoors",
+   "2016-19": {
+    "n": 444,
+    "over": 0.468,
+    "rel": 0.915
+   },
+   "2020-23": {
+    "n": 437,
+    "over": 0.442,
+    "rel": 0.888
+   },
+   "2024-26": {
+    "n": 186,
+    "over": 0.398,
+    "rel": 0.831
+   },
+   "all": {
+    "n": 1067,
+    "over": 0.443,
+    "rel": 0.88
+   },
+   "used": true,
+   "lean": true
+  },
+  {
+   "group": "QB passing, wind 15+ mph outdoors",
+   "2016-19": {
+    "n": 117,
+    "over": 0.402,
+    "rel": 0.916
+   },
+   "2020-23": {
+    "n": 119,
+    "over": 0.345,
+    "rel": 0.862
+   },
+   "2024-26": {
+    "n": 50,
+    "over": 0.26,
+    "rel": 0.801
+   },
+   "all": {
+    "n": 286,
+    "over": 0.346,
+    "rel": 0.885
+   },
+   "used": true,
+   "lean": false
+  },
+  {
+   "group": "RB rushing, wind 15+ mph outdoors",
+   "2016-19": {
+    "n": 169,
+    "over": 0.521,
+    "rel": 1.033
+   },
+   "2020-23": {
+    "n": 168,
+    "over": 0.47,
+    "rel": 0.974
+   },
+   "2024-26": {
+    "n": 76,
+    "over": 0.553,
+    "rel": 1.082
+   },
+   "all": {
+    "n": 413,
+    "over": 0.506,
+    "rel": 1.008
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Receivers, under 32\u00b0F outdoors",
+   "2016-19": {
+    "n": 216,
+    "over": 0.435,
+    "rel": 0.834
+   },
+   "2020-23": {
+    "n": 176,
+    "over": 0.483,
+    "rel": 0.953
+   },
+   "2024-26": {
+    "n": 152,
+    "over": 0.428,
+    "rel": 0.913
+   },
+   "all": {
+    "n": 544,
+    "over": 0.456,
+    "rel": 0.921
+   },
+   "used": false,
+   "lean": true
+  },
+  {
+   "group": "QB passing, under 32\u00b0F outdoors",
+   "2016-19": {
+    "n": 54,
+    "over": 0.426,
+    "rel": 0.917
+   },
+   "2020-23": {
+    "n": 41,
+    "over": 0.463,
+    "rel": 0.926
+   },
+   "2024-26": {
+    "n": 42,
+    "over": 0.476,
+    "rel": 0.949
+   },
+   "all": {
+    "n": 137,
+    "over": 0.445,
+    "rel": 0.943
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "RB rushing, under 32\u00b0F outdoors",
+   "2016-19": {
+    "n": 84,
+    "over": 0.536,
+    "rel": 1.036
+   },
+   "2020-23": {
+    "n": 68,
+    "over": 0.544,
+    "rel": 1.077
+   },
+   "2024-26": {
+    "n": 60,
+    "over": 0.5,
+    "rel": 1.012
+   },
+   "all": {
+    "n": 212,
+    "over": 0.524,
+    "rel": 1.02
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Revenge game vs a former team",
+   "2016-19": {
+    "n": 113,
+    "over": 0.558,
+    "rel": 1.142
+   },
+   "2020-23": {
+    "n": 155,
+    "over": 0.516,
+    "rel": 1.021
+   },
+   "2024-26": {
+    "n": 122,
+    "over": 0.451,
+    "rel": 0.945
+   },
+   "all": {
+    "n": 390,
+    "over": 0.51,
+    "rel": 1.017
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Revenge game, WR/TE",
+   "2016-19": {
+    "n": 74,
+    "over": 0.514,
+    "rel": 1.06
+   },
+   "2020-23": {
+    "n": 87,
+    "over": 0.54,
+    "rel": 1.043
+   },
+   "2024-26": {
+    "n": 64,
+    "over": 0.516,
+    "rel": 1.008
+   },
+   "all": {
+    "n": 225,
+    "over": 0.524,
+    "rel": 1.043
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Revenge game, RB",
+   "2016-19": {
+    "n": 26
+   },
+   "2020-23": {
+    "n": 38,
+    "over": 0.605,
+    "rel": 1.156
+   },
+   "2024-26": {
+    "n": 28
+   },
+   "all": {
+    "n": 92,
+    "over": 0.565,
+    "rel": 1.135
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Underdog by 4+, team passes a lot when behind (top third)",
+   "2016-19": {
+    "n": 545,
+    "over": 0.495,
+    "rel": 0.997
+   },
+   "2020-23": {
+    "n": 512,
+    "over": 0.504,
+    "rel": 1.004
+   },
+   "2024-26": {
+    "n": 255,
+    "over": 0.404,
+    "rel": 0.856
+   },
+   "all": {
+    "n": 1326,
+    "over": 0.482,
+    "rel": 0.97
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Underdog by 4+, team runs more when behind (bottom third)",
+   "2016-19": {
+    "n": 512,
+    "over": 0.492,
+    "rel": 0.987
+   },
+   "2020-23": {
+    "n": 495,
+    "over": 0.487,
+    "rel": 0.984
+   },
+   "2024-26": {
+    "n": 358,
+    "over": 0.531,
+    "rel": 1.055
+   },
+   "all": {
+    "n": 1371,
+    "over": 0.499,
+    "rel": 0.999
+   },
+   "used": false,
+   "lean": false
+  },
+  {
+   "group": "Favorite by 4+, RB, team runs a lot when ahead (top third)",
+   "2016-19": {
+    "n": 176,
+    "over": 0.534,
+    "rel": 1.073
+   },
+   "2020-23": {
+    "n": 172,
+    "over": 0.587,
+    "rel": 1.122
+   },
+   "2024-26": {
+    "n": 126,
+    "over": 0.571,
+    "rel": 1.188
+   },
+   "all": {
+    "n": 482,
+    "over": 0.552,
+    "rel": 1.099
+   },
+   "used": true,
+   "lean": true
+  },
+  {
+   "group": "Favorite by 4+, RB, team keeps passing when ahead (bottom third)",
+   "2016-19": {
+    "n": 184,
+    "over": 0.571,
+    "rel": 1.192
+   },
+   "2020-23": {
+    "n": 208,
+    "over": 0.5,
+    "rel": 0.999
+   },
+   "2024-26": {
+    "n": 130,
+    "over": 0.562,
+    "rel": 1.092
+   },
+   "all": {
+    "n": 526,
+    "over": 0.538,
+    "rel": 1.056
+   },
+   "used": false,
+   "lean": false
+  }
+ ],
+ "apply": {
+  "wind15_passing": {
+   "factor": 0.882,
+   "n": 1353,
+   "over_rate": 0.423
+  }
+ }
+}

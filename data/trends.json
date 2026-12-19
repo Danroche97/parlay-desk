@@ -186,6 +186,28 @@
    "recent": 0.486,
    "n_recent": 2038,
    "lean": null
+  },
+  "new_coach": {
+   "label": "Team that changed head coaches mid-season",
+   "stat": "newc_cover",
+   "rate": 0.548,
+   "n": 168,
+   "early": 0.565,
+   "n_early": 62,
+   "recent": 0.538,
+   "n_recent": 106,
+   "lean": "for"
+  },
+  "west_early": {
+   "label": "West Coast team at an East Coast 1 PM game",
+   "stat": "away_cover",
+   "rate": 0.56,
+   "n": 175,
+   "early": 0.521,
+   "n_early": 73,
+   "recent": 0.588,
+   "n_recent": 102,
+   "lean": "for"
   }
  },
  "persistence": {

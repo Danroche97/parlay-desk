@@ -152,6 +152,9 @@ def prop_bet(leg, game):
                     t = f"Without {n['out']}, he's averaged {m['targets'][1]} targets and {m['receiving_yards'][1]} rec yds vs {m['targets'][0]} and {m['receiving_yards'][0]} with him."
                 d = "pro" if up == over else "con"
                 pts.append({"dir": d, "weight": 2.5, "text": t})
+    if leg.get("windy"):
+        pts.append({"dir": "con" if over else "pro", "weight": 2.0,
+                    "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."})
     if (leg.get("missed") or 0) >= 1:
         n = leg["missed"]
         pts.append({"dir": "con" if over else "pro", "weight": 2.5 if n >= 2 else 1.2,

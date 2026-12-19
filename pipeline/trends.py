@@ -65,6 +65,14 @@ def situations(games, through_season):
     g["fav_cover"] = g.fav_cover.where(g.result != g.spread_line)
     g["home_cover"] = (g.result > g.spread_line).astype(float).where(g.result != g.spread_line)
     g["away_cover"] = (1 - g.home_cover).where(g.home_cover.notna())
+    # mid-season head-coach change: the team's coach differs from its Week 1 coach
+    first = {}
+    for r in g.sort_values(["season", "week"]).itertuples():
+        first.setdefault((r.season, r.home_team), r.home_coach)
+        first.setdefault((r.season, r.away_team), r.away_coach)
+    hn = np.array([c != first.get((s_, t)) for s_, t, c in zip(g.season, g.home_team, g.home_coach)])
+    an = np.array([c != first.get((s_, t)) for s_, t, c in zip(g.season, g.away_team, g.away_coach)])
+    g["newc_cover"] = np.where(hn & ~an, g.home_cover, np.where(an & ~hn, g.away_cover, np.nan))
     west, east = {"SF", "LA", "LAR", "LAC", "SD", "LV", "OAK", "SEA"}, {"NE", "NYJ", "NYG", "BUF", "MIA", "PHI", "PIT", "BAL", "WAS", "CLE", "CIN", "DET", "ATL", "CAR", "TB", "JAX", "IND"}
     outdoor = g.roof.isin(["outdoors", "open"])
     defs = [
@@ -85,6 +93,7 @@ def situations(games, through_season):
         ("fav_7_10", "fav_cover", "Favorites of 7.5-10", (g["size"] > 7) & (g["size"] <= 10)),
         ("fav_10", "fav_cover", "Favorites of 10.5+", g["size"] > 10),
         ("home", "home_cover", "Home teams", g.location != "Neutral"),
+        ("new_coach", "newc_cover", "Team that changed head coaches mid-season", g.newc_cover.notna()),
         ("west_early", "away_cover", "West Coast team at an East Coast 1 PM game",
          g.away_team.isin(west) & g.home_team.isin(east) & (g.gametime.astype(str).str.startswith("13:")) & (g.location != "Neutral")),
     ]
@@ -136,7 +145,19 @@ WEST = {"SF", "LA", "LAC", "LV", "SEA"}
 EAST = {"NE", "NYJ", "NYG", "BUF", "MIA", "PHI", "PIT", "BAL", "WAS", "WSH", "CLE", "CIN", "DET", "ATL", "CAR", "TB", "JAX", "IND"}
 
 
-def notes_for(game_lines, wx, roof, div_game, sit, home=None, away=None, hour_et=None):
+def new_coaches(games, season):
+    """Teams whose latest head coach this season isn't their Week 1 coach."""
+    g = games[(games.season == season) & (games.game_type == "REG")].sort_values("week")
+    out = set()
+    for t in set(g.home_team) | set(g.away_team):
+        c = pd.concat([g[g.home_team == t][["week", "home_coach"]].set_axis(["week", "c"], axis=1),
+                       g[g.away_team == t][["week", "away_coach"]].set_axis(["week", "c"], axis=1)]).dropna().sort_values("week")
+        if len(c) >= 2 and c.c.iloc[-1] != c.c.iloc[0]:
+            out.add(t)
+    return out
+
+
+def notes_for(game_lines, wx, roof, div_game, sit, home=None, away=None, hour_et=None, new_coach=()):
     """'History says' notes that apply to one upcoming game."""
     out = []
     def add(key, text):
@@ -165,6 +186,10 @@ def notes_for(game_lines, wx, roof, div_game, sit, home=None, away=None, hour_et
         size = abs(hs)
         k = "fav_0_3" if size <= 3 else "fav_3_7" if size <= 7 else "fav_7_10" if size <= 10 else "fav_10"
         add(k, "Favorites of this size have covered {r}% since 2010 ({n} games), so the underdog covered {u}%.")
+    nc = [t for t in (home, away) if t in new_coach]
+    if len(nc) == 1:
+        add("new_coach", f"{nc[0]} changed head coaches this season: since 2010, teams after a mid-season change have covered "
+            + "{r}% ({n} games; {e}% in 2010-17, {rc}% since). Only about 30 coaching changes, so treat it lightly.")
     if away in WEST and home in EAST and hour_et == 13:
         add("west_early", f"West Coast team ({away}) at a 1 PM ET game: since 2010 they've covered " + "{r}% ({n} games; {e}% in 2010-17, {rc}% since). The body-clock worry looks overpriced.")
     return out
