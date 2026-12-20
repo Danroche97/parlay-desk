@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-20T02:00+00:00",
+ "built": "2026-12-20T02:12+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -45,13 +45,14 @@
    "venue": "Highmark Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 31.1,
-    "wind": 8.9,
-    "gusts": 23.5,
+    "temp": 31.0,
+    "wind": 8.5,
+    "gusts": 21.3,
     "precip_prob": 5,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
+     1,
      3
     ]
    },
@@ -72,9 +73,9 @@
     }
    },
    "projection": {
-    "home_pts": 26.3,
-    "away_pts": 25.3,
-    "total": 51.6,
+    "home_pts": 26.4,
+    "away_pts": 25.4,
+    "total": 51.7,
     "margin": 1.0
    },
    "qbs": {
@@ -98,8 +99,8 @@
      "pts": 51.9
     },
     {
-     "text": "Wind 9 mph (gusts 24) hurts passing and kicking",
-     "pts": -0.3
+     "text": "Wind 8 mph (gusts 21) hurts passing and kicking",
+     "pts": -0.2
     },
     {
      "text": "Pace: these teams run 68 plays a game vs 64 league-wide (already in the ratings)",
@@ -373,14 +374,13 @@
    "venue": "Lambeau Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 41.6,
-    "wind": 10.6,
-    "gusts": 25.7,
+    "temp": 40.5,
+    "wind": 7.9,
+    "gusts": 23.5,
     "precip_prob": 40,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
      3
     ]
    },
@@ -401,9 +401,9 @@
     }
    },
    "projection": {
-    "home_pts": 26.0,
-    "away_pts": 17.7,
-    "total": 43.6,
+    "home_pts": 26.4,
+    "away_pts": 18.1,
+    "total": 44.5,
     "margin": 8.3
    },
    "qbs": {
@@ -422,9 +422,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.1,
+    "diff": 1.0,
     "strength": "No real edge",
-    "p": 0.493
+    "p": 0.507
    },
    "total_why": [
     {
@@ -434,10 +434,6 @@
     {
      "text": "Ollie Gordon II (RB, 49% of carries) is Questionable",
      "pts": -0.1
-    },
-    {
-     "text": "Wind 11 mph (gusts 26) hurts passing and kicking",
-     "pts": -0.9
     },
     {
      "text": "The total opened at 45.5 and has moved down to 43.5: the betting market leans under (news, weather or sharp money)",
@@ -571,14 +567,6 @@
     ]
    },
    "history": [
-    {
-     "key": "wind_10_14",
-     "stat": "over",
-     "lean": "under",
-     "rate": 0.438,
-     "n": 633,
-     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
-    },
     {
      "key": "fav_10",
      "stat": "fav_cover",
@@ -727,9 +715,9 @@
    "venue": "Nissan Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 56.1,
-    "wind": 10.8,
-    "gusts": 18.8,
+    "temp": 56.6,
+    "wind": 10.9,
+    "gusts": 17.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -785,7 +773,7 @@
      "pts": 44.8
     },
     {
-     "text": "Wind 11 mph (gusts 19) hurts passing and kicking",
+     "text": "Wind 11 mph (gusts 18) hurts passing and kicking",
      "pts": -1.0
     },
     {
@@ -1072,9 +1060,9 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.0,
-    "wind": 9.4,
-    "gusts": 21.7,
+    "temp": 43.9,
+    "wind": 8.9,
+    "gusts": 17.2,
     "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1101,9 +1089,9 @@
     }
    },
    "projection": {
-    "home_pts": 22.2,
-    "away_pts": 21.9,
-    "total": 44.1,
+    "home_pts": 22.3,
+    "away_pts": 22.0,
+    "total": 44.3,
     "margin": 0.3
    },
    "qbs": {
@@ -1122,9 +1110,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 2.6,
+    "diff": 2.8,
     "strength": "Lean",
-    "p": 0.535
+    "p": 0.538
    },
    "total_why": [
     {
@@ -1136,8 +1124,8 @@
      "pts": -0.1
     },
     {
-     "text": "Wind 9 mph (gusts 22) hurts passing and kicking",
-     "pts": -0.5
+     "text": "Wind 9 mph (gusts 17) hurts passing and kicking",
+     "pts": -0.3
     },
     {
      "text": "The total opened at 40.5 and has moved up to 41.5: the betting market leans over (news, weather or sharp money)",
@@ -1553,9 +1541,9 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.1,
-    "wind": 9.3,
-    "gusts": 24.6,
+    "temp": 41.8,
+    "wind": 6.7,
+    "gusts": 22.4,
     "precip_prob": 4,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1580,9 +1568,9 @@
     }
    },
    "projection": {
-    "home_pts": 19.5,
-    "away_pts": 21.5,
-    "total": 41.0,
+    "home_pts": 19.7,
+    "away_pts": 21.7,
+    "total": 41.4,
     "margin": -2.0
    },
    "qbs": {
@@ -1601,18 +1589,14 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.5,
+    "diff": 0.9,
     "strength": "No real edge",
-    "p": 0.505
+    "p": 0.511
    },
    "total_why": [
     {
      "text": "Team ratings: BAL 21.7, PIT 19.7",
      "pts": 41.4
-    },
-    {
-     "text": "Wind 9 mph (gusts 25) hurts passing and kicking",
-     "pts": -0.4
     },
     {
      "text": "The total opened at 45.5 and has moved down to 40.5: the betting market leans under (news, weather or sharp money)",
@@ -1685,13 +1669,6 @@
       "pos": "LB",
       "status": "Questionable",
       "detail": "Foot",
-      "role": ""
-     },
-     {
-      "name": "Nate Wiggins",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Concussion",
       "role": ""
      }
     ]
@@ -1924,8 +1901,8 @@
    "venue": "Raymond James Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 63.8,
-    "wind": 5.9,
+    "temp": 65.4,
+    "wind": 6.5,
     "gusts": 9.4,
     "precip_prob": 0,
     "precip_in": 0.0,
@@ -2275,9 +2252,9 @@
    "venue": "Northwest Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 45.3,
-    "wind": 8.2,
-    "gusts": 15.7,
+    "temp": 45.5,
+    "wind": 7.3,
+    "gusts": 15.2,
     "precip_prob": 2,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -2304,8 +2281,8 @@
    },
    "projection": {
     "home_pts": 23.0,
-    "away_pts": 17.2,
-    "total": 40.2,
+    "away_pts": 17.3,
+    "total": 40.3,
     "margin": 5.8
    },
    "qbs": {
@@ -2324,9 +2301,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -1.3,
+    "diff": -1.2,
     "strength": "No real edge",
-    "p": 0.517
+    "p": 0.516
    },
    "total_why": [
     {
@@ -2335,10 +2312,6 @@
     },
     {
      "text": "Antonio Williams (WR, 14% of targets) is Questionable",
-     "pts": -0.1
-    },
-    {
-     "text": "Wind 8 mph (gusts 16) hurts passing and kicking",
      "pts": -0.1
     },
     {
@@ -2639,9 +2612,9 @@
    "venue": "Bank of America Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 50.6,
-    "wind": 8.6,
-    "gusts": 17.2,
+    "temp": 49.8,
+    "wind": 7.8,
+    "gusts": 14.8,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -2666,9 +2639,9 @@
     }
    },
    "projection": {
-    "home_pts": 26.4,
-    "away_pts": 28.5,
-    "total": 54.9,
+    "home_pts": 26.5,
+    "away_pts": 28.6,
+    "total": 55.1,
     "margin": -2.2
    },
    "qbs": {
@@ -2687,18 +2660,14 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -0.6,
+    "diff": -0.4,
     "strength": "No real edge",
-    "p": 0.501
+    "p": 0.498
    },
    "total_why": [
     {
      "text": "Team ratings: CIN 28.6, CAR 26.5",
      "pts": 55.1
-    },
-    {
-     "text": "Wind 9 mph (gusts 17) hurts passing and kicking",
-     "pts": -0.2
     },
     {
      "text": "The total opened at 47.5 and has moved up to 55.5: the betting market leans over (news, weather or sharp money)",
@@ -2958,9 +2927,9 @@
    "venue": "NRG Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 67.2,
-    "wind": 7.5,
-    "gusts": 13.0,
+    "temp": 61.4,
+    "wind": 7.8,
+    "gusts": 16.8,
     "precip_prob": 33,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -3322,9 +3291,9 @@
    "venue": "State Farm Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 74.3,
-    "wind": 3.8,
-    "gusts": 7.4,
+    "temp": 73.9,
+    "wind": 4.4,
+    "gusts": 9.4,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -3641,14 +3610,15 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 64.6,
-    "wind": 4.2,
-    "gusts": 9.2,
+    "temp": 64.3,
+    "wind": 4.3,
+    "gusts": 6.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
+     1,
+     2,
      3
     ]
    },
@@ -3969,13 +3939,12 @@
    "roof": "dome",
    "weather": {
     "temp": 65.2,
-    "wind": 6.7,
-    "gusts": 10.5,
+    "wind": 6.8,
+    "gusts": 11.0,
     "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     2,
      3
     ]
    },
@@ -3988,8 +3957,8 @@
     "total": 51.5,
     "over_odds": -110.0,
     "under_odds": -109.0,
-    "home_ml": -210.0,
-    "away_ml": 175.0,
+    "home_ml": -218.0,
+    "away_ml": 181.0,
     "open": {
      "home_spread": -5.5,
      "total": 52.5
@@ -4325,7 +4294,7 @@
    "weather": {
     "temp": 31.4,
     "wind": 3.9,
-    "gusts": 15.0,
+    "gusts": 14.8,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -5309,6 +5278,36 @@
    ]
   },
   {
+   "game": "DAL @ LA",
+   "game_id": "401873136",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "LA ML",
+   "odds": -218.0,
+   "eligible": false,
+   "p_market": 0.6583,
+   "p_model": 0.6825,
+   "p": 0.6595,
+   "agree": true,
+   "why": "Model win chance: LA 68%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 66% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward DAL since it opened (LA -5.5 to -3.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects LA by 5.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -5493,36 +5492,6 @@
     {
      "dir": "pro",
      "text": "His snap share is 32% the last 2 games vs 22% before."
-    }
-   ]
-  },
-  {
-   "game": "DAL @ LA",
-   "game_id": "401873136",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "LA ML",
-   "odds": -210.0,
-   "eligible": false,
-   "p_market": 0.6507,
-   "p_model": 0.6825,
-   "p": 0.6523,
-   "agree": true,
-   "why": "Model win chance: LA 68%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 65% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward DAL since it opened (LA -5.5 to -3.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects LA by 5.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -9542,6 +9511,39 @@
    ]
   },
   {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 47.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.6104,
+   "p": 0.5503,
+   "agree": true,
+   "why": "Model total: 43.8",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this"
+   },
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 43.8 total points vs the line of 47.5, which backs this bet."
+    },
+    {
+     "dir": "pro",
+     "text": "History backs it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "Wind about 11 mph at kickoff (gusts to 18) makes passing and kicking harder."
+    }
+   ]
+  },
+  {
    "game": "BAL @ PIT",
    "game_id": "401873128",
    "day": "Sunday",
@@ -9608,39 +9610,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 6.1 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 47.5",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4902,
-   "p_model": 0.6094,
-   "p": 0.5498,
-   "agree": true,
-   "why": "Model total: 43.8",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "My model projects 43.8 total points vs the line of 47.5, which backs this bet."
-    },
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 11 mph at kickoff (gusts to 19) makes passing and kicking harder."
     }
    ]
   },
@@ -10986,6 +10955,39 @@
    ]
   },
   {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.5829,
+   "p": 0.5377,
+   "agree": true,
+   "why": "Model total: 44.3",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects 44.3 total points vs the line of 41.5, which backs this bet."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "DEN @ LV",
    "game_id": "401873137",
    "day": "Sunday",
@@ -11231,39 +11233,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 0.2 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.5779,
-   "p": 0.5351,
-   "agree": true,
-   "why": "Model total: 44.1",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects 44.1 total points vs the line of 41.5, which backs this bet."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -13439,39 +13408,6 @@
    ]
   },
   {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.5388,
-   "p": 0.5167,
-   "agree": true,
-   "why": "Model total: 40.2",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "CLE @ NYG",
    "game_id": "401873130",
    "day": "Sunday",
@@ -13763,6 +13699,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.5367,
+   "p": 0.5156,
+   "agree": true,
+   "why": "Model total: 40.3",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -15805,6 +15774,39 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 0.5 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 40.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.528,
+   "p": 0.5113,
+   "agree": true,
+   "why": "Model total: 41.4",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 40.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -20501,6 +20503,36 @@
    ]
   },
   {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 43.5",
+   "odds": -102.0,
+   "eligible": true,
+   "p_market": 0.4826,
+   "p_model": 0.531,
+   "p": 0.5068,
+   "agree": true,
+   "why": "Model total: 44.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 43.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "MIA Ollie Gordon II is questionable (49% of carries), which could cost MIA points."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -20861,39 +20893,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 43.5",
-   "odds": -118.0,
-   "eligible": true,
-   "p_market": 0.5174,
-   "p_model": 0.4958,
-   "p": 0.5066,
-   "agree": false,
-   "why": "Model total: 43.6",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 11 mph at kickoff (gusts to 26) makes passing and kicking harder."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 43.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -24280,39 +24279,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 11.1 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 40.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.5146,
-   "p": 0.5046,
-   "agree": true,
-   "why": "Model total: 41.0",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 40.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -30602,6 +30568,32 @@
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
+   "kind": "total",
+   "label": "Over 55.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5152,
+   "p_model": 0.4884,
+   "p": 0.5018,
+   "agree": false,
+   "why": "Model total: 55.1",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
    "kind": "prop",
    "player": "Jonathon Brooks",
    "team": "CAR",
@@ -31980,32 +31972,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 59.8 vs the line of 62.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 55.5",
-   "odds": -103.0,
-   "eligible": true,
-   "p_market": 0.4848,
-   "p_model": 0.5177,
-   "p": 0.5013,
-   "agree": true,
-   "why": "Model total: 54.9",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
     }
    ]
   },
@@ -39977,32 +39943,6 @@
    ]
   },
   {
-   "game": "CIN @ CAR",
-   "game_id": "401873129",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 55.5",
-   "odds": -117.0,
-   "eligible": true,
-   "p_market": 0.5152,
-   "p_model": 0.4823,
-   "p": 0.4987,
-   "agree": false,
-   "why": "Model total: 54.9",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
    "game": "CLE @ NYG",
    "game_id": "401873130",
    "day": "Sunday",
@@ -41216,6 +41156,32 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ CAR",
+   "game_id": "401873129",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 55.5",
+   "odds": -103.0,
+   "eligible": true,
+   "p_market": 0.4848,
+   "p_model": 0.5116,
+   "p": 0.4982,
+   "agree": true,
+   "why": "Model total: 55.1",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The total has moved from 47.5 to 55.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
     }
    ]
   },
@@ -47593,39 +47559,6 @@
    ]
   },
   {
-   "game": "BAL @ PIT",
-   "game_id": "401873128",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 40.5",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.4854,
-   "p": 0.4954,
-   "agree": false,
-   "why": "Model total: 41.0",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 40.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "ATL @ WAS",
    "game_id": "401873127",
    "day": "Sunday",
@@ -51053,39 +50986,6 @@
    ]
   },
   {
-   "game": "MIA @ GB",
-   "game_id": "401873133",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 43.5",
-   "odds": -102.0,
-   "eligible": true,
-   "p_market": 0.4826,
-   "p_model": 0.5042,
-   "p": 0.4934,
-   "agree": true,
-   "why": "Model total: 43.6",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 11 mph at kickoff (gusts to 26) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 43.5 since it opened: bettors are leaning under."
-    }
-   ]
-  },
-  {
    "game": "CLE @ NYG",
    "game_id": "401873130",
    "day": "Sunday",
@@ -51335,6 +51235,36 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "MIA @ GB",
+   "game_id": "401873133",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 43.5",
+   "odds": -118.0,
+   "eligible": true,
+   "p_market": 0.5174,
+   "p_model": 0.469,
+   "p": 0.4932,
+   "agree": false,
+   "why": "Model total: 44.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 43.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "pro",
+     "text": "MIA Ollie Gordon II is questionable (49% of carries), which could cost MIA points."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -56220,6 +56150,39 @@
    ]
   },
   {
+   "game": "BAL @ PIT",
+   "game_id": "401873128",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 40.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.472,
+   "p": 0.4887,
+   "agree": false,
+   "why": "Model total: 41.4",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 40.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -58178,6 +58141,39 @@
    ]
   },
   {
+   "game": "ATL @ WAS",
+   "game_id": "401873127",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.4633,
+   "p": 0.4844,
+   "agree": false,
+   "why": "Model total: 40.3",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -58588,39 +58584,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "ATL @ WAS",
-   "game_id": "401873127",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.4612,
-   "p": 0.4833,
-   "agree": false,
-   "why": "Model total: 40.2",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -60796,39 +60759,6 @@
    ]
   },
   {
-   "game": "CLE @ NYG",
-   "game_id": "401873130",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.4221,
-   "p": 0.4649,
-   "agree": false,
-   "why": "Model total: 44.1",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects 44.1 total points vs the line of 41.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "NO @ TB",
    "game_id": "401873134",
    "day": "Sunday",
@@ -61074,6 +61004,39 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 2.5 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ NYG",
+   "game_id": "401873130",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4171,
+   "p": 0.4623,
+   "agree": false,
+   "why": "Model total: 44.3",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects 44.3 total points vs the line of 41.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -62384,39 +62347,6 @@
    ]
   },
   {
-   "game": "IND @ TEN",
-   "game_id": "401873131",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 47.5",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5098,
-   "p_model": 0.3906,
-   "p": 0.4502,
-   "agree": false,
-   "why": "Model total: 43.8",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 43.8 total points vs the line of 47.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 11 mph at kickoff (gusts to 19) makes passing and kicking harder."
-    }
-   ]
-  },
-  {
    "game": "CIN @ CAR",
    "game_id": "401873129",
    "day": "Sunday",
@@ -62518,6 +62448,39 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 6.1 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "IND @ TEN",
+   "game_id": "401873131",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 47.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.3896,
+   "p": 0.4497,
+   "agree": false,
+   "why": "Model total: 43.8",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 43.8 total points vs the line of 47.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "History is against it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "Wind about 11 mph at kickoff (gusts to 18) makes passing and kicking harder."
     }
    ]
   },
@@ -66537,36 +66500,6 @@
    ]
   },
   {
-   "game": "DAL @ LA",
-   "game_id": "401873136",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "DAL ML",
-   "odds": 175.0,
-   "eligible": true,
-   "p_market": 0.3493,
-   "p_model": 0.3175,
-   "p": 0.3477,
-   "agree": false,
-   "why": "Model win chance: DAL 32%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 35% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward DAL since it opened (LA -5.5 to -3.5)."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects DAL losing by 5.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
    "game": "MIA @ GB",
    "game_id": "401873133",
    "day": "Sunday",
@@ -66751,6 +66684,36 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 1.3 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "DAL @ LA",
+   "game_id": "401873136",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "DAL ML",
+   "odds": 181.0,
+   "eligible": true,
+   "p_market": 0.3417,
+   "p_model": 0.3175,
+   "p": 0.3405,
+   "agree": false,
+   "why": "Model win chance: DAL 32%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 34% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward DAL since it opened (LA -5.5 to -3.5)."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects DAL losing by 5.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
