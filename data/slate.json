@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-20T22:34+00:00",
+ "built": "2026-12-20T23:41+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 554 prop bets, fetched 3h ago",
+ "props": "cached, 554 prop bets, fetched 4h ago",
  "games": [
   {
    "id": "401873135",
@@ -45,9 +45,9 @@
    "venue": "State Farm Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 70.6,
-    "wind": 2.7,
-    "gusts": 5.6,
+    "temp": 70.2,
+    "wind": 1.9,
+    "gusts": 5.1,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -101,6 +101,20 @@
    "injuries": {
     "home": [
      {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "status": "Out",
+      "detail": "Abdomen",
+      "role": "Starting QB (little history, rated like a backup)"
+     },
+     {
+      "name": "Jayden Williams",
+      "pos": "OT",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
       "name": "Hjalte Froholdt",
       "pos": "C",
       "status": "Questionable",
@@ -119,20 +133,6 @@
       "pos": "TE",
       "status": "Out",
       "detail": "Hamstring",
-      "role": ""
-     },
-     {
-      "name": "Josh Johnson",
-      "pos": "QB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Riley Wilson",
-      "pos": "LB",
-      "status": "Out",
-      "detail": "Coach's Decision",
       "role": ""
      }
     ],
@@ -377,9 +377,9 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 60.1,
-    "wind": 3.9,
-    "gusts": 6.0,
+    "temp": 60.0,
+    "wind": 4.5,
+    "gusts": 10.5,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -478,6 +478,13 @@
       "role": ""
      },
      {
+      "name": "Alex Singleton",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Ankle",
+      "role": ""
+     },
+     {
       "name": "Lil'Jordan Humphrey",
       "pos": "WR",
       "status": "Out",
@@ -494,13 +501,6 @@
      {
       "name": "Taylor Rapp",
       "pos": "S",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Kage Casey",
-      "pos": "OT",
       "status": "Out",
       "detail": "Coach's Decision",
       "role": ""
@@ -711,10 +711,10 @@
    "venue": "SoFi Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 69.9,
-    "wind": 7.6,
-    "gusts": 12.1,
-    "precip_prob": 5,
+    "temp": 70.9,
+    "wind": 6.4,
+    "gusts": 9.8,
+    "precip_prob": 4,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -1065,9 +1065,9 @@
    "venue": "U.S. Bank Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 31.6,
-    "wind": 4.2,
-    "gusts": 15.7,
+    "temp": 31.7,
+    "wind": 4.0,
+    "gusts": 15.4,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1076,16 +1076,16 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.5,
     "home_spread_odds": -107.0,
     "away_spread": 3.5,
     "away_spread_odds": -112.0,
     "total": 46.5,
-    "over_odds": -109.0,
-    "under_odds": -110.0,
-    "home_ml": -177.0,
-    "away_ml": 148.0,
+    "over_odds": -114.0,
+    "under_odds": -105.0,
+    "home_ml": -183.0,
+    "away_ml": 153.0,
     "open": {
      "home_spread": 1.5,
      "total": 46.5
@@ -1115,7 +1115,7 @@
     "side": "Under",
     "diff": -7.8,
     "strength": "Strong lean",
-    "p": 0.613
+    "p": 0.607
    },
    "total_why": [
     {
@@ -1426,7 +1426,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -10.5,
     "home_spread_odds": -110.0,
     "away_spread": 10.5,
@@ -1971,36 +1971,6 @@
    "game": "DET @ MIN",
    "game_id": "401873138",
    "day": "Sunday",
-   "kind": "total",
-   "label": "Under 46.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.7243,
-   "p": 0.6127,
-   "agree": true,
-   "why": "Model total: 38.7",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "My model projects 38.7 total points vs the line of 46.5, which backs this bet."
-    },
-    {
-     "dir": "pro",
-     "text": "MIN QB Carson Wentz is out, which could cost MIN points."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
    "kind": "prop",
    "player": "Isaac TeSlaa",
    "team": "DET",
@@ -2120,6 +2090,66 @@
    ]
   },
   {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 46.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.7243,
+   "p": 0.6072,
+   "agree": true,
+   "why": "Model total: 38.7",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 38.7 total points vs the line of 46.5, which backs this bet."
+    },
+    {
+     "dir": "pro",
+     "text": "MIN QB Carson Wentz is out, which could cost MIN points."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "MIN ML",
+   "odds": -183.0,
+   "eligible": false,
+   "p_market": 0.6206,
+   "p_model": 0.3296,
+   "p": 0.6061,
+   "agree": false,
+   "why": "Model win chance: MIN 33%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "MIN QB Carson Wentz is out. That hurts your side."
+    },
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 62% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -3.5)."
+    }
+   ]
+  },
+  {
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
@@ -2194,36 +2224,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 1.8 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "MIN ML",
-   "odds": -177.0,
-   "eligible": false,
-   "p_market": 0.6131,
-   "p_model": 0.3296,
-   "p": 0.5989,
-   "agree": false,
-   "why": "Model win chance: MIN 33%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "MIN QB Carson Wentz is out. That hurts your side."
-    },
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 61% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -3.5)."
     }
    ]
   },
@@ -22302,36 +22302,6 @@
    ]
   },
   {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "DET ML",
-   "odds": 148.0,
-   "eligible": true,
-   "p_market": 0.3869,
-   "p_model": 0.6704,
-   "p": 0.4011,
-   "agree": true,
-   "why": "Model win chance: DET 67%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "MIN QB Carson Wentz is out. That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 39% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -3.5)."
-    }
-   ]
-  },
-  {
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
@@ -22406,6 +22376,66 @@
     {
      "dir": "con",
      "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
+    }
+   ]
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "DET ML",
+   "odds": 153.0,
+   "eligible": true,
+   "p_market": 0.3794,
+   "p_model": 0.6704,
+   "p": 0.3939,
+   "agree": true,
+   "why": "Model win chance: DET 67%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "MIN QB Carson Wentz is out. That helps your side."
+    },
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 38% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward MIN since it opened (MIN +1.5 to -3.5)."
+    }
+   ]
+  },
+  {
+   "game": "DET @ MIN",
+   "game_id": "401873138",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 46.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.2757,
+   "p": 0.3928,
+   "agree": false,
+   "why": "Model total: 38.7",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 38.7 total points vs the line of 46.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "MIN QB Carson Wentz is out, which could cost MIN points."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -22528,36 +22558,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 0.9 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "DET @ MIN",
-   "game_id": "401873138",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 46.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.2757,
-   "p": 0.3873,
-   "agree": false,
-   "why": "Model total: 38.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 38.7 total points vs the line of 46.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "MIN QB Carson Wentz is out, which could cost MIN points."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
