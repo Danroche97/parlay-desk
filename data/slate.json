@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-21T15:43+00:00",
+ "built": "2026-12-21T23:06+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 114 prop bets, fetched 20h ago",
+ "props": "cached, 114 prop bets, fetched 28h ago",
  "games": [
   {
    "id": "401873139",
@@ -45,9 +45,9 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 56.3,
-    "wind": 19.7,
-    "gusts": 46.1,
+    "temp": 55.1,
+    "wind": 20.1,
+    "gusts": 36.0,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -57,25 +57,25 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -10.5,
     "home_spread_odds": -110.0,
     "away_spread": 10.5,
     "away_spread_odds": -109.0,
-    "total": 37.5,
-    "over_odds": 100.0,
-    "under_odds": -120.0,
-    "home_ml": -610.0,
-    "away_ml": 452.0,
+    "total": 36.5,
+    "over_odds": -113.0,
+    "under_odds": -106.0,
+    "home_ml": -620.0,
+    "away_ml": 458.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
     }
    },
    "projection": {
-    "home_pts": 22.1,
+    "home_pts": 22.0,
     "away_pts": 14.7,
-    "total": 36.8,
+    "total": 36.7,
     "margin": 7.3
    },
    "qbs": {
@@ -93,10 +93,10 @@
     }
    },
    "total_verdict": {
-    "side": "Under",
-    "diff": -0.7,
+    "side": "Over",
+    "diff": 0.2,
     "strength": "No real edge",
-    "p": 0.522
+    "p": 0.506
    },
    "total_why": [
     {
@@ -108,11 +108,11 @@
      "pts": -0.1
     },
     {
-     "text": "Wind 20 mph (gusts 46) hurts passing and kicking",
-     "pts": -4.0
+     "text": "Wind 20 mph (gusts 36) hurts passing and kicking",
+     "pts": -4.1
     },
     {
-     "text": "The total opened at 45.5 and has moved down to 37.5: the betting market leans under (news, weather or sharp money)",
+     "text": "The total opened at 45.5 and has moved down to 36.5: the betting market leans under (news, weather or sharp money)",
      "pts": 0
     },
     {
@@ -122,6 +122,13 @@
    ],
    "injuries": {
     "home": [
+     {
+      "name": "L'Jarius Sneed",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
      {
       "name": "Jaylon Moore",
       "pos": "OT",
@@ -158,13 +165,6 @@
       "status": "Questionable",
       "detail": "Chest",
       "role": "Starting QB (little history, rated like a backup)"
-     },
-     {
-      "name": "Caleb Lomu",
-      "pos": "OT",
-      "status": "Out",
-      "detail": "Knee",
-      "role": ""
      },
      {
       "name": "DeMario Douglas",
@@ -236,12 +236,12 @@
    },
    "history": [
     {
-     "key": "wind_15_19",
+     "key": "wind_20",
      "stat": "over",
      "lean": null,
-     "rate": 0.458,
-     "n": 253,
-     "text": "Wind like this: since 2010, unders hit 54% of the time (253 games; overs 50% in 2010-17, 41% since)."
+     "rate": 0.475,
+     "n": 80,
+     "text": "Wind like this: since 2010, unders hit 52% of the time (80 games; overs 45% in 2010-17, 52% since)."
     },
     {
      "key": "total_low",
@@ -392,11 +392,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -610.0,
+   "odds": -620.0,
    "eligible": false,
-   "p_market": 0.8259,
+   "p_market": 0.8277,
    "p_model": 0.7216,
-   "p": 0.8206,
+   "p": 0.8224,
    "agree": true,
    "why": "Model win chance: KC 72%",
    "history": null,
@@ -1010,36 +1010,6 @@
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
-   "kind": "total",
-   "label": "Under 37.5",
-   "odds": -120.0,
-   "eligible": true,
-   "p_market": 0.5217,
-   "p_model": 0.5216,
-   "p": 0.5217,
-   "agree": true,
-   "why": "Model total: 36.8",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Wind about 20 mph at kickoff (gusts to 46) makes passing and kicking harder."
-    },
-    {
-     "dir": "pro",
-     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 37.5 since it opened: bettors are leaning under."
-    }
-   ]
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
    "kind": "prop",
    "player": "Kenneth Walker III",
    "team": "KC",
@@ -1356,6 +1326,48 @@
    "game_id": "401873139",
    "day": "Monday",
    "kind": "prop",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "proj": 133.8,
+   "line": 163.5,
+   "snap_note": {
+    "before": 0.6933333333333334,
+    "now": 1.0
+   },
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": true,
+   "label": "Tommy DeVito Under 163.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.6322,
+   "p": 0.5066,
+   "agree": true,
+   "why": "Typical game 133.8 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -6% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Tommy DeVito is questionable. If he's ruled out, books usually void the bet, which can mess with your parlay."
+    },
+    {
+     "dir": "pro",
+     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 133.8 vs the line of 163.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "prop",
    "player": "Noah Gray",
    "team": "KC",
    "proj": 16.8,
@@ -1436,41 +1448,29 @@
    "game": "NE @ KC",
    "game_id": "401873139",
    "day": "Monday",
-   "kind": "prop",
-   "player": "Tommy DeVito",
-   "team": "NE",
-   "proj": 134.5,
-   "line": 163.5,
-   "snap_note": {
-    "before": 0.6933333333333334,
-    "now": 1.0
-   },
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Tommy DeVito Under 163.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
+   "kind": "total",
+   "label": "Over 36.5",
+   "odds": -113.0,
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6295,
-   "p": 0.5065,
+   "p_market": 0.5076,
+   "p_model": 0.5046,
+   "p": 0.5061,
    "agree": true,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
+   "why": "Model total: 36.7",
+   "history": null,
+   "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "Tommy DeVito is questionable. If he's ruled out, books usually void the bet, which can mess with your parlay."
+     "text": "Wind about 20 mph at kickoff (gusts to 36) makes passing and kicking harder."
     },
     {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
+     "dir": "con",
+     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
     },
     {
-     "dir": "pro",
-     "text": "In a typical game he gets about 134.5 vs the line of 163.5. My props model is untested against real prop lines, so treat this lightly."
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 36.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -1560,45 +1560,6 @@
    "game_id": "401873139",
    "day": "Monday",
    "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 244.2,
-   "line": 225.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Patrick Mahomes Over 225.5 Pass yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5794,
-   "p": 0.506,
-   "agree": true,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 244.2 vs the line of 225.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "prop",
    "player": "Tommy DeVito",
    "team": "NE",
    "proj": 11.1,
@@ -1671,6 +1632,45 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 27.5 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 243.1,
+   "line": 225.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": true,
+   "label": "Patrick Mahomes Over 225.5 Pass yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.5749,
+   "p": 0.5057,
+   "agree": true,
+   "why": "Typical game 243.1 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 243.1 vs the line of 225.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -1919,7 +1919,7 @@
    "kind": "prop",
    "player": "Tommy DeVito",
    "team": "NE",
-   "proj": 134.5,
+   "proj": 133.8,
    "line": 159.5,
    "snap_note": {
     "before": 0.6933333333333334,
@@ -1934,10 +1934,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4979,
-   "p_model": 0.6121,
-   "p": 0.5036,
+   "p_model": 0.6149,
+   "p": 0.5037,
    "agree": true,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 133.8 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -6% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2042,7 +2042,7 @@
    "kind": "prop",
    "player": "Patrick Mahomes",
    "team": "KC",
-   "proj": 244.2,
+   "proj": 243.1,
    "line": 228.5,
    "snap_note": null,
    "role_change": null,
@@ -2054,23 +2054,23 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5668,
-   "p": 0.5033,
+   "p_model": 0.5623,
+   "p": 0.5031,
    "agree": true,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Fair",
+   "why": "Typical game 243.1 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
      "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
     },
     {
-     "dir": "pro",
-     "text": "In a typical game he gets about 244.2 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 243.1 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3413,7 +3413,7 @@
    "kind": "prop",
    "player": "Patrick Mahomes",
    "team": "KC",
-   "proj": 244.2,
+   "proj": 243.1,
    "line": 228.5,
    "snap_note": null,
    "role_change": null,
@@ -3425,10 +3425,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4332,
-   "p": 0.4967,
+   "p_model": 0.4377,
+   "p": 0.4969,
    "agree": false,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 243.1 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3437,11 +3437,11 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 244.2 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "In a typical game he gets about 243.1 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3533,7 +3533,7 @@
    "kind": "prop",
    "player": "Tommy DeVito",
    "team": "NE",
-   "proj": 134.5,
+   "proj": 133.8,
    "line": 159.5,
    "snap_note": {
     "before": 0.6933333333333334,
@@ -3548,10 +3548,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.3879,
-   "p": 0.4964,
+   "p_model": 0.3851,
+   "p": 0.4963,
    "agree": false,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 133.8 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -6% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3807,6 +3807,45 @@
    "game_id": "401873139",
    "day": "Monday",
    "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 243.1,
+   "line": 225.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": true,
+   "label": "Patrick Mahomes Under 225.5 Pass yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.4251,
+   "p": 0.4943,
+   "agree": false,
+   "why": "Typical game 243.1 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 243.1 vs the line of 225.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "prop",
    "player": "Emmett Johnson",
    "team": "KC",
    "proj": 27.5,
@@ -3837,45 +3876,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 27.5 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 244.2,
-   "line": 225.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": true,
-   "label": "Patrick Mahomes Under 225.5 Pass yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4206,
-   "p": 0.494,
-   "agree": false,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Windy (15+ mph): since 2016, receivers and QBs have beaten their usual yards only about 42% of the time in wind like this."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 244.2 vs the line of 225.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -3922,6 +3922,36 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 11.1 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NE @ KC",
+   "game_id": "401873139",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Under 36.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.4954,
+   "p": 0.4939,
+   "agree": false,
+   "why": "Model total: 36.7",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Wind about 20 mph at kickoff (gusts to 36) makes passing and kicking harder."
+    },
+    {
+     "dir": "pro",
+     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 36.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -4094,7 +4124,7 @@
    "kind": "prop",
    "player": "Tommy DeVito",
    "team": "NE",
-   "proj": 134.5,
+   "proj": 133.8,
    "line": 163.5,
    "snap_note": {
     "before": 0.6933333333333334,
@@ -4109,10 +4139,10 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.3705,
-   "p": 0.4935,
+   "p_model": 0.3678,
+   "p": 0.4934,
    "agree": false,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 133.8 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -6% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4125,7 +4155,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 134.5 vs the line of 163.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 133.8 vs the line of 163.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -4441,36 +4471,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 2.4 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NE @ KC",
-   "game_id": "401873139",
-   "day": "Monday",
-   "kind": "total",
-   "label": "Over 37.5",
-   "odds": 100.0,
-   "eligible": true,
-   "p_market": 0.4783,
-   "p_model": 0.4784,
-   "p": 0.4783,
-   "agree": false,
-   "why": "Model total: 36.8",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Wind about 20 mph at kickoff (gusts to 46) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "NE QB Tommy DeVito is questionable, which could cost NE points."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 37.5 since it opened: bettors are leaning under."
     }
    ]
   },
@@ -5070,11 +5070,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 452.0,
+   "odds": 458.0,
    "eligible": true,
-   "p_market": 0.1741,
+   "p_market": 0.1723,
    "p_model": 0.2784,
-   "p": 0.1794,
+   "p": 0.1776,
    "agree": false,
    "why": "Model win chance: NE 28%",
    "history": null,
