@@ -513,7 +513,8 @@ function viewPickem() {
   if (!PICKEM) return '<p class="empty">Pick\'em data hasn\'t loaded yet.</p>';
   const games = SLATE.games.slice().sort((a, b) => a.kickoff.localeCompare(b.kickoff)).map(g => ({g, o: pickOptions(g)})).filter(x => x.o);
   const open = games.filter(x => !x.o.started);
-  const lock = open.reduce((a, x) => (!a || x.o.lockGain > a.o.lockGain ? x : a), null);
+  const noLock = localStorage.getItem('pd-pickem-nolock') === '1';
+  const lock = noLock ? null : open.reduce((a, x) => (!a || x.o.lockGain > a.o.lockGain ? x : a), null);
   const total = open.reduce((a, x) => a + x.o.best.ev, 0) + (lock && lock.o.lockGain > 0 ? lock.o.lockGain : 0);
   const sp = v => (v > 0 ? '+' : '') + v;
   const card = ({g, o}) => {
@@ -537,9 +538,14 @@ function viewPickem() {
   };
   const lk = lock && lock.o.lockGain > 0 ? lock : null;
   return `<div class="callout"><b>Pick'em helper.</b> Each game shows the pick with the most expected points: chance it hits × what it pays (underdog wins 3, covers 2, favorite wins 1; a push loses). Enter your league's locked line with −½/+½ if it differs from today's market. That's where the edge is: the chances come from the current market.</div>
+  <label class="card row" style="gap:10px;align-items:center;cursor:pointer"><input type="checkbox" id="pk-lock" ${noLock ? '' : 'checked'} style="width:20px;height:20px">
+    <span><b>Use my mortal lock this week</b><br><span class="small muted">Untick to see every game's best regular pick, with no lock.</span></span></label>
   <div class="card"><b>This week</b>
-    <p class="small" style="margin:4px 0">${lk ? `Mortal lock: <b>${esc(lk.o.lock.label)}</b> (${pct(lk.o.lock.p)} to hit). Locked it's worth ${lk.o.lock.lockEv.toFixed(2)} expected points vs ${lk.o.best.ev.toFixed(2)} as a normal pick. A lock only pays off on a pick that hits 75%+ (favorite to win) or 60%+ (spread), because a miss costs 3.` : 'No pick is safe enough to be worth a lock this week (a miss costs 3).'}</p>
-    <p class="small muted" style="margin:4px 0">Expected total for the open games: about ${total.toFixed(1)} points.</p></div>
+    <p class="small" style="margin:4px 0">${noLock ? 'No mortal lock: every pick below is the best regular pick for its game.' : lk ? `Mortal lock: <b>${esc(lk.o.lock.label)}</b> (${pct(lk.o.lock.p)} to hit). Locked it's worth ${lk.o.lock.lockEv.toFixed(2)} expected points vs ${lk.o.best.ev.toFixed(2)} as a normal pick. A lock only pays off on a pick that hits 75%+ (favorite to win) or 60%+ (spread), because a miss costs 3.` : 'No pick is safe enough to be worth a lock this week (a miss costs 3).'}</p>
+    <p class="small muted" style="margin:4px 0">Expected total for the open games: about ${total.toFixed(1)} points.</p>
+    ${open.length ? `<details><summary class="small">All picks, best first</summary><table class="small"><tr><th>Pick</th><th class="n">Chance</th><th class="n">Expected</th></tr>
+      ${open.map(x => { const L = lk && lk.g.id === x.g.id, pk = L ? x.o.lock : x.o.best; return {pk, L, ev: L ? pk.lockEv : pk.ev}; }).sort((a, b) => b.ev - a.ev)
+        .map(({pk, L, ev}) => `<tr><td>${esc(pk.label)} <span class="muted">${pk.kind}${L ? ', locked' : ''}</span></td><td class="n">${pct(pk.p)}</td><td class="n">${ev.toFixed(2)}</td></tr>`).join('')}</table></details>` : ''}</div>
   ${open.map(card).join('')}
   ${games.filter(x => x.o.started).length ? `<details><summary class="small muted">Games already started</summary>${games.filter(x => x.o.started).map(card).join('')}</details>` : ''}
   <details class="small muted"><summary>How the chances work</summary>
@@ -547,6 +553,8 @@ function viewPickem() {
 }
 
 function bind() {
+  const lockBox = document.getElementById('pk-lock');
+  if (lockBox) lockBox.onchange = () => { localStorage.setItem('pd-pickem-nolock', lockBox.checked ? '0' : '1'); const y = window.scrollY; route(); window.scrollTo(0, y); };
   document.querySelectorAll('[data-pk]').forEach(b => b.onclick = () => {
     const id = b.dataset.pk, g = gameById(id), mkt = g.lines.home_spread;
     if (b.dataset.step === 'reset') delete PK[id];
