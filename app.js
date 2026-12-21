@@ -7,14 +7,14 @@ const pct = p => `${Math.round(p * 100)}%`;
 const odds = o => o == null ? '' : (o > 0 ? `+${o}` : `${o}`);
 const sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 
-let SLATE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null, PICKEM = null, FACTORS = null, IDEAS = null;
+let SLATE = null, LIVE = null, RECORD = null, RESEARCH = null, TRENDS = null, PROPRES = null, PICKEM = null, FACTORS = null, IDEAS = null;
 const state = JSON.parse(localStorage.getItem('pd-filters2') || 'null') || {days: ['Saturday', 'Sunday', 'Monday'], kind: 'all', hideAvoid: true};
 const save = () => localStorage.setItem('pd-filters2', JSON.stringify(state));
 
 async function load() {
   const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
   [SLATE, RECORD, RESEARCH, TRENDS, PROPRES, PICKEM] = await Promise.all([get('data/slate.json'), get('data/track-record.json'), get('data/research.json'), get('data/trends.json'), get('data/prop-research.json'), get('data/pickem-params.json')]);
-  [FACTORS, IDEAS] = await Promise.all([get('data/factors-research.json'), get('data/ideas-research.json')]);
+  [FACTORS, IDEAS, LIVE] = await Promise.all([get('data/factors-research.json'), get('data/ideas-research.json'), get('data/picks-log.json')]);
   if (!SLATE) { $('#view').innerHTML = '<p class="empty">No slate yet. The GitHub Action builds one each morning.</p>'; return; }
   // Weeks with Saturday games put them in the parlay: switch Saturday on once per week.
   const wk = `${SLATE.season}-${SLATE.week}`;
@@ -58,7 +58,7 @@ const modelTag = l => {
 function legCard(l, hero) {
   const first = (l.points || [])[0];
   return `<a class="card leg ${hero ? 'hero' : ''}" href="#bet/${legKey(l)}">
-    ${hero ? '<div class="eyebrow">Likeliest bet on the board</div>' : ''}
+    ${hero ? `<div class="eyebrow">${{model: "The model's favorite", vegas: "Vegas's favorite"}[state.sort] || 'Likeliest bet on the board'}</div>` : ''}
     <div class="row"><div class="grow">
       <div class="lbl">${esc(l.label)} <span class="odds">${odds(l.odds)}</span></div>
       <div class="game">${esc(l.game)} · ${esc(l.day)}</div>
@@ -104,6 +104,13 @@ function viewLeg() {
   if (state.hideAvoid) legs = legs.filter(l => l.verdict !== 'Avoid');
   const started = id => new Date(gameById(id)?.kickoff) < new Date();
   legs = legs.filter(l => !started(l.game_id));
+  const sorts = [['hit', 'Hit chance'], ['model', 'Model says'], ['vegas', 'Vegas says']];
+  const sortBy = state.sort || 'hit';
+  const key = l => sortBy === 'model' ? (l.role_change ? l.p_market : l.p_model) : sortBy === 'vegas' ? l.p_market : l.p;
+  legs.sort((a, b) => key(b) - key(a));
+  const sortNote = {hit: 'Sorted by hit chance: Vegas odds with the model mixed in where it has earned a say.',
+    model: 'Sorted by what my model alone thinks. It is bolder than Vegas and less proven: check the Record tab for how its picks are doing.',
+    vegas: 'Sorted by the betting odds alone, with the bookmaker\'s cut removed.'}[sortBy];
   const top = legs[0];
   const why = () => {
     const of = SLATE.legs.filter(l => (state.kind === 'all' || l.kind === state.kind) && !started(l.game_id));
@@ -121,6 +128,8 @@ function viewLeg() {
   <div class="chips">${days.map(d => `<button class="chip ${state.days.includes(d) ? 'on' : ''}" data-day="${d}">${d}</button>`).join('')}</div>
   <div class="chips">${kinds.map(([k, t]) => `<button class="chip ${state.kind === k ? 'on' : ''}" data-kind="${k}">${t}</button>`).join('')}
     <button class="chip ${state.hideAvoid ? 'on' : ''}" data-dis="1">Hide "Avoid"</button></div>
+  <div class="chips"><span class="small muted" style="align-self:center">Sort:</span>${sorts.map(([k, t]) => `<button class="chip ${sortBy === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>
+  <p class="small muted" style="margin-top:0">${sortNote}</p>
   ${propsNote}
   ${top ? legCard(top, true) : `<p class="empty">${why()}</p>`}
   ${legs.slice(1, 30).map(l => legCard(l)).join('')}
@@ -232,11 +241,35 @@ function trendsBlock(g) {
 
 const recFrac = a => a ? `${a[0]} of ${a[1]} (${pct(a[0] / a[1])})` : '—';
 
+// Live record: the top bets locked in before each game day, graded after (data/picks-log.json).
+function liveCard() {
+  if (!LIVE || !LIVE.summary) return '';
+  const S = LIVE.summary, M = {hit: 'Hit chance', model: 'Model alone', vegas: 'Vegas alone'};
+  const col = {hit: 'p', model: 'p_model', vegas: 'p_market'};
+  const wl = r => r && (r.w + r.l) ? `${r.w}-${r.l}${r.push ? `-${r.push}` : ''}` : '–';
+  const cell = r => r && (r.w + r.l) ? `<b>${wl(r)}</b><div class="small muted">${Math.round(100 * r.w / (r.w + r.l))}% · exp. ${r.expected}</div>` : '<span class="muted">–</span>';
+  const res = l => !l.result ? '<span class="muted">Pending</span>' : l.result === 'win' ? '<span class="hit">Hit</span>' : l.result === 'loss' ? '<span class="miss">Miss</span>' : `<span class="muted">${l.result === 'push' ? 'Push' : 'Void'}</span>`;
+  const actual = l => l.actual == null ? '' : l.kind === 'total' ? ` (${l.actual} pts)` : l.kind === 'prop' ? ` (${l.actual})` : ` (${l.actual ? `${l.actual > 0 ? 'won' : 'lost'} by ${Math.abs(l.actual)}` : 'tied'})`;
+  const days = Object.values(LIVE.days).sort((a, b) => b.date.localeCompare(a.date));
+  const dayRec = S.days.reduce((o, d) => (o[d.date] = d, o), {});
+  return `<div class="card"><h3 style="margin-top:0">Live record</h3>
+    <p class="small">Before each game day's first kickoff, the app locks in its top 5 bets (-150 or better, one per market) three ways: by hit chance, by my model alone, and by Vegas alone. After the games they're graded from the box score. Started ${esc(days[days.length - 1]?.date || '')}.</p>
+    <div class="scroll"><table><tr><th>Ranked by</th><th class="n">#1 pick</th><th class="n">Top 3</th><th class="n">Top 5</th></tr>
+    ${Object.keys(M).map(m => `<tr><td>${M[m]}</td><td class="n">${cell(S.methods[m].top1)}</td><td class="n">${cell(S.methods[m].top3)}</td><td class="n">${cell(S.methods[m].top5)}</td></tr>`).join('')}
+    <tr><td>Every "Good bet"</td><td></td><td></td><td class="n">${cell(S.good)}</td></tr></table></div>
+    <p class="small muted">Won-lost(-pushed). "exp." is how many that method expected to win, so you can see if it's overconfident: if the model keeps expecting more wins than it gets, trust it less. A push counts as a loss in the parlay. A player who doesn't play is void. A few days tells you almost nothing: give it a season.</p>
+    ${days.map(d => `<details><summary><b>${esc(d.weekday)} ${esc(d.date.slice(5))}</b> · Week ${d.week} · ${['hit', 'model', 'vegas'].map(m => `${M[m].split(' ')[0]} ${wl(dayRec[d.date]?.[m])}`).join(' · ')}</summary>
+      ${Object.keys(M).map(m => `<div class="small" style="margin:.5em 0 .2em"><b>Top 3 by ${M[m].toLowerCase()}</b></div>
+        <table>${(d.top[m] || []).slice(0, 3).map(i => LIVE.legs[i]).filter(Boolean).map(l => `<tr><td class="small">${esc(l.label)} <span class="muted">${l.odds > 0 ? '+' : ''}${l.odds} · ${esc(l.game)}</span></td><td class="n small">${pct(l[col[m]])}</td><td class="n small">${res(l)}<span class="muted">${actual(l)}</span></td></tr>`).join('') || '<tr><td class="small muted">No bet at 50%+</td></tr>'}</table>`).join('')}
+      <p class="small muted">Locked in from the slate updated ${new Date(d.as_of).toLocaleString([], {weekday: 'short', hour: 'numeric', minute: '2-digit'})}.</p></details>`).join('')}
+  </div>`;
+}
+
 function viewRecord() {
   const R = RECORD;
   if (!R) return '<p class="empty">No backtest yet.</p>';
   const p = R.params;
-  return `<div class="card"><h3 style="margin-top:0">If you'd used this every week</h3>
+  return `${liveCard()}<div class="card"><h3 style="margin-top:0">If you'd used this every week</h3>
     <p>Taking the top leg each week (Saturday/Sunday/Monday games, -150 or better), replayed with only what was known before each game: <b>${R.weekly_hits} of ${R.weekly_n}</b> hit.
     Taking the likeliest leg by the market's odds alone: <b>${R.market_pick_hits} of ${R.weekly_n}</b>.</p>
     <p class="small muted">${p.games} games from the last two seasons. Refit ${esc(p.fitted)}.</p></div>
@@ -528,6 +561,7 @@ function bind() {
     save(); route();
   });
   document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { state.kind = b.dataset.kind; save(); route(); });
+  document.querySelectorAll('[data-sort]').forEach(b => b.onclick = () => { state.sort = b.dataset.sort; save(); route(); });
   document.querySelectorAll('[data-dis]').forEach(b => b.onclick = () => { state.hideAvoid = !state.hideAvoid; save(); route(); });
 }
 

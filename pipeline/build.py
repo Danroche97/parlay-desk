@@ -529,6 +529,12 @@ def main():
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     with open(args.out, "w") as f:
         json.dump(slate, f, indent=1, default=lambda o: None if pd.isna(o) else float(o))
+    if os.path.abspath(args.out) == os.path.join(ROOT, "data", "slate.json"):
+        try:
+            import record
+            record.update(slate)
+        except Exception as e:
+            print("live record update failed:", e)
     print(f"Week {week}: {len(out_games)} games, {sum(l['eligible'] for l in legs)} qualifying legs, props: {prop_status}")
 
 

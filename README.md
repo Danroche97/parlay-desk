@@ -38,6 +38,10 @@ python3 -m http.server         # open http://localhost:8000
 
 Get a free key at the-odds-api.com, then add it in the repo's Settings → Secrets and variables → Actions as `ODDS_API_KEY`. Props are fetched on Sunday mornings, and on Saturday mornings in weeks that have Saturday games (late season, when the parlay covers Saturday too). Each pull is about 60 of the 500 monthly credits. You can also pull by hand: run the Action with "Fetch player props" ticked.
 
+## Live record
+
+Every rebuild also runs `pipeline/record.py`. For each game day that hasn't kicked off, it saves the top 5 bets (-150 or better, one per market, 50%+ by that method) ranked three ways: by hit chance, by the model alone and by Vegas alone, plus every "Good bet". The picks freeze at the day's first kickoff. Once a game is final, they're graded from ESPN's box score (push = push; a player who didn't play = void). Everything lands in `data/picks-log.json`, which the Record tab shows. `python pipeline/record.py --backfill` rebuilds the log from the slates saved in git history.
+
 ## The model, briefly
 
 - Opponent-adjusted offense and defense ratings for every team, plus a rating for each QB, from points and EPA per play (weighted ridge regression; a game's weight halves every 10 weeks).
