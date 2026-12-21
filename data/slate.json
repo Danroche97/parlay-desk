@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "built": "2026-12-21T12:25+00:00",
+ "built": "2026-12-21T15:43+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.16,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 114 prop bets, fetched 17h ago",
+ "props": "cached, 114 prop bets, fetched 20h ago",
  "games": [
   {
    "id": "401873139",
@@ -45,38 +45,37 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 56.1,
-    "wind": 20.6,
-    "gusts": 44.7,
+    "temp": 56.3,
+    "wind": 19.7,
+    "gusts": 46.1,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
      1,
      3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -10.5,
     "home_spread_odds": -110.0,
     "away_spread": 10.5,
     "away_spread_odds": -109.0,
     "total": 37.5,
-    "over_odds": -101.0,
-    "under_odds": -119.0,
-    "home_ml": -598.0,
-    "away_ml": 445.0,
+    "over_odds": 100.0,
+    "under_odds": -120.0,
+    "home_ml": -610.0,
+    "away_ml": 452.0,
     "open": {
      "home_spread": -2.5,
      "total": 45.5
     }
    },
    "projection": {
-    "home_pts": 21.9,
-    "away_pts": 14.6,
-    "total": 36.5,
+    "home_pts": 22.1,
+    "away_pts": 14.7,
+    "total": 36.8,
     "margin": 7.3
    },
    "qbs": {
@@ -95,9 +94,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -1.0,
+    "diff": -0.7,
     "strength": "No real edge",
-    "p": 0.525
+    "p": 0.522
    },
    "total_why": [
     {
@@ -109,8 +108,8 @@
      "pts": -0.1
     },
     {
-     "text": "Wind 21 mph (gusts 45) hurts passing and kicking",
-     "pts": -4.3
+     "text": "Wind 20 mph (gusts 46) hurts passing and kicking",
+     "pts": -4.0
     },
     {
      "text": "The total opened at 45.5 and has moved down to 37.5: the betting market leans under (news, weather or sharp money)",
@@ -154,6 +153,13 @@
     ],
     "away": [
      {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "detail": "Chest",
+      "role": "Starting QB (little history, rated like a backup)"
+     },
+     {
       "name": "Caleb Lomu",
       "pos": "OT",
       "status": "Out",
@@ -166,13 +172,6 @@
       "status": "Questionable",
       "detail": "Ankle",
       "role": "17% of targets"
-     },
-     {
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "status": "Questionable",
-      "detail": "Chest",
-      "role": "Starting QB (little history, rated like a backup)"
      }
     ]
    },
@@ -237,12 +236,12 @@
    },
    "history": [
     {
-     "key": "wind_20",
+     "key": "wind_15_19",
      "stat": "over",
      "lean": null,
-     "rate": 0.475,
-     "n": 80,
-     "text": "Wind like this: since 2010, unders hit 52% of the time (80 games; overs 45% in 2010-17, 52% since)."
+     "rate": 0.458,
+     "n": 253,
+     "text": "Wind like this: since 2010, unders hit 54% of the time (253 games; overs 50% in 2010-17, 41% since)."
     },
     {
      "key": "total_low",
@@ -393,11 +392,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "KC ML",
-   "odds": -598.0,
+   "odds": -610.0,
    "eligible": false,
-   "p_market": 0.8236,
+   "p_market": 0.8259,
    "p_model": 0.7216,
-   "p": 0.8185,
+   "p": 0.8206,
    "agree": true,
    "why": "Model win chance: KC 72%",
    "history": null,
@@ -405,7 +404,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 82% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 83% of the time."
     },
     {
      "dir": "pro",
@@ -906,7 +905,7 @@
    "p_model": 0.6234,
    "p": 0.5391,
    "agree": true,
-   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -1013,19 +1012,19 @@
    "day": "Monday",
    "kind": "total",
    "label": "Under 37.5",
-   "odds": -119.0,
+   "odds": -120.0,
    "eligible": true,
-   "p_market": 0.5195,
-   "p_model": 0.5309,
-   "p": 0.5252,
+   "p_market": 0.5217,
+   "p_model": 0.5216,
+   "p": 0.5217,
    "agree": true,
-   "why": "Model total: 36.5",
+   "why": "Model total: 36.8",
    "history": null,
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "Wind about 21 mph at kickoff (gusts to 45) makes passing and kicking harder."
+     "text": "Wind about 20 mph at kickoff (gusts to 46) makes passing and kicking harder."
     },
     {
      "dir": "pro",
@@ -1097,7 +1096,7 @@
    "p_model": 0.5026,
    "p": 0.5194,
    "agree": true,
-   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1251,7 +1250,7 @@
    "p_model": 0.559,
    "p": 0.511,
    "agree": true,
-   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -1293,7 +1292,7 @@
    "p_model": 0.6116,
    "p": 0.5096,
    "agree": true,
-   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1335,7 +1334,7 @@
    "p_model": 0.5217,
    "p": 0.5071,
    "agree": true,
-   "why": "Typical game 43.7 (13 games, weighted avg 59.6; snap share 89% last 2 games vs 75% season; -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 43.7 (13 games, weighted avg 59.6; snap share 89% last 2 games vs 75% season; -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1374,7 +1373,7 @@
    "p_model": 0.6304,
    "p": 0.5065,
    "agree": true,
-   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1458,7 +1457,7 @@
    "p_model": 0.6295,
    "p": 0.5065,
    "agree": true,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1497,7 +1496,7 @@
    "p_model": 0.6218,
    "p": 0.5061,
    "agree": true,
-   "why": "Typical game 28.9 (11 games, weighted avg 37.2; last 3 games 45.3 vs 32.8 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 28.9 (11 games, weighted avg 37.2; last 3 games 45.3 vs 32.8 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -1539,7 +1538,7 @@
    "p_model": 0.6224,
    "p": 0.5061,
    "agree": true,
-   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1578,7 +1577,7 @@
    "p_model": 0.5794,
    "p": 0.506,
    "agree": true,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1743,7 +1742,7 @@
    "p_model": 0.4798,
    "p": 0.505,
    "agree": false,
-   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1785,7 +1784,7 @@
    "p_model": 0.5534,
    "p": 0.5047,
    "agree": true,
-   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1827,7 +1826,7 @@
    "p_model": 0.5812,
    "p": 0.5041,
    "agree": true,
-   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -1896,7 +1895,7 @@
    "p_model": 0.5769,
    "p": 0.5038,
    "agree": true,
-   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -1938,7 +1937,7 @@
    "p_model": 0.6121,
    "p": 0.5036,
    "agree": true,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2019,7 +2018,7 @@
    "p_model": 0.4882,
    "p": 0.5034,
    "agree": false,
-   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2058,7 +2057,7 @@
    "p_model": 0.5668,
    "p": 0.5033,
    "agree": true,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2139,7 +2138,7 @@
    "p_model": 0.5573,
    "p": 0.5029,
    "agree": true,
-   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2178,7 +2177,7 @@
    "p_model": 0.5124,
    "p": 0.5026,
    "agree": true,
-   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2220,7 +2219,7 @@
    "p_model": 0.5806,
    "p": 0.502,
    "agree": true,
-   "why": "Typical game 23.0 (13 games, weighted avg 30.5; last 3 games 18.7 vs 30.8 season (cold streak, not weighted extra); snap share 30% last 2 games vs 42% season; +22% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 23.0 (13 games, weighted avg 30.5; last 3 games 18.7 vs 30.8 season (cold streak, not weighted extra); snap share 30% last 2 games vs 42% season; +22% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2297,7 +2296,7 @@
    "p_model": 0.5347,
    "p": 0.5017,
    "agree": true,
-   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2336,7 +2335,7 @@
    "p_model": 0.5322,
    "p": 0.5016,
    "agree": true,
-   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2375,7 +2374,7 @@
    "p_model": 0.5253,
    "p": 0.5013,
    "agree": true,
-   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2414,7 +2413,7 @@
    "p_model": 0.5236,
    "p": 0.5012,
    "agree": true,
-   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2453,7 +2452,7 @@
    "p_model": 0.5977,
    "p": 0.5009,
    "agree": true,
-   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2495,7 +2494,7 @@
    "p_model": 0.5175,
    "p": 0.5009,
    "agree": true,
-   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2569,7 +2568,7 @@
    "p_model": 0.3897,
    "p": 0.5005,
    "agree": false,
-   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2608,7 +2607,7 @@
    "p_model": 0.5078,
    "p": 0.5004,
    "agree": true,
-   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2682,7 +2681,7 @@
    "p_model": 0.5021,
    "p": 0.5001,
    "agree": true,
-   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2724,7 +2723,7 @@
    "p_model": 0.4593,
    "p": 0.5,
    "agree": false,
-   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2766,7 +2765,7 @@
    "p_model": 0.5407,
    "p": 0.5,
    "agree": true,
-   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Fair",
    "points": [
     {
@@ -2805,7 +2804,7 @@
    "p_model": 0.4979,
    "p": 0.4999,
    "agree": false,
-   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2844,7 +2843,7 @@
    "p_model": 0.4922,
    "p": 0.4996,
    "agree": false,
-   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2918,7 +2917,7 @@
    "p_model": 0.6103,
    "p": 0.4995,
    "agree": true,
-   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -2992,7 +2991,7 @@
    "p_model": 0.4023,
    "p": 0.4991,
    "agree": false,
-   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3034,7 +3033,7 @@
    "p_model": 0.4825,
    "p": 0.4991,
    "agree": false,
-   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.0 (13 games, weighted avg 22.8; snap share 80% last 2 games vs 66% season; -8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3073,7 +3072,7 @@
    "p_model": 0.4764,
    "p": 0.4988,
    "agree": false,
-   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3112,7 +3111,7 @@
    "p_model": 0.4747,
    "p": 0.4987,
    "agree": false,
-   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.9 (10 games, weighted avg 23.4; +5% from matchup and usage, mostly what the defense allows to his position; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3151,7 +3150,7 @@
    "p_model": 0.4678,
    "p": 0.4984,
    "agree": false,
-   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3193,7 +3192,7 @@
    "p_model": 0.4653,
    "p": 0.4983,
    "agree": false,
-   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3235,7 +3234,7 @@
    "p_model": 0.4194,
    "p": 0.498,
    "agree": false,
-   "why": "Typical game 23.0 (13 games, weighted avg 30.5; last 3 games 18.7 vs 30.8 season (cold streak, not weighted extra); snap share 30% last 2 games vs 42% season; +22% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 23.0 (13 games, weighted avg 30.5; last 3 games 18.7 vs 30.8 season (cold streak, not weighted extra); snap share 30% last 2 games vs 42% season; +22% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 37.1 receiving yards per game to RBs vs 32.0 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3309,7 +3308,7 @@
    "p_model": 0.4876,
    "p": 0.4974,
    "agree": false,
-   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 27.6 (9 games, weighted avg 39.7; last 3 games 29.3 vs 42.3 season (cold streak, not weighted extra); -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3348,7 +3347,7 @@
    "p_model": 0.4427,
    "p": 0.4971,
    "agree": false,
-   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3429,7 +3428,7 @@
    "p_model": 0.4332,
    "p": 0.4967,
    "agree": false,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3468,7 +3467,7 @@
    "p_model": 0.5118,
    "p": 0.4966,
    "agree": true,
-   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.5 (8 games, weighted avg 42.8; -4% from matchup and usage, mostly what the defense allows to his position; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3552,7 +3551,7 @@
    "p_model": 0.3879,
    "p": 0.4964,
    "agree": false,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3591,7 +3590,7 @@
    "p_model": 0.4231,
    "p": 0.4962,
    "agree": false,
-   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 29.4 (13 games, weighted avg 38.3; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3663,7 +3662,7 @@
    "p_model": 0.4188,
    "p": 0.4959,
    "agree": false,
-   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3705,7 +3704,7 @@
    "p_model": 0.4466,
    "p": 0.4953,
    "agree": false,
-   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3744,7 +3743,7 @@
    "p_model": 0.5202,
    "p": 0.495,
    "agree": true,
-   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 37.2 (10 games, weighted avg 49.1; last 3 games 32.0 vs 52.3 season (cold streak, not weighted extra); wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3867,7 +3866,7 @@
    "p_model": 0.4206,
    "p": 0.494,
    "agree": false,
-   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 244.2 (13 games, weighted avg 266.4; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3948,7 +3947,7 @@
    "p_model": 0.3782,
    "p": 0.4939,
    "agree": false,
-   "why": "Typical game 28.9 (11 games, weighted avg 37.2; last 3 games 45.3 vs 32.8 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 28.9 (11 games, weighted avg 37.2; last 3 games 45.3 vs 32.8 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -3990,7 +3989,7 @@
    "p_model": 0.3776,
    "p": 0.4939,
    "agree": false,
-   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4029,7 +4028,7 @@
    "p_model": 0.3696,
    "p": 0.4935,
    "agree": false,
-   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 16.8 (13 games, weighted avg 22.9; +7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4113,7 +4112,7 @@
    "p_model": 0.3705,
    "p": 0.4935,
    "agree": false,
-   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 134.5 (6 games, weighted avg 138.7; last 3 games 205.3 vs 124.7 season (hot streak, not weighted extra); snap share 100% last 2 games vs 69% season; -5% from matchup and usage, mostly team pace; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4155,7 +4154,7 @@
    "p_model": 0.4783,
    "p": 0.4929,
    "agree": false,
-   "why": "Typical game 43.7 (13 games, weighted avg 59.6; snap share 89% last 2 games vs 75% season; -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 43.7 (13 games, weighted avg 59.6; snap share 89% last 2 games vs 75% season; -9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; NE allows 44.9 receiving yards per game to TEs vs 53.1 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4197,7 +4196,7 @@
    "p_model": 0.3884,
    "p": 0.4904,
    "agree": false,
-   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 30.5 (14 games, weighted avg 40.5; snap share 52% last 2 games vs 64% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4239,7 +4238,7 @@
    "p_model": 0.441,
    "p": 0.489,
    "agree": false,
-   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 19.8 (13 games, weighted avg 26.1; last 3 games 18.3 vs 28.5 season (cold streak, not weighted extra); snap share 57% last 2 games vs 77% season; +15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4393,7 +4392,7 @@
    "p_model": 0.4974,
    "p": 0.4806,
    "agree": false,
-   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 17.6 (11 games, weighted avg 23.0; snap share 42% last 2 games vs 28% season; -10% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -4451,19 +4450,19 @@
    "day": "Monday",
    "kind": "total",
    "label": "Over 37.5",
-   "odds": -101.0,
+   "odds": 100.0,
    "eligible": true,
-   "p_market": 0.4805,
-   "p_model": 0.4691,
-   "p": 0.4748,
+   "p_market": 0.4783,
+   "p_model": 0.4784,
+   "p": 0.4783,
    "agree": false,
-   "why": "Model total: 36.5",
+   "why": "Model total: 36.8",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "Wind about 21 mph at kickoff (gusts to 45) makes passing and kicking harder."
+     "text": "Wind about 20 mph at kickoff (gusts to 46) makes passing and kicking harder."
     },
     {
      "dir": "con",
@@ -4581,7 +4580,7 @@
    "p_model": 0.3766,
    "p": 0.4609,
    "agree": false,
-   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 21 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
+   "why": "Typical game 34.6 (13 games, weighted avg 48.2; +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; KC allows 108.8 receiving yards per game to WRs vs 148.5 average; wind 20 mph: in 15+ mph wind, receivers and QBs have beaten their usual yards only 42% of the time since 2016 (-12% here))",
    "verdict": "Avoid",
    "points": [
     {
@@ -5071,11 +5070,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 445.0,
+   "odds": 452.0,
    "eligible": true,
-   "p_market": 0.1764,
+   "p_market": 0.1741,
    "p_model": 0.2784,
-   "p": 0.1815,
+   "p": 0.1794,
    "agree": false,
    "why": "Model win chance: NE 28%",
    "history": null,
@@ -5083,7 +5082,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 18% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 17% of the time."
     },
     {
      "dir": "con",
