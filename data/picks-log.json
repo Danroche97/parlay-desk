@@ -448,7 +448,9 @@
    "player": "Hunter Henry",
    "team": "NE",
    "line": 2.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 5.0
   },
   "401873128|PIT ML": {
    "game_id": "401873128",
@@ -497,7 +499,9 @@
    "player": "DeMario Douglas",
    "team": "NE",
    "line": 20.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 25.0
   },
   "401873126|Under 56.5": {
    "game_id": "401873126",
@@ -988,7 +992,9 @@
    "player": "Noah Gray",
    "team": "KC",
    "line": 1.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 2.0
   },
   "401873139|Travis Kelce Over 3.5 Receptions": {
    "game_id": "401873139",
@@ -1003,7 +1009,9 @@
    "player": "Travis Kelce",
    "team": "KC",
    "line": 3.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 5.0
   },
   "401873139|Noah Gray Over 10.5 Rec yds": {
    "game_id": "401873139",
@@ -1018,7 +1026,9 @@
    "player": "Noah Gray",
    "team": "KC",
    "line": 10.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 10.0
   },
   "401873127|Under 43.5": {
    "game_id": "401873127",
@@ -1050,7 +1060,9 @@
    "player": "Mack Hollins",
    "team": "NE",
    "line": 2.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 5.0
   },
   "401873139|Emmett Johnson Over 1.5 Receptions": {
    "game_id": "401873139",
@@ -1065,7 +1077,9 @@
    "player": "Emmett Johnson",
    "team": "KC",
    "line": 1.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 0.0
   },
   "401873139|Over 36.5": {
    "game_id": "401873139",
@@ -1080,7 +1094,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 43.0
   },
   "401873139|Patrick Mahomes Over 225.5 Pass yds": {
    "game_id": "401873139",
@@ -1095,7 +1111,9 @@
    "player": "Patrick Mahomes",
    "team": "KC",
    "line": 225.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 109.0
   },
   "401873139|Eli Raridon Over 17.5 Rec yds": {
    "game_id": "401873139",
@@ -1110,7 +1128,9 @@
    "player": "Eli Raridon",
    "team": "NE",
    "line": 17.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 75.0
   },
   "401873139|Hunter Henry Over 25.5 Rec yds": {
    "game_id": "401873139",
@@ -1125,78 +1145,80 @@
    "player": "Hunter Henry",
    "team": "NE",
    "line": 25.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 40.0
   }
  },
  "summary": {
   "methods": {
    "hit": {
     "top1": {
-     "w": 1,
+     "w": 2,
      "l": 1,
      "push": 1,
-     "expected": 1.1,
-     "rate": 0.5
+     "expected": 1.7,
+     "rate": 0.667
     },
     "top3": {
-     "w": 3,
+     "w": 6,
      "l": 4,
      "push": 1,
-     "expected": 3.9,
-     "rate": 0.429
+     "expected": 5.6,
+     "rate": 0.6
     },
     "top5": {
-     "w": 4,
-     "l": 6,
+     "w": 7,
+     "l": 8,
      "push": 2,
-     "expected": 5.6,
-     "rate": 0.4
+     "expected": 8.4,
+     "rate": 0.467
     }
    },
    "model": {
     "top1": {
      "w": 1,
-     "l": 1,
+     "l": 2,
      "push": 1,
-     "expected": 1.7,
-     "rate": 0.5
+     "expected": 2.4,
+     "rate": 0.333
     },
     "top3": {
-     "w": 3,
-     "l": 4,
+     "w": 4,
+     "l": 6,
      "push": 1,
-     "expected": 5.4,
-     "rate": 0.429
+     "expected": 7.4,
+     "rate": 0.4
     },
     "top5": {
-     "w": 6,
-     "l": 5,
+     "w": 9,
+     "l": 7,
      "push": 1,
-     "expected": 8.4,
-     "rate": 0.545
+     "expected": 11.8,
+     "rate": 0.562
     }
    },
    "vegas": {
     "top1": {
-     "w": 2,
+     "w": 3,
      "l": 1,
      "push": 0,
-     "expected": 1.7,
-     "rate": 0.667
+     "expected": 2.2,
+     "rate": 0.75
     },
     "top3": {
-     "w": 3,
-     "l": 3,
+     "w": 5,
+     "l": 4,
      "push": 2,
-     "expected": 3.3,
-     "rate": 0.5
+     "expected": 5.0,
+     "rate": 0.556
     },
     "top5": {
-     "w": 5,
-     "l": 5,
+     "w": 8,
+     "l": 7,
      "push": 2,
-     "expected": 5.6,
-     "rate": 0.5
+     "expected": 8.4,
+     "rate": 0.533
     }
    }
   },
@@ -1305,41 +1327,41 @@
     "weekday": "Monday",
     "week": 15,
     "hit": {
-     "w": 0,
+     "w": 3,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.7,
+     "rate": 1.0
     },
     "model": {
-     "w": 0,
-     "l": 0,
+     "w": 1,
+     "l": 2,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 2.0,
+     "rate": 0.333
     },
     "vegas": {
-     "w": 0,
-     "l": 0,
+     "w": 2,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.7,
+     "rate": 0.667
     },
     "good": {
-     "w": 0,
-     "l": 0,
+     "w": 2,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.7,
+     "rate": 0.667
     }
    }
   ],
   "good": {
-   "w": 15,
-   "l": 16,
+   "w": 17,
+   "l": 17,
    "push": 1,
-   "expected": 17.3,
-   "rate": 0.484
+   "expected": 19.0,
+   "rate": 0.5
   },
   "by_kind": {
    "spread": {
@@ -1350,18 +1372,18 @@
     "rate": null
    },
    "total": {
-    "w": 0,
+    "w": 1,
     "l": 2,
     "push": 0,
-    "expected": 1.1,
-    "rate": 0.0
+    "expected": 1.6,
+    "rate": 0.333
    },
    "prop": {
-    "w": 3,
-    "l": 4,
+    "w": 5,
+    "l": 6,
     "push": 0,
-    "expected": 4.0,
-    "rate": 0.429
+    "expected": 6.2,
+    "rate": 0.455
    },
    "moneyline": {
     "w": 1,
