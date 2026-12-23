@@ -160,6 +160,157 @@
     "401873139|Hunter Henry Over 2.5 Receptions",
     "401873139|Noah Gray Under 1.5 Receptions"
    ]
+  },
+  "2026-12-24": {
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "week": 16,
+   "season": 2026,
+   "as_of": "2026-12-23T07:22+00:00",
+   "first_kickoff": "2026-12-25T01:15:00+00:00",
+   "games": 1,
+   "top": {
+    "hit": [
+     "401873140|Over 36.5",
+     "401873140|HOU -7"
+    ],
+    "model": [
+     "401873140|HOU -7",
+     "401873140|Over 36.5"
+    ],
+    "vegas": [
+     "401873140|HOU -7",
+     "401873140|Under 36.5"
+    ]
+   },
+   "good": []
+  },
+  "2026-12-25": {
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "week": 16,
+   "season": 2026,
+   "as_of": "2026-12-23T07:22+00:00",
+   "first_kickoff": "2026-12-25T18:00:00+00:00",
+   "games": 3,
+   "top": {
+    "hit": [
+     "401873142|Under 52.5",
+     "401873143|Over 40.5",
+     "401873141|Over 47.5",
+     "401873142|BUF -3",
+     "401873141|GB +3.5"
+    ],
+    "model": [
+     "401873142|Under 52.5",
+     "401873143|Over 40.5",
+     "401873143|LA +3.5",
+     "401873141|GB +3.5",
+     "401873141|Over 47.5"
+    ],
+    "vegas": [
+     "401873142|BUF -3",
+     "401873141|Over 47.5",
+     "401873143|Over 40.5",
+     "401873141|GB +3.5",
+     "401873142|Under 52.5"
+    ]
+   },
+   "good": []
+  },
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "weekday": "Saturday",
+   "week": 16,
+   "season": 2026,
+   "as_of": "2026-12-23T07:22+00:00",
+   "first_kickoff": "2026-12-26T21:30:00+00:00",
+   "games": 2,
+   "top": {
+    "hit": [
+     "401873145|Under 53.5",
+     "401873147|Under 42.5",
+     "401873145|IND +7",
+     "401873147|WAS +7"
+    ],
+    "model": [
+     "401873145|Under 53.5",
+     "401873147|Under 42.5",
+     "401873145|IND +7",
+     "401873147|WAS +7"
+    ],
+    "vegas": [
+     "401873145|Over 53.5",
+     "401873145|IND +7",
+     "401873147|Under 42.5",
+     "401873147|WAS +7"
+    ]
+   },
+   "good": [
+    "401873145|Under 53.5"
+   ]
+  },
+  "2026-12-27": {
+   "date": "2026-12-27",
+   "weekday": "Sunday",
+   "week": 16,
+   "season": 2026,
+   "as_of": "2026-12-23T07:22+00:00",
+   "first_kickoff": "2026-12-27T18:00:00+00:00",
+   "games": 9,
+   "top": {
+    "hit": [
+     "401873151|Over 40.5",
+     "401873146|TB ML",
+     "401873152|LV ML",
+     "401873149|BAL ML",
+     "401873153|Over 46.5"
+    ],
+    "model": [
+     "401873151|NE +1.5",
+     "401873151|Over 40.5",
+     "401873146|TB ML",
+     "401873148|NO -6",
+     "401873151|NE ML"
+    ],
+    "vegas": [
+     "401873146|TB ML",
+     "401873152|LV ML",
+     "401873149|BAL ML",
+     "401873151|NYJ ML",
+     "401873152|LV -2.5"
+    ]
+   },
+   "good": [
+    "401873151|Over 40.5",
+    "401873146|TB ML",
+    "401873152|LV ML",
+    "401873149|BAL ML"
+   ]
+  },
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "weekday": "Monday",
+   "week": 16,
+   "season": 2026,
+   "as_of": "2026-12-23T07:22+00:00",
+   "first_kickoff": "2026-12-29T01:15:00+00:00",
+   "games": 1,
+   "top": {
+    "hit": [
+     "401873155|Over 50.5",
+     "401873155|NYG +5.5"
+    ],
+    "model": [
+     "401873155|Over 50.5",
+     "401873155|NYG +5.5"
+    ],
+    "vegas": [
+     "401873155|Under 50.5",
+     "401873155|NYG +5.5"
+    ]
+   },
+   "good": []
   }
  },
  "legs": {
@@ -1148,6 +1299,411 @@
    "day": "Monday",
    "result": "win",
    "actual": 40.0
+  },
+  "401873140|Over 36.5": {
+   "game_id": "401873140",
+   "game": "HOU @ PHI",
+   "kind": "total",
+   "label": "Over 36.5",
+   "odds": -108.0,
+   "p": 0.5182,
+   "p_model": 0.5397,
+   "p_market": 0.4967,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Thursday"
+  },
+  "401873140|HOU -7": {
+   "game_id": "401873140",
+   "game": "HOU @ PHI",
+   "kind": "spread",
+   "label": "HOU -7",
+   "odds": -112.0,
+   "p": 0.5079,
+   "p_model": 0.5546,
+   "p_market": 0.5055,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Thursday"
+  },
+  "401873140|Under 36.5": {
+   "game_id": "401873140",
+   "game": "HOU @ PHI",
+   "kind": "total",
+   "label": "Under 36.5",
+   "odds": -111.0,
+   "p": 0.4818,
+   "p_model": 0.4603,
+   "p_market": 0.5033,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Thursday"
+  },
+  "401873142|Under 52.5": {
+   "game_id": "401873142",
+   "game": "BUF @ DEN",
+   "kind": "total",
+   "label": "Under 52.5",
+   "odds": -111.0,
+   "p": 0.5306,
+   "p_model": 0.5579,
+   "p_market": 0.5033,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873143|Over 40.5": {
+   "game_id": "401873143",
+   "game": "LA @ SEA",
+   "kind": "total",
+   "label": "Over 40.5",
+   "odds": -113.0,
+   "p": 0.528,
+   "p_model": 0.5484,
+   "p_market": 0.5076,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873141|Over 47.5": {
+   "game_id": "401873141",
+   "game": "GB @ CHI",
+   "kind": "total",
+   "label": "Over 47.5",
+   "odds": -115.0,
+   "p": 0.5132,
+   "p_model": 0.5155,
+   "p_market": 0.5108,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873142|BUF -3": {
+   "game_id": "401873142",
+   "game": "BUF @ DEN",
+   "kind": "spread",
+   "label": "BUF -3",
+   "odds": -115.0,
+   "p": 0.5115,
+   "p_model": 0.5023,
+   "p_market": 0.512,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873141|GB +3.5": {
+   "game_id": "401873141",
+   "game": "GB @ CHI",
+   "kind": "spread",
+   "label": "GB +3.5",
+   "odds": -112.0,
+   "p": 0.5065,
+   "p_model": 0.5268,
+   "p_market": 0.5055,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873143|LA +3.5": {
+   "game_id": "401873143",
+   "game": "LA @ SEA",
+   "kind": "spread",
+   "label": "LA +3.5",
+   "odds": -109.0,
+   "p": 0.5007,
+   "p_model": 0.535,
+   "p_market": 0.4989,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873145|Under 53.5": {
+   "game_id": "401873145",
+   "game": "CIN @ IND",
+   "kind": "total",
+   "label": "Under 53.5",
+   "odds": -101.0,
+   "p": 0.6162,
+   "p_model": 0.752,
+   "p_market": 0.4805,
+   "verdict": "Good bet",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Saturday"
+  },
+  "401873147|Under 42.5": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -111.0,
+   "p": 0.5472,
+   "p_model": 0.5923,
+   "p_market": 0.5022,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Saturday"
+  },
+  "401873145|IND +7": {
+   "game_id": "401873145",
+   "game": "CIN @ IND",
+   "kind": "spread",
+   "label": "IND +7",
+   "odds": -113.0,
+   "p": 0.5107,
+   "p_model": 0.569,
+   "p_market": 0.5076,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Saturday"
+  },
+  "401873147|WAS +7": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "spread",
+   "label": "WAS +7",
+   "odds": -110.0,
+   "p": 0.5035,
+   "p_model": 0.55,
+   "p_market": 0.5011,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Saturday"
+  },
+  "401873145|Over 53.5": {
+   "game_id": "401873145",
+   "game": "CIN @ IND",
+   "kind": "total",
+   "label": "Over 53.5",
+   "odds": -119.0,
+   "p": 0.3838,
+   "p_model": 0.248,
+   "p_market": 0.5195,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Saturday"
+  },
+  "401873151|Over 40.5": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "total",
+   "label": "Over 40.5",
+   "odds": -115.0,
+   "p": 0.5879,
+   "p_model": 0.6638,
+   "p_market": 0.512,
+   "verdict": "Good bet",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873146|TB ML": {
+   "game_id": "401873146",
+   "game": "TB @ ATL",
+   "kind": "moneyline",
+   "label": "TB ML",
+   "odds": -149.0,
+   "p": 0.5785,
+   "p_model": 0.6472,
+   "p_market": 0.5749,
+   "verdict": "Good bet",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873152|LV ML": {
+   "game_id": "401873152",
+   "game": "TEN @ LV",
+   "kind": "moneyline",
+   "label": "LV ML",
+   "odds": -149.0,
+   "p": 0.5716,
+   "p_model": 0.5098,
+   "p_market": 0.5749,
+   "verdict": "Good bet",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873149|BAL ML": {
+   "game_id": "401873149",
+   "game": "CLE @ BAL",
+   "kind": "moneyline",
+   "label": "BAL ML",
+   "odds": -146.0,
+   "p": 0.5678,
+   "p_model": 0.5128,
+   "p_market": 0.5707,
+   "verdict": "Good bet",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873153|Over 46.5": {
+   "game_id": "401873153",
+   "game": "SF @ KC",
+   "kind": "total",
+   "label": "Over 46.5",
+   "odds": -119.0,
+   "p": 0.5415,
+   "p_model": 0.5634,
+   "p_market": 0.5195,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873151|NE +1.5": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "spread",
+   "label": "NE +1.5",
+   "odds": -104.0,
+   "p": 0.4973,
+   "p_model": 0.6748,
+   "p_market": 0.488,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873148|NO -6": {
+   "game_id": "401873148",
+   "game": "ARI @ NO",
+   "kind": "spread",
+   "label": "NO -6",
+   "odds": -112.0,
+   "p": 0.512,
+   "p_model": 0.6362,
+   "p_market": 0.5055,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873151|NE ML": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "moneyline",
+   "label": "NE ML",
+   "odds": 107.0,
+   "p": 0.4725,
+   "p_model": 0.6302,
+   "p_market": 0.4642,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873151|NYJ ML": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "moneyline",
+   "label": "NYJ ML",
+   "odds": -126.0,
+   "p": 0.5275,
+   "p_model": 0.3698,
+   "p_market": 0.5358,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873152|LV -2.5": {
+   "game_id": "401873152",
+   "game": "TEN @ LV",
+   "kind": "spread",
+   "label": "LV -2.5",
+   "odds": -121.0,
+   "p": 0.5192,
+   "p_model": 0.4298,
+   "p_market": 0.5239,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873155|Over 50.5": {
+   "game_id": "401873155",
+   "game": "NYG @ DET",
+   "kind": "total",
+   "label": "Over 50.5",
+   "odds": -104.0,
+   "p": 0.5261,
+   "p_model": 0.5653,
+   "p_market": 0.487,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Monday"
+  },
+  "401873155|NYG +5.5": {
+   "game_id": "401873155",
+   "game": "NYG @ DET",
+   "kind": "spread",
+   "label": "NYG +5.5",
+   "odds": -110.0,
+   "p": 0.5036,
+   "p_model": 0.5511,
+   "p_market": 0.5011,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Monday"
+  },
+  "401873155|Under 50.5": {
+   "game_id": "401873155",
+   "game": "NYG @ DET",
+   "kind": "total",
+   "label": "Under 50.5",
+   "odds": -116.0,
+   "p": 0.4739,
+   "p_model": 0.4347,
+   "p_market": 0.513,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Monday"
   }
  },
  "summary": {
@@ -1353,6 +1909,171 @@
      "push": 0,
      "expected": 1.7,
      "rate": 0.667
+    }
+   },
+   {
+    "date": "2026-12-24",
+    "weekday": "Thursday",
+    "week": 16,
+    "hit": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "model": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "vegas": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "good": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "weekday": "Friday",
+    "week": 16,
+    "hit": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "model": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "vegas": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "good": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    }
+   },
+   {
+    "date": "2026-12-26",
+    "weekday": "Saturday",
+    "week": 16,
+    "hit": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "model": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "vegas": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "good": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    }
+   },
+   {
+    "date": "2026-12-27",
+    "weekday": "Sunday",
+    "week": 16,
+    "hit": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "model": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "vegas": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "good": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    }
+   },
+   {
+    "date": "2026-12-28",
+    "weekday": "Monday",
+    "week": 16,
+    "hit": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "model": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "vegas": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
+    },
+    "good": {
+     "w": 0,
+     "l": 0,
+     "push": 0,
+     "expected": 0,
+     "rate": null
     }
    }
   ],
