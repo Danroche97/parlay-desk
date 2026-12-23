@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-23T15:53+00:00",
+ "built": "2026-12-23T21:23+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.03,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 0 prop bets, fetched 69h ago",
+ "props": "cached, 0 prop bets, fetched 74h ago",
  "games": [
   {
    "id": "401873140",
@@ -46,39 +46,38 @@
    "roof": "outdoor",
    "weather": {
     "temp": 52.0,
-    "wind": 12.4,
-    "gusts": 28.6,
+    "wind": 10.4,
+    "gusts": 23.3,
     "precip_prob": 100,
-    "precip_in": 0.54,
+    "precip_in": 0.17,
     "snow_in": 0.0,
     "codes": [
+     51,
      55,
-     61,
-     63,
-     65
+     61
     ]
    },
    "lines": {
     "book": "DraftKings",
     "home_spread": 7.0,
-    "home_spread_odds": -107.0,
+    "home_spread_odds": -106.0,
     "away_spread": -7.0,
-    "away_spread_odds": -112.0,
-    "total": 36.5,
-    "over_odds": -108.0,
-    "under_odds": -111.0,
-    "home_ml": 296.0,
-    "away_ml": -371.0,
+    "away_spread_odds": -113.0,
+    "total": 35.5,
+    "over_odds": -112.0,
+    "under_odds": -107.0,
+    "home_ml": 283.0,
+    "away_ml": -353.0,
     "open": {
      "home_spread": -2.5,
      "total": 41.5
     }
    },
    "projection": {
-    "home_pts": 14.4,
-    "away_pts": 23.1,
-    "total": 37.5,
-    "margin": -8.7
+    "home_pts": 13.7,
+    "away_pts": 23.4,
+    "total": 37.2,
+    "margin": -9.7
    },
    "qbs": {
     "PHI": {
@@ -96,9 +95,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 1.0,
+    "diff": 1.7,
     "strength": "No real edge",
-    "p": 0.513
+    "p": 0.528
    },
    "total_why": [
     {
@@ -106,19 +105,19 @@
      "pts": 42.8
     },
     {
-     "text": "Joe Milton III (QB, Starting QB, worth 3.9 pts over a backup) is Doubtful",
-     "pts": -2.9
+     "text": "Joe Milton III (QB, Starting QB, worth 3.9 pts over a backup) is Out",
+     "pts": -3.9
     },
     {
-     "text": "Wind 12 mph (gusts 29) hurts passing and kicking",
-     "pts": -1.5
+     "text": "Wind 10 mph (gusts 23) hurts passing and kicking",
+     "pts": -0.8
     },
     {
      "text": "Steady rain in the forecast (100% chance)",
      "pts": -1.0
     },
     {
-     "text": "The total opened at 41.5 and has moved down to 36.5: the betting market leans under (news, weather or sharp money)",
+     "text": "The total opened at 41.5 and has moved down to 35.5: the betting market leans under (news, weather or sharp money)",
      "pts": 0
     },
     {
@@ -129,6 +128,27 @@
    "injuries": {
     "home": [
      {
+      "name": "Riq Woolen",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Quadriceps",
+      "role": ""
+     },
+     {
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "status": "Injured Reserve",
+      "detail": "Neck",
+      "role": "39% of carries"
+     },
+     {
+      "name": "Will Shipley",
+      "pos": "RB",
+      "status": "Out",
+      "detail": "Oblique",
+      "role": ""
+     },
+     {
       "name": "Byron Young",
       "pos": "DT",
       "status": "Out",
@@ -136,32 +156,11 @@
       "role": ""
      },
      {
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": "11% of targets"
-     },
-     {
-      "name": "Eli Stowers",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
       "name": "Joe Milton III",
       "pos": "QB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": "Ankle",
       "role": "Starting QB, worth 3.9 pts over a backup"
-     },
-     {
-      "name": "Will Shipley",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Oblique",
-      "role": ""
      }
     ],
     "away": [
@@ -195,7 +194,141 @@
      }
     ]
    },
-   "next_man_up": [],
+   "next_man_up": [
+    {
+     "team": "PHI",
+     "out": "Saquon Barkley",
+     "pos": "RB",
+     "status": "Injured Reserve",
+     "games_missed": 2,
+     "mates": [
+      {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "games_with": 8,
+       "games_without": 1,
+       "targets": [
+        9.0,
+        14.0
+       ],
+       "receptions": [
+        5.4,
+        7.0
+       ],
+       "receiving_yards": [
+        79.4,
+        75.0
+       ],
+       "carries": [
+        0.0,
+        0.0
+       ],
+       "rushing_yards": [
+        0.0,
+        0.0
+       ],
+       "snap_pct": [
+        87,
+        66
+       ],
+       "bump": 5.0
+      },
+      {
+       "name": "Dallas Goedert",
+       "pos": "TE",
+       "games_with": 7,
+       "games_without": 2,
+       "targets": [
+        3.9,
+        8.5
+       ],
+       "receptions": [
+        3.0,
+        6.0
+       ],
+       "receiving_yards": [
+        36.6,
+        49.5
+       ],
+       "carries": [
+        0.1,
+        0.0
+       ],
+       "rushing_yards": [
+        0.3,
+        0.0
+       ],
+       "snap_pct": [
+        65,
+        75
+       ],
+       "bump": 4.55
+      },
+      {
+       "name": "Dameon Pierce",
+       "pos": "RB",
+       "games_with": 1,
+       "games_without": 2,
+       "targets": [
+        1.0,
+        5.0
+       ],
+       "receptions": [
+        1.0,
+        3.0
+       ],
+       "receiving_yards": [
+        1.0,
+        6.5
+       ],
+       "carries": [
+        14.0,
+        11.5
+       ],
+       "rushing_yards": [
+        47.0,
+        24.5
+       ],
+       "snap_pct": [
+        64,
+        86
+       ],
+       "bump": 2.75
+      },
+      {
+       "name": "Will Shipley",
+       "pos": "RB",
+       "games_with": 9,
+       "games_without": 1,
+       "targets": [
+        1.1,
+        2.0
+       ],
+       "receptions": [
+        0.4,
+        1.0
+       ],
+       "receiving_yards": [
+        2.7,
+        7.0
+       ],
+       "carries": [
+        4.4,
+        5.0
+       ],
+       "rushing_yards": [
+        17.1,
+        6.0
+       ],
+       "snap_pct": [
+        43,
+        21
+       ],
+       "bump": 1.1999999999999997
+      }
+     ]
+    }
+   ],
    "notes": {
     "away_off": [
      {
@@ -427,15 +560,14 @@
    "venue": "Soldier Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 33.5,
-    "wind": 12.8,
-    "gusts": 31.3,
+    "temp": 33.1,
+    "wind": 13.5,
+    "gusts": 32.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
-     2
+     0
     ]
    },
    "lines": {
@@ -444,9 +576,9 @@
     "home_spread_odds": -101.0,
     "away_spread": 3.5,
     "away_spread_odds": -119.0,
-    "total": 47.5,
-    "over_odds": -115.0,
-    "under_odds": -105.0,
+    "total": 48.5,
+    "over_odds": -104.0,
+    "under_odds": -115.0,
     "home_ml": -175.0,
     "away_ml": 147.0,
     "open": {
@@ -456,9 +588,9 @@
    },
    "projection": {
     "home_pts": 25.4,
-    "away_pts": 22.8,
-    "total": 48.2,
-    "margin": 2.7
+    "away_pts": 22.7,
+    "total": 48.1,
+    "margin": 2.8
    },
    "qbs": {
     "CHI": {
@@ -475,10 +607,10 @@
     }
    },
    "total_verdict": {
-    "side": "Over",
-    "diff": 0.7,
+    "side": "Under",
+    "diff": -0.4,
     "strength": "No real edge",
-    "p": 0.516
+    "p": 0.512
    },
    "total_why": [
     {
@@ -490,12 +622,12 @@
      "pts": -0.2
     },
     {
-     "text": "Colston Loveland (TE, 14% of targets) is Questionable",
-     "pts": -0.1
+     "text": "Wind 14 mph (gusts 33) hurts passing and kicking",
+     "pts": -1.8
     },
     {
-     "text": "Wind 13 mph (gusts 31) hurts passing and kicking",
-     "pts": -1.6
+     "text": "The total opened at 47.5 and has moved up to 48.5: the betting market leans over (news, weather or sharp money)",
+     "pts": 0
     },
     {
      "text": "The spread has moved toward CHI since it opened (CHI -1.5 to -3.5)",
@@ -505,24 +637,10 @@
    "injuries": {
     "home": [
      {
-      "name": "Cam Lewis",
-      "pos": "CB",
+      "name": "Dillon Thieneman",
+      "pos": "S",
       "status": "Questionable",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Colston Loveland",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Knee - MCL",
-      "role": "14% of targets"
-     },
-     {
-      "name": "Jonah Jackson",
-      "pos": "G",
-      "status": "Questionable",
-      "detail": "Ankle",
+      "detail": "Concussion",
       "role": ""
      },
      {
@@ -531,23 +649,23 @@
       "status": "Questionable",
       "detail": "Hamstring",
       "role": ""
+     },
+     {
+      "name": "Clark Phillips III",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
+      "name": "Kyler Gordon",
+      "pos": "CB",
+      "status": "Doubtful",
+      "detail": "Hamstring",
+      "role": ""
      }
     ],
     "away": [
-     {
-      "name": "Lukas Van Ness",
-      "pos": "DE",
-      "status": "Questionable",
-      "detail": "Toe",
-      "role": ""
-     },
-     {
-      "name": "Kamal Hadden",
-      "pos": "CB",
-      "status": "Questionable",
-      "detail": "Hamstring",
-      "role": ""
-     },
      {
       "name": "Josh Jacobs",
       "pos": "RB",
@@ -561,6 +679,20 @@
       "status": "Questionable",
       "detail": "Quadriceps",
       "role": "23% of targets"
+     },
+     {
+      "name": "Lukas Van Ness",
+      "pos": "DE",
+      "status": "Questionable",
+      "detail": "Toe",
+      "role": ""
+     },
+     {
+      "name": "Kamal Hadden",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Hamstring",
+      "role": ""
      },
      {
       "name": "Brandon Cisse",
@@ -799,14 +931,13 @@
    "venue": "Empower Field at Mile High",
    "roof": "outdoor",
    "weather": {
-    "temp": 45.8,
-    "wind": 5.1,
-    "gusts": 16.1,
-    "precip_prob": 6,
+    "temp": 44.8,
+    "wind": 3.8,
+    "gusts": 14.3,
+    "precip_prob": 4,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
      3
     ]
    },
@@ -815,12 +946,12 @@
     "home_spread": 3.0,
     "home_spread_odds": -107.0,
     "away_spread": -3.0,
-    "away_spread_odds": -113.0,
+    "away_spread_odds": -112.0,
     "total": 52.5,
     "over_odds": -108.0,
     "under_odds": -111.0,
-    "home_ml": 146.0,
-    "away_ml": -174.0,
+    "home_ml": 145.0,
+    "away_ml": -172.0,
     "open": {
      "home_spread": 1.5,
      "total": 46.5
@@ -1151,29 +1282,28 @@
    "venue": "Lumen Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.0,
-    "wind": 6.6,
-    "gusts": 19.5,
-    "precip_prob": 19,
-    "precip_in": 0.05,
+    "temp": 43.2,
+    "wind": 7.0,
+    "gusts": 22.6,
+    "precip_prob": 14,
+    "precip_in": 0.02,
     "snow_in": 0.0,
     "codes": [
      3,
-     51,
-     53
+     51
     ]
    },
    "lines": {
     "book": "DraftKings",
     "home_spread": -3.5,
-    "home_spread_odds": -110.0,
+    "home_spread_odds": -106.0,
     "away_spread": 3.5,
-    "away_spread_odds": -109.0,
+    "away_spread_odds": -113.0,
     "total": 40.5,
-    "over_odds": -113.0,
-    "under_odds": -106.0,
-    "home_ml": -192.0,
-    "away_ml": 161.0,
+    "over_odds": -107.0,
+    "under_odds": -112.0,
+    "home_ml": -193.0,
+    "away_ml": 162.0,
     "open": {
      "home_spread": -1.5,
      "total": 47.5
@@ -1203,7 +1333,7 @@
     "side": "Over",
     "diff": 1.7,
     "strength": "No real edge",
-    "p": 0.53
+    "p": 0.524
    },
    "total_why": [
     {
@@ -1526,10 +1656,10 @@
    "venue": "Lucas Oil Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 43.6,
-    "wind": 8.0,
-    "gusts": 20.8,
-    "precip_prob": 18,
+    "temp": 43.4,
+    "wind": 6.9,
+    "gusts": 18.3,
+    "precip_prob": 20,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -1539,14 +1669,14 @@
    "lines": {
     "book": "DraftKings",
     "home_spread": 7.0,
-    "home_spread_odds": -110.0,
+    "home_spread_odds": -113.0,
     "away_spread": -7.0,
-    "away_spread_odds": -109.0,
+    "away_spread_odds": -106.0,
     "total": 53.5,
     "over_odds": -119.0,
     "under_odds": -101.0,
-    "home_ml": 266.0,
-    "away_ml": -330.0,
+    "home_ml": 263.0,
+    "away_ml": -325.0,
     "open": {
      "home_spread": 1.5,
      "total": 52.5
@@ -1584,12 +1714,12 @@
      "pts": 46.3
     },
     {
-     "text": "Joe Burrow (QB, Starting QB, worth 6.3 pts over a backup) is Questionable",
-     "pts": -1.6
-    },
-    {
      "text": "Chase Brown (RB, 15% of targets) is Questionable",
      "pts": -0.1
+    },
+    {
+     "text": "Joe Burrow (QB, Starting QB, worth 6.3 pts over a backup) is Questionable",
+     "pts": -1.6
     },
     {
      "text": "The total opened at 52.5 and has moved up to 53.5: the betting market leans over (news, weather or sharp money)",
@@ -1603,24 +1733,10 @@
    "injuries": {
     "home": [
      {
-      "name": "Drew Ogletree",
-      "pos": "TE",
+      "name": "Anthony Gould",
+      "pos": "WR",
       "status": "Questionable",
       "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Arden Key",
-      "pos": "DE",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Micheal Clemons",
-      "pos": "DE",
-      "status": "Questionable",
-      "detail": "Elbow",
       "role": ""
      },
      {
@@ -1629,9 +1745,30 @@
       "status": "Injured Reserve",
       "detail": "Hamstring",
       "role": ""
+     },
+     {
+      "name": "Grover Stewart",
+      "pos": "DT",
+      "status": "Injured Reserve",
+      "detail": "Calf",
+      "role": ""
      }
     ],
     "away": [
+     {
+      "name": "Chase Brown",
+      "pos": "RB",
+      "status": "Questionable",
+      "detail": "Ankle",
+      "role": "15% of targets"
+     },
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "detail": "Ribs",
+      "role": "Starting QB, worth 6.3 pts over a backup"
+     },
      {
       "name": "Cedric Johnson",
       "pos": "DE",
@@ -1647,25 +1784,11 @@
       "role": ""
      },
      {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable",
-      "detail": "Ribs",
-      "role": "Starting QB, worth 6.3 pts over a backup"
-     },
-     {
       "name": "Samaje Perine",
       "pos": "RB",
       "status": "Questionable",
       "detail": "Hip",
       "role": "28% of carries"
-     },
-     {
-      "name": "Chase Brown",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": "15% of targets"
      }
     ]
    },
@@ -1885,9 +2008,9 @@
    "venue": "U.S. Bank Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 17.8,
+    "temp": 17.6,
     "wind": 3.5,
-    "gusts": 10.7,
+    "gusts": 8.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -2003,6 +2126,13 @@
     ],
     "away": [
      {
+      "name": "Treylon Burks",
+      "pos": "WR",
+      "status": "Doubtful",
+      "detail": "Quadriceps",
+      "role": "9% of targets"
+     },
+     {
       "name": "Deatrich Wise Jr.",
       "pos": "DE",
       "status": "Questionable",
@@ -2026,13 +2156,6 @@
      {
       "name": "Amik Robertson",
       "pos": "CB",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Frankie Luvu",
-      "pos": "LB",
       "status": "Questionable",
       "detail": "Ankle",
       "role": ""
@@ -2259,10 +2382,10 @@
    "venue": "Mercedes-Benz Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 46.8,
-    "wind": 6.7,
-    "gusts": 23.9,
-    "precip_prob": 51,
+    "temp": 46.5,
+    "wind": 7.2,
+    "gusts": 22.1,
+    "precip_prob": 41,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2278,7 +2401,7 @@
     "total": 42.5,
     "over_odds": -115.0,
     "under_odds": -104.0,
-    "home_ml": 127.0,
+    "home_ml": 126.0,
     "away_ml": -150.0,
     "open": {
      "home_spread": 1.5,
@@ -2286,10 +2409,10 @@
     }
    },
    "projection": {
-    "home_pts": 17.5,
-    "away_pts": 22.2,
-    "total": 39.7,
-    "margin": -4.7
+    "home_pts": 17.9,
+    "away_pts": 22.0,
+    "total": 39.9,
+    "margin": -4.1
    },
    "qbs": {
     "ATL": {
@@ -2307,9 +2430,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -2.8,
+    "diff": -2.6,
     "strength": "Lean",
-    "p": 0.536
+    "p": 0.534
    },
    "total_why": [
     {
@@ -2317,20 +2440,12 @@
      "pts": 40.2
     },
     {
-     "text": "Bucky Irving (RB, 58% of carries) is Questionable",
-     "pts": -0.1
+     "text": "Bucky Irving (RB, 58% of carries) is Doubtful",
+     "pts": -0.4
     },
     {
      "text": "ATL is expected to start D.Jones instead of A.Dalton (worth -1.6 pts, in the ratings already)",
      "pts": 0.0
-    },
-    {
-     "text": "Drake London (WR, 27% of targets) is Questionable",
-     "pts": -0.2
-    },
-    {
-     "text": "Bijan Robinson (RB, 15% of targets) is Questionable",
-     "pts": -0.1
     },
     {
      "text": "The total opened at 45.5 and has moved down to 42.5: the betting market leans under (news, weather or sharp money)",
@@ -2344,35 +2459,42 @@
    "injuries": {
     "home": [
      {
-      "name": "Billy Bowman Jr.",
-      "pos": "CB",
+      "name": "Chris Lindstrom",
+      "pos": "G",
       "status": "Questionable",
-      "detail": "Hamstring",
+      "detail": "Knee",
       "role": ""
      },
      {
-      "name": "Drake London",
-      "pos": "WR",
+      "name": "DeMarcco Hellams",
+      "pos": "S",
       "status": "Questionable",
-      "detail": "Concussion",
-      "role": "27% of targets"
+      "detail": "Foot",
+      "role": ""
      },
      {
-      "name": "Bijan Robinson",
-      "pos": "RB",
+      "name": "Gervon Dexter Sr.",
+      "pos": "DT",
       "status": "Questionable",
       "detail": "Knee",
-      "role": "15% of targets"
+      "role": ""
+     },
+     {
+      "name": "Olamide Zaccheaus",
+      "pos": "WR",
+      "status": "Questionable",
+      "detail": "Illness",
+      "role": ""
+     },
+     {
+      "name": "Kendal Daniels",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Achilles",
+      "role": ""
      }
     ],
     "away": [
-     {
-      "name": "Tristan Wirfs",
-      "pos": "OT",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": ""
-     },
      {
       "name": "Antoine Winfield Jr.",
       "pos": "S",
@@ -2381,29 +2503,170 @@
       "role": ""
      },
      {
-      "name": "Justin Skule",
-      "pos": "OT",
-      "status": "Questionable",
-      "detail": "Calf",
-      "role": ""
-     },
-     {
       "name": "Bucky Irving",
       "pos": "RB",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": "Personal",
       "role": "58% of carries"
      },
      {
+      "name": "Tristan Wirfs",
+      "pos": "OT",
+      "status": "Injured Reserve",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
       "name": "Kameron Johnson",
       "pos": "WR",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": "Ankle",
+      "role": ""
+     },
+     {
+      "name": "Vita Vea",
+      "pos": "DT",
+      "status": "Injured Reserve",
+      "detail": "Knee",
       "role": ""
      }
     ]
    },
-   "next_man_up": [],
+   "next_man_up": [
+    {
+     "team": "TB",
+     "out": "Bucky Irving",
+     "pos": "RB",
+     "status": "Doubtful",
+     "games_missed": 1,
+     "mates": [
+      {
+       "name": "Sean Tucker",
+       "pos": "RB",
+       "games_with": 8,
+       "games_without": 1,
+       "targets": [
+        0.1,
+        2.0
+       ],
+       "receptions": [
+        0.1,
+        0.0
+       ],
+       "receiving_yards": [
+        1.1,
+        0.0
+       ],
+       "carries": [
+        2.4,
+        21.0
+       ],
+       "rushing_yards": [
+        13.0,
+        93.0
+       ],
+       "snap_pct": [
+        6,
+        59
+       ],
+       "bump": 11.200000000000001
+      },
+      {
+       "name": "Josh Williams",
+       "pos": "RB",
+       "games_with": 3,
+       "games_without": 1,
+       "targets": [
+        1.0,
+        5.0
+       ],
+       "receptions": [
+        1.0,
+        4.0
+       ],
+       "receiving_yards": [
+        15.7,
+        35.0
+       ],
+       "carries": [
+        0.0,
+        2.0
+       ],
+       "rushing_yards": [
+        0.0,
+        7.0
+       ],
+       "snap_pct": [
+        16,
+        38
+       ],
+       "bump": 5.0
+      },
+      {
+       "name": "Jalen McMillan",
+       "pos": "WR",
+       "games_with": 3,
+       "games_without": 1,
+       "targets": [
+        2.3,
+        7.0
+       ],
+       "receptions": [
+        1.0,
+        2.0
+       ],
+       "receiving_yards": [
+        7.3,
+        25.0
+       ],
+       "carries": [
+        0.0,
+        0.0
+       ],
+       "rushing_yards": [
+        0.0,
+        0.0
+       ],
+       "snap_pct": [
+        24,
+        57
+       ],
+       "bump": 4.7
+      },
+      {
+       "name": "Ted Hurst III",
+       "pos": "WR",
+       "games_with": 12,
+       "games_without": 1,
+       "targets": [
+        4.2,
+        6.0
+       ],
+       "receptions": [
+        2.2,
+        3.0
+       ],
+       "receiving_yards": [
+        31.8,
+        29.0
+       ],
+       "carries": [
+        0.0,
+        0.0
+       ],
+       "rushing_yards": [
+        0.0,
+        0.0
+       ],
+       "snap_pct": [
+        58,
+        65
+       ],
+       "bump": 1.7999999999999998
+      }
+     ]
+    }
+   ],
    "notes": {
     "away_off": [
      {
@@ -2627,11 +2890,11 @@
    "venue": "Hard Rock Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 78.0,
-    "wind": 8.1,
-    "gusts": 12.8,
-    "precip_prob": 56,
-    "precip_in": 0.06,
+    "temp": 80.8,
+    "wind": 7.0,
+    "gusts": 8.5,
+    "precip_prob": 47,
+    "precip_in": 0.07,
     "snow_in": 0.0,
     "codes": [
      51,
@@ -2647,8 +2910,8 @@
     "total": 41.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": 167.0,
-    "away_ml": -199.0,
+    "home_ml": 172.0,
+    "away_ml": -206.0,
     "open": {
      "home_spread": 7.0,
      "total": 44.5
@@ -2657,7 +2920,7 @@
    "projection": {
     "home_pts": 19.2,
     "away_pts": 21.7,
-    "total": 40.8,
+    "total": 40.9,
     "margin": -2.5
    },
    "qbs": {
@@ -2676,9 +2939,9 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -0.7,
+    "diff": -0.6,
     "strength": "No real edge",
-    "p": 0.515
+    "p": 0.514
    },
    "total_why": [
     {
@@ -2692,10 +2955,6 @@
     {
      "text": "Ollie Gordon II (RB, 46% of carries) is Questionable",
      "pts": -0.1
-    },
-    {
-     "text": "Wind 8 mph (gusts 13) hurts passing and kicking",
-     "pts": -0.0
     },
     {
      "text": "The total opened at 44.5 and has moved down to 41.5: the betting market leans under (news, weather or sharp money)",
@@ -2713,10 +2972,10 @@
    "injuries": {
     "home": [
      {
-      "name": "Dante Trader Jr.",
-      "pos": "S",
+      "name": "Jaylen Wright",
+      "pos": "RB",
       "status": "Questionable",
-      "detail": "Groin",
+      "detail": "Shoulder",
       "role": ""
      },
      {
@@ -2729,8 +2988,15 @@
      {
       "name": "Jonah Savaiinaea",
       "pos": "G",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": "Ankle",
+      "role": ""
+     },
+     {
+      "name": "Dante Trader Jr.",
+      "pos": "S",
+      "status": "Questionable",
+      "detail": "Groin",
       "role": ""
      },
      {
@@ -2738,13 +3004,6 @@
       "pos": "WR",
       "status": "Questionable",
       "detail": "Groin",
-      "role": ""
-     },
-     {
-      "name": "Jaylen Wright",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Shoulder",
       "role": ""
      }
     ],
@@ -3022,15 +3281,14 @@
    "venue": "Caesars Superdome",
    "roof": "dome",
    "weather": {
-    "temp": 54.6,
-    "wind": 17.3,
-    "gusts": 24.6,
-    "precip_prob": 13,
+    "temp": 57.6,
+    "wind": 15.7,
+    "gusts": 22.8,
+    "precip_prob": 18,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
-     1
+     0
     ]
    },
    "lines": {
@@ -3042,8 +3300,8 @@
     "total": 44.5,
     "over_odds": -110.0,
     "under_odds": -110.0,
-    "home_ml": -273.0,
-    "away_ml": 224.0,
+    "home_ml": -274.0,
+    "away_ml": 225.0,
     "open": {
      "home_spread": -5.5,
      "total": 44.5
@@ -3125,30 +3383,9 @@
     ],
     "away": [
      {
-      "name": "Wydett Williams Jr.",
-      "pos": "S",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
       "name": "L.J. Collier",
       "pos": "DE",
-      "status": "Out",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Jayden Williams",
-      "pos": "OT",
-      "status": "Out",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Hjalte Froholdt",
-      "pos": "C",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": "Knee",
       "role": ""
      }
@@ -3358,10 +3595,10 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 45.1,
-    "wind": 3.1,
-    "gusts": 5.8,
-    "precip_prob": 7,
+    "temp": 45.6,
+    "wind": 4.8,
+    "gusts": 11.0,
+    "precip_prob": 5,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -3370,15 +3607,15 @@
    },
    "lines": {
     "book": "DraftKings",
-    "home_spread": -1.5,
-    "home_spread_odds": -115.0,
-    "away_spread": 1.5,
-    "away_spread_odds": -104.0,
+    "home_spread": -2.5,
+    "home_spread_odds": -111.0,
+    "away_spread": 2.5,
+    "away_spread_odds": -108.0,
     "total": 40.5,
     "over_odds": -115.0,
     "under_odds": -104.0,
-    "home_ml": -127.0,
-    "away_ml": 107.0,
+    "home_ml": -136.0,
+    "away_ml": 115.0,
     "open": {
      "home_spread": 6.5,
      "total": 41.5
@@ -3420,7 +3657,7 @@
      "pts": 0
     },
     {
-     "text": "The spread has moved toward NYJ since it opened (NYJ +6.5 to -1.5)",
+     "text": "The spread has moved toward NYJ since it opened (NYJ +6.5 to -2.5)",
      "pts": 0
     }
    ],
@@ -3443,17 +3680,17 @@
     ],
     "away": [
      {
+      "name": "Reggie Gilliam",
+      "pos": "FB",
+      "status": "Doubtful",
+      "detail": "Wrist",
+      "role": ""
+     },
+     {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
       "detail": "Lower Leg",
-      "role": ""
-     },
-     {
-      "name": "Reggie Gilliam",
-      "pos": "FB",
-      "status": "Questionable",
-      "detail": "Wrist",
       "role": ""
      }
     ]
@@ -3682,36 +3919,38 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 39.9,
-    "wind": 6.4,
-    "gusts": 18.6,
-    "precip_prob": 15,
-    "precip_in": 0.0,
+    "temp": 42.5,
+    "wind": 8.6,
+    "gusts": 17.0,
+    "precip_prob": 19,
+    "precip_in": 0.03,
     "snow_in": 0.0,
     "codes": [
-     45
+     3,
+     51,
+     53
     ]
    },
    "lines": {
     "book": "DraftKings",
     "home_spread": 3.0,
-    "home_spread_odds": -112.0,
+    "home_spread_odds": -114.0,
     "away_spread": -3.0,
-    "away_spread_odds": -107.0,
+    "away_spread_odds": -105.0,
     "total": 42.5,
     "over_odds": -119.0,
     "under_odds": -101.0,
-    "home_ml": 127.0,
-    "away_ml": -151.0,
+    "home_ml": 132.0,
+    "away_ml": -157.0,
     "open": {
      "home_spread": -3.5,
      "total": 41.5
     }
    },
    "projection": {
-    "home_pts": 18.5,
-    "away_pts": 24.6,
-    "total": 43.0,
+    "home_pts": 18.4,
+    "away_pts": 24.5,
+    "total": 42.8,
     "margin": -6.1
    },
    "qbs": {
@@ -3730,9 +3969,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.5,
+    "diff": 0.3,
     "strength": "No real edge",
-    "p": 0.518
+    "p": 0.515
    },
    "total_why": [
     {
@@ -3742,6 +3981,10 @@
     {
      "text": "PIT is expected to start a backup instead of M.Rudolph (worth -3.1 pts, in the ratings already)",
      "pts": 0.0
+    },
+    {
+     "text": "Wind 9 mph (gusts 17) hurts passing and kicking",
+     "pts": -0.2
     },
     {
      "text": "The total opened at 41.5 and has moved up to 42.5: the betting market leans over (news, weather or sharp money)",
@@ -3754,6 +3997,20 @@
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Keeanu Benton",
+      "pos": "DT",
+      "status": "Injured Reserve",
+      "detail": "Lower Leg",
+      "role": ""
+     },
+     {
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "status": "Out",
+      "detail": "Hamstring",
+      "role": ""
+     },
      {
       "name": "Jack Sawyer",
       "pos": "LB",
@@ -3774,20 +4031,6 @@
       "status": "Questionable",
       "detail": "Back",
       "role": ""
-     },
-     {
-      "name": "Keeanu Benton",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Lower Leg",
-      "role": ""
-     },
-     {
-      "name": "Mason Rudolph",
-      "pos": "QB",
-      "status": "Out",
-      "detail": "Hamstring",
-      "role": ""
      }
     ],
     "away": [
@@ -3797,6 +4040,13 @@
       "status": "Questionable",
       "detail": "Knee",
       "role": "10% of targets"
+     },
+     {
+      "name": "Damien Lewis",
+      "pos": "G",
+      "status": "Questionable",
+      "detail": "Ankle",
+      "role": ""
      },
      {
       "name": "Devin Lloyd",
@@ -4029,27 +4279,28 @@
    "venue": "M&T Bank Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.9,
-    "wind": 5.7,
-    "gusts": 13.9,
-    "precip_prob": 12,
-    "precip_in": 0.0,
+    "temp": 45.9,
+    "wind": 6.6,
+    "gusts": 19.9,
+    "precip_prob": 15,
+    "precip_in": 0.01,
     "snow_in": 0.0,
     "codes": [
-     3
+     3,
+     51
     ]
    },
    "lines": {
     "book": "DraftKings",
     "home_spread": -3.0,
-    "home_spread_odds": -103.0,
+    "home_spread_odds": -111.0,
     "away_spread": 3.0,
-    "away_spread_odds": -116.0,
+    "away_spread_odds": -108.0,
     "total": 40.5,
     "over_odds": -115.0,
     "under_odds": -105.0,
-    "home_ml": -146.0,
-    "away_ml": 124.0,
+    "home_ml": -156.0,
+    "away_ml": 132.0,
     "open": {
      "home_spread": -9.5,
      "total": 43.5
@@ -4128,18 +4379,18 @@
     ],
     "away": [
      {
-      "name": "Mike Hall Jr.",
-      "pos": "DT",
-      "status": "Questionable",
-      "detail": "Concussion",
-      "role": ""
-     },
-     {
       "name": "Quinshon Judkins",
       "pos": "RB",
       "status": "Questionable",
       "detail": "Concussion",
       "role": "40% of carries"
+     },
+     {
+      "name": "Mike Hall Jr.",
+      "pos": "DT",
+      "status": "Questionable",
+      "detail": "Concussion",
+      "role": ""
      },
      {
       "name": "Tytus Howard",
@@ -4388,9 +4639,9 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 54.5,
+    "temp": 54.6,
     "wind": 1.5,
-    "gusts": 6.7,
+    "gusts": 6.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -4400,15 +4651,15 @@
    },
    "lines": {
     "book": "DraftKings",
-    "home_spread": -2.5,
-    "home_spread_odds": -121.0,
-    "away_spread": 2.5,
-    "away_spread_odds": 101.0,
+    "home_spread": -3.0,
+    "home_spread_odds": -103.0,
+    "away_spread": 3.0,
+    "away_spread_odds": -116.0,
     "total": 51.5,
     "over_odds": -118.0,
     "under_odds": -102.0,
-    "home_ml": -149.0,
-    "away_ml": 126.0,
+    "home_ml": -153.0,
+    "away_ml": 129.0,
     "open": {
      "home_spread": -1.5,
      "total": 43.5
@@ -4452,6 +4703,10 @@
     {
      "text": "The total opened at 43.5 and has moved up to 51.5: the betting market leans over (news, weather or sharp money)",
      "pts": 0
+    },
+    {
+     "text": "The spread has moved toward LV since it opened (LV -1.5 to -3)",
+     "pts": 0
     }
    ],
    "injuries": {
@@ -4494,18 +4749,18 @@
     ],
     "away": [
      {
-      "name": "Truman Jones",
-      "pos": "DE",
-      "status": "Questionable",
-      "detail": "Hamstring",
-      "role": ""
-     },
-     {
       "name": "Carnell Tate",
       "pos": "WR",
       "status": "Questionable",
       "detail": "Ankle",
       "role": "20% of targets"
+     },
+     {
+      "name": "Truman Jones",
+      "pos": "DE",
+      "status": "Questionable",
+      "detail": "Hamstring",
+      "role": ""
      },
      {
       "name": "John Franklin-Myers",
@@ -4740,13 +4995,14 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 40.9,
-    "wind": 7.2,
-    "gusts": 15.9,
+    "temp": 42.2,
+    "wind": 8.4,
+    "gusts": 22.8,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
+     2,
      3
     ]
    },
@@ -4760,16 +5016,16 @@
     "over_odds": -119.0,
     "under_odds": -101.0,
     "home_ml": 152.0,
-    "away_ml": -181.0,
+    "away_ml": -182.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
     }
    },
    "projection": {
-    "home_pts": 22.5,
-    "away_pts": 26.1,
-    "total": 48.6,
+    "home_pts": 22.4,
+    "away_pts": 26.0,
+    "total": 48.4,
     "margin": -3.6
    },
    "qbs": {
@@ -4788,9 +5044,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 2.1,
+    "diff": 1.9,
     "strength": "No real edge",
-    "p": 0.541
+    "p": 0.539
    },
    "total_why": [
     {
@@ -4802,12 +5058,23 @@
      "pts": -0.1
     },
     {
+     "text": "Wind 8 mph (gusts 23) hurts passing and kicking",
+     "pts": -0.1
+    },
+    {
      "text": "The spread has moved toward SF since it opened (KC -2.5 to +3)",
      "pts": 0
     }
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Creed Humphrey",
+      "pos": "C",
+      "status": "Questionable",
+      "detail": "Undisclosed",
+      "role": ""
+     },
      {
       "name": "Jaylon Moore",
       "pos": "OT",
@@ -4835,23 +5102,9 @@
       "status": "Questionable",
       "detail": "Knee",
       "role": ""
-     },
-     {
-      "name": "Melvin Smith Jr.",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "detail": "Hand",
-      "role": ""
      }
     ],
     "away": [
-     {
-      "name": "Deommodore Lenoir",
-      "pos": "CB",
-      "status": "Questionable",
-      "detail": "Knee - MCL",
-      "role": ""
-     },
      {
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
@@ -4865,6 +5118,13 @@
       "status": "Questionable",
       "detail": "Achilles",
       "role": "17% of targets"
+     },
+     {
+      "name": "Deommodore Lenoir",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Knee - MCL",
+      "role": ""
      }
     ]
    },
@@ -5096,9 +5356,9 @@
    "venue": "AT&T Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 51.7,
-    "wind": 5.9,
-    "gusts": 14.8,
+    "temp": 52.2,
+    "wind": 6.5,
+    "gusts": 17.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -5115,8 +5375,8 @@
     "total": 54.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": 175.0,
-    "away_ml": -210.0,
+    "home_ml": 171.0,
+    "away_ml": -205.0,
     "open": {
      "home_spread": -2.5,
      "total": 51.5
@@ -5168,13 +5428,6 @@
    ],
    "injuries": {
     "home": [
-     {
-      "name": "Jake Ferguson",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Knee - MCL",
-      "role": ""
-     },
      {
       "name": "Shavon Revel Jr.",
       "pos": "CB",
@@ -5448,29 +5701,27 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 33.5,
-    "wind": 4.3,
-    "gusts": 11.0,
-    "precip_prob": 3,
+    "temp": 35.4,
+    "wind": 3.0,
+    "gusts": 3.6,
+    "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
-     2,
      3
     ]
    },
    "lines": {
     "book": "DraftKings",
     "home_spread": -5.5,
-    "home_spread_odds": -109.0,
+    "home_spread_odds": -113.0,
     "away_spread": 5.5,
-    "away_spread_odds": -110.0,
+    "away_spread_odds": -106.0,
     "total": 50.5,
     "over_odds": -104.0,
     "under_odds": -116.0,
-    "home_ml": -245.0,
-    "away_ml": 202.0,
+    "home_ml": -260.0,
+    "away_ml": 214.0,
     "open": {
      "home_spread": -5.5,
      "total": 48.5
@@ -5581,13 +5832,6 @@
       "pos": "G",
       "status": "Questionable",
       "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Deonte Banks",
-      "pos": "CB",
-      "status": "Questionable",
-      "detail": "Concussion",
       "role": ""
      }
     ]
@@ -5801,27 +6045,27 @@
    "day": "Thursday",
    "kind": "moneyline",
    "label": "HOU ML",
-   "odds": -371.0,
+   "odds": -353.0,
    "eligible": false,
-   "p_market": 0.7572,
-   "p_model": 0.7585,
-   "p": 0.7573,
+   "p_market": 0.749,
+   "p_model": 0.7822,
+   "p": 0.7507,
    "agree": true,
-   "why": "Model win chance: HOU 76%",
+   "why": "Model win chance: HOU 78%",
    "history": null,
    "verdict": "Good bet",
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 76% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 75% of the time."
     },
     {
      "dir": "pro",
-     "text": "PHI QB Joe Milton III is doubtful. That helps your side."
+     "text": "PHI QB Joe Milton III is out. That helps your side."
     },
     {
      "dir": "pro",
-     "text": "My model projects HOU by 8.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+     "text": "My model projects HOU by 9.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -5831,11 +6075,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "CIN ML",
-   "odds": -330.0,
+   "odds": -325.0,
    "eligible": false,
-   "p_market": 0.7375,
+   "p_market": 0.7352,
    "p_model": 0.6518,
-   "p": 0.7332,
+   "p": 0.731,
    "agree": true,
    "why": "Model win chance: CIN 65%",
    "history": null,
@@ -5891,11 +6135,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": -273.0,
+   "odds": -274.0,
    "eligible": false,
-   "p_market": 0.7034,
+   "p_market": 0.7042,
    "p_model": 0.7972,
-   "p": 0.7081,
+   "p": 0.7089,
    "agree": true,
    "why": "Model win chance: NO 80%",
    "history": null,
@@ -5917,11 +6161,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "DET ML",
-   "odds": -245.0,
+   "odds": -260.0,
    "eligible": false,
-   "p_market": 0.682,
+   "p_market": 0.694,
    "p_model": 0.6236,
-   "p": 0.6791,
+   "p": 0.6905,
    "agree": true,
    "why": "Model win chance: DET 62%",
    "history": null,
@@ -5929,7 +6173,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 68% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 69% of the time."
     },
     {
      "dir": "con",
@@ -5947,11 +6191,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "JAX ML",
-   "odds": -210.0,
+   "odds": -205.0,
    "eligible": false,
-   "p_market": 0.6507,
+   "p_market": 0.6456,
    "p_model": 0.65,
-   "p": 0.6507,
+   "p": 0.6458,
    "agree": true,
    "why": "Model win chance: JAX 65%",
    "history": null,
@@ -5977,11 +6221,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "LAC ML",
-   "odds": -199.0,
+   "odds": -206.0,
    "eligible": false,
-   "p_market": 0.6399,
+   "p_market": 0.6468,
    "p_model": 0.5793,
-   "p": 0.6369,
+   "p": 0.6434,
    "agree": true,
    "why": "Model win chance: LAC 58%",
    "history": null,
@@ -5989,7 +6233,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 64% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 65% of the time."
     },
     {
      "dir": "con",
@@ -6007,11 +6251,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "SEA ML",
-   "odds": -192.0,
+   "odds": -193.0,
    "eligible": false,
-   "p_market": 0.6318,
+   "p_market": 0.6331,
    "p_model": 0.5769,
-   "p": 0.6291,
+   "p": 0.6303,
    "agree": true,
    "why": "Model win chance: SEA 58%",
    "history": null,
@@ -6033,11 +6277,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "SF ML",
-   "odds": -181.0,
+   "odds": -182.0,
    "eligible": false,
-   "p_market": 0.6188,
+   "p_market": 0.6192,
    "p_model": 0.6128,
-   "p": 0.6185,
+   "p": 0.6189,
    "agree": true,
    "why": "Model win chance: SF 61%",
    "history": null,
@@ -6096,10 +6340,10 @@
    "odds": -175.0,
    "eligible": false,
    "p_market": 0.6112,
-   "p_model": 0.585,
-   "p": 0.6099,
+   "p_model": 0.5889,
+   "p": 0.6101,
    "agree": true,
-   "why": "Model win chance: CHI 58%",
+   "why": "Model win chance: CHI 59%",
    "history": null,
    "verdict": "Good bet",
    "points": [
@@ -6123,11 +6367,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "BUF ML",
-   "odds": -174.0,
+   "odds": -172.0,
    "eligible": false,
-   "p_market": 0.6097,
+   "p_market": 0.6077,
    "p_model": 0.5979,
-   "p": 0.6091,
+   "p": 0.6072,
    "agree": true,
    "why": "Model win chance: BUF 60%",
    "history": null,
@@ -6140,6 +6384,36 @@
     {
      "dir": "pro",
      "text": "The line has moved toward BUF since it opened (DEN +1.5 to +3)."
+    }
+   ]
+  },
+  {
+   "game": "CAR @ PIT",
+   "game_id": "401873144",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "CAR ML",
+   "odds": -157.0,
+   "eligible": false,
+   "p_market": 0.5863,
+   "p_model": 0.6886,
+   "p": 0.5914,
+   "agree": true,
+   "why": "Model win chance: CAR 69%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 59% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects CAR by 6.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -6177,32 +6451,28 @@
    ]
   },
   {
-   "game": "CAR @ PIT",
-   "game_id": "401873144",
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
    "day": "Sunday",
    "kind": "moneyline",
-   "label": "CAR ML",
-   "odds": -151.0,
+   "label": "BAL ML",
+   "odds": -156.0,
    "eligible": false,
-   "p_market": 0.5773,
-   "p_model": 0.6886,
-   "p": 0.5828,
+   "p_market": 0.5857,
+   "p_model": 0.5128,
+   "p": 0.5821,
    "agree": true,
-   "why": "Model win chance: CAR 69%",
+   "why": "Model win chance: BAL 51%",
    "history": null,
    "verdict": "Good bet",
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 58% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 59% of the time."
     },
     {
-     "dir": "pro",
-     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects CAR by 6.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+     "dir": "con",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     }
    ]
   },
@@ -6214,25 +6484,25 @@
    "label": "TB ML",
    "odds": -150.0,
    "eligible": true,
-   "p_market": 0.5766,
-   "p_model": 0.6472,
-   "p": 0.5802,
+   "p_market": 0.5756,
+   "p_model": 0.6283,
+   "p": 0.5782,
    "agree": true,
-   "why": "Model win chance: TB 65%",
+   "why": "Model win chance: TB 63%",
    "history": null,
-   "verdict": "Good bet",
+   "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
      "text": "Vegas has it as the likelier side: the odds imply it hits about 58% of the time."
     },
     {
-     "dir": "pro",
-     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
+     "dir": "con",
+     "text": "TB Bucky Irving is doubtful (58% of carries). That hurts your side."
     },
     {
-     "dir": "con",
-     "text": "TB Bucky Irving is questionable (58% of carries). That hurts your side."
+     "dir": "pro",
+     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
     }
    ]
   },
@@ -6242,11 +6512,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "LV ML",
-   "odds": -149.0,
-   "eligible": true,
-   "p_market": 0.5749,
+   "odds": -153.0,
+   "eligible": false,
+   "p_market": 0.5807,
    "p_model": 0.5097,
-   "p": 0.5716,
+   "p": 0.5771,
    "agree": true,
    "why": "Model win chance: LV 51%",
    "history": null,
@@ -6254,37 +6524,15 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 57% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 58% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
     },
     {
      "dir": "pro",
      "text": "TEN Carnell Tate is questionable (20% of targets). That helps your side."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "BAL ML",
-   "odds": -146.0,
-   "eligible": true,
-   "p_market": 0.5707,
-   "p_model": 0.5128,
-   "p": 0.5678,
-   "agree": true,
-   "why": "Model win chance: BAL 51%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 57% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     }
    ]
   },
@@ -6319,32 +6567,32 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
+   "game": "NE @ NYJ",
+   "game_id": "401873151",
    "day": "Sunday",
-   "kind": "total",
-   "label": "Over 46.5",
-   "odds": -119.0,
+   "kind": "moneyline",
+   "label": "NYJ ML",
+   "odds": -136.0,
    "eligible": true,
-   "p_market": 0.5195,
-   "p_model": 0.563,
-   "p": 0.5413,
-   "agree": true,
-   "why": "Model total: 48.6",
+   "p_market": 0.5534,
+   "p_model": 0.3694,
+   "p": 0.5442,
+   "agree": false,
+   "why": "Model win chance: NYJ 37%",
    "history": null,
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "My model projects 48.6 total points vs the line of 46.5, which backs this bet."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 55% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -2.5)."
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    },
-    {
-     "dir": "con",
-     "text": "SF Mike Evans is questionable (17% of targets), which could cost SF points."
+     "text": "My model projects NYJ losing by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -6382,32 +6630,32 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
+   "game": "SF @ KC",
+   "game_id": "401873153",
    "day": "Sunday",
    "kind": "total",
-   "label": "Under 42.5",
-   "odds": -104.0,
+   "label": "Over 46.5",
+   "odds": -119.0,
    "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.5838,
-   "p": 0.5359,
+   "p_market": 0.5195,
+   "p_model": 0.5589,
+   "p": 0.5392,
    "agree": true,
-   "why": "Model total: 39.7",
+   "why": "Model total: 48.4",
    "history": null,
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "My model projects 39.7 total points vs the line of 42.5, which backs this bet."
+     "text": "My model projects 48.4 total points vs the line of 46.5, which backs this bet."
     },
     {
-     "dir": "pro",
-     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
     },
     {
-     "dir": "pro",
-     "text": "ATL Drake London is questionable (27% of targets), which could cost ATL points."
+     "dir": "con",
+     "text": "SF Mike Evans is questionable (17% of targets), which could cost SF points."
     }
    ]
   },
@@ -6442,6 +6690,36 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -104.0,
+   "eligible": true,
+   "p_market": 0.488,
+   "p_model": 0.5801,
+   "p": 0.534,
+   "agree": true,
+   "why": "Model total: 39.9",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 39.9 total points vs the line of 42.5, which backs this bet."
+    },
+    {
+     "dir": "pro",
+     "text": "TB Bucky Irving is doubtful (58% of carries), which could cost TB points."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
+    }
+   ]
+  },
+  {
    "game": "BUF @ DEN",
    "game_id": "401873142",
    "day": "Friday",
@@ -6472,65 +6750,35 @@
    ]
   },
   {
-   "game": "LA @ SEA",
-   "game_id": "401873143",
-   "day": "Friday",
+   "game": "HOU @ PHI",
+   "game_id": "401873140",
+   "day": "Thursday",
    "kind": "total",
-   "label": "Over 40.5",
-   "odds": -113.0,
+   "label": "Over 35.5",
+   "odds": -112.0,
    "eligible": true,
-   "p_market": 0.5076,
-   "p_model": 0.5526,
-   "p": 0.5301,
+   "p_market": 0.5055,
+   "p_model": 0.5508,
+   "p": 0.5281,
    "agree": true,
-   "why": "Model total: 42.2",
+   "why": "Model total: 37.2",
    "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this"
    },
-   "verdict": "Fair",
+   "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
+     "dir": "con",
+     "text": "PHI QB Joe Milton III is out, which could cost PHI points."
     },
     {
      "dir": "con",
-     "text": "The total has moved from 47.5 to 40.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects 42.2 total points vs the line of 40.5, which backs this bet."
-    }
-   ]
-  },
-  {
-   "game": "NE @ NYJ",
-   "game_id": "401873151",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "NYJ ML",
-   "odds": -127.0,
-   "eligible": true,
-   "p_market": 0.5366,
-   "p_model": 0.3694,
-   "p": 0.5283,
-   "agree": false,
-   "why": "Model win chance: NYJ 37%",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -1.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 54% of the time."
+     "text": "History is against it: unders 56% in spots like this since 2010."
     },
     {
      "dir": "con",
-     "text": "My model projects NYJ losing by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+     "text": "Wind about 10 mph at kickoff (gusts to 23) makes passing and kicking harder."
     }
    ]
   },
@@ -6565,6 +6813,39 @@
    ]
   },
   {
+   "game": "LA @ SEA",
+   "game_id": "401873143",
+   "day": "Friday",
+   "kind": "total",
+   "label": "Over 40.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.5526,
+   "p": 0.5236,
+   "agree": true,
+   "why": "Model total: 42.2",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 47.5 to 40.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects 42.2 total points vs the line of 40.5, which backs this bet."
+    }
+   ]
+  },
+  {
    "game": "GB @ CHI",
    "game_id": "401873141",
    "day": "Friday",
@@ -6573,10 +6854,10 @@
    "odds": -119.0,
    "eligible": true,
    "p_market": 0.5195,
-   "p_model": 0.5269,
-   "p": 0.5199,
+   "p_model": 0.5229,
+   "p": 0.5197,
    "agree": true,
-   "why": "Model margin: CHI +2.7",
+   "why": "Model margin: CHI +2.8",
    "history": null,
    "verdict": "Avoid",
    "points": [
@@ -6589,8 +6870,8 @@
      "text": "GB Christian Watson is questionable (23% of targets). That hurts your side."
     },
     {
-     "dir": "pro",
-     "text": "CHI Colston Loveland is questionable (14% of targets). That helps your side."
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -6599,68 +6880,24 @@
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "spread",
-   "label": "LV -2.5",
-   "odds": -121.0,
-   "eligible": true,
-   "p_market": 0.5239,
-   "p_model": 0.4297,
-   "p": 0.5192,
-   "agree": false,
-   "why": "Model margin: LV +0.3",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "TEN Carnell Tate is questionable (20% of targets). That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "CAR @ PIT",
-   "game_id": "401873144",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -119.0,
-   "eligible": true,
-   "p_market": 0.5195,
-   "p_model": 0.5168,
-   "p": 0.5182,
-   "agree": true,
-   "why": "Model total: 43.0",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CLE +3",
+   "label": "TEN +3",
    "odds": -116.0,
    "eligible": true,
    "p_market": 0.5142,
-   "p_model": 0.5831,
-   "p": 0.5176,
+   "p_model": 0.5861,
+   "p": 0.5178,
    "agree": true,
-   "why": "Model margin: BAL +0.4",
+   "why": "Model margin: LV +0.3",
    "history": null,
-   "verdict": "Fair",
+   "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
+     "dir": "con",
+     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
+    },
+    {
+     "dir": "con",
+     "text": "TEN Carnell Tate is questionable (20% of targets). That hurts your side."
     },
     {
      "dir": "con",
@@ -6699,35 +6936,54 @@
    ]
   },
   {
-   "game": "GB @ CHI",
-   "game_id": "401873141",
-   "day": "Friday",
+   "game": "CAR @ PIT",
+   "game_id": "401873144",
+   "day": "Sunday",
    "kind": "total",
-   "label": "Over 47.5",
-   "odds": -115.0,
+   "label": "Over 42.5",
+   "odds": -119.0,
    "eligible": true,
-   "p_market": 0.5108,
-   "p_model": 0.5216,
-   "p": 0.5162,
+   "p_market": 0.5195,
+   "p_model": 0.5107,
+   "p": 0.5151,
    "agree": true,
-   "why": "Model total: 48.2",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
+   "why": "Model total: 42.8",
+   "history": null,
+   "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
+     "text": "It's close to a coin flip: the odds imply about 52%."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "ATL +3",
+   "odds": -118.0,
+   "eligible": true,
+   "p_market": 0.5174,
+   "p_model": 0.4658,
+   "p": 0.5148,
+   "agree": false,
+   "why": "Model margin: ATL -4.1",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "TB Bucky Irving is doubtful (58% of carries). That helps your side."
     },
     {
      "dir": "con",
-     "text": "Wind about 13 mph at kickoff (gusts to 31) makes passing and kicking harder."
+     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
     },
     {
      "dir": "con",
-     "text": "GB Christian Watson is questionable (23% of targets), which could cost GB points."
+     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -6740,10 +6996,10 @@
    "odds": -114.0,
    "eligible": true,
    "p_market": 0.5098,
-   "p_model": 0.52,
-   "p": 0.5149,
+   "p_model": 0.5189,
+   "p": 0.5144,
    "agree": true,
-   "why": "Model total: 40.8",
+   "why": "Model total: 40.9",
    "history": {
     "agree": false,
     "text": "History disagrees: overs 53% in spots like this"
@@ -6761,69 +7017,6 @@
     {
      "dir": "pro",
      "text": "MIA Ollie Gordon II is questionable (46% of carries), which could cost MIA points."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "ATL +3",
-   "odds": -118.0,
-   "eligible": true,
-   "p_market": 0.5174,
-   "p_model": 0.4459,
-   "p": 0.5138,
-   "agree": false,
-   "why": "Model margin: ATL -4.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
-    },
-    {
-     "dir": "con",
-     "text": "ATL Drake London is questionable (27% of targets). That hurts your side."
-    },
-    {
-     "dir": "pro",
-     "text": "TB Bucky Irving is questionable (58% of carries). That helps your side."
-    }
-   ]
-  },
-  {
-   "game": "HOU @ PHI",
-   "game_id": "401873140",
-   "day": "Thursday",
-   "kind": "total",
-   "label": "Over 36.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.5295,
-   "p": 0.5131,
-   "agree": true,
-   "why": "Model total: 37.5",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "PHI QB Joe Milton III is doubtful, which could cost PHI points."
-    },
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 12 mph at kickoff (gusts to 29) makes passing and kicking harder."
     }
    ]
   },
@@ -6861,6 +7054,39 @@
    ]
   },
   {
+   "game": "GB @ CHI",
+   "game_id": "401873141",
+   "day": "Friday",
+   "kind": "total",
+   "label": "Under 48.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.512,
+   "p_model": 0.5123,
+   "p": 0.5121,
+   "agree": true,
+   "why": "Model total: 48.1",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "Wind about 14 mph at kickoff (gusts to 33) makes passing and kicking harder."
+    },
+    {
+     "dir": "pro",
+     "text": "GB Christian Watson is questionable (23% of targets), which could cost GB points."
+    }
+   ]
+  },
+  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -6879,6 +7105,36 @@
     {
      "dir": "pro",
      "text": "My model projects NO by 10.3. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "HOU @ PHI",
+   "game_id": "401873140",
+   "day": "Thursday",
+   "kind": "spread",
+   "label": "HOU -7",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.5853,
+   "p": 0.5115,
+   "agree": true,
+   "why": "Model margin: PHI -9.7",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "PHI QB Joe Milton III is out. That helps your side."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward HOU since it opened (PHI -2.5 to +7)."
     },
     {
      "dir": "con",
@@ -6917,32 +7173,88 @@
    ]
   },
   {
-   "game": "HOU @ PHI",
-   "game_id": "401873140",
-   "day": "Thursday",
+   "game": "CIN @ IND",
+   "game_id": "401873145",
+   "day": "Saturday",
    "kind": "spread",
-   "label": "HOU -7",
-   "odds": -112.0,
+   "label": "IND +7",
+   "odds": -113.0,
    "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.5546,
-   "p": 0.5079,
+   "p_market": 0.5076,
+   "p_model": 0.569,
+   "p": 0.5107,
    "agree": true,
-   "why": "Model margin: PHI -8.7",
+   "why": "Model margin: IND -4.8",
    "history": null,
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "PHI QB Joe Milton III is doubtful. That helps your side."
+     "text": "CIN QB Joe Burrow is questionable. That helps your side."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward CIN since it opened (IND +1.5 to +7)."
     },
     {
      "dir": "pro",
-     "text": "The line has moved toward HOU since it opened (PHI -2.5 to +7)."
+     "text": "CIN Chase Brown is questionable (15% of targets). That helps your side."
+    }
+   ]
+  },
+  {
+   "game": "LA @ SEA",
+   "game_id": "401873143",
+   "day": "Friday",
+   "kind": "spread",
+   "label": "LA +3.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.5351,
+   "p": 0.509,
+   "agree": true,
+   "why": "Model margin: SEA +2.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward SEA since it opened (SEA -1.5 to -3.5)."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "NE @ NYJ",
+   "game_id": "401873151",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "NE +2.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.7037,
+   "p": 0.5071,
+   "agree": true,
+   "why": "Model margin: NYJ -4.1",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects NE by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -2.5)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -6982,11 +7294,11 @@
    "day": "Friday",
    "kind": "spread",
    "label": "BUF -3",
-   "odds": -113.0,
+   "odds": -112.0,
    "eligible": true,
-   "p_market": 0.5065,
+   "p_market": 0.5055,
    "p_model": 0.5025,
-   "p": 0.5063,
+   "p": 0.5053,
    "agree": true,
    "why": "Model margin: DEN -3.1",
    "history": null,
@@ -7003,58 +7315,54 @@
    ]
   },
   {
-   "game": "CIN @ IND",
-   "game_id": "401873145",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "IND +7",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.569,
-   "p": 0.5045,
-   "agree": true,
-   "why": "Model margin: IND -4.8",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "CIN QB Joe Burrow is questionable. That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward CIN since it opened (IND +1.5 to +7)."
-    },
-    {
-     "dir": "pro",
-     "text": "CIN Chase Brown is questionable (15% of targets). That helps your side."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "spread",
-   "label": "NYG +5.5",
-   "odds": -110.0,
+   "label": "DET -5.5",
+   "odds": -113.0,
    "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.5511,
-   "p": 0.5036,
-   "agree": true,
+   "p_market": 0.5076,
+   "p_model": 0.4489,
+   "p": 0.5047,
+   "agree": false,
    "why": "Model margin: DET +3.9",
    "history": null,
-   "verdict": "Fair",
+   "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That helps your side."
+     "dir": "con",
+     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That hurts your side."
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "CAR @ PIT",
+   "game_id": "401873144",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "PIT +3",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.4012,
+   "p": 0.5044,
+   "agree": false,
+   "why": "Model margin: PIT -6.1",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -7089,54 +7397,24 @@
    ]
   },
   {
-   "game": "NE @ NYJ",
-   "game_id": "401873151",
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
    "day": "Sunday",
    "kind": "spread",
-   "label": "NYJ -1.5",
-   "odds": -115.0,
+   "label": "CLE +3",
+   "odds": -108.0,
    "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.3248,
-   "p": 0.5026,
-   "agree": false,
-   "why": "Model margin: NYJ -4.1",
+   "p_market": 0.4967,
+   "p_model": 0.5831,
+   "p": 0.501,
+   "agree": true,
+   "why": "Model margin: BAL +0.4",
    "history": null,
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -1.5)."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects NYJ losing by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "LA @ SEA",
-   "game_id": "401873143",
-   "day": "Friday",
-   "kind": "spread",
-   "label": "LA +3.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.5351,
-   "p": 0.5007,
-   "agree": true,
-   "why": "Model margin: SEA +2.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward SEA since it opened (SEA -1.5 to -3.5)."
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     },
     {
      "dir": "con",
@@ -7167,58 +7445,6 @@
    ]
   },
   {
-   "game": "CAR @ PIT",
-   "game_id": "401873144",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "PIT +3",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.4012,
-   "p": 0.5002,
-   "agree": false,
-   "why": "Model margin: PIT -6.1",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "CAR @ PIT",
-   "game_id": "401873144",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CAR -3",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.5988,
-   "p": 0.4998,
-   "agree": true,
-   "why": "Model margin: PIT -6.1",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -7241,58 +7467,28 @@
    ]
   },
   {
-   "game": "LA @ SEA",
-   "game_id": "401873143",
-   "day": "Friday",
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
    "kind": "spread",
-   "label": "SEA -3.5",
-   "odds": -110.0,
+   "label": "BAL -3",
+   "odds": -111.0,
    "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.4649,
-   "p": 0.4993,
+   "p_market": 0.5033,
+   "p_model": 0.4169,
+   "p": 0.499,
    "agree": false,
-   "why": "Model margin: SEA +2.4",
+   "why": "Model margin: BAL +0.4",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
-     "text": "The line has moved toward SEA since it opened (SEA -1.5 to -3.5)."
+     "dir": "con",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NE @ NYJ",
-   "game_id": "401873151",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "NE +1.5",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.6752,
-   "p": 0.4974,
-   "agree": true,
-   "why": "Model margin: NYJ -4.1",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -1.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects NE by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -7327,58 +7523,54 @@
    ]
   },
   {
+   "game": "CAR @ PIT",
+   "game_id": "401873144",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "CAR -3",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.5988,
+   "p": 0.4956,
+   "agree": true,
+   "why": "Model margin: PIT -6.1",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "spread",
-   "label": "DET -5.5",
-   "odds": -109.0,
+   "label": "NYG +5.5",
+   "odds": -106.0,
    "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.4489,
-   "p": 0.4964,
-   "agree": false,
+   "p_market": 0.4924,
+   "p_model": 0.5511,
+   "p": 0.4953,
+   "agree": true,
    "why": "Model margin: DET +3.9",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "con",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That hurts your side."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "CIN @ IND",
-   "game_id": "401873145",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "CIN -7",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.431,
-   "p": 0.4955,
-   "agree": false,
-   "why": "Model margin: IND -4.8",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "CIN QB Joe Burrow is questionable. That hurts your side."
-    },
-    {
      "dir": "pro",
-     "text": "The line has moved toward CIN since it opened (IND +1.5 to +7)."
+     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That helps your side."
     },
     {
      "dir": "con",
-     "text": "CIN Chase Brown is questionable (15% of targets). That hurts your side."
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -7390,9 +7582,9 @@
    "label": "DEN +3",
    "odds": -107.0,
    "eligible": true,
-   "p_market": 0.4935,
+   "p_market": 0.4945,
    "p_model": 0.4975,
-   "p": 0.4937,
+   "p": 0.4947,
    "agree": false,
    "why": "Model margin: DEN -3.1",
    "history": null,
@@ -7439,32 +7631,88 @@
    ]
   },
   {
-   "game": "HOU @ PHI",
-   "game_id": "401873140",
-   "day": "Thursday",
+   "game": "NE @ NYJ",
+   "game_id": "401873151",
+   "day": "Sunday",
    "kind": "spread",
-   "label": "PHI +7",
-   "odds": -107.0,
+   "label": "NYJ -2.5",
+   "odds": -111.0,
    "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.4454,
-   "p": 0.4921,
+   "p_market": 0.5033,
+   "p_model": 0.2963,
+   "p": 0.4929,
    "agree": false,
-   "why": "Model margin: PHI -8.7",
+   "why": "Model margin: NYJ -4.1",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "PHI QB Joe Milton III is doubtful. That hurts your side."
+     "text": "My model projects NYJ losing by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -2.5)."
     },
     {
      "dir": "con",
-     "text": "The line has moved toward HOU since it opened (PHI -2.5 to +7)."
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "LA @ SEA",
+   "game_id": "401873143",
+   "day": "Friday",
+   "kind": "spread",
+   "label": "SEA -3.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.4649,
+   "p": 0.491,
+   "agree": false,
+   "why": "Model margin: SEA +2.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward SEA since it opened (SEA -1.5 to -3.5)."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ IND",
+   "game_id": "401873145",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "CIN -7",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.431,
+   "p": 0.4893,
+   "agree": false,
+   "why": "Model margin: IND -4.8",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "CIN QB Joe Burrow is questionable. That hurts your side."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CIN since it opened (IND +1.5 to +7)."
+    },
+    {
+     "dir": "con",
+     "text": "CIN Chase Brown is questionable (15% of targets). That hurts your side."
     }
    ]
   },
@@ -7499,6 +7747,36 @@
    ]
   },
   {
+   "game": "HOU @ PHI",
+   "game_id": "401873140",
+   "day": "Thursday",
+   "kind": "spread",
+   "label": "PHI +7",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.4147,
+   "p": 0.4885,
+   "agree": false,
+   "why": "Model margin: PHI -9.7",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "PHI QB Joe Milton III is out. That hurts your side."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward HOU since it opened (PHI -2.5 to +7)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -7521,6 +7799,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
+   "game": "GB @ CHI",
+   "game_id": "401873141",
+   "day": "Friday",
+   "kind": "total",
+   "label": "Over 48.5",
+   "odds": -104.0,
+   "eligible": true,
+   "p_market": 0.488,
+   "p_model": 0.4877,
+   "p": 0.4879,
+   "agree": false,
+   "why": "Model total: 48.1",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "Wind about 14 mph at kickoff (gusts to 33) makes passing and kicking harder."
+    },
+    {
+     "dir": "con",
+     "text": "GB Christian Watson is questionable (23% of targets), which could cost GB points."
     }
    ]
   },
@@ -7558,69 +7869,6 @@
    ]
   },
   {
-   "game": "HOU @ PHI",
-   "game_id": "401873140",
-   "day": "Thursday",
-   "kind": "total",
-   "label": "Under 36.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.4705,
-   "p": 0.4869,
-   "agree": false,
-   "why": "Model total: 37.5",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "PHI QB Joe Milton III is doubtful, which could cost PHI points."
-    },
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 12 mph at kickoff (gusts to 29) makes passing and kicking harder."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "TB -3",
-   "odds": -102.0,
-   "eligible": true,
-   "p_market": 0.4826,
-   "p_model": 0.5541,
-   "p": 0.4862,
-   "agree": true,
-   "why": "Model margin: ATL -4.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
-    },
-    {
-     "dir": "pro",
-     "text": "ATL Drake London is questionable (27% of targets). That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "TB Bucky Irving is questionable (58% of carries). That hurts your side."
-    }
-   ]
-  },
-  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -7629,10 +7877,10 @@
    "odds": -105.0,
    "eligible": true,
    "p_market": 0.4902,
-   "p_model": 0.48,
-   "p": 0.4851,
+   "p_model": 0.4811,
+   "p": 0.4856,
    "agree": false,
-   "why": "Model total: 40.8",
+   "why": "Model total: 40.9",
    "history": {
     "agree": true,
     "text": "History agrees: overs 53% in spots like this"
@@ -7654,35 +7902,54 @@
    ]
   },
   {
-   "game": "GB @ CHI",
-   "game_id": "401873141",
-   "day": "Friday",
-   "kind": "total",
-   "label": "Under 47.5",
-   "odds": -105.0,
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "TB -3",
+   "odds": -102.0,
    "eligible": true,
-   "p_market": 0.4892,
-   "p_model": 0.4784,
-   "p": 0.4838,
-   "agree": false,
-   "why": "Model total: 48.2",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
+   "p_market": 0.4826,
+   "p_model": 0.5342,
+   "p": 0.4852,
+   "agree": true,
+   "why": "Model margin: ATL -4.1",
+   "history": null,
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
+     "dir": "con",
+     "text": "TB Bucky Irving is doubtful (58% of carries). That hurts your side."
     },
     {
      "dir": "pro",
-     "text": "Wind about 13 mph at kickoff (gusts to 31) makes passing and kicking harder."
+     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
     },
     {
-     "dir": "pro",
-     "text": "GB Christian Watson is questionable (23% of targets), which could cost GB points."
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "CAR @ PIT",
+   "game_id": "401873144",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 42.5",
+   "odds": -101.0,
+   "eligible": true,
+   "p_market": 0.4805,
+   "p_model": 0.4893,
+   "p": 0.4849,
+   "agree": false,
+   "why": "Model total: 42.8",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
     }
    ]
   },
@@ -7717,76 +7984,32 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "BAL -3",
-   "odds": -103.0,
-   "eligible": true,
-   "p_market": 0.4858,
-   "p_model": 0.4169,
-   "p": 0.4824,
-   "agree": false,
-   "why": "Model margin: BAL +0.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "CAR @ PIT",
-   "game_id": "401873144",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -101.0,
-   "eligible": true,
-   "p_market": 0.4805,
-   "p_model": 0.4832,
-   "p": 0.4818,
-   "agree": false,
-   "why": "Model total: 43.0",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
-    }
-   ]
-  },
-  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "spread",
-   "label": "TEN +2.5",
-   "odds": 101.0,
+   "label": "LV -3",
+   "odds": -103.0,
    "eligible": true,
-   "p_market": 0.4761,
-   "p_model": 0.5703,
-   "p": 0.4808,
-   "agree": true,
+   "p_market": 0.4858,
+   "p_model": 0.4139,
+   "p": 0.4822,
+   "agree": false,
    "why": "Model margin: LV +0.3",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "con",
-     "text": "TEN Carnell Tate is questionable (20% of targets). That hurts your side."
+     "dir": "pro",
+     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
+    },
+    {
+     "dir": "pro",
+     "text": "TEN Carnell Tate is questionable (20% of targets). That helps your side."
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -7799,10 +8022,10 @@
    "odds": -101.0,
    "eligible": true,
    "p_market": 0.4805,
-   "p_model": 0.4731,
-   "p": 0.4801,
+   "p_model": 0.4771,
+   "p": 0.4803,
    "agree": false,
-   "why": "Model margin: CHI +2.7",
+   "why": "Model margin: CHI +2.8",
    "history": null,
    "verdict": "Avoid",
    "points": [
@@ -7816,7 +8039,40 @@
     },
     {
      "dir": "con",
-     "text": "CHI Colston Loveland is questionable (14% of targets). That hurts your side."
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "LA @ SEA",
+   "game_id": "401873143",
+   "day": "Friday",
+   "kind": "total",
+   "label": "Under 40.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.4474,
+   "p": 0.4764,
+   "agree": false,
+   "why": "Model total: 42.2",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 47.5 to 40.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects 42.2 total points vs the line of 40.5, which goes against it."
     }
    ]
   },
@@ -7851,65 +8107,35 @@
    ]
   },
   {
-   "game": "NE @ NYJ",
-   "game_id": "401873151",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "NE ML",
-   "odds": 107.0,
-   "eligible": true,
-   "p_market": 0.4634,
-   "p_model": 0.6306,
-   "p": 0.4717,
-   "agree": true,
-   "why": "Model win chance: NE 63%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -1.5)."
-    },
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 46% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects NE by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
-   "game": "LA @ SEA",
-   "game_id": "401873143",
-   "day": "Friday",
+   "game": "HOU @ PHI",
+   "game_id": "401873140",
+   "day": "Thursday",
    "kind": "total",
-   "label": "Under 40.5",
-   "odds": -106.0,
+   "label": "Under 35.5",
+   "odds": -107.0,
    "eligible": true,
-   "p_market": 0.4924,
-   "p_model": 0.4474,
-   "p": 0.4699,
+   "p_market": 0.4945,
+   "p_model": 0.4492,
+   "p": 0.4719,
    "agree": false,
-   "why": "Model total: 42.2",
+   "why": "Model total: 37.2",
    "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this"
    },
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
+     "dir": "pro",
+     "text": "PHI QB Joe Milton III is out, which could cost PHI points."
     },
     {
      "dir": "pro",
-     "text": "The total has moved from 47.5 to 40.5 since it opened: bettors are leaning under."
+     "text": "History backs it: unders 56% in spots like this since 2010."
     },
     {
-     "dir": "con",
-     "text": "My model projects 42.2 total points vs the line of 40.5, which goes against it."
+     "dir": "pro",
+     "text": "Wind about 10 mph at kickoff (gusts to 23) makes passing and kicking harder."
     }
    ]
   },
@@ -7944,6 +8170,36 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 42.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.512,
+   "p_model": 0.4199,
+   "p": 0.466,
+   "agree": false,
+   "why": "Model total: 39.9",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 39.9 total points vs the line of 42.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "TB Bucky Irving is doubtful (58% of carries), which could cost TB points."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
+    }
+   ]
+  },
+  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -7970,36 +8226,6 @@
     {
      "dir": "pro",
      "text": "The total has moved from 51.5 to 54.5 since it opened: bettors are leaning over."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 42.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.4162,
-   "p": 0.4641,
-   "agree": false,
-   "why": "Model total: 39.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 39.7 total points vs the line of 42.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 45.5 to 42.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "ATL Drake London is questionable (27% of targets), which could cost ATL points."
     }
    ]
   },
@@ -8045,16 +8271,16 @@
    "odds": -101.0,
    "eligible": true,
    "p_market": 0.4805,
-   "p_model": 0.437,
-   "p": 0.4587,
+   "p_model": 0.4411,
+   "p": 0.4608,
    "agree": false,
-   "why": "Model total: 48.6",
+   "why": "Model total: 48.4",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "My model projects 48.6 total points vs the line of 46.5, which goes against it."
+     "text": "My model projects 48.4 total points vs the line of 46.5, which goes against it."
     },
     {
      "dir": "con",
@@ -8063,6 +8289,36 @@
     {
      "dir": "pro",
      "text": "SF Mike Evans is questionable (17% of targets), which could cost SF points."
+    }
+   ]
+  },
+  {
+   "game": "NE @ NYJ",
+   "game_id": "401873151",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "NE ML",
+   "odds": 115.0,
+   "eligible": true,
+   "p_market": 0.4466,
+   "p_model": 0.6306,
+   "p": 0.4558,
+   "agree": true,
+   "why": "Model win chance: NE 63%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 45% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward NYJ since it opened (NYJ +6.5 to -2.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects NE by 4.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -8097,42 +8353,16 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "CLE ML",
-   "odds": 124.0,
-   "eligible": true,
-   "p_market": 0.4293,
-   "p_model": 0.4872,
-   "p": 0.4322,
-   "agree": false,
-   "why": "Model win chance: CLE 49%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 43% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
-    }
-   ]
-  },
-  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TEN ML",
-   "odds": 126.0,
+   "odds": 129.0,
    "eligible": true,
-   "p_market": 0.4251,
+   "p_market": 0.4193,
    "p_model": 0.4903,
-   "p": 0.4284,
+   "p": 0.4229,
    "agree": false,
    "why": "Model win chance: TEN 49%",
    "history": null,
@@ -8140,7 +8370,11 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 43% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 42% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
     },
     {
      "dir": "con",
@@ -8154,57 +8388,53 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ATL ML",
-   "odds": 127.0,
+   "odds": 126.0,
    "eligible": true,
-   "p_market": 0.4234,
-   "p_model": 0.3528,
-   "p": 0.4198,
+   "p_market": 0.4244,
+   "p_model": 0.3717,
+   "p": 0.4218,
    "agree": false,
-   "why": "Model win chance: ATL 35%",
+   "why": "Model win chance: ATL 37%",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
      "text": "Vegas has it as the underdog side: the odds imply it hits only about 42% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "TB Bucky Irving is doubtful (58% of carries). That helps your side."
     },
     {
      "dir": "con",
      "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
-    },
-    {
-     "dir": "con",
-     "text": "ATL Drake London is questionable (27% of targets). That hurts your side."
     }
    ]
   },
   {
-   "game": "CAR @ PIT",
-   "game_id": "401873144",
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
    "day": "Sunday",
    "kind": "moneyline",
-   "label": "PIT ML",
-   "odds": 127.0,
+   "label": "CLE ML",
+   "odds": 132.0,
    "eligible": true,
-   "p_market": 0.4227,
-   "p_model": 0.3114,
-   "p": 0.4172,
+   "p_market": 0.4143,
+   "p_model": 0.4872,
+   "p": 0.4179,
    "agree": false,
-   "why": "Model win chance: PIT 31%",
+   "why": "Model win chance: CLE 49%",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 42% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 41% of the time."
     },
     {
-     "dir": "con",
-     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects PIT losing by 6.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+     "dir": "pro",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     }
    ]
   },
@@ -8242,16 +8472,46 @@
    ]
   },
   {
+   "game": "CAR @ PIT",
+   "game_id": "401873144",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "PIT ML",
+   "odds": 132.0,
+   "eligible": true,
+   "p_market": 0.4137,
+   "p_model": 0.3114,
+   "p": 0.4086,
+   "agree": false,
+   "why": "Model win chance: PIT 31%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 41% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward CAR since it opened (PIT -3.5 to +3)."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects PIT losing by 6.1. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
    "game": "BUF @ DEN",
    "game_id": "401873142",
    "day": "Friday",
    "kind": "moneyline",
    "label": "DEN ML",
-   "odds": 146.0,
+   "odds": 145.0,
    "eligible": true,
-   "p_market": 0.3903,
+   "p_market": 0.3923,
    "p_model": 0.4021,
-   "p": 0.3909,
+   "p": 0.3928,
    "agree": false,
    "why": "Model win chance: DEN 40%",
    "history": null,
@@ -8276,10 +8536,10 @@
    "odds": 147.0,
    "eligible": true,
    "p_market": 0.3888,
-   "p_model": 0.415,
-   "p": 0.3901,
+   "p_model": 0.4111,
+   "p": 0.3899,
    "agree": false,
-   "why": "Model win chance: GB 42%",
+   "why": "Model win chance: GB 41%",
    "history": null,
    "verdict": "Avoid",
    "points": [
@@ -8335,9 +8595,9 @@
    "label": "KC ML",
    "odds": 152.0,
    "eligible": true,
-   "p_market": 0.3812,
+   "p_market": 0.3808,
    "p_model": 0.3872,
-   "p": 0.3815,
+   "p": 0.3811,
    "agree": false,
    "why": "Model win chance: KC 39%",
    "history": null,
@@ -8363,11 +8623,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "LA ML",
-   "odds": 161.0,
+   "odds": 162.0,
    "eligible": true,
-   "p_market": 0.3682,
+   "p_market": 0.3669,
    "p_model": 0.4231,
-   "p": 0.3709,
+   "p": 0.3697,
    "agree": false,
    "why": "Model win chance: LA 42%",
    "history": null,
@@ -8389,11 +8649,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "MIA ML",
-   "odds": 167.0,
+   "odds": 172.0,
    "eligible": true,
-   "p_market": 0.3601,
+   "p_market": 0.3532,
    "p_model": 0.4207,
-   "p": 0.3631,
+   "p": 0.3566,
    "agree": false,
    "why": "Model win chance: MIA 42%",
    "history": null,
@@ -8401,7 +8661,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 36% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 35% of the time."
     },
     {
      "dir": "pro",
@@ -8419,11 +8679,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "DAL ML",
-   "odds": 175.0,
+   "odds": 171.0,
    "eligible": true,
-   "p_market": 0.3493,
+   "p_market": 0.3544,
    "p_model": 0.35,
-   "p": 0.3493,
+   "p": 0.3542,
    "agree": false,
    "why": "Model win chance: DAL 35%",
    "history": null,
@@ -8449,11 +8709,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NYG ML",
-   "odds": 202.0,
+   "odds": 214.0,
    "eligible": true,
-   "p_market": 0.318,
+   "p_market": 0.306,
    "p_model": 0.3764,
-   "p": 0.3209,
+   "p": 0.3095,
    "agree": false,
    "why": "Model win chance: NYG 38%",
    "history": null,
@@ -8461,7 +8721,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 32% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 31% of the time."
     },
     {
      "dir": "pro",
@@ -8479,11 +8739,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ARI ML",
-   "odds": 224.0,
+   "odds": 225.0,
    "eligible": true,
-   "p_market": 0.2966,
+   "p_market": 0.2958,
    "p_model": 0.2028,
-   "p": 0.2919,
+   "p": 0.2911,
    "agree": false,
    "why": "Model win chance: ARI 20%",
    "history": null,
@@ -8535,11 +8795,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "IND ML",
-   "odds": 266.0,
+   "odds": 263.0,
    "eligible": true,
-   "p_market": 0.2625,
+   "p_market": 0.2648,
    "p_model": 0.3482,
-   "p": 0.2668,
+   "p": 0.269,
    "agree": false,
    "why": "Model win chance: IND 35%",
    "history": null,
@@ -8565,27 +8825,27 @@
    "day": "Thursday",
    "kind": "moneyline",
    "label": "PHI ML",
-   "odds": 296.0,
+   "odds": 283.0,
    "eligible": true,
-   "p_market": 0.2428,
-   "p_model": 0.2415,
-   "p": 0.2427,
+   "p_market": 0.251,
+   "p_model": 0.2178,
+   "p": 0.2493,
    "agree": false,
-   "why": "Model win chance: PHI 24%",
+   "why": "Model win chance: PHI 22%",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 24% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 25% of the time."
     },
     {
      "dir": "con",
-     "text": "PHI QB Joe Milton III is doubtful. That hurts your side."
+     "text": "PHI QB Joe Milton III is out. That hurts your side."
     },
     {
      "dir": "con",
-     "text": "My model projects PHI losing by 8.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+     "text": "My model projects PHI losing by 9.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   }
