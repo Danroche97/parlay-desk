@@ -190,29 +190,29 @@
    "weekday": "Friday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T03:12+00:00",
+   "as_of": "2026-12-25T10:47+00:00",
    "first_kickoff": "2026-12-25T18:00:00+00:00",
    "games": 3,
    "top": {
     "hit": [
      "401873143|Over 38.5",
      "401873142|Under 52.5",
-     "401873141|CHI -3",
-     "401873142|BUF -3",
-     "401873141|Under 48.5"
+     "401873141|Over 47.5",
+     "401873141|GB +3.5",
+     "401873142|BUF -3"
     ],
     "model": [
      "401873143|Over 38.5",
      "401873142|Under 52.5",
      "401873143|LA +3.5",
-     "401873141|GB +3",
-     "401873141|Over 48.5"
+     "401873141|Over 47.5",
+     "401873141|GB +3.5"
     ],
     "vegas": [
-     "401873141|CHI -3",
+     "401873141|GB +3.5",
      "401873142|BUF -3",
      "401873143|Over 38.5",
-     "401873141|Under 48.5",
+     "401873141|Over 47.5",
      "401873142|Under 52.5"
     ]
    },
@@ -225,7 +225,7 @@
    "weekday": "Saturday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T03:12+00:00",
+   "as_of": "2026-12-25T10:47+00:00",
    "first_kickoff": "2026-12-26T21:30:00+00:00",
    "games": 2,
    "top": {
@@ -257,7 +257,7 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T03:12+00:00",
+   "as_of": "2026-12-25T10:47+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
@@ -293,7 +293,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T03:12+00:00",
+   "as_of": "2026-12-25T10:47+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1463,7 +1463,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Thursday"
+   "day": "Thursday",
+   "result": "loss",
+   "actual": 30.0
   },
   "401873144|Over 42.5": {
    "game_id": "401873144",
@@ -1658,7 +1660,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Thursday"
+   "day": "Thursday",
+   "result": "loss",
+   "actual": 4.0
   },
   "401873140|PHI +6.5": {
    "game_id": "401873140",
@@ -1673,7 +1677,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Thursday"
+   "day": "Thursday",
+   "result": "win",
+   "actual": -4.0
   },
   "401873143|Over 38.5": {
    "game_id": "401873143",
@@ -1735,36 +1741,6 @@
    "line": null,
    "day": "Monday"
   },
-  "401873141|CHI -3": {
-   "game_id": "401873141",
-   "game": "GB @ CHI",
-   "kind": "spread",
-   "label": "CHI -3",
-   "odds": -118.0,
-   "p": 0.5169,
-   "p_model": 0.4852,
-   "p_market": 0.5186,
-   "verdict": "Fair",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Friday"
-  },
-  "401873141|GB +3": {
-   "game_id": "401873141",
-   "game": "GB @ CHI",
-   "kind": "spread",
-   "label": "GB +3",
-   "odds": -101.0,
-   "p": 0.4831,
-   "p_model": 0.5148,
-   "p_market": 0.4814,
-   "verdict": "Avoid",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Friday"
-  },
   "401873144|CAR ML": {
    "game_id": "401873144",
    "game": "CAR @ PIT",
@@ -1780,30 +1756,30 @@
    "line": null,
    "day": "Sunday"
   },
-  "401873141|Under 48.5": {
+  "401873141|Over 47.5": {
    "game_id": "401873141",
    "game": "GB @ CHI",
    "kind": "total",
-   "label": "Under 48.5",
-   "odds": -113.0,
-   "p": 0.5015,
-   "p_model": 0.4965,
-   "p_market": 0.5065,
-   "verdict": "Fair",
+   "label": "Over 47.5",
+   "odds": -114.0,
+   "p": 0.5204,
+   "p_model": 0.5311,
+   "p_market": 0.5098,
+   "verdict": "Avoid",
    "player": null,
    "team": null,
    "line": null,
    "day": "Friday"
   },
-  "401873141|Over 48.5": {
+  "401873141|GB +3.5": {
    "game_id": "401873141",
    "game": "GB @ CHI",
-   "kind": "total",
-   "label": "Over 48.5",
-   "odds": -107.0,
-   "p": 0.4985,
-   "p_model": 0.5035,
-   "p_market": 0.4935,
+   "kind": "spread",
+   "label": "GB +3.5",
+   "odds": -119.0,
+   "p": 0.5201,
+   "p_model": 0.5309,
+   "p_market": 0.5195,
    "verdict": "Avoid",
    "player": null,
    "team": null,
@@ -1816,70 +1792,70 @@
    "hit": {
     "top1": {
      "w": 2,
-     "l": 1,
+     "l": 2,
      "push": 1,
-     "expected": 1.7,
-     "rate": 0.667
+     "expected": 2.2,
+     "rate": 0.5
     },
     "top3": {
      "w": 6,
-     "l": 4,
+     "l": 6,
      "push": 1,
-     "expected": 5.6,
-     "rate": 0.6
+     "expected": 6.6,
+     "rate": 0.5
     },
     "top5": {
      "w": 7,
-     "l": 8,
+     "l": 10,
      "push": 2,
-     "expected": 8.4,
-     "rate": 0.467
+     "expected": 9.4,
+     "rate": 0.412
     }
    },
    "model": {
     "top1": {
      "w": 1,
-     "l": 2,
+     "l": 3,
      "push": 1,
-     "expected": 2.4,
-     "rate": 0.333
+     "expected": 3.0,
+     "rate": 0.25
     },
     "top3": {
      "w": 4,
-     "l": 6,
+     "l": 8,
      "push": 1,
-     "expected": 7.4,
-     "rate": 0.4
+     "expected": 8.5,
+     "rate": 0.333
     },
     "top5": {
      "w": 9,
-     "l": 7,
+     "l": 9,
      "push": 1,
-     "expected": 11.8,
-     "rate": 0.562
+     "expected": 12.9,
+     "rate": 0.5
     }
    },
    "vegas": {
     "top1": {
      "w": 3,
-     "l": 1,
+     "l": 2,
      "push": 0,
-     "expected": 2.2,
-     "rate": 0.75
+     "expected": 2.7,
+     "rate": 0.6
     },
     "top3": {
-     "w": 5,
-     "l": 4,
+     "w": 6,
+     "l": 5,
      "push": 2,
-     "expected": 5.0,
-     "rate": 0.556
+     "expected": 6.0,
+     "rate": 0.545
     },
     "top5": {
-     "w": 8,
-     "l": 7,
+     "w": 9,
+     "l": 8,
      "push": 2,
-     "expected": 8.4,
-     "rate": 0.533
+     "expected": 9.4,
+     "rate": 0.529
     }
    }
   },
@@ -2022,24 +1998,24 @@
     "week": 16,
     "hit": {
      "w": 0,
-     "l": 0,
+     "l": 2,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.0,
+     "rate": 0.0
     },
     "model": {
      "w": 0,
-     "l": 0,
+     "l": 2,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.1,
+     "rate": 0.0
     },
     "vegas": {
-     "w": 0,
-     "l": 0,
+     "w": 1,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.0,
+     "rate": 0.5
     },
     "good": {
      "w": 0,
@@ -2192,17 +2168,17 @@
   "by_kind": {
    "spread": {
     "w": 0,
-    "l": 0,
+    "l": 1,
     "push": 1,
-    "expected": 0,
-    "rate": null
+    "expected": 0.5,
+    "rate": 0.0
    },
    "total": {
     "w": 1,
-    "l": 2,
+    "l": 3,
     "push": 0,
-    "expected": 1.6,
-    "rate": 0.333
+    "expected": 2.2,
+    "rate": 0.25
    },
    "prop": {
     "w": 5,

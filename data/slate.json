@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-25T03:12+00:00",
- "data_through_week": 15,
+ "built": "2026-12-25T10:47+00:00",
+ "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
   "sd_margin": 12.41,
@@ -28,360 +28,8 @@
    "luck": 0.0
   }
  },
- "props": "cached, 0 prop bets, fetched 104h ago",
+ "props": "cached, 0 prop bets, fetched 112h ago",
  "games": [
-  {
-   "id": "401873140",
-   "name": "HOU @ PHI",
-   "home": "PHI",
-   "away": "HOU",
-   "home_name": "Philadelphia Eagles",
-   "away_name": "Houston Texans",
-   "home_record": "4-10",
-   "away_record": "5-9",
-   "kickoff": "2026-12-25T01:15:00+00:00",
-   "kickoff_et": "Thu Dec 24, 8:15 PM ET",
-   "day": "Thursday",
-   "venue": "Lincoln Financial Field",
-   "roof": "outdoor",
-   "weather": {
-    "temp": 58.1,
-    "wind": 10.5,
-    "gusts": 30.4,
-    "precip_prob": 100,
-    "precip_in": 0.13,
-    "snow_in": 0.0,
-    "codes": [
-     3,
-     51,
-     55,
-     61
-    ]
-   },
-   "lines": {
-    "book": null,
-    "home_spread": null,
-    "home_spread_odds": null,
-    "away_spread": null,
-    "away_spread_odds": null,
-    "total": null,
-    "over_odds": null,
-    "under_odds": null,
-    "home_ml": null,
-    "away_ml": null,
-    "open": {
-     "home_spread": null,
-     "total": null
-    }
-   },
-   "projection": {
-    "home_pts": 18.1,
-    "away_pts": 23.9,
-    "total": 42.0,
-    "margin": -5.8
-   },
-   "qbs": {
-    "PHI": {
-     "id": "00-0039398",
-     "usual": "00-0039398",
-     "name": "J.Milton",
-     "usual_name": "J.Milton"
-    },
-    "HOU": {
-     "id": "00-0039163",
-     "usual": "00-0039163",
-     "name": "C.Stroud",
-     "usual_name": "C.Stroud"
-    }
-   },
-   "total_verdict": null,
-   "total_why": [
-    {
-     "text": "Team ratings: HOU 24.3, PHI 18.5",
-     "pts": 42.8
-    },
-    {
-     "text": "Wind 10 mph (gusts 30) hurts passing and kicking",
-     "pts": -0.8
-    }
-   ],
-   "injuries": {
-    "home": [
-     {
-      "name": "Jeremiah Trotter Jr.",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Jonathan Jones",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Riq Woolen",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Quadriceps",
-      "role": ""
-     },
-     {
-      "name": "Will Shipley",
-      "pos": "RB",
-      "status": "Out",
-      "detail": "Oblique",
-      "role": ""
-     },
-     {
-      "name": "Grant Calcaterra",
-      "pos": "TE",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     }
-    ],
-    "away": [
-     {
-      "name": "Woody Marks",
-      "pos": "RB",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": "41% of carries"
-     },
-     {
-      "name": "Tank Dell",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Abdomen",
-      "role": "8% of targets"
-     },
-     {
-      "name": "Wyatt Teller",
-      "pos": "G",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Jaden Crumedy",
-      "pos": "DT",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Ed Ingram",
-      "pos": "G",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": ""
-     }
-    ]
-   },
-   "next_man_up": [],
-   "notes": {
-    "away_off": [
-     {
-      "tone": "neutral",
-      "text": "PHI blitzes on 25% of dropbacks (25th most), a steady habit week to week. C.Stroud: +0.13 EPA per dropback when blitzed, +0.05 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
-     },
-     {
-      "tone": "good",
-      "text": "PHI rarely gets pressure (20% of dropbacks, 4th least)."
-     },
-     {
-      "tone": "neutral",
-      "text": "Coverage, 2025 season: PHI played man on 44% of dropbacks (2nd most; league 31%), most often Cover 1 (man, one deep safety) (35%). 2026 coverage data isn't public, and a new coordinator can change this."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Marvin Harrison Jr. (WR) has played 65% of snaps over the last 2 games, up from 41% before that."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Jawhar Jordan (RB) has played 46% of snaps over the last 2 games, up from 22% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "C.Stroud spreads it around normally. Top targets: N.Collins (WR) 18%, X.Hutchinson (WR) 17%, D.Schultz (TE) 15%, W.Marks (RB) 8%."
-     },
-     {
-      "tone": "good",
-      "text": "PHI gets beat by WRs (178 yds/game allowed, 2nd most)"
-     },
-     {
-      "tone": "neutral",
-      "text": "HOU pass offense 11th vs PHI pass defense 23rd; HOU run game 32nd vs PHI run defense 23rd (by EPA, adjusted for opponents)."
-     }
-    ],
-    "home_off": [
-     {
-      "tone": "neutral",
-      "text": "HOU blitzes on 27% of dropbacks (23rd most), a steady habit week to week. J.Milton: +0.15 EPA per dropback when blitzed, -0.20 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
-     },
-     {
-      "tone": "neutral",
-      "text": "Coverage, 2025 season: HOU played man on 31% of dropbacks (14th most; league 31%), most often Cover 1 (man, one deep safety) (29%). 2026 coverage data isn't public, and a new coordinator can change this."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Eli Stowers (TE) has played 59% of snaps over the last 2 games, up from 17% before that."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Elijah Moore (WR) has played 49% of snaps over the last 2 games, up from 29% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "J.Milton lives outside the numbers (13% of throws over the middle); pushes it deep (15% of targets 20+ air yards). Top targets: D.Smith (WR) 29%, M.Lemon (WR) 21%, D.Cooper (WR) 15%, E.Stowers (TE) 7%."
-     },
-     {
-      "tone": "neutral",
-      "text": "PHI pass offense 26th vs HOU pass defense 6th; PHI run game 29th vs HOU run defense 16th (by EPA, adjusted for opponents)."
-     },
-     {
-      "tone": "bad",
-      "text": "HOU gets home: sacks on 8% of dropbacks (4th)."
-     }
-    ]
-   },
-   "history": [
-    {
-     "key": "wind_10_14",
-     "stat": "over",
-     "lean": "under",
-     "rate": 0.438,
-     "n": 633,
-     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
-    }
-   ],
-   "division": false,
-   "luck": {
-    "PHI": {
-     "fum": -0.7,
-     "int": -1.5,
-     "fg": 0.2,
-     "total": -2.0,
-     "rank": 30
-    },
-    "HOU": {
-     "fum": -0.3,
-     "int": -0.5,
-     "fg": 0.8,
-     "total": 0.0,
-     "rank": 19
-    }
-   },
-   "records": {
-    "PHI": {
-     "ats": [
-      4,
-      10,
-      0
-     ],
-     "fav": [
-      0,
-      5,
-      0
-     ],
-     "dog": [
-      4,
-      5,
-      0
-     ],
-     "home": [
-      2,
-      6,
-      0
-     ],
-     "away": [
-      2,
-      4,
-      0
-     ],
-     "ou": [
-      7,
-      7,
-      0
-     ],
-     "avg_cover": -5.5,
-     "avg_vs_total": 3.4,
-     "games": 14,
-     "cover_by": {
-      "lost by 10+": 4,
-      "lost by 3-10": 4,
-      "lost by <3": 2,
-      "won by <3": 0,
-      "won by 3-10": 4,
-      "won by 10+": 0
-     }
-    },
-    "HOU": {
-     "ats": [
-      4,
-      10,
-      0
-     ],
-     "fav": [
-      3,
-      9,
-      0
-     ],
-     "dog": [
-      1,
-      1,
-      0
-     ],
-     "home": [
-      1,
-      6,
-      0
-     ],
-     "away": [
-      3,
-      4,
-      0
-     ],
-     "ou": [
-      7,
-      7,
-      0
-     ],
-     "avg_cover": -2.1,
-     "avg_vs_total": 1.6,
-     "games": 14,
-     "cover_by": {
-      "lost by 10+": 2,
-      "lost by 3-10": 8,
-      "lost by <3": 0,
-      "won by <3": 0,
-      "won by 3-10": 1,
-      "won by 10+": 3
-     }
-    }
-   },
-   "ranks": {
-    "PHI": {
-     "off": 29,
-     "def": 24,
-     "pass_off": 26,
-     "pass_def": 23,
-     "rush_off": 29,
-     "rush_def": 23
-    },
-    "HOU": {
-     "off": 16,
-     "def": 13,
-     "pass_off": 11,
-     "pass_def": 6,
-     "rush_off": 32,
-     "rush_def": 16
-    }
-   }
-  },
   {
    "id": "401873141",
    "name": "GB @ CHI",
@@ -397,37 +45,38 @@
    "venue": "Soldier Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 30.5,
-    "wind": 12.7,
-    "gusts": 30.4,
+    "temp": 31.8,
+    "wind": 13.0,
+    "gusts": 31.1,
     "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
+     0,
      1,
      3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
-    "home_spread": -3.0,
-    "home_spread_odds": -118.0,
-    "away_spread": 3.0,
-    "away_spread_odds": -101.0,
-    "total": 48.5,
-    "over_odds": -107.0,
-    "under_odds": -113.0,
-    "home_ml": -173.0,
-    "away_ml": 146.0,
+    "book": "DraftKings",
+    "home_spread": -3.5,
+    "home_spread_odds": -101.0,
+    "away_spread": 3.5,
+    "away_spread_odds": -119.0,
+    "total": 47.5,
+    "over_odds": -114.0,
+    "under_odds": -105.0,
+    "home_ml": -177.0,
+    "away_ml": 149.0,
     "open": {
      "home_spread": -1.5,
      "total": 47.5
     }
    },
    "projection": {
-    "home_pts": 25.6,
+    "home_pts": 25.5,
     "away_pts": 23.0,
-    "total": 48.6,
+    "total": 48.5,
     "margin": 2.5
    },
    "qbs": {
@@ -446,9 +95,9 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 0.1,
+    "diff": 1.0,
     "strength": "No real edge",
-    "p": 0.498
+    "p": 0.52
    },
    "total_why": [
     {
@@ -456,15 +105,11 @@
      "pts": 50.2
     },
     {
-     "text": "Wind 13 mph (gusts 30) hurts passing and kicking",
-     "pts": -1.6
+     "text": "Wind 13 mph (gusts 31) hurts passing and kicking",
+     "pts": -1.7
     },
     {
-     "text": "The total opened at 47.5 and has moved up to 48.5: the betting market leans over (news, weather or sharp money)",
-     "pts": 0
-    },
-    {
-     "text": "The spread has moved toward CHI since it opened (CHI -1.5 to -3)",
+     "text": "The spread has moved toward CHI since it opened (CHI -1.5 to -3.5)",
      "pts": 0
     }
    ],
@@ -597,12 +242,12 @@
      "text": "Division game: overs have hit 48% since 2010 (1520 games)."
     },
     {
-     "key": "fav_0_3",
+     "key": "fav_3_7",
      "stat": "fav_cover",
      "lean": null,
-     "rate": 0.486,
-     "n": 1492,
-     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
     }
    ],
    "division": true,
@@ -744,20 +389,19 @@
    "venue": "Empower Field at Mile High",
    "roof": "outdoor",
    "weather": {
-    "temp": 50.5,
+    "temp": 48.9,
     "wind": 6.3,
-    "gusts": 23.5,
-    "precip_prob": 1,
+    "gusts": 17.4,
+    "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     2,
      3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.0,
     "home_spread_odds": -104.0,
     "away_spread": -3.0,
@@ -958,14 +602,14 @@
      "int": -0.3,
      "fg": 0.4,
      "total": 0.6,
-     "rank": 12
+     "rank": 13
     },
     "BUF": {
      "fum": -0.2,
      "int": -1.2,
      "fg": 1.3,
      "total": -0.1,
-     "rank": 20
+     "rank": 19
     }
    },
    "records": {
@@ -1090,19 +734,19 @@
    "venue": "Lumen Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 40.2,
-    "wind": 5.6,
-    "gusts": 15.4,
-    "precip_prob": 9,
+    "temp": 41.6,
+    "wind": 5.2,
+    "gusts": 16.8,
+    "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     1
+     3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.5,
     "home_spread_odds": -110.0,
     "away_spread": 3.5,
@@ -1110,7 +754,7 @@
     "total": 38.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": -207.0,
+    "home_ml": -208.0,
     "away_ml": 173.0,
     "open": {
      "home_spread": -1.5,
@@ -1318,7 +962,7 @@
      "int": 0.1,
      "fg": 0.4,
      "total": -0.3,
-     "rank": 21
+     "rank": 20
     },
     "LA": {
      "fum": -0.8,
@@ -1450,20 +1094,19 @@
    "venue": "Lucas Oil Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 42.3,
-    "wind": 8.1,
-    "gusts": 24.8,
-    "precip_prob": 43,
-    "precip_in": 0.01,
+    "temp": 40.5,
+    "wind": 6.4,
+    "gusts": 22.1,
+    "precip_prob": 27,
+    "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
-     3,
-     51
+     2,
+     3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 7.5,
     "home_spread_odds": -104.0,
     "away_spread": -7.5,
@@ -1471,8 +1114,8 @@
     "total": 53.5,
     "over_odds": -115.0,
     "under_odds": -104.0,
-    "home_ml": 314.0,
-    "away_ml": -397.0,
+    "home_ml": 307.0,
+    "away_ml": -387.0,
     "open": {
      "home_spread": 1.5,
      "total": 52.5
@@ -1800,9 +1443,9 @@
    "venue": "U.S. Bank Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 17.9,
-    "wind": 3.9,
-    "gusts": 10.3,
+    "temp": 18.4,
+    "wind": 4.4,
+    "gusts": 10.7,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1812,7 +1455,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -7.0,
     "home_spread_odds": -112.0,
     "away_spread": 7.0,
@@ -2010,7 +1653,7 @@
    "division": false,
    "luck": {
     "MIN": {
-     "fum": 0.7,
+     "fum": 0.8,
      "int": 0.3,
      "fg": 0.6,
      "total": 1.7,
@@ -2020,7 +1663,7 @@
      "fum": 0.7,
      "int": 0.5,
      "fg": 0.1,
-     "total": 1.3,
+     "total": 1.4,
      "rank": 5
     }
    },
@@ -2146,20 +1789,20 @@
    "venue": "Mercedes-Benz Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 47.5,
-    "wind": 13.9,
-    "gusts": 21.5,
-    "precip_prob": 58,
+    "temp": 50.6,
+    "wind": 13.8,
+    "gusts": 23.5,
+    "precip_prob": 74,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
+     1,
      2,
      3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.0,
     "home_spread_odds": -118.0,
     "away_spread": -3.0,
@@ -2672,19 +2315,19 @@
    "venue": "Hard Rock Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 78.8,
+    "temp": 76.9,
     "wind": 7.3,
     "gusts": 7.6,
-    "precip_prob": 27,
+    "precip_prob": 17,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
+     2,
      3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 4.5,
     "home_spread_odds": -114.0,
     "away_spread": -4.5,
@@ -2692,7 +2335,7 @@
     "total": 42.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": 175.0,
+    "home_ml": 174.0,
     "away_ml": -209.0,
     "open": {
      "home_spread": 7.0,
@@ -2921,7 +2564,7 @@
     "MIA": {
      "fum": -0.2,
      "int": -0.2,
-     "fg": -0.5,
+     "fg": -0.4,
      "total": -0.8,
      "rank": 25
     },
@@ -3055,10 +2698,10 @@
    "venue": "Caesars Superdome",
    "roof": "dome",
    "weather": {
-    "temp": 56.9,
-    "wind": 11.0,
-    "gusts": 16.1,
-    "precip_prob": 1,
+    "temp": 58.5,
+    "wind": 11.1,
+    "gusts": 15.9,
+    "precip_prob": 11,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -3066,7 +2709,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -6.5,
     "home_spread_odds": -107.0,
     "away_spread": 6.5,
@@ -3251,14 +2894,14 @@
      "int": -0.8,
      "fg": -1.3,
      "total": -1.8,
-     "rank": 29
+     "rank": 30
     },
     "ARI": {
      "fum": 0.1,
      "int": -1.4,
      "fg": -0.3,
      "total": -1.6,
-     "rank": 27
+     "rank": 28
     }
    },
    "records": {
@@ -3383,11 +3026,11 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 44.6,
-    "wind": 2.6,
-    "gusts": 7.8,
-    "precip_prob": 14,
-    "precip_in": 0.05,
+    "temp": 44.5,
+    "wind": 4.4,
+    "gusts": 16.3,
+    "precip_prob": 16,
+    "precip_in": 0.04,
     "snow_in": 0.0,
     "codes": [
      3,
@@ -3396,7 +3039,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -105.0,
     "away_spread": 3.0,
@@ -3741,20 +3384,19 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 38.6,
-    "wind": 3.3,
-    "gusts": 6.7,
-    "precip_prob": 30,
-    "precip_in": 0.07,
-    "snow_in": 0.03,
+    "temp": 40.2,
+    "wind": 5.5,
+    "gusts": 11.0,
+    "precip_prob": 40,
+    "precip_in": 0.01,
+    "snow_in": 0.0,
     "codes": [
-     51,
-     53,
-     71
+     3,
+     51
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.0,
     "home_spread_odds": -118.0,
     "away_spread": -3.0,
@@ -3972,7 +3614,7 @@
      "fum": 0.7,
      "int": 0.4,
      "fg": 0.4,
-     "total": 1.4,
+     "total": 1.5,
      "rank": 3
     }
    },
@@ -4098,11 +3740,11 @@
    "venue": "M&T Bank Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.8,
+    "temp": 43.9,
     "wind": 7.9,
-    "gusts": 29.1,
-    "precip_prob": 43,
-    "precip_in": 0.06,
+    "gusts": 18.6,
+    "precip_prob": 58,
+    "precip_in": 0.04,
     "snow_in": 0.0,
     "codes": [
      3,
@@ -4111,7 +3753,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -115.0,
     "away_spread": 3.0,
@@ -4466,9 +4108,9 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 56.2,
-    "wind": 2.8,
-    "gusts": 6.3,
+    "temp": 54.6,
+    "wind": 2.4,
+    "gusts": 4.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -4477,7 +4119,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -104.0,
     "away_spread": 3.0,
@@ -4826,19 +4468,18 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 44.0,
-    "wind": 5.6,
-    "gusts": 13.4,
+    "temp": 42.8,
+    "wind": 3.9,
+    "gusts": 6.0,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     2,
      3
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.0,
     "home_spread_odds": -105.0,
     "away_spread": -3.0,
@@ -4847,7 +4488,7 @@
     "over_odds": -101.0,
     "under_odds": -119.0,
     "home_ml": 149.0,
-    "away_ml": -177.0,
+    "away_ml": -178.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
@@ -5065,7 +4706,7 @@
      "int": 0.4,
      "fg": -1.6,
      "total": 0.6,
-     "rank": 13
+     "rank": 12
     },
     "SF": {
      "fum": 0.5,
@@ -5197,9 +4838,9 @@
    "venue": "AT&T Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 52.0,
-    "wind": 5.8,
-    "gusts": 15.4,
+    "temp": 52.2,
+    "wind": 4.6,
+    "gusts": 11.6,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -5208,7 +4849,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.5,
     "home_spread_odds": -105.0,
     "away_spread": -3.5,
@@ -5410,7 +5051,7 @@
      "int": -0.0,
      "fg": -0.7,
      "total": -1.6,
-     "rank": 28
+     "rank": 29
     },
     "JAX": {
      "fum": 0.5,
@@ -5542,18 +5183,19 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 33.5,
-    "wind": 3.1,
-    "gusts": 4.9,
-    "precip_prob": 0,
+    "temp": 33.8,
+    "wind": 4.1,
+    "gusts": 11.4,
+    "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     3
+     0,
+     2
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -6.0,
     "home_spread_odds": -110.0,
     "away_spread": 6.0,
@@ -5561,7 +5203,7 @@
     "total": 50.5,
     "over_odds": -104.0,
     "under_odds": -116.0,
-    "home_ml": -274.0,
+    "home_ml": -273.0,
     "away_ml": 224.0,
     "open": {
      "home_spread": -5.5,
@@ -5879,11 +5521,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "CIN ML",
-   "odds": -397.0,
+   "odds": -387.0,
    "eligible": false,
-   "p_market": 0.7678,
+   "p_market": 0.7638,
    "p_model": 0.6974,
-   "p": 0.7643,
+   "p": 0.7605,
    "agree": true,
    "why": "Model win chance: CIN 70%",
    "history": null,
@@ -5891,7 +5533,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 77% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 76% of the time."
     },
     {
      "dir": "pro",
@@ -5965,11 +5607,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "DET ML",
-   "odds": -274.0,
+   "odds": -273.0,
    "eligible": false,
-   "p_market": 0.7036,
+   "p_market": 0.7034,
    "p_model": 0.6236,
-   "p": 0.6996,
+   "p": 0.6994,
    "agree": true,
    "why": "Model win chance: DET 62%",
    "history": null,
@@ -6027,9 +5669,9 @@
    "label": "LAC ML",
    "odds": -209.0,
    "eligible": false,
-   "p_market": 0.6504,
+   "p_market": 0.6495,
    "p_model": 0.5793,
-   "p": 0.6468,
+   "p": 0.646,
    "agree": true,
    "why": "Model win chance: LAC 58%",
    "history": null,
@@ -6055,11 +5697,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "SEA ML",
-   "odds": -207.0,
+   "odds": -208.0,
    "eligible": false,
-   "p_market": 0.648,
+   "p_market": 0.6483,
    "p_model": 0.5769,
-   "p": 0.6444,
+   "p": 0.6448,
    "agree": true,
    "why": "Model win chance: SEA 58%",
    "history": null,
@@ -6081,11 +5723,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "SF ML",
-   "odds": -177.0,
+   "odds": -178.0,
    "eligible": false,
-   "p_market": 0.6141,
+   "p_market": 0.6145,
    "p_model": 0.6128,
-   "p": 0.614,
+   "p": 0.6145,
    "agree": true,
    "why": "Model win chance: SF 61%",
    "history": null,
@@ -6137,11 +5779,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "CHI ML",
-   "odds": -173.0,
+   "odds": -177.0,
    "eligible": false,
-   "p_market": 0.6092,
+   "p_market": 0.6141,
    "p_model": 0.581,
-   "p": 0.6078,
+   "p": 0.6124,
    "agree": true,
    "why": "Model win chance: CHI 58%",
    "history": null,
@@ -6153,7 +5795,7 @@
     },
     {
      "dir": "pro",
-     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3)."
+     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3.5)."
     }
    ]
   },
@@ -6550,6 +6192,65 @@
    ]
   },
   {
+   "game": "GB @ CHI",
+   "game_id": "401873141",
+   "day": "Friday",
+   "kind": "total",
+   "label": "Over 47.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5311,
+   "p": 0.5204,
+   "agree": true,
+   "why": "Model total: 48.5",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: unders 56% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "Wind about 13 mph at kickoff (gusts to 31) makes passing and kicking harder."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "GB @ CHI",
+   "game_id": "401873141",
+   "day": "Friday",
+   "kind": "spread",
+   "label": "GB +3.5",
+   "odds": -119.0,
+   "eligible": true,
+   "p_market": 0.5195,
+   "p_model": 0.5309,
+   "p": 0.5201,
+   "agree": true,
+   "why": "Model margin: CHI +2.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3.5)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
+    }
+   ]
+  },
+  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -6576,32 +6277,6 @@
     {
      "dir": "pro",
      "text": "My model projects NE by 2.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
-   "game": "GB @ CHI",
-   "game_id": "401873141",
-   "day": "Friday",
-   "kind": "spread",
-   "label": "CHI -3",
-   "odds": -118.0,
-   "eligible": true,
-   "p_market": 0.5186,
-   "p_model": 0.4852,
-   "p": 0.5169,
-   "agree": false,
-   "why": "Model margin: CHI +2.5",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -7075,39 +6750,6 @@
    ]
   },
   {
-   "game": "GB @ CHI",
-   "game_id": "401873141",
-   "day": "Friday",
-   "kind": "total",
-   "label": "Under 48.5",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5065,
-   "p_model": 0.4965,
-   "p": 0.5015,
-   "agree": false,
-   "why": "Model total: 48.6",
-   "history": {
-    "agree": true,
-    "text": "History agrees: unders 56% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "Wind about 13 mph at kickoff (gusts to 30) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -7252,39 +6894,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "GB @ CHI",
-   "game_id": "401873141",
-   "day": "Friday",
-   "kind": "total",
-   "label": "Over 48.5",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4935,
-   "p_model": 0.5035,
-   "p": 0.4985,
-   "agree": true,
-   "why": "Model total: 48.6",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: unders 56% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: unders 56% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "Wind about 13 mph at kickoff (gusts to 30) makes passing and kicking harder."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -7758,32 +7367,6 @@
    ]
   },
   {
-   "game": "GB @ CHI",
-   "game_id": "401873141",
-   "day": "Friday",
-   "kind": "spread",
-   "label": "GB +3",
-   "odds": -101.0,
-   "eligible": true,
-   "p_market": 0.4814,
-   "p_model": 0.5148,
-   "p": 0.4831,
-   "agree": true,
-   "why": "Model margin: CHI +2.5",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
-    }
-   ]
-  },
-  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -7810,6 +7393,65 @@
     {
      "dir": "con",
      "text": "My model projects NYJ losing by 2.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
+   "game": "GB @ CHI",
+   "game_id": "401873141",
+   "day": "Friday",
+   "kind": "spread",
+   "label": "CHI -3.5",
+   "odds": -101.0,
+   "eligible": true,
+   "p_market": 0.4805,
+   "p_model": 0.4691,
+   "p": 0.4799,
+   "agree": false,
+   "why": "Model margin: CHI +2.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3.5)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "GB @ CHI",
+   "game_id": "401873141",
+   "day": "Friday",
+   "kind": "total",
+   "label": "Under 47.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4689,
+   "p": 0.4796,
+   "agree": false,
+   "why": "Model total: 48.5",
+   "history": {
+    "agree": true,
+    "text": "History agrees: unders 56% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: unders 56% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "Wind about 13 mph at kickoff (gusts to 31) makes passing and kicking harder."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -8211,11 +7853,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "GB ML",
-   "odds": 146.0,
+   "odds": 149.0,
    "eligible": true,
-   "p_market": 0.3908,
+   "p_market": 0.3859,
    "p_model": 0.419,
-   "p": 0.3922,
+   "p": 0.3876,
    "agree": false,
    "why": "Model win chance: GB 42%",
    "history": null,
@@ -8227,7 +7869,7 @@
     },
     {
      "dir": "con",
-     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3)."
+     "text": "The line has moved toward CHI since it opened (CHI -1.5 to -3.5)."
     }
    ]
   },
@@ -8265,9 +7907,9 @@
    "label": "KC ML",
    "odds": 149.0,
    "eligible": true,
-   "p_market": 0.3859,
+   "p_market": 0.3855,
    "p_model": 0.3872,
-   "p": 0.386,
+   "p": 0.3855,
    "agree": false,
    "why": "Model win chance: KC 39%",
    "history": null,
@@ -8295,9 +7937,9 @@
    "label": "LA ML",
    "odds": 173.0,
    "eligible": true,
-   "p_market": 0.352,
+   "p_market": 0.3517,
    "p_model": 0.4231,
-   "p": 0.3556,
+   "p": 0.3552,
    "agree": false,
    "why": "Model win chance: LA 42%",
    "history": null,
@@ -8319,11 +7961,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "MIA ML",
-   "odds": 175.0,
+   "odds": 174.0,
    "eligible": true,
-   "p_market": 0.3496,
+   "p_market": 0.3505,
    "p_model": 0.4207,
-   "p": 0.3532,
+   "p": 0.354,
    "agree": false,
    "why": "Model win chance: MIA 42%",
    "history": null,
@@ -8381,9 +8023,9 @@
    "label": "NYG ML",
    "odds": 224.0,
    "eligible": true,
-   "p_market": 0.2964,
+   "p_market": 0.2966,
    "p_model": 0.3764,
-   "p": 0.3004,
+   "p": 0.3006,
    "agree": false,
    "why": "Model win chance: NYG 38%",
    "history": null,
@@ -8465,11 +8107,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "IND ML",
-   "odds": 314.0,
+   "odds": 307.0,
    "eligible": true,
-   "p_market": 0.2322,
+   "p_market": 0.2362,
    "p_model": 0.3026,
-   "p": 0.2357,
+   "p": 0.2395,
    "agree": false,
    "why": "Model win chance: IND 30%",
    "history": null,
@@ -8477,7 +8119,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 23% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 24% of the time."
     },
     {
      "dir": "con",
