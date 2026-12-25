@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-25T02:13+00:00",
+ "built": "2026-12-25T03:12+00:00",
  "data_through_week": 15,
  "params": {
   "sd_total": 13.03,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 0 prop bets, fetched 103h ago",
+ "props": "cached, 0 prop bets, fetched 104h ago",
  "games": [
   {
    "id": "401873140",
@@ -45,16 +45,17 @@
    "venue": "Lincoln Financial Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 58.6,
-    "wind": 9.7,
-    "gusts": 26.4,
+    "temp": 58.1,
+    "wind": 10.5,
+    "gusts": 30.4,
     "precip_prob": 100,
-    "precip_in": 0.07,
+    "precip_in": 0.13,
     "snow_in": 0.0,
     "codes": [
      3,
-     53,
-     55
+     51,
+     55,
+     61
     ]
    },
    "lines": {
@@ -74,9 +75,9 @@
     }
    },
    "projection": {
-    "home_pts": 18.2,
-    "away_pts": 24.0,
-    "total": 42.3,
+    "home_pts": 18.1,
+    "away_pts": 23.9,
+    "total": 42.0,
     "margin": -5.8
    },
    "qbs": {
@@ -100,8 +101,8 @@
      "pts": 42.8
     },
     {
-     "text": "Wind 10 mph (gusts 26) hurts passing and kicking",
-     "pts": -0.6
+     "text": "Wind 10 mph (gusts 30) hurts passing and kicking",
+     "pts": -0.8
     }
    ],
    "injuries": {
@@ -144,6 +145,13 @@
     ],
     "away": [
      {
+      "name": "Woody Marks",
+      "pos": "RB",
+      "status": "Questionable",
+      "detail": "Ankle",
+      "role": "41% of carries"
+     },
+     {
       "name": "Tank Dell",
       "pos": "WR",
       "status": "Out",
@@ -169,13 +177,6 @@
       "pos": "G",
       "status": "Out",
       "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Tommy Togiai",
-      "pos": "DT",
-      "status": "Out",
-      "detail": "Hip",
       "role": ""
      }
     ]
@@ -247,7 +248,16 @@
      }
     ]
    },
-   "history": [],
+   "history": [
+    {
+     "key": "wind_10_14",
+     "stat": "over",
+     "lean": "under",
+     "rate": 0.438,
+     "n": 633,
+     "text": "Wind like this: since 2010, unders hit 56% of the time (633 games; overs 47% in 2010-17, 40% since)."
+    }
+   ],
    "division": false,
    "luck": {
     "PHI": {
@@ -387,14 +397,14 @@
    "venue": "Soldier Field",
    "roof": "outdoor",
    "weather": {
-    "temp": 30.7,
-    "wind": 12.6,
-    "gusts": 29.8,
+    "temp": 30.5,
+    "wind": 12.7,
+    "gusts": 30.4,
     "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     2,
+     1,
      3
     ]
    },
@@ -408,7 +418,7 @@
     "over_odds": -107.0,
     "under_odds": -113.0,
     "home_ml": -173.0,
-    "away_ml": 145.0,
+    "away_ml": 146.0,
     "open": {
      "home_spread": -1.5,
      "total": 47.5
@@ -416,7 +426,7 @@
    },
    "projection": {
     "home_pts": 25.6,
-    "away_pts": 23.1,
+    "away_pts": 23.0,
     "total": 48.6,
     "margin": 2.5
    },
@@ -438,7 +448,7 @@
     "side": "Over",
     "diff": 0.1,
     "strength": "No real edge",
-    "p": 0.499
+    "p": 0.498
    },
    "total_why": [
     {
@@ -447,7 +457,7 @@
     },
     {
      "text": "Wind 13 mph (gusts 30) hurts passing and kicking",
-     "pts": -1.5
+     "pts": -1.6
     },
     {
      "text": "The total opened at 47.5 and has moved up to 48.5: the betting market leans over (news, weather or sharp money)",
@@ -1443,7 +1453,7 @@
     "temp": 42.3,
     "wind": 8.1,
     "gusts": 24.8,
-    "precip_prob": 37,
+    "precip_prob": 43,
     "precip_in": 0.01,
     "snow_in": 0.0,
     "codes": [
@@ -1810,7 +1820,7 @@
     "total": 42.5,
     "over_odds": -117.0,
     "under_odds": -103.0,
-    "home_ml": -329.0,
+    "home_ml": -328.0,
     "away_ml": 265.0,
     "open": {
      "home_spread": -2.5,
@@ -2139,7 +2149,7 @@
     "temp": 47.5,
     "wind": 13.9,
     "gusts": 21.5,
-    "precip_prob": 45,
+    "precip_prob": 58,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2665,7 +2675,7 @@
     "temp": 78.8,
     "wind": 7.3,
     "gusts": 7.6,
-    "precip_prob": 20,
+    "precip_prob": 27,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -3048,7 +3058,7 @@
     "temp": 56.9,
     "wind": 11.0,
     "gusts": 16.1,
-    "precip_prob": 7,
+    "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -3376,7 +3386,7 @@
     "temp": 44.6,
     "wind": 2.6,
     "gusts": 7.8,
-    "precip_prob": 10,
+    "precip_prob": 14,
     "precip_in": 0.05,
     "snow_in": 0.0,
     "codes": [
@@ -3734,7 +3744,7 @@
     "temp": 38.6,
     "wind": 3.3,
     "gusts": 6.7,
-    "precip_prob": 29,
+    "precip_prob": 30,
     "precip_in": 0.07,
     "snow_in": 0.03,
     "codes": [
@@ -4091,7 +4101,7 @@
     "temp": 43.8,
     "wind": 7.9,
     "gusts": 29.1,
-    "precip_prob": 21,
+    "precip_prob": 43,
     "precip_in": 0.06,
     "snow_in": 0.0,
     "codes": [
@@ -4837,7 +4847,7 @@
     "over_odds": -101.0,
     "under_odds": -119.0,
     "home_ml": 149.0,
-    "away_ml": -178.0,
+    "away_ml": -177.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
@@ -5535,7 +5545,7 @@
     "temp": 33.5,
     "wind": 3.1,
     "gusts": 4.9,
-    "precip_prob": 1,
+    "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -5899,11 +5909,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "MIN ML",
-   "odds": -329.0,
+   "odds": -328.0,
    "eligible": false,
-   "p_market": 0.7368,
+   "p_market": 0.7366,
    "p_model": 0.6767,
-   "p": 0.7338,
+   "p": 0.7337,
    "agree": true,
    "why": "Model win chance: MIN 68%",
    "history": null,
@@ -6071,11 +6081,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "SF ML",
-   "odds": -178.0,
+   "odds": -177.0,
    "eligible": false,
-   "p_market": 0.6145,
+   "p_market": 0.6141,
    "p_model": 0.6128,
-   "p": 0.6145,
+   "p": 0.614,
    "agree": true,
    "why": "Model win chance: SF 61%",
    "history": null,
@@ -6129,9 +6139,9 @@
    "label": "CHI ML",
    "odds": -173.0,
    "eligible": false,
-   "p_market": 0.6082,
+   "p_market": 0.6092,
    "p_model": 0.581,
-   "p": 0.6069,
+   "p": 0.6078,
    "agree": true,
    "why": "Model win chance: CHI 58%",
    "history": null,
@@ -7073,8 +7083,8 @@
    "odds": -113.0,
    "eligible": true,
    "p_market": 0.5065,
-   "p_model": 0.4954,
-   "p": 0.501,
+   "p_model": 0.4965,
+   "p": 0.5015,
    "agree": false,
    "why": "Model total: 48.6",
    "history": {
@@ -7254,8 +7264,8 @@
    "odds": -107.0,
    "eligible": true,
    "p_market": 0.4935,
-   "p_model": 0.5046,
-   "p": 0.499,
+   "p_model": 0.5035,
+   "p": 0.4985,
    "agree": true,
    "why": "Model total: 48.6",
    "history": {
@@ -8201,11 +8211,11 @@
    "day": "Friday",
    "kind": "moneyline",
    "label": "GB ML",
-   "odds": 145.0,
+   "odds": 146.0,
    "eligible": true,
-   "p_market": 0.3918,
+   "p_market": 0.3908,
    "p_model": 0.419,
-   "p": 0.3931,
+   "p": 0.3922,
    "agree": false,
    "why": "Model win chance: GB 42%",
    "history": null,
@@ -8255,9 +8265,9 @@
    "label": "KC ML",
    "odds": 149.0,
    "eligible": true,
-   "p_market": 0.3855,
+   "p_market": 0.3859,
    "p_model": 0.3872,
-   "p": 0.3855,
+   "p": 0.386,
    "agree": false,
    "why": "Model win chance: KC 39%",
    "history": null,
@@ -8427,9 +8437,9 @@
    "label": "WAS ML",
    "odds": 265.0,
    "eligible": true,
-   "p_market": 0.2632,
+   "p_market": 0.2634,
    "p_model": 0.3233,
-   "p": 0.2662,
+   "p": 0.2663,
    "agree": false,
    "why": "Model win chance: WAS 32%",
    "history": null,
