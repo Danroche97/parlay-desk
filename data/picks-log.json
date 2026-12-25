@@ -190,30 +190,30 @@
    "weekday": "Friday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T10:47+00:00",
+   "as_of": "2026-12-25T17:51+00:00",
    "first_kickoff": "2026-12-25T18:00:00+00:00",
    "games": 3,
    "top": {
     "hit": [
      "401873143|Over 38.5",
-     "401873142|Under 52.5",
+     "401873142|Under 53.5",
      "401873141|Over 47.5",
      "401873141|GB +3.5",
      "401873142|BUF -3"
     ],
     "model": [
      "401873143|Over 38.5",
-     "401873142|Under 52.5",
+     "401873142|Under 53.5",
      "401873143|LA +3.5",
-     "401873141|Over 47.5",
-     "401873141|GB +3.5"
+     "401873141|GB +3.5",
+     "401873141|Over 47.5"
     ],
     "vegas": [
      "401873141|GB +3.5",
-     "401873142|BUF -3",
-     "401873143|Over 38.5",
+     "401873142|Under 53.5",
      "401873141|Over 47.5",
-     "401873142|Under 52.5"
+     "401873142|BUF -3",
+     "401873143|Over 38.5"
     ]
    },
    "good": [
@@ -225,26 +225,26 @@
    "weekday": "Saturday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T10:47+00:00",
+   "as_of": "2026-12-25T17:51+00:00",
    "first_kickoff": "2026-12-26T21:30:00+00:00",
    "games": 2,
    "top": {
     "hit": [
      "401873145|Under 53.5",
      "401873147|Under 42.5",
-     "401873145|CIN -7.5",
+     "401873145|IND +8.5",
      "401873147|MIN -7"
     ],
     "model": [
      "401873145|Under 53.5",
      "401873147|Under 42.5",
-     "401873147|WAS +7",
-     "401873145|IND +7.5"
+     "401873145|IND +8.5",
+     "401873147|WAS +7"
     ],
     "vegas": [
      "401873147|Over 42.5",
-     "401873145|CIN -7.5",
      "401873145|Over 53.5",
+     "401873145|IND +8.5",
      "401873147|MIN -7"
     ]
    },
@@ -257,16 +257,16 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T10:47+00:00",
+   "as_of": "2026-12-25T17:51+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
     "hit": [
      "401873144|CAR ML",
      "401873151|NYJ ML",
+     "401873154|Under 55.5",
      "401873151|Over 41.5",
-     "401873146|Under 42.5",
-     "401873150|Under 42.5"
+     "401873146|Under 42.5"
     ],
     "model": [
      "401873144|CAR ML",
@@ -293,7 +293,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-25T10:47+00:00",
+   "as_of": "2026-12-25T17:51+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1300,30 +1300,15 @@
    "result": "win",
    "actual": 40.0
   },
-  "401873142|Under 52.5": {
-   "game_id": "401873142",
-   "game": "BUF @ DEN",
-   "kind": "total",
-   "label": "Under 52.5",
-   "odds": -111.0,
-   "p": 0.5305,
-   "p_model": 0.5578,
-   "p_market": 0.5033,
-   "verdict": "Fair",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Friday"
-  },
   "401873142|BUF -3": {
    "game_id": "401873142",
    "game": "BUF @ DEN",
    "kind": "spread",
    "label": "BUF -3",
-   "odds": -115.0,
-   "p": 0.5115,
+   "odds": -112.0,
+   "p": 0.5053,
    "p_model": 0.5025,
-   "p_market": 0.512,
+   "p_market": 0.5055,
    "verdict": "Fair",
    "player": null,
    "team": null,
@@ -1587,21 +1572,6 @@
    "line": null,
    "day": "Monday"
   },
-  "401873145|IND +7.5": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "spread",
-   "label": "IND +7.5",
-   "odds": -104.0,
-   "p": 0.4903,
-   "p_model": 0.5348,
-   "p_market": 0.488,
-   "verdict": "Avoid",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Saturday"
-  },
   "401873147|MIN -7": {
    "game_id": "401873147",
    "game": "WAS @ MIN",
@@ -1686,45 +1656,15 @@
    "game": "LA @ SEA",
    "kind": "total",
    "label": "Over 38.5",
-   "odds": -114.0,
-   "p": 0.5611,
+   "odds": -110.0,
+   "p": 0.5568,
    "p_model": 0.6124,
-   "p_market": 0.5098,
+   "p_market": 0.5011,
    "verdict": "Good bet",
    "player": null,
    "team": null,
    "line": null,
    "day": "Friday"
-  },
-  "401873145|CIN -7.5": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "spread",
-   "label": "CIN -7.5",
-   "odds": -115.0,
-   "p": 0.5097,
-   "p_model": 0.4652,
-   "p_market": 0.512,
-   "verdict": "Avoid",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Saturday"
-  },
-  "401873150|Under 42.5": {
-   "game_id": "401873150",
-   "game": "LAC @ MIA",
-   "kind": "total",
-   "label": "Under 42.5",
-   "odds": -114.0,
-   "p": 0.5296,
-   "p_model": 0.5494,
-   "p_market": 0.5098,
-   "verdict": "Fair",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Sunday"
   },
   "401873155|DET -6": {
    "game_id": "401873155",
@@ -1746,10 +1686,10 @@
    "game": "CAR @ PIT",
    "kind": "moneyline",
    "label": "CAR ML",
-   "odds": -150.0,
-   "p": 0.5812,
+   "odds": -149.0,
+   "p": 0.5806,
    "p_model": 0.6886,
-   "p_market": 0.5756,
+   "p_market": 0.5749,
    "verdict": "Good bet",
    "player": null,
    "team": null,
@@ -1762,8 +1702,8 @@
    "kind": "total",
    "label": "Over 47.5",
    "odds": -114.0,
-   "p": 0.5204,
-   "p_model": 0.5311,
+   "p": 0.5194,
+   "p_model": 0.529,
    "p_market": 0.5098,
    "verdict": "Avoid",
    "player": null,
@@ -1776,15 +1716,60 @@
    "game": "GB @ CHI",
    "kind": "spread",
    "label": "GB +3.5",
-   "odds": -119.0,
-   "p": 0.5201,
+   "odds": -116.0,
+   "p": 0.515,
    "p_model": 0.5309,
-   "p_market": 0.5195,
+   "p_market": 0.5142,
    "verdict": "Avoid",
    "player": null,
    "team": null,
    "line": null,
    "day": "Friday"
+  },
+  "401873142|Under 53.5": {
+   "game_id": "401873142",
+   "game": "BUF @ DEN",
+   "kind": "total",
+   "label": "Under 53.5",
+   "odds": -114.0,
+   "p": 0.5488,
+   "p_model": 0.5879,
+   "p_market": 0.5098,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Friday"
+  },
+  "401873145|IND +8.5": {
+   "game_id": "401873145",
+   "game": "CIN @ IND",
+   "kind": "spread",
+   "label": "IND +8.5",
+   "odds": -114.0,
+   "p": 0.5127,
+   "p_model": 0.5667,
+   "p_market": 0.5098,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Saturday"
+  },
+  "401873154|Under 55.5": {
+   "game_id": "401873154",
+   "game": "JAX @ DAL",
+   "kind": "total",
+   "label": "Under 55.5",
+   "odds": -118.0,
+   "p": 0.5423,
+   "p_model": 0.5673,
+   "p_market": 0.5174,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
   }
  },
  "summary": {
