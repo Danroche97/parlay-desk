@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-26T20:40+00:00",
+ "built": "2026-12-26T20:58+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 1258 prop bets, fetched 1h ago",
+ "props": "cached, 1258 prop bets, fetched 2h ago",
  "games": [
   {
    "id": "401873145",
@@ -57,16 +57,16 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 9.5,
-    "home_spread_odds": -108.0,
+    "home_spread_odds": -111.0,
     "away_spread": -9.5,
-    "away_spread_odds": -111.0,
+    "away_spread_odds": -108.0,
     "total": 53.5,
     "over_odds": -115.0,
     "under_odds": -104.0,
-    "home_ml": 364.0,
-    "away_ml": -471.0,
+    "home_ml": 368.0,
+    "away_ml": -477.0,
     "open": {
      "home_spread": 1.5,
      "total": 52.5
@@ -420,16 +420,16 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -7.0,
-    "home_spread_odds": -115.0,
+    "home_spread_odds": -111.0,
     "away_spread": 7.0,
-    "away_spread_odds": -105.0,
+    "away_spread_odds": -108.0,
     "total": 41.5,
-    "over_odds": -115.0,
-    "under_odds": -104.0,
-    "home_ml": -326.0,
-    "away_ml": 263.0,
+    "over_odds": -111.0,
+    "under_odds": -108.0,
+    "home_ml": -324.0,
+    "away_ml": 262.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
@@ -459,7 +459,7 @@
     "side": "Under",
     "diff": -1.8,
     "strength": "No real edge",
-    "p": 0.521
+    "p": 0.526
    },
    "total_why": [
     {
@@ -774,16 +774,16 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
-    "home_spread": 3.0,
-    "home_spread_odds": -101.0,
-    "away_spread": -3.0,
-    "away_spread_odds": -118.0,
+    "book": "Draft Kings",
+    "home_spread": 3.5,
+    "home_spread_odds": -118.0,
+    "away_spread": -3.5,
+    "away_spread_odds": -101.0,
     "total": 41.5,
     "over_odds": -105.0,
     "under_odds": -115.0,
-    "home_ml": 146.0,
-    "away_ml": -173.0,
+    "home_ml": 145.0,
+    "away_ml": -172.0,
     "open": {
      "home_spread": 1.5,
      "total": 45.5
@@ -841,7 +841,7 @@
      "pts": 0
     },
     {
-     "text": "The spread has moved toward TB since it opened (ATL +1.5 to +3)",
+     "text": "The spread has moved toward TB since it opened (ATL +1.5 to +3.5)",
      "pts": 0
     }
    ],
@@ -1137,12 +1137,12 @@
      "text": "Division game: overs have hit 48% since 2010 (1520 games)."
     },
     {
-     "key": "fav_0_3",
+     "key": "fav_3_7",
      "stat": "fav_cover",
      "lean": null,
-     "rate": 0.486,
-     "n": 1492,
-     "text": "Favorites of this size have covered 49% since 2010 (1492 games), so the underdog covered 51%."
+     "rate": 0.495,
+     "n": 1648,
+     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
     }
    ],
    "division": true,
@@ -1296,7 +1296,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 4.5,
     "home_spread_odds": -114.0,
     "away_spread": -4.5,
@@ -1803,7 +1803,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -6.5,
     "home_spread_odds": -107.0,
     "away_spread": 6.5,
@@ -2128,7 +2128,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -2.5,
     "home_spread_odds": -113.0,
     "away_spread": 2.5,
@@ -2484,7 +2484,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 3.0,
     "home_spread_odds": -117.0,
     "away_spread": -3.0,
@@ -2578,7 +2578,7 @@
       "name": "Nick Herbig",
       "pos": "LB",
       "status": "Questionable",
-      "detail": "Ribs",
+      "detail": "",
       "role": ""
      }
     ],
@@ -2832,16 +2832,16 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
-    "home_spread_odds": -113.0,
+    "home_spread_odds": -112.0,
     "away_spread": 3.0,
     "away_spread_odds": -107.0,
     "total": 41.5,
-    "over_odds": -103.0,
-    "under_odds": -116.0,
-    "home_ml": -157.0,
-    "away_ml": 132.0,
+    "over_odds": -107.0,
+    "under_odds": -112.0,
+    "home_ml": -160.0,
+    "away_ml": 135.0,
     "open": {
      "home_spread": -9.5,
      "total": 43.5
@@ -2871,7 +2871,7 @@
     "side": "Over",
     "diff": 1.2,
     "strength": "No real edge",
-    "p": 0.512
+    "p": 0.516
    },
    "total_why": [
     {
@@ -3184,7 +3184,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
     "home_spread_odds": -105.0,
     "away_spread": 3.0,
@@ -3666,7 +3666,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 2.5,
     "home_spread_odds": -103.0,
     "away_spread": -2.5,
@@ -4159,7 +4159,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 3.5,
     "home_spread_odds": -105.0,
     "away_spread": -3.5,
@@ -4502,7 +4502,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -6.0,
     "home_spread_odds": -110.0,
     "away_spread": 6.0,
@@ -4828,11 +4828,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "CIN ML",
-   "odds": -471.0,
+   "odds": -477.0,
    "eligible": false,
-   "p_market": 0.7928,
+   "p_market": 0.7946,
    "p_model": 0.6868,
-   "p": 0.7875,
+   "p": 0.7892,
    "agree": true,
    "why": "Model win chance: CIN 69%",
    "history": null,
@@ -4858,11 +4858,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "MIN ML",
-   "odds": -326.0,
+   "odds": -324.0,
    "eligible": false,
-   "p_market": 0.7353,
+   "p_market": 0.7345,
    "p_model": 0.6767,
-   "p": 0.7324,
+   "p": 0.7316,
    "agree": true,
    "why": "Model win chance: MIN 68%",
    "history": null,
@@ -4870,7 +4870,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 74% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 73% of the time."
     },
     {
      "dir": "pro",
@@ -5586,11 +5586,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TB ML",
-   "odds": -173.0,
+   "odds": -172.0,
    "eligible": false,
-   "p_market": 0.6092,
+   "p_market": 0.6077,
    "p_model": 0.6694,
-   "p": 0.6122,
+   "p": 0.6108,
    "agree": true,
    "why": "Model win chance: TB 67%",
    "history": null,
@@ -6346,6 +6346,32 @@
    ]
   },
   {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "BAL ML",
+   "odds": -160.0,
+   "eligible": false,
+   "p_market": 0.5912,
+   "p_model": 0.5128,
+   "p": 0.5873,
+   "agree": true,
+   "why": "Model win chance: BAL 51%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 59% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
+    }
+   ]
+  },
+  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -6666,32 +6692,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 1.1 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "BAL ML",
-   "odds": -157.0,
-   "eligible": false,
-   "p_market": 0.5863,
-   "p_model": 0.5128,
-   "p": 0.5826,
-   "agree": true,
-   "why": "Model win chance: BAL 51%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 59% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     }
    ]
   },
@@ -10663,6 +10663,39 @@
    ]
   },
   {
+   "game": "WAS @ MIN",
+   "game_id": "401873147",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.5546,
+   "p": 0.5257,
+   "agree": true,
+   "why": "Model total: 39.7",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects 39.7 total points vs the line of 41.5, which backs this bet."
+    }
+   ]
+  },
+  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -10978,36 +11011,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "TB -3",
-   "odds": -118.0,
-   "eligible": true,
-   "p_market": 0.5186,
-   "p_model": 0.5779,
-   "p": 0.5216,
-   "agree": true,
-   "why": "Model margin: ATL -5.4",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "ATL Drake London is out (27% of targets). That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "TB Bucky Irving is out (58% of carries). That hurts your side."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -11085,39 +11088,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 3.3 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "WAS @ MIN",
-   "game_id": "401873147",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.5546,
-   "p": 0.5213,
-   "agree": true,
-   "why": "Model total: 39.7",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects 39.7 total points vs the line of 41.5, which backs this bet."
     }
    ]
   },
@@ -11732,6 +11702,39 @@
    ]
   },
   {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.5373,
+   "p": 0.5159,
+   "agree": true,
+   "why": "Model total: 42.7",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 43.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -12037,6 +12040,36 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "ATL +3.5",
+   "odds": -118.0,
+   "eligible": true,
+   "p_market": 0.5186,
+   "p_model": 0.4379,
+   "p": 0.5146,
+   "agree": false,
+   "why": "Model margin: ATL -5.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "ATL Drake London is out (27% of targets). That hurts your side."
+    },
+    {
+     "dir": "pro",
+     "text": "TB Bucky Irving is out (58% of carries). That helps your side."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3.5)."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -12197,10 +12230,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5063,
-   "p_model": 0.6683,
+   "p_model": 0.6682,
    "p": 0.5144,
    "agree": true,
-   "why": "Typical game 4.2 (4 games, weighted avg 2.1; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
+   "why": "Typical game 4.2 (4 games, weighted avg 2.1; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
    "verdict": "Fair",
    "points": [
     {
@@ -13355,39 +13388,6 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -103.0,
-   "eligible": true,
-   "p_market": 0.4858,
-   "p_model": 0.5373,
-   "p": 0.5116,
-   "agree": true,
-   "why": "Model total: 42.7",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 43.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "CIN @ IND",
    "game_id": "401873145",
    "day": "Saturday",
@@ -14451,45 +14451,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Williams",
-   "team": "TB",
-   "proj": 4.2,
-   "line": 11.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Williams Under 11.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6931,
-   "p": 0.5097,
-   "agree": true,
-   "why": "Typical game 4.2 (4 games, weighted avg 2.1; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Without Bucky Irving, he's averaged 2.0 carries and 7.0 rush yds vs 0.0 and 0.0 with him."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 4.2 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "CLE @ BAL",
    "game_id": "401873149",
    "day": "Sunday",
@@ -14640,6 +14601,45 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 6.9 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Josh Williams",
+   "team": "TB",
+   "proj": 4.2,
+   "line": 11.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Josh Williams Under 11.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.693,
+   "p": 0.5096,
+   "agree": true,
+   "why": "Typical game 4.2 (4 games, weighted avg 2.1; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Without Bucky Irving, he's averaged 2.0 carries and 7.0 rush yds vs 0.0 and 0.0 with him."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 4.2 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -15408,6 +15408,39 @@
    ]
   },
   {
+   "game": "CIN @ IND",
+   "game_id": "401873145",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "IND +9.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.6098,
+   "p": 0.5086,
+   "agree": true,
+   "why": "Model margin: IND -6.0",
+   "history": {
+    "agree": true,
+    "text": "History agrees: underdogs of this size cover 54%"
+   },
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: underdogs of this size cover 54% since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward CIN since it opened (IND +1.5 to +9.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "CIN Chase Brown is out (15% of targets). That helps your side."
+    }
+   ]
+  },
+  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -15823,32 +15856,6 @@
    ]
   },
   {
-   "game": "WAS @ MIN",
-   "game_id": "401873147",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "MIN -7",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.5108,
-   "p_model": 0.458,
-   "p": 0.5082,
-   "agree": false,
-   "why": "Model margin: MIN +5.7",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward MIN since it opened (MIN -2.5 to -7)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -15932,7 +15939,7 @@
    "kind": "prop",
    "player": "Sean Tucker",
    "team": "TB",
-   "proj": 61.4,
+   "proj": 61.5,
    "line": 78.5,
    "snap_note": {
     "before": 0.12000000000000001,
@@ -15947,10 +15954,10 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.6623,
+   "p_model": 0.6617,
    "p": 0.5081,
    "agree": true,
-   "why": "Typical game 61.4 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
+   "why": "Typical game 61.5 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
    "verdict": "Avoid",
    "points": [
     {
@@ -15959,7 +15966,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 61.4 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 61.5 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -17132,48 +17139,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Sean Tucker",
-   "team": "TB",
-   "proj": 61.4,
-   "line": 75.5,
-   "snap_note": {
-    "before": 0.12000000000000001,
-    "now": 0.33999999999999997
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Sean Tucker Under 75.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6351,
-   "p": 0.5068,
-   "agree": true,
-   "why": "Typical game 61.4 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Without Bucky Irving, he's averaged 21.0 carries and 93.0 rush yds vs 2.4 and 13.0 with him."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 61.4 vs the line of 75.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "His snap share is 34% the last 2 games vs 12% before."
-    }
-   ]
-  },
-  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -17240,6 +17205,48 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 10.9 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Sean Tucker",
+   "team": "TB",
+   "proj": 61.5,
+   "line": 75.5,
+   "snap_note": {
+    "before": 0.12000000000000001,
+    "now": 0.33999999999999997
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Sean Tucker Under 75.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.6344,
+   "p": 0.5067,
+   "agree": true,
+   "why": "Typical game 61.5 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Without Bucky Irving, he's averaged 21.0 carries and 93.0 rush yds vs 2.4 and 13.0 with him."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 61.5 vs the line of 75.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "His snap share is 34% the last 2 games vs 12% before."
     }
    ]
   },
@@ -17317,41 +17324,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 36.1 vs the line of 37.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 191.7,
-   "line": 212.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Under 212.5 Pass yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5915,
-   "p": 0.5066,
-   "agree": true,
-   "why": "Typical game 191.7 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 191.7 vs the line of 212.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -17488,6 +17460,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 55.4 vs the line of 62.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 192.2,
+   "line": 212.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Under 212.5 Pass yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.5895,
+   "p": 0.5065,
+   "agree": true,
+   "why": "Typical game 192.2 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 192.2 vs the line of 212.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -17803,7 +17810,7 @@
    "kind": "prop",
    "player": "Sean Tucker",
    "team": "TB",
-   "proj": 61.4,
+   "proj": 61.5,
    "line": 74.5,
    "snap_note": {
     "before": 0.12000000000000001,
@@ -17818,10 +17825,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.6259,
+   "p_model": 0.6252,
    "p": 0.5063,
    "agree": true,
-   "why": "Typical game 61.4 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
+   "why": "Typical game 61.5 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
    "verdict": "Avoid",
    "points": [
     {
@@ -17830,7 +17837,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 61.4 vs the line of 74.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 61.5 vs the line of 74.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -19835,41 +19842,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 191.7,
-   "line": 213.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Under 213.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5958,
-   "p": 0.5048,
-   "agree": true,
-   "why": "Typical game 191.7 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 191.7 vs the line of 213.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -20013,6 +19985,41 @@
     {
      "dir": "con",
      "text": "His snap share is 100% the last 2 games vs 65% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 192.2,
+   "line": 213.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Under 213.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5938,
+   "p": 0.5047,
+   "agree": true,
+   "why": "Typical game 192.2 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 192.2 vs the line of 213.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -20543,41 +20550,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 191.7,
-   "line": 210.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Under 210.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5828,
-   "p": 0.5041,
-   "agree": true,
-   "why": "Typical game 191.7 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 191.7 vs the line of 210.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "CLE @ BAL",
    "game_id": "401873149",
    "day": "Sunday",
@@ -20798,6 +20770,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 37.4 vs the line of 41.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 192.2,
+   "line": 210.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Under 210.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5808,
+   "p": 0.504,
+   "agree": true,
+   "why": "Typical game 192.2 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 192.2 vs the line of 210.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -21920,6 +21927,41 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Khalil Herbert",
+   "team": "ATL",
+   "proj": 2.6,
+   "line": 9.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Khalil Herbert Under 9.5 Rush yds",
+   "odds": -109.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4937,
+   "p_model": 0.6832,
+   "p": 0.5032,
+   "agree": true,
+   "why": "Typical game 2.6 (7 games, weighted avg 3.1; -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 2.6 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -22028,41 +22070,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 17.8 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Khalil Herbert",
-   "team": "ATL",
-   "proj": 2.6,
-   "line": 9.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Khalil Herbert Under 9.5 Rush yds",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4937,
-   "p_model": 0.683,
-   "p": 0.5031,
-   "agree": true,
-   "why": "Typical game 2.6 (7 games, weighted avg 3.1; -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 2.6 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -23152,41 +23159,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 16.1,
-   "line": 16.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Under 16.5 Rush yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5095,
-   "p": 0.5025,
-   "agree": true,
-   "why": "Typical game 16.1 (11 games, weighted avg 17.3; ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 16.1 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "CLE @ BAL",
    "game_id": "401873149",
    "day": "Sunday",
@@ -23418,39 +23390,6 @@
    ]
   },
   {
-   "game": "CIN @ IND",
-   "game_id": "401873145",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "IND +9.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.6098,
-   "p": 0.5024,
-   "agree": true,
-   "why": "Model margin: IND -6.0",
-   "history": {
-    "agree": true,
-    "text": "History agrees: underdogs of this size cover 54%"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: underdogs of this size cover 54% since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward CIN since it opened (IND +1.5 to +9.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "CIN Chase Brown is out (15% of targets). That helps your side."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -23559,6 +23498,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 56.7 vs the line of 50.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 16.2,
+   "line": 16.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Under 16.5 Rush yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.508,
+   "p": 0.5024,
+   "agree": true,
+   "why": "Typical game 16.2 (11 games, weighted avg 17.3; +3% from matchup and usage, mostly game script (favorites run more); ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 16.2 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24222,7 +24196,7 @@
    "kind": "prop",
    "player": "Brian Robinson Jr.",
    "team": "ATL",
-   "proj": 23.7,
+   "proj": 23.6,
    "line": 60.5,
    "snap_note": null,
    "role_change": {
@@ -24240,16 +24214,51 @@
    "p_model": 0.5021,
    "p": 0.5021,
    "agree": true,
-   "why": "Typical game 23.7 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "why": "Typical game 23.6 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "New role: the line (60.5) is far above what he usually does (about 23.7), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
+     "text": "New role: the line (60.5) is far above what he usually does (about 23.6), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 16.2,
+   "line": 14.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Over 14.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5421,
+   "p": 0.5021,
+   "agree": true,
+   "why": "Typical game 16.2 (11 games, weighted avg 17.3; +3% from matchup and usage, mostly game script (favorites run more); ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 16.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24552,32 +24561,6 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "BAL -3",
-   "odds": -113.0,
-   "eligible": true,
-   "p_market": 0.5065,
-   "p_model": 0.4169,
-   "p": 0.502,
-   "agree": false,
-   "why": "Model margin: BAL +0.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -24609,41 +24592,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 45.2 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 16.1,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Over 14.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5406,
-   "p": 0.502,
-   "agree": true,
-   "why": "Typical game 16.1 (11 games, weighted avg 17.3; ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 16.1 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -26816,6 +26764,58 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 14.9 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "WAS @ MIN",
+   "game_id": "401873147",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "MIN -7",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.458,
+   "p": 0.501,
+   "agree": false,
+   "why": "Model margin: MIN +5.7",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward MIN since it opened (MIN -2.5 to -7)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "BAL -3",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.4169,
+   "p": 0.501,
+   "agree": false,
+   "why": "Model margin: BAL +0.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -29283,7 +29283,7 @@
    "kind": "prop",
    "player": "Brian Robinson Jr.",
    "team": "ATL",
-   "proj": 23.7,
+   "proj": 23.6,
    "line": 59.5,
    "snap_note": null,
    "role_change": {
@@ -29301,12 +29301,12 @@
    "p_model": 0.5,
    "p": 0.5,
    "agree": true,
-   "why": "Typical game 23.7 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "why": "Typical game 23.6 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "New role: the line (59.5) is far above what he usually does (about 23.7), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
+     "text": "New role: the line (59.5) is far above what he usually does (about 23.6), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
     },
     {
      "dir": "con",
@@ -29321,7 +29321,7 @@
    "kind": "prop",
    "player": "Brian Robinson Jr.",
    "team": "ATL",
-   "proj": 23.7,
+   "proj": 23.6,
    "line": 59.5,
    "snap_note": null,
    "role_change": {
@@ -29339,12 +29339,12 @@
    "p_model": 0.5,
    "p": 0.5,
    "agree": true,
-   "why": "Typical game 23.7 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "why": "Typical game 23.6 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "New role: the line (59.5) is far above what he usually does (about 23.7), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
+     "text": "New role: the line (59.5) is far above what he usually does (about 23.6), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
     },
     {
      "dir": "con",
@@ -29359,7 +29359,7 @@
    "kind": "prop",
    "player": "Brian Robinson Jr.",
    "team": "ATL",
-   "proj": 23.7,
+   "proj": 23.6,
    "line": 57.5,
    "snap_note": null,
    "role_change": {
@@ -29377,12 +29377,12 @@
    "p_model": 0.5,
    "p": 0.5,
    "agree": true,
-   "why": "Typical game 23.7 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "why": "Typical game 23.6 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "New role: the line (57.5) is far above what he usually does (about 23.7), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
+     "text": "New role: the line (57.5) is far above what he usually does (about 23.6), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
     },
     {
      "dir": "con",
@@ -29397,7 +29397,7 @@
    "kind": "prop",
    "player": "Brian Robinson Jr.",
    "team": "ATL",
-   "proj": 23.7,
+   "proj": 23.6,
    "line": 57.5,
    "snap_note": null,
    "role_change": {
@@ -29415,12 +29415,12 @@
    "p_model": 0.5,
    "p": 0.5,
    "agree": true,
-   "why": "Typical game 23.7 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "why": "Typical game 23.6 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "New role: the line (57.5) is far above what he usually does (about 23.7), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
+     "text": "New role: the line (57.5) is far above what he usually does (about 23.6), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
     },
     {
      "dir": "con",
@@ -31845,6 +31845,58 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 47.8 vs the line of 54.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "WAS @ MIN",
+   "game_id": "401873147",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "WAS +7",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.542,
+   "p": 0.499,
+   "agree": true,
+   "why": "Model margin: MIN +5.7",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward MIN since it opened (MIN -2.5 to -7)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "CLE +3",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4945,
+   "p_model": 0.5831,
+   "p": 0.499,
+   "agree": true,
+   "why": "Model margin: BAL +0.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -34285,32 +34337,6 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CLE +3",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4935,
-   "p_model": 0.5831,
-   "p": 0.498,
-   "agree": true,
-   "why": "Model margin: BAL +0.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -34342,41 +34368,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 45.2 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 16.1,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Under 14.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4594,
-   "p": 0.498,
-   "agree": false,
-   "why": "Typical game 16.1 (11 games, weighted avg 17.3; ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 16.1 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -34464,7 +34455,7 @@
    "kind": "prop",
    "player": "Brian Robinson Jr.",
    "team": "ATL",
-   "proj": 23.7,
+   "proj": 23.6,
    "line": 60.5,
    "snap_note": null,
    "role_change": {
@@ -34482,16 +34473,51 @@
    "p_model": 0.4979,
    "p": 0.4979,
    "agree": false,
-   "why": "Typical game 23.7 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "why": "Typical game 23.6 (7 games, weighted avg 33.3; last 3 games 17.7 vs 35.3 season (cold streak, not weighted extra); -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "New role: the line (60.5) is far above what he usually does (about 23.7), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
+     "text": "New role: the line (60.5) is far above what he usually does (about 23.6), so the books expect a much bigger role, likely because Bijan Robinson (15% of targets) is out. His history doesn't cover that role, so my model sits this one out: the hit chance is the odds alone."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 16.2,
+   "line": 14.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Under 14.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4579,
+   "p": 0.4979,
+   "agree": false,
+   "why": "Typical game 16.2 (11 games, weighted avg 17.3; +3% from matchup and usage, mostly game script (favorites run more); ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 16.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -35188,39 +35214,6 @@
    ]
   },
   {
-   "game": "CIN @ IND",
-   "game_id": "401873145",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "CIN -9.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.3902,
-   "p": 0.4976,
-   "agree": false,
-   "why": "Model margin: IND -6.0",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: underdogs of this size cover 54%"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: underdogs of this size cover 54% since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CIN since it opened (IND +1.5 to +9.5)."
-    },
-    {
-     "dir": "con",
-     "text": "CIN Chase Brown is out (15% of targets). That hurts your side."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -35329,6 +35322,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 56.7 vs the line of 50.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 16.2,
+   "line": 16.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Over 16.5 Rush yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.492,
+   "p": 0.4976,
+   "agree": false,
+   "why": "Typical game 16.2 (11 games, weighted avg 17.3; +3% from matchup and usage, mostly game script (favorites run more); ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 16.2 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -35581,41 +35609,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 43.4 vs the line of 41.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 16.1,
-   "line": 16.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Over 16.5 Rush yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4905,
-   "p": 0.4975,
-   "agree": false,
-   "why": "Typical game 16.1 (11 games, weighted avg 17.3; ATL allows 8.6 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 16.1 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -36827,41 +36820,6 @@
    ]
   },
   {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Khalil Herbert",
-   "team": "ATL",
-   "proj": 2.6,
-   "line": 9.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Khalil Herbert Over 9.5 Rush yds",
-   "odds": -115.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5063,
-   "p_model": 0.317,
-   "p": 0.4969,
-   "agree": false,
-   "why": "Typical game 2.6 (7 games, weighted avg 3.1; -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 2.6 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "CLE @ BAL",
    "game_id": "401873149",
    "day": "Sunday",
@@ -37079,6 +37037,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 56.7 vs the line of 54.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Khalil Herbert",
+   "team": "ATL",
+   "proj": 2.6,
+   "line": 9.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Khalil Herbert Over 9.5 Rush yds",
+   "odds": -115.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5063,
+   "p_model": 0.3168,
+   "p": 0.4968,
+   "agree": false,
+   "why": "Typical game 2.6 (7 games, weighted avg 3.1; -11% from matchup and usage, mostly the opponent's run defense (line yards allowed); run blocking: ATL line ranks 21 of 32 in line yards per run; TB run defense ranks 3 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 2.6 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -38207,7 +38200,7 @@
    "kind": "prop",
    "player": "Baker Mayfield",
    "team": "TB",
-   "proj": 191.7,
+   "proj": 192.2,
    "line": 210.5,
    "snap_note": null,
    "role_change": null,
@@ -38219,15 +38212,15 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4172,
-   "p": 0.4959,
+   "p_model": 0.4192,
+   "p": 0.496,
    "agree": false,
-   "why": "Typical game 191.7 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
+   "why": "Typical game 192.2 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "In a typical game he gets about 191.7 vs the line of 210.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 192.2 vs the line of 210.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -38873,6 +38866,41 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 192.2,
+   "line": 213.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Over 213.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4062,
+   "p": 0.4953,
+   "agree": false,
+   "why": "Typical game 192.2 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 192.2 vs the line of 213.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -38981,41 +39009,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 17.5 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 191.7,
-   "line": 213.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Over 213.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4042,
-   "p": 0.4952,
-   "agree": false,
-   "why": "Typical game 191.7 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 191.7 vs the line of 213.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -41170,7 +41163,7 @@
    "kind": "prop",
    "player": "Sean Tucker",
    "team": "TB",
-   "proj": 61.4,
+   "proj": 61.5,
    "line": 74.5,
    "snap_note": {
     "before": 0.12000000000000001,
@@ -41185,10 +41178,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.3741,
+   "p_model": 0.3748,
    "p": 0.4937,
    "agree": false,
-   "why": "Typical game 61.4 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
+   "why": "Typical game 61.5 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
    "verdict": "Avoid",
    "points": [
     {
@@ -41197,7 +41190,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 61.4 vs the line of 74.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 61.5 vs the line of 74.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "pro",
@@ -41507,6 +41500,41 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "proj": 192.2,
+   "line": 212.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Baker Mayfield Over 212.5 Pass yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.4105,
+   "p": 0.4935,
+   "agree": false,
+   "why": "Typical game 192.2 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 192.2 vs the line of 212.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -41538,41 +41566,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 2.4 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "proj": 191.7,
-   "line": 212.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Baker Mayfield Over 212.5 Pass yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4085,
-   "p": 0.4934,
-   "agree": false,
-   "why": "Typical game 191.7 (11 games, weighted avg 205.5; -7% from matchup and usage, mostly team pace)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 191.7 vs the line of 212.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -41682,6 +41675,48 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Sean Tucker",
+   "team": "TB",
+   "proj": 61.5,
+   "line": 75.5,
+   "snap_note": {
+    "before": 0.12000000000000001,
+    "now": 0.33999999999999997
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Sean Tucker Over 75.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.3656,
+   "p": 0.4933,
+   "agree": false,
+   "why": "Typical game 61.5 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Without Bucky Irving, he's averaged 21.0 carries and 93.0 rush yds vs 2.4 and 13.0 with him."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 61.5 vs the line of 75.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "pro",
+     "text": "His snap share is 34% the last 2 games vs 12% before."
+    }
+   ]
+  },
+  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -41755,48 +41790,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 36.1 vs the line of 37.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Sean Tucker",
-   "team": "TB",
-   "proj": 61.4,
-   "line": 75.5,
-   "snap_note": {
-    "before": 0.12000000000000001,
-    "now": 0.33999999999999997
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Sean Tucker Over 75.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3649,
-   "p": 0.4932,
-   "agree": false,
-   "why": "Typical game 61.4 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Without Bucky Irving, he's averaged 21.0 carries and 93.0 rush yds vs 2.4 and 13.0 with him."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 61.4 vs the line of 75.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "His snap share is 34% the last 2 games vs 12% before."
     }
    ]
   },
@@ -42999,7 +42992,7 @@
    "kind": "prop",
    "player": "Sean Tucker",
    "team": "TB",
-   "proj": 61.4,
+   "proj": 61.5,
    "line": 78.5,
    "snap_note": {
     "before": 0.12000000000000001,
@@ -43014,10 +43007,10 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.3377,
+   "p_model": 0.3383,
    "p": 0.4919,
    "agree": false,
-   "why": "Typical game 61.4 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
+   "why": "Typical game 61.5 (9 games, weighted avg 25.7; last 3 games 39.0 vs 21.9 season (hot streak, not weighted extra); snap share 34% last 2 games vs 12% season; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 93.0 vs 13.0 with him)",
    "verdict": "Avoid",
    "points": [
     {
@@ -43026,7 +43019,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 61.4 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 61.5 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "pro",
@@ -43073,32 +43066,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 7.6 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "WAS @ MIN",
-   "game_id": "401873147",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "WAS +7",
-   "odds": -105.0,
-   "eligible": true,
-   "p_market": 0.4892,
-   "p_model": 0.542,
-   "p": 0.4918,
-   "agree": true,
-   "why": "Model margin: MIN +5.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward MIN since it opened (MIN -2.5 to -7)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -43449,6 +43416,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ IND",
+   "game_id": "401873145",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "CIN -9.5",
+   "odds": -108.0,
+   "eligible": true,
+   "p_market": 0.4967,
+   "p_model": 0.3902,
+   "p": 0.4914,
+   "agree": false,
+   "why": "Model margin: IND -6.0",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: underdogs of this size cover 54%"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: underdogs of this size cover 54% since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CIN since it opened (IND +1.5 to +9.5)."
+    },
+    {
+     "dir": "con",
+     "text": "CIN Chase Brown is out (15% of targets). That hurts your side."
     }
    ]
   },
@@ -44254,6 +44254,45 @@
    ]
   },
   {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Josh Williams",
+   "team": "TB",
+   "proj": 4.2,
+   "line": 11.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Josh Williams Over 11.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.307,
+   "p": 0.4904,
+   "agree": false,
+   "why": "Typical game 4.2 (4 games, weighted avg 2.1; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Without Bucky Irving, he's averaged 2.0 carries and 7.0 rush yds vs 0.0 and 0.0 with him."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 4.2 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -44316,45 +44355,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 1.9 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Williams",
-   "team": "TB",
-   "proj": 4.2,
-   "line": 11.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Williams Over 11.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3069,
-   "p": 0.4903,
-   "agree": false,
-   "why": "Typical game 4.2 (4 games, weighted avg 2.1; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Without Bucky Irving, he's averaged 2.0 carries and 7.0 rush yds vs 0.0 and 0.0 with him."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 4.2 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -45580,39 +45580,6 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 41.5",
-   "odds": -116.0,
-   "eligible": true,
-   "p_market": 0.5142,
-   "p_model": 0.4627,
-   "p": 0.4884,
-   "agree": false,
-   "why": "Model total: 42.7",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 43.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
@@ -46698,10 +46665,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4937,
-   "p_model": 0.3317,
+   "p_model": 0.3318,
    "p": 0.4856,
    "agree": false,
-   "why": "Typical game 4.2 (4 games, weighted avg 2.1; run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
+   "why": "Typical game 4.2 (4 games, weighted avg 2.1; +3% from matchup and usage, mostly game script (favorites run more); run blocking: TB line ranks 14 of 32 in line yards per run; ATL run defense ranks 17 (1 = stingiest); Without Bucky Irving (1 games): 7.0 vs 0.0 with him)",
    "verdict": "Avoid",
    "points": [
     {
@@ -46820,6 +46787,36 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "game_id": "401873146",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "TB -3.5",
+   "odds": -101.0,
+   "eligible": true,
+   "p_market": 0.4814,
+   "p_model": 0.5621,
+   "p": 0.4854,
+   "agree": true,
+   "why": "Model margin: ATL -5.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "ATL Drake London is out (27% of targets). That helps your side."
+    },
+    {
+     "dir": "con",
+     "text": "TB Bucky Irving is out (58% of carries). That hurts your side."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3.5)."
     }
    ]
   },
@@ -47197,6 +47194,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 41.5",
+   "odds": -112.0,
+   "eligible": true,
+   "p_market": 0.5055,
+   "p_model": 0.4627,
+   "p": 0.4841,
+   "agree": false,
+   "why": "Model total: 42.7",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 43.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -47846,39 +47876,6 @@
    ]
   },
   {
-   "game": "WAS @ MIN",
-   "game_id": "401873147",
-   "day": "Saturday",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.4454,
-   "p": 0.4787,
-   "agree": false,
-   "why": "Model total: 39.7",
-   "history": {
-    "agree": true,
-    "text": "History agrees: overs 53% in spots like this"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: overs 53% in spots like this since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects 39.7 total points vs the line of 41.5, which goes against it."
-    }
-   ]
-  },
-  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -47956,36 +47953,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 48%."
-    }
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "game_id": "401873146",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "ATL +3",
-   "odds": -101.0,
-   "eligible": true,
-   "p_market": 0.4814,
-   "p_model": 0.4221,
-   "p": 0.4784,
-   "agree": false,
-   "why": "Model margin: ATL -5.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "ATL Drake London is out (27% of targets). That hurts your side."
-    },
-    {
-     "dir": "pro",
-     "text": "TB Bucky Irving is out (58% of carries). That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
     }
    ]
   },
@@ -48271,6 +48238,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "WAS @ MIN",
+   "game_id": "401873147",
+   "day": "Saturday",
+   "kind": "total",
+   "label": "Over 41.5",
+   "odds": -111.0,
+   "eligible": true,
+   "p_market": 0.5033,
+   "p_model": 0.4454,
+   "p": 0.4743,
+   "agree": false,
+   "why": "Model total: 39.7",
+   "history": {
+    "agree": true,
+    "text": "History agrees: overs 53% in spots like this"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: overs 53% in spots like this since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 46.5 to 41.5 since it opened: bettors are leaning under."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects 39.7 total points vs the line of 41.5, which goes against it."
     }
    ]
   },
@@ -52230,32 +52230,6 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "CLE ML",
-   "odds": 132.0,
-   "eligible": true,
-   "p_market": 0.4137,
-   "p_model": 0.4872,
-   "p": 0.4174,
-   "agree": false,
-   "why": "Model win chance: CLE 49%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 41% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
-    }
-   ]
-  },
-  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -52618,6 +52592,32 @@
     {
      "dir": "con",
      "text": "My model projects PIT losing by 6.5. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "CLE ML",
+   "odds": 135.0,
+   "eligible": true,
+   "p_market": 0.4088,
+   "p_model": 0.4872,
+   "p": 0.4127,
+   "agree": false,
+   "why": "Model win chance: CLE 49%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 41% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     }
    ]
   },
@@ -53362,11 +53362,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ATL ML",
-   "odds": 146.0,
+   "odds": 145.0,
    "eligible": true,
-   "p_market": 0.3908,
+   "p_market": 0.3923,
    "p_model": 0.3306,
-   "p": 0.3878,
+   "p": 0.3892,
    "agree": false,
    "why": "Model win chance: ATL 33%",
    "history": null,
@@ -54090,11 +54090,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "WAS ML",
-   "odds": 263.0,
+   "odds": 262.0,
    "eligible": true,
-   "p_market": 0.2647,
+   "p_market": 0.2655,
    "p_model": 0.3233,
-   "p": 0.2676,
+   "p": 0.2684,
    "agree": false,
    "why": "Model win chance: WAS 32%",
    "history": null,
@@ -54102,7 +54102,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 26% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 27% of the time."
     },
     {
      "dir": "con",
@@ -54120,11 +54120,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "IND ML",
-   "odds": 364.0,
+   "odds": 368.0,
    "eligible": true,
-   "p_market": 0.2072,
+   "p_market": 0.2054,
    "p_model": 0.3132,
-   "p": 0.2125,
+   "p": 0.2108,
    "agree": false,
    "why": "Model win chance: IND 31%",
    "history": null,
