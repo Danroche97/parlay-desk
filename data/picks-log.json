@@ -225,7 +225,7 @@
    "weekday": "Saturday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T19:24+00:00",
+   "as_of": "2026-12-26T20:40+00:00",
    "first_kickoff": "2026-12-26T21:30:00+00:00",
    "games": 2,
    "top": {
@@ -240,8 +240,8 @@
      "401873145|Anthony Gould Under 2.5 Receptions",
      "401873147|Ben Yurosek Over 0.5 Rec yds",
      "401873147|Jordan Mason Under 47.5 Rush yds",
-     "401873145|Jonathan Taylor Under 3.5 Receptions",
-     "401873145|Under 53.5"
+     "401873145|Under 53.5",
+     "401873145|Jonathan Taylor Under 3.5 Receptions"
     ],
     "vegas": [
      "401873147|Antonio Williams Over 3.5 Receptions",
@@ -266,7 +266,7 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T19:24+00:00",
+   "as_of": "2026-12-26T20:40+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
@@ -322,7 +322,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T19:24+00:00",
+   "as_of": "2026-12-26T20:40+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1526,10 +1526,10 @@
    "game": "CIN @ IND",
    "kind": "total",
    "label": "Under 53.5",
-   "odds": -108.0,
-   "p": 0.6044,
-   "p_model": 0.7121,
-   "p_market": 0.4967,
+   "odds": -104.0,
+   "p": 0.6049,
+   "p_model": 0.7219,
+   "p_market": 0.488,
    "verdict": "Good bet",
    "player": null,
    "team": null,
