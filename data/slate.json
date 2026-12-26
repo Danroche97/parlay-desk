@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-26T03:08+00:00",
+ "built": "2026-12-26T10:15+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
@@ -28,375 +28,8 @@
    "luck": 0.0
   }
  },
- "props": "cached, 0 prop bets, fetched 128h ago",
+ "props": "cached, 0 prop bets, fetched 135h ago",
  "games": [
-  {
-   "id": "401873143",
-   "name": "LA @ SEA",
-   "home": "SEA",
-   "away": "LA",
-   "home_name": "Seattle Seahawks",
-   "away_name": "Los Angeles Rams",
-   "home_record": "9-5",
-   "away_record": "8-6",
-   "kickoff": "2026-12-26T01:15:00+00:00",
-   "kickoff_et": "Fri Dec 25, 8:15 PM ET",
-   "day": "Friday",
-   "venue": "Lumen Field",
-   "roof": "outdoor",
-   "weather": {
-    "temp": 42.0,
-    "wind": 4.0,
-    "gusts": 14.8,
-    "precip_prob": 5,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0,
-     1,
-     3
-    ]
-   },
-   "lines": {
-    "book": null,
-    "home_spread": null,
-    "home_spread_odds": null,
-    "away_spread": null,
-    "away_spread_odds": null,
-    "total": null,
-    "over_odds": null,
-    "under_odds": null,
-    "home_ml": null,
-    "away_ml": null,
-    "open": {
-     "home_spread": null,
-     "total": null
-    }
-   },
-   "projection": {
-    "home_pts": 22.3,
-    "away_pts": 19.9,
-    "total": 42.2,
-    "margin": 2.4
-   },
-   "qbs": {
-    "SEA": {
-     "id": "00-0034869",
-     "usual": "00-0034869",
-     "name": "S.Darnold",
-     "usual_name": "S.Darnold"
-    },
-    "LA": {
-     "id": "00-0026498",
-     "usual": "00-0026498",
-     "name": "M.Stafford",
-     "usual_name": "M.Stafford"
-    }
-   },
-   "total_verdict": null,
-   "total_why": [
-    {
-     "text": "Team ratings: LA 19.9, SEA 22.3",
-     "pts": 42.2
-    }
-   ],
-   "injuries": {
-    "home": [
-     {
-      "name": "Irv Charles",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Ribs",
-      "role": ""
-     },
-     {
-      "name": "Nick Mullens",
-      "pos": "QB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Chase Lundt",
-      "pos": "OT",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Bobby Hart",
-      "pos": "OT",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Josh Jobe",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Knee - MCL",
-      "role": ""
-     }
-    ],
-    "away": [
-     {
-      "name": "Emmanuel Forbes Jr.",
-      "pos": "CB",
-      "status": "Questionable",
-      "detail": "Elbow",
-      "role": ""
-     },
-     {
-      "name": "Ty Simpson",
-      "pos": "QB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Brennan Presley",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Maximus Pulley",
-      "pos": "S",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Omar Speights",
-      "pos": "LB",
-      "status": "Out",
-      "detail": "Knee - MCL",
-      "role": ""
-     }
-    ]
-   },
-   "next_man_up": [],
-   "notes": {
-    "away_off": [
-     {
-      "tone": "neutral",
-      "text": "SEA blitzes on 25% of dropbacks (28th most), a steady habit week to week. M.Stafford: +0.02 EPA per dropback when blitzed, +0.08 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
-     },
-     {
-      "tone": "bad",
-      "text": "SEA pressures the QB on 29% of dropbacks (2nd most)."
-     },
-     {
-      "tone": "neutral",
-      "text": "Coverage, 2025 season: SEA played man on 28% of dropbacks (19th most; league 31%), most often Cover 2 (31%). 2026 coverage data isn't public, and a new coordinator can change this."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Konata Mumpfield (WR) has played 91% of snaps over the last 2 games, up from 57% before that."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Blake Corum (RB) has played 57% of snaps over the last 2 games, up from 41% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "M.Stafford leans on tight ends (31% of targets vs 24% league-wide). Top targets: P.Nacua (WR) 20%, K.Williams (RB) 13%, T.Higbee (TE) 13%, D.Adams (WR) 11%."
-     },
-     {
-      "tone": "bad",
-      "text": "SEA shuts down WRs (107 yds/game allowed, 1st fewest)"
-     },
-     {
-      "tone": "bad",
-      "text": "SEA shuts down RBs (92 yds/game allowed, 1st fewest)"
-     },
-     {
-      "tone": "neutral",
-      "text": "LA pass offense 13th vs SEA pass defense 3rd; LA run game 1st vs SEA run defense 2nd (by EPA, adjusted for opponents)."
-     },
-     {
-      "tone": "bad",
-      "text": "SEA gets home: sacks on 8% of dropbacks (3rd)."
-     }
-    ],
-    "home_off": [
-     {
-      "tone": "neutral",
-      "text": "LA blitzes on 29% of dropbacks (19th most), a steady habit week to week. S.Darnold: +0.13 EPA per dropback when blitzed, -0.01 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
-     },
-     {
-      "tone": "good",
-      "text": "LA rarely gets pressure (19% of dropbacks, 2nd least)."
-     },
-     {
-      "tone": "neutral",
-      "text": "Coverage, 2025 season: LA played man on 26% of dropbacks (23rd most; league 31%), most often Cover 3 (28%). 2026 coverage data isn't public, and a new coordinator can change this."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Eric Saubert (TE) has played 49% of snaps over the last 2 games, up from 28% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "Role change: Cooper Kupp (WR) has played 50% of snaps over the last 2 games, down from 68% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "Role change: Tory Horton (WR) has played 25% of snaps over the last 2 games, down from 43% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "S.Darnold spreads it around normally. Top targets: J.Smith-Njigba (WR) 34%, A.Barner (TE) 15%, C.Kupp (WR) 14%, R.Shaheed (WR) 10%."
-     },
-     {
-      "tone": "bad",
-      "text": "LA shuts down WRs (124 yds/game allowed, 4th fewest)"
-     },
-     {
-      "tone": "bad",
-      "text": "LA shuts down TEs (41 yds/game allowed, 3rd fewest)"
-     },
-     {
-      "tone": "neutral",
-      "text": "SEA pass offense 6th vs LA pass defense 5th; SEA run game 21st vs LA run defense 5th (by EPA, adjusted for opponents)."
-     }
-    ]
-   },
-   "history": [
-    {
-     "key": "division",
-     "stat": "over",
-     "lean": null,
-     "rate": 0.478,
-     "n": 1520,
-     "text": "Division game: overs have hit 48% since 2010 (1520 games)."
-    }
-   ],
-   "division": true,
-   "luck": {
-    "SEA": {
-     "fum": -0.8,
-     "int": 0.1,
-     "fg": 0.4,
-     "total": -0.3,
-     "rank": 20
-    },
-    "LA": {
-     "fum": -0.8,
-     "int": -1.3,
-     "fg": -0.5,
-     "total": -2.6,
-     "rank": 32
-    }
-   },
-   "records": {
-    "SEA": {
-     "ats": [
-      6,
-      6,
-      2
-     ],
-     "fav": [
-      6,
-      6,
-      2
-     ],
-     "dog": [
-      0,
-      0,
-      0
-     ],
-     "home": [
-      4,
-      2,
-      2
-     ],
-     "away": [
-      2,
-      4,
-      0
-     ],
-     "ou": [
-      6,
-      8,
-      0
-     ],
-     "avg_cover": 2.2,
-     "avg_vs_total": -1.8,
-     "games": 14,
-     "cover_by": {
-      "lost by 10+": 2,
-      "lost by 3-10": 4,
-      "lost by <3": 2,
-      "won by <3": 1,
-      "won by 3-10": 1,
-      "won by 10+": 4
-     }
-    },
-    "LA": {
-     "ats": [
-      8,
-      6,
-      0
-     ],
-     "fav": [
-      8,
-      4,
-      0
-     ],
-     "dog": [
-      0,
-      2,
-      0
-     ],
-     "home": [
-      4,
-      4,
-      0
-     ],
-     "away": [
-      4,
-      2,
-      0
-     ],
-     "ou": [
-      6,
-      8,
-      0
-     ],
-     "avg_cover": 0.2,
-     "avg_vs_total": -4.5,
-     "games": 14,
-     "cover_by": {
-      "lost by 10+": 3,
-      "lost by 3-10": 2,
-      "lost by <3": 1,
-      "won by <3": 3,
-      "won by 3-10": 1,
-      "won by 10+": 4
-     }
-    }
-   },
-   "ranks": {
-    "SEA": {
-     "off": 12,
-     "def": 3,
-     "pass_off": 6,
-     "pass_def": 3,
-     "rush_off": 21,
-     "rush_def": 2
-    },
-    "LA": {
-     "off": 10,
-     "def": 4,
-     "pass_off": 13,
-     "pass_def": 5,
-     "rush_off": 1,
-     "rush_def": 5
-    }
-   }
-  },
   {
    "id": "401873145",
    "name": "CIN @ IND",
@@ -412,29 +45,27 @@
    "venue": "Lucas Oil Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 39.8,
-    "wind": 5.5,
-    "gusts": 18.6,
+    "temp": 40.8,
+    "wind": 5.7,
+    "gusts": 19.2,
     "precip_prob": 1,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
-     2,
      3
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 8.5,
-    "home_spread_odds": -110.0,
+    "home_spread_odds": -106.0,
     "away_spread": -8.5,
-    "away_spread_odds": -109.0,
+    "away_spread_odds": -113.0,
     "total": 53.5,
-    "over_odds": -108.0,
-    "under_odds": -111.0,
-    "home_ml": 335.0,
-    "away_ml": -427.0,
+    "over_odds": -115.0,
+    "under_odds": -104.0,
+    "home_ml": 340.0,
+    "away_ml": -434.0,
     "open": {
      "home_spread": 1.5,
      "total": 52.5
@@ -464,7 +95,7 @@
     "side": "Under",
     "diff": -7.3,
     "strength": "Strong lean",
-    "p": 0.608
+    "p": 0.6
    },
    "total_why": [
     {
@@ -769,22 +400,21 @@
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
-     2,
+     1,
      3
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -7.0,
-    "home_spread_odds": -112.0,
+    "home_spread_odds": -114.0,
     "away_spread": 7.0,
-    "away_spread_odds": -107.0,
+    "away_spread_odds": -105.0,
     "total": 42.5,
     "over_odds": -117.0,
     "under_odds": -103.0,
-    "home_ml": -331.0,
-    "away_ml": 267.0,
+    "home_ml": -349.0,
+    "away_ml": 280.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
@@ -1109,19 +739,19 @@
    "venue": "Mercedes-Benz Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 42.8,
-    "wind": 3.1,
-    "gusts": 10.7,
-    "precip_prob": 95,
-    "precip_in": 0.02,
+    "temp": 43.1,
+    "wind": 6.0,
+    "gusts": 16.8,
+    "precip_prob": 54,
+    "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     3,
-     51
+     1,
+     3
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 3.0,
     "home_spread_odds": -102.0,
     "away_spread": -3.0,
@@ -1631,20 +1261,21 @@
    "venue": "Hard Rock Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 75.6,
+    "temp": 74.9,
     "wind": 3.4,
-    "gusts": 4.9,
-    "precip_prob": 25,
-    "precip_in": 0.0,
+    "gusts": 9.4,
+    "precip_prob": 14,
+    "precip_in": 0.11,
     "snow_in": 0.0,
     "codes": [
-     1,
-     2,
-     3
+     3,
+     51,
+     55,
+     80
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 4.5,
     "home_spread_odds": -114.0,
     "away_spread": -4.5,
@@ -1653,7 +1284,7 @@
     "over_odds": -105.0,
     "under_odds": -114.0,
     "home_ml": 178.0,
-    "away_ml": -213.0,
+    "away_ml": -214.0,
     "open": {
      "home_spread": 7.0,
      "total": 44.5
@@ -1710,13 +1341,6 @@
    "injuries": {
     "home": [
      {
-      "name": "Jalen Reagor",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Groin",
-      "role": ""
-     },
-     {
       "name": "Jonah Savaiinaea",
       "pos": "G",
       "status": "Out",
@@ -1731,6 +1355,13 @@
       "role": ""
      },
      {
+      "name": "Jalen Reagor",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Groin",
+      "role": ""
+     },
+     {
       "name": "JuJu Brents",
       "pos": "CB",
       "status": "Questionable",
@@ -1739,6 +1370,13 @@
      }
     ],
     "away": [
+     {
+      "name": "Isaiah World",
+      "pos": "OT",
+      "status": "Out",
+      "detail": "Knee - ACL",
+      "role": ""
+     },
      {
       "name": "Daiyan Henley",
       "pos": "LB",
@@ -1766,13 +1404,6 @@
       "status": "Out",
       "detail": "Back",
       "role": "13% of targets"
-     },
-     {
-      "name": "Isaiah World",
-      "pos": "OT",
-      "status": "Out",
-      "detail": "Knee - ACL",
-      "role": ""
      }
     ]
    },
@@ -2138,29 +1769,27 @@
    "venue": "Caesars Superdome",
    "roof": "dome",
    "weather": {
-    "temp": 55.3,
-    "wind": 12.9,
-    "gusts": 25.7,
-    "precip_prob": 8,
+    "temp": 55.2,
+    "wind": 13.2,
+    "gusts": 26.2,
+    "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
-     2,
-     3
+     0
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -6.5,
     "home_spread_odds": -107.0,
     "away_spread": 6.5,
     "away_spread_odds": -112.0,
-    "total": 44.5,
-    "over_odds": -110.0,
-    "under_odds": -110.0,
-    "home_ml": -271.0,
-    "away_ml": 223.0,
+    "total": 45.5,
+    "over_odds": -104.0,
+    "under_odds": -115.0,
+    "home_ml": -274.0,
+    "away_ml": 225.0,
     "open": {
      "home_spread": -5.5,
      "total": 44.5
@@ -2188,14 +1817,18 @@
    },
    "total_verdict": {
     "side": "Under",
-    "diff": -0.0,
+    "diff": -1.0,
     "strength": "No real edge",
-    "p": 0.5
+    "p": 0.522
    },
    "total_why": [
     {
      "text": "Team ratings: ARI 17.1, NO 27.4",
      "pts": 44.5
+    },
+    {
+     "text": "The total opened at 44.5 and has moved up to 45.5: the betting market leans over (news, weather or sharp money)",
+     "pts": 0
     },
     {
      "text": "Pace: these teams run 67 plays a game vs 64 league-wide (already in the ratings)",
@@ -2205,17 +1838,17 @@
    "injuries": {
     "home": [
      {
-      "name": "Martin Emerson Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Shin",
-      "role": ""
-     },
-     {
       "name": "Anfernee Jennings",
       "pos": "LB",
       "status": "Out",
       "detail": "Hamstring",
+      "role": ""
+     },
+     {
+      "name": "Martin Emerson Jr.",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Shin",
       "role": ""
      },
      {
@@ -2462,9 +2095,9 @@
    "roof": "outdoor",
    "weather": {
     "temp": 46.8,
-    "wind": 3.8,
-    "gusts": 12.5,
-    "precip_prob": 9,
+    "wind": 3.5,
+    "gusts": 11.0,
+    "precip_prob": 4,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2472,7 +2105,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
     "home_spread_odds": -105.0,
     "away_spread": 3.0,
@@ -2480,8 +2113,8 @@
     "total": 41.5,
     "over_odds": -103.0,
     "under_odds": -117.0,
-    "home_ml": -150.0,
-    "away_ml": 127.0,
+    "home_ml": -152.0,
+    "away_ml": 128.0,
     "open": {
      "home_spread": 6.5,
      "total": 41.5
@@ -2519,12 +2152,12 @@
      "pts": 46.0
     },
     {
-     "text": "Tommy DeVito (QB, Starting QB, worth 4.4 pts over a backup) is Questionable",
-     "pts": -1.1
-    },
-    {
      "text": "Rhamondre Stevenson (RB, 13% of targets) is Questionable",
      "pts": -0.1
+    },
+    {
+     "text": "Tommy DeVito (QB, Starting QB, worth 4.4 pts over a backup) is Questionable",
+     "pts": -1.1
     },
     {
      "text": "The spread has moved toward NYJ since it opened (NYJ +6.5 to -3)",
@@ -2533,6 +2166,13 @@
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Tyler Baron",
+      "pos": "DE",
+      "status": "Out",
+      "detail": "Knee",
+      "role": ""
+     },
      {
       "name": "David Bailey",
       "pos": "LB",
@@ -2553,13 +2193,6 @@
       "status": "Questionable",
       "detail": "Knee",
       "role": ""
-     },
-     {
-      "name": "Tyler Baron",
-      "pos": "DE",
-      "status": "Out",
-      "detail": "Knee",
-      "role": ""
      }
     ],
     "away": [
@@ -2569,13 +2202,6 @@
       "status": "Out",
       "detail": "Wrist",
       "role": ""
-     },
-     {
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "status": "Questionable",
-      "detail": "Chest",
-      "role": "Starting QB, worth 4.4 pts over a backup"
      },
      {
       "name": "Rhamondre Stevenson",
@@ -2590,6 +2216,13 @@
       "status": "Out",
       "detail": "Lower Leg",
       "role": ""
+     },
+     {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "detail": "Chest",
+      "role": "Starting QB, worth 4.4 pts over a backup"
      }
     ]
    },
@@ -2817,10 +2450,10 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 47.1,
-    "wind": 5.6,
+    "temp": 48.5,
+    "wind": 6.6,
     "gusts": 16.6,
-    "precip_prob": 9,
+    "precip_prob": 19,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2828,7 +2461,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 2.5,
     "home_spread_odds": -101.0,
     "away_spread": -2.5,
@@ -2898,6 +2531,20 @@
    "injuries": {
     "home": [
      {
+      "name": "Sean Murphy-Bunting",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Quadriceps",
+      "role": ""
+     },
+     {
+      "name": "Donte Kent",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Knee - ACL",
+      "role": ""
+     },
+     {
       "name": "Pat Freiermuth",
       "pos": "TE",
       "status": "Questionable",
@@ -2909,20 +2556,6 @@
       "pos": "PK",
       "status": "Questionable",
       "detail": "Back",
-      "role": ""
-     },
-     {
-      "name": "Sean Murphy-Bunting",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Quadriceps",
-      "role": ""
-     },
-     {
-      "name": "Nick Herbig",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Ribs",
       "role": ""
      }
     ],
@@ -3165,28 +2798,27 @@
    "venue": "M&T Bank Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 44.5,
-    "wind": 4.3,
-    "gusts": 12.1,
-    "precip_prob": 23,
-    "precip_in": 0.04,
+    "temp": 45.3,
+    "wind": 4.6,
+    "gusts": 11.0,
+    "precip_prob": 17,
+    "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     3,
-     55
+     3
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
-    "home_spread_odds": -115.0,
+    "home_spread_odds": -113.0,
     "away_spread": 3.0,
-    "away_spread_odds": -104.0,
+    "away_spread_odds": -107.0,
     "total": 41.5,
     "over_odds": -103.0,
     "under_odds": -116.0,
-    "home_ml": -162.0,
-    "away_ml": 136.0,
+    "home_ml": -157.0,
+    "away_ml": 133.0,
     "open": {
      "home_spread": -9.5,
      "total": 43.5
@@ -3525,8 +3157,8 @@
    "venue": "Allegiant Stadium",
    "roof": "dome",
    "weather": {
-    "temp": 58.8,
-    "wind": 2.8,
+    "temp": 59.2,
+    "wind": 2.1,
     "gusts": 7.8,
     "precip_prob": 0,
     "precip_in": 0.0,
@@ -3536,7 +3168,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -3.0,
     "home_spread_odds": -105.0,
     "away_spread": 3.0,
@@ -3545,7 +3177,7 @@
     "over_odds": -118.0,
     "under_odds": -102.0,
     "home_ml": -157.0,
-    "away_ml": 133.0,
+    "away_ml": 132.0,
     "open": {
      "home_spread": -1.5,
      "total": 43.5
@@ -3602,6 +3234,13 @@
    "injuries": {
     "home": [
      {
+      "name": "Jeremy Chinn",
+      "pos": "S",
+      "status": "Out",
+      "detail": "Back",
+      "role": ""
+     },
+     {
       "name": "Maxx Crosby",
       "pos": "DE",
       "status": "Questionable",
@@ -3614,28 +3253,21 @@
       "status": "Out",
       "detail": "Knee",
       "role": "15% of targets"
-     },
-     {
-      "name": "Jeremy Chinn",
-      "pos": "S",
-      "status": "Out",
-      "detail": "Back",
-      "role": ""
      }
     ],
     "away": [
-     {
-      "name": "John Franklin-Myers",
-      "pos": "DE",
-      "status": "Out",
-      "detail": "Concussion",
-      "role": ""
-     },
      {
       "name": "Truman Jones",
       "pos": "DE",
       "status": "Out",
       "detail": "Hamstring",
+      "role": ""
+     },
+     {
+      "name": "John Franklin-Myers",
+      "pos": "DE",
+      "status": "Out",
+      "detail": "Concussion",
       "role": ""
      },
      {
@@ -4005,20 +3637,20 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 44.2,
-    "wind": 4.0,
-    "gusts": 7.0,
+    "temp": 44.6,
+    "wind": 2.3,
+    "gusts": 4.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     2,
+     1,
      3
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 2.5,
     "home_spread_odds": -103.0,
     "away_spread": -2.5,
@@ -4026,8 +3658,8 @@
     "total": 46.5,
     "over_odds": -119.0,
     "under_odds": -101.0,
-    "home_ml": 129.0,
-    "away_ml": -153.0,
+    "home_ml": 132.0,
+    "away_ml": -157.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
@@ -4076,17 +3708,17 @@
    "injuries": {
     "home": [
      {
-      "name": "Felix Anudike-Uzomah",
-      "pos": "DE",
-      "status": "Out",
-      "detail": "Elbow",
-      "role": ""
-     },
-     {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
       "status": "Out",
       "detail": "Knee",
+      "role": ""
+     },
+     {
+      "name": "Felix Anudike-Uzomah",
+      "pos": "DE",
+      "status": "Out",
+      "detail": "Elbow",
       "role": ""
      },
      {
@@ -4106,6 +3738,13 @@
     ],
     "away": [
      {
+      "name": "Dominick Puni",
+      "pos": "G",
+      "status": "Out",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
       "name": "Deommodore Lenoir",
       "pos": "CB",
       "status": "Out",
@@ -4117,13 +3756,6 @@
       "pos": "LB",
       "status": "Questionable",
       "detail": "Neck",
-      "role": ""
-     },
-     {
-      "name": "Dominick Puni",
-      "pos": "G",
-      "status": "Out",
-      "detail": "Knee",
       "role": ""
      },
      {
@@ -4500,9 +4132,9 @@
    "venue": "AT&T Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 51.4,
-    "wind": 4.7,
-    "gusts": 10.1,
+    "temp": 45.6,
+    "wind": 4.1,
+    "gusts": 6.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -4511,7 +4143,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 3.5,
     "home_spread_odds": -105.0,
     "away_spread": -3.5,
@@ -4519,8 +4151,8 @@
     "total": 55.5,
     "over_odds": -102.0,
     "under_odds": -118.0,
-    "home_ml": 172.0,
-    "away_ml": -206.0,
+    "home_ml": 177.0,
+    "away_ml": -212.0,
     "open": {
      "home_spread": -2.5,
      "total": 51.5
@@ -4834,9 +4466,9 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 35.2,
-    "wind": 7.7,
-    "gusts": 21.7,
+    "temp": 36.5,
+    "wind": 8.1,
+    "gusts": 22.6,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -4845,7 +4477,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -6.0,
     "home_spread_odds": -110.0,
     "away_spread": 6.0,
@@ -4853,8 +4485,8 @@
     "total": 50.5,
     "over_odds": -104.0,
     "under_odds": -116.0,
-    "home_ml": -274.0,
-    "away_ml": 225.0,
+    "home_ml": -272.0,
+    "away_ml": 223.0,
     "open": {
      "home_spread": -5.5,
      "total": 48.5
@@ -5171,11 +4803,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "CIN ML",
-   "odds": -427.0,
+   "odds": -434.0,
    "eligible": false,
-   "p_market": 0.779,
+   "p_market": 0.7815,
    "p_model": 0.6974,
-   "p": 0.7749,
+   "p": 0.7773,
    "agree": true,
    "why": "Model win chance: CIN 70%",
    "history": null,
@@ -5201,11 +4833,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "MIN ML",
-   "odds": -331.0,
+   "odds": -349.0,
    "eligible": false,
-   "p_market": 0.7381,
+   "p_market": 0.7471,
    "p_model": 0.6767,
-   "p": 0.735,
+   "p": 0.7436,
    "agree": true,
    "why": "Model win chance: MIN 68%",
    "history": null,
@@ -5213,7 +4845,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 74% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 75% of the time."
     },
     {
      "dir": "pro",
@@ -5231,11 +4863,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NO ML",
-   "odds": -271.0,
+   "odds": -274.0,
    "eligible": false,
-   "p_market": 0.7023,
+   "p_market": 0.7042,
    "p_model": 0.7972,
-   "p": 0.7071,
+   "p": 0.7089,
    "agree": true,
    "why": "Model win chance: NO 80%",
    "history": null,
@@ -5261,11 +4893,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "DET ML",
-   "odds": -274.0,
+   "odds": -272.0,
    "eligible": false,
-   "p_market": 0.7042,
+   "p_market": 0.7025,
    "p_model": 0.6236,
-   "p": 0.7002,
+   "p": 0.6986,
    "agree": true,
    "why": "Model win chance: DET 62%",
    "history": null,
@@ -5286,46 +4918,16 @@
    ]
   },
   {
-   "game": "LAC @ MIA",
-   "game_id": "401873150",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "LAC ML",
-   "odds": -213.0,
-   "eligible": false,
-   "p_market": 0.6542,
-   "p_model": 0.5634,
-   "p": 0.6497,
-   "agree": true,
-   "why": "Model win chance: LAC 56%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 65% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward MIA since it opened (MIA +7 to +4.5)."
-    },
-    {
-     "dir": "con",
-     "text": "LAC Tre' Harris is out (13% of targets). That hurts your side."
-    }
-   ]
-  },
-  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
    "kind": "moneyline",
    "label": "JAX ML",
-   "odds": -206.0,
+   "odds": -212.0,
    "eligible": false,
-   "p_market": 0.6468,
+   "p_market": 0.653,
    "p_model": 0.6941,
-   "p": 0.6491,
+   "p": 0.6551,
    "agree": true,
    "why": "Model win chance: JAX 69%",
    "history": null,
@@ -5342,6 +4944,36 @@
     {
      "dir": "pro",
      "text": "My model projects JAX by 6.3. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
+   "game": "LAC @ MIA",
+   "game_id": "401873150",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "LAC ML",
+   "odds": -214.0,
+   "eligible": false,
+   "p_market": 0.6545,
+   "p_model": 0.5634,
+   "p": 0.65,
+   "agree": true,
+   "why": "Model win chance: LAC 56%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 65% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward MIA since it opened (MIA +7 to +4.5)."
+    },
+    {
+     "dir": "con",
+     "text": "LAC Tre' Harris is out (13% of targets). That hurts your side."
     }
    ]
   },
@@ -5381,11 +5013,11 @@
    "day": "Saturday",
    "kind": "total",
    "label": "Under 53.5",
-   "odds": -111.0,
+   "odds": -104.0,
    "eligible": true,
-   "p_market": 0.5033,
+   "p_market": 0.488,
    "p_model": 0.7121,
-   "p": 0.6077,
+   "p": 0.6001,
    "agree": true,
    "why": "Model total: 46.2",
    "history": null,
@@ -5397,11 +5029,41 @@
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "It's close to a coin flip: the odds imply about 49%."
     },
     {
      "dir": "pro",
      "text": "CIN Chase Brown is questionable (15% of targets), which could cost CIN points."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "SF ML",
+   "odds": -157.0,
+   "eligible": false,
+   "p_market": 0.5863,
+   "p_model": 0.6012,
+   "p": 0.5871,
+   "agree": true,
+   "why": "Model win chance: SF 60%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 59% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
+    },
+    {
+     "dir": "con",
+     "text": "SF Mike Evans is out (17% of targets). That hurts your side."
     }
    ]
   },
@@ -5411,11 +5073,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "BAL ML",
-   "odds": -162.0,
+   "odds": -157.0,
    "eligible": false,
-   "p_market": 0.5934,
+   "p_market": 0.5874,
    "p_model": 0.5128,
-   "p": 0.5893,
+   "p": 0.5836,
    "agree": true,
    "why": "Model win chance: BAL 51%",
    "history": null,
@@ -5439,9 +5101,9 @@
    "label": "LV ML",
    "odds": -157.0,
    "eligible": false,
-   "p_market": 0.5874,
+   "p_market": 0.5863,
    "p_model": 0.5177,
-   "p": 0.5839,
+   "p": 0.5829,
    "agree": true,
    "why": "Model win chance: LV 52%",
    "history": null,
@@ -5458,36 +5120,6 @@
     {
      "dir": "con",
      "text": "LV Michael Mayer is out (15% of targets). That hurts your side."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "SF ML",
-   "odds": -153.0,
-   "eligible": false,
-   "p_market": 0.5807,
-   "p_model": 0.6012,
-   "p": 0.5817,
-   "agree": true,
-   "why": "Model win chance: SF 60%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 58% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
-    },
-    {
-     "dir": "con",
-     "text": "SF Mike Evans is out (17% of targets). That hurts your side."
     }
    ]
   },
@@ -5527,11 +5159,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NYJ ML",
-   "odds": -150.0,
-   "eligible": true,
-   "p_market": 0.5766,
+   "odds": -152.0,
+   "eligible": false,
+   "p_market": 0.579,
    "p_model": 0.4071,
-   "p": 0.5682,
+   "p": 0.5704,
    "agree": false,
    "why": "Model win chance: NYJ 41%",
    "history": null,
@@ -5828,6 +5460,32 @@
    ]
   },
   {
+   "game": "ARI @ NO",
+   "game_id": "401873148",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 45.5",
+   "odds": -115.0,
+   "eligible": true,
+   "p_market": 0.512,
+   "p_model": 0.5316,
+   "p": 0.5218,
+   "agree": true,
+   "why": "Model total: 44.5",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "ARI QB Kedon Slovis is out, which could cost ARI points."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "TB @ ATL",
    "game_id": "401873146",
    "day": "Sunday",
@@ -6070,75 +5728,16 @@
    ]
   },
   {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "BAL -3",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.4169,
-   "p": 0.5072,
-   "agree": false,
-   "why": "Model margin: BAL +0.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "CIN @ IND",
-   "game_id": "401873145",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "IND +8.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.5667,
-   "p": 0.5044,
-   "agree": true,
-   "why": "Model margin: IND -6.4",
-   "history": {
-    "agree": true,
-    "text": "History agrees: underdogs of this size cover 54%"
-   },
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "History backs it: underdogs of this size cover 54% since 2010."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward CIN since it opened (IND +1.5 to +8.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "CIN Chase Brown is questionable (15% of targets). That helps your side."
-    }
-   ]
-  },
-  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
    "kind": "spread",
    "label": "MIN -7",
-   "odds": -112.0,
+   "odds": -114.0,
    "eligible": true,
-   "p_market": 0.5055,
+   "p_market": 0.5098,
    "p_model": 0.458,
-   "p": 0.5031,
+   "p": 0.5072,
    "agree": false,
    "why": "Model margin: MIN +5.7",
    "history": null,
@@ -6151,6 +5750,39 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "CIN @ IND",
+   "game_id": "401873145",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "CIN -8.5",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5076,
+   "p_model": 0.4333,
+   "p": 0.5039,
+   "agree": false,
+   "why": "Model margin: IND -6.4",
+   "history": {
+    "agree": false,
+    "text": "History disagrees: underdogs of this size cover 54%"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "History is against it: underdogs of this size cover 54% since 2010."
+    },
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CIN since it opened (IND +1.5 to +8.5)."
+    },
+    {
+     "dir": "con",
+     "text": "CIN Chase Brown is questionable (15% of targets). That hurts your side."
     }
    ]
   },
@@ -6177,6 +5809,32 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "BAL -3",
+   "odds": -113.0,
+   "eligible": true,
+   "p_market": 0.5065,
+   "p_model": 0.4169,
+   "p": 0.502,
+   "agree": false,
+   "why": "Model margin: BAL +0.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -6214,58 +5872,6 @@
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
-   "kind": "total",
-   "label": "Under 44.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.501,
-   "p": 0.5005,
-   "agree": true,
-   "why": "Model total: 44.5",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "ARI QB Kedon Slovis is out, which could cost ARI points."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "ARI @ NO",
-   "game_id": "401873148",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 44.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.499,
-   "p": 0.4995,
-   "agree": false,
-   "why": "Model total: 44.5",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "ARI QB Kedon Slovis is out, which could cost ARI points."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "ARI @ NO",
-   "game_id": "401873148",
-   "day": "Sunday",
    "kind": "spread",
    "label": "ARI +6.5",
    "odds": -112.0,
@@ -6289,6 +5895,32 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "game_id": "401873149",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "CLE +3",
+   "odds": -107.0,
+   "eligible": true,
+   "p_market": 0.4935,
+   "p_model": 0.5831,
+   "p": 0.498,
+   "agree": true,
+   "why": "Model margin: BAL +0.4",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -6319,16 +5951,49 @@
    ]
   },
   {
+   "game": "CIN @ IND",
+   "game_id": "401873145",
+   "day": "Saturday",
+   "kind": "spread",
+   "label": "IND +8.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4924,
+   "p_model": 0.5667,
+   "p": 0.4961,
+   "agree": true,
+   "why": "Model margin: IND -6.4",
+   "history": {
+    "agree": true,
+    "text": "History agrees: underdogs of this size cover 54%"
+   },
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "History backs it: underdogs of this size cover 54% since 2010."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward CIN since it opened (IND +1.5 to +8.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "CIN Chase Brown is questionable (15% of targets). That helps your side."
+    }
+   ]
+  },
+  {
    "game": "WAS @ MIN",
    "game_id": "401873147",
    "day": "Saturday",
    "kind": "spread",
    "label": "WAS +7",
-   "odds": -107.0,
+   "odds": -105.0,
    "eligible": true,
-   "p_market": 0.4945,
+   "p_market": 0.4902,
    "p_model": 0.542,
-   "p": 0.4969,
+   "p": 0.4928,
    "agree": true,
    "why": "Model margin: MIN +5.7",
    "history": null,
@@ -6337,65 +6002,6 @@
     {
      "dir": "con",
      "text": "The line has moved toward MIN since it opened (MIN -2.5 to -7)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "CIN @ IND",
-   "game_id": "401873145",
-   "day": "Saturday",
-   "kind": "spread",
-   "label": "CIN -8.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.4333,
-   "p": 0.4956,
-   "agree": false,
-   "why": "Model margin: IND -6.4",
-   "history": {
-    "agree": false,
-    "text": "History disagrees: underdogs of this size cover 54%"
-   },
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "History is against it: underdogs of this size cover 54% since 2010."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CIN since it opened (IND +1.5 to +8.5)."
-    },
-    {
-     "dir": "con",
-     "text": "CIN Chase Brown is questionable (15% of targets). That hurts your side."
-    }
-   ]
-  },
-  {
-   "game": "CLE @ BAL",
-   "game_id": "401873149",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "CLE +3",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.5831,
-   "p": 0.4928,
-   "agree": true,
-   "why": "Model margin: BAL +0.4",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward CLE since it opened (BAL -9.5 to -3)."
     },
     {
      "dir": "con",
@@ -6642,6 +6248,32 @@
     {
      "dir": "con",
      "text": "The line has moved toward TB since it opened (ATL +1.5 to +3)."
+    }
+   ]
+  },
+  {
+   "game": "ARI @ NO",
+   "game_id": "401873148",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 45.5",
+   "odds": -104.0,
+   "eligible": true,
+   "p_market": 0.488,
+   "p_model": 0.4684,
+   "p": 0.4782,
+   "agree": false,
+   "why": "Model total: 44.5",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "ARI QB Kedon Slovis is out, which could cost ARI points."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -6927,11 +6559,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "NE ML",
-   "odds": 127.0,
+   "odds": 128.0,
    "eligible": true,
-   "p_market": 0.4234,
+   "p_market": 0.421,
    "p_model": 0.5929,
-   "p": 0.4318,
+   "p": 0.4296,
    "agree": true,
    "why": "Model win chance: NE 59%",
    "history": null,
@@ -6982,46 +6614,16 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "KC ML",
-   "odds": 129.0,
-   "eligible": true,
-   "p_market": 0.4193,
-   "p_model": 0.3988,
-   "p": 0.4183,
-   "agree": false,
-   "why": "Model win chance: KC 40%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 42% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "SF Mike Evans is out (17% of targets). That helps your side."
-    }
-   ]
-  },
-  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "moneyline",
    "label": "TEN ML",
-   "odds": 133.0,
+   "odds": 132.0,
    "eligible": true,
-   "p_market": 0.4126,
+   "p_market": 0.4137,
    "p_model": 0.4823,
-   "p": 0.4161,
+   "p": 0.4171,
    "agree": false,
    "why": "Model win chance: TEN 48%",
    "history": null,
@@ -7047,11 +6649,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "CLE ML",
-   "odds": 136.0,
+   "odds": 133.0,
    "eligible": true,
-   "p_market": 0.4066,
+   "p_market": 0.4126,
    "p_model": 0.4872,
-   "p": 0.4107,
+   "p": 0.4164,
    "agree": false,
    "why": "Model win chance: CLE 49%",
    "history": null,
@@ -7068,16 +6670,46 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "KC ML",
+   "odds": 132.0,
+   "eligible": true,
+   "p_market": 0.4137,
+   "p_model": 0.3988,
+   "p": 0.4129,
+   "agree": false,
+   "why": "Model win chance: KC 40%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 41% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "SF Mike Evans is out (17% of targets). That helps your side."
+    }
+   ]
+  },
+  {
    "game": "CIN @ IND",
    "game_id": "401873145",
    "day": "Saturday",
    "kind": "total",
    "label": "Over 53.5",
-   "odds": -108.0,
+   "odds": -115.0,
    "eligible": true,
-   "p_market": 0.4967,
+   "p_market": 0.512,
    "p_model": 0.2879,
-   "p": 0.3923,
+   "p": 0.3999,
    "agree": false,
    "why": "Model total: 46.2",
    "history": null,
@@ -7089,7 +6721,7 @@
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "It's close to a coin flip: the odds imply about 51%."
     },
     {
      "dir": "con",
@@ -7128,36 +6760,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "DAL ML",
-   "odds": 172.0,
-   "eligible": true,
-   "p_market": 0.3532,
-   "p_model": 0.3059,
-   "p": 0.3509,
-   "agree": false,
-   "why": "Model win chance: DAL 31%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 35% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward JAX since it opened (DAL -2.5 to +3.5)."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects DAL losing by 6.3. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -7165,9 +6767,9 @@
    "label": "MIA ML",
    "odds": 178.0,
    "eligible": true,
-   "p_market": 0.3458,
+   "p_market": 0.3455,
    "p_model": 0.4366,
-   "p": 0.3503,
+   "p": 0.35,
    "agree": false,
    "why": "Model win chance: MIA 44%",
    "history": null,
@@ -7188,16 +6790,46 @@
    ]
   },
   {
+   "game": "JAX @ DAL",
+   "game_id": "401873154",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "DAL ML",
+   "odds": 177.0,
+   "eligible": true,
+   "p_market": 0.347,
+   "p_model": 0.3059,
+   "p": 0.3449,
+   "agree": false,
+   "why": "Model win chance: DAL 31%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 35% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "The line has moved toward JAX since it opened (DAL -2.5 to +3.5)."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects DAL losing by 6.3. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "moneyline",
    "label": "NYG ML",
-   "odds": 225.0,
+   "odds": 223.0,
    "eligible": true,
-   "p_market": 0.2958,
+   "p_market": 0.2975,
    "p_model": 0.3764,
-   "p": 0.2998,
+   "p": 0.3014,
    "agree": false,
    "why": "Model win chance: NYG 38%",
    "history": null,
@@ -7223,11 +6855,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "ARI ML",
-   "odds": 223.0,
+   "odds": 225.0,
    "eligible": true,
-   "p_market": 0.2977,
+   "p_market": 0.2958,
    "p_model": 0.2028,
-   "p": 0.2929,
+   "p": 0.2911,
    "agree": false,
    "why": "Model win chance: ARI 20%",
    "history": null,
@@ -7253,11 +6885,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "WAS ML",
-   "odds": 267.0,
+   "odds": 280.0,
    "eligible": true,
-   "p_market": 0.2619,
+   "p_market": 0.2529,
    "p_model": 0.3233,
-   "p": 0.265,
+   "p": 0.2564,
    "agree": false,
    "why": "Model win chance: WAS 32%",
    "history": null,
@@ -7265,7 +6897,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 26% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 25% of the time."
     },
     {
      "dir": "con",
@@ -7283,11 +6915,11 @@
    "day": "Saturday",
    "kind": "moneyline",
    "label": "IND ML",
-   "odds": 335.0,
+   "odds": 340.0,
    "eligible": true,
-   "p_market": 0.221,
+   "p_market": 0.2185,
    "p_model": 0.3026,
-   "p": 0.2251,
+   "p": 0.2227,
    "agree": false,
    "why": "Model win chance: IND 30%",
    "history": null,
