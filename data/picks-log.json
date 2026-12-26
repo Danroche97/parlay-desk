@@ -225,31 +225,31 @@
    "weekday": "Saturday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T10:15+00:00",
+   "as_of": "2026-12-26T16:30+00:00",
    "first_kickoff": "2026-12-26T21:30:00+00:00",
    "games": 2,
    "top": {
     "hit": [
-     "401873145|Under 53.5",
+     "401873145|Under 54.5",
      "401873147|Under 42.5",
-     "401873147|MIN -7",
-     "401873145|CIN -8.5"
+     "401873145|IND +9.5",
+     "401873147|MIN -7"
     ],
     "model": [
-     "401873145|Under 53.5",
+     "401873145|Under 54.5",
+     "401873145|IND +9.5",
      "401873147|Under 42.5",
-     "401873145|IND +8.5",
      "401873147|WAS +7"
     ],
     "vegas": [
      "401873147|Over 42.5",
-     "401873145|Over 53.5",
      "401873147|MIN -7",
-     "401873145|CIN -8.5"
+     "401873145|Under 54.5",
+     "401873145|IND +9.5"
     ]
    },
    "good": [
-    "401873145|Under 53.5"
+    "401873145|Under 54.5"
    ]
   },
   "2026-12-27": {
@@ -257,34 +257,34 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T10:15+00:00",
+   "as_of": "2026-12-26T16:30+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
     "hit": [
-     "401873144|CAR ML",
+     "401873151|Over 40.5",
      "401873146|Under 41.5",
-     "401873151|Over 41.5",
+     "401873151|NYJ ML",
      "401873154|Under 55.5",
      "401873153|Over 46.5"
     ],
     "model": [
-     "401873144|CAR ML",
-     "401873151|NE +3",
+     "401873151|NE +2.5",
+     "401873151|Over 40.5",
      "401873148|NO -6.5",
-     "401873144|CAR -2.5",
-     "401873151|Over 41.5"
+     "401873144|CAR -3",
+     "401873146|Under 41.5"
     ],
     "vegas": [
-     "401873144|CAR ML",
+     "401873151|NYJ ML",
      "401873153|Over 46.5",
      "401873144|Over 42.5",
-     "401873144|CAR -2.5",
-     "401873154|Under 55.5"
+     "401873154|Under 55.5",
+     "401873144|PIT +3"
     ]
    },
    "good": [
-    "401873144|CAR ML"
+    "401873151|Over 40.5"
    ]
   },
   "2026-12-28": {
@@ -292,7 +292,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T10:15+00:00",
+   "as_of": "2026-12-26T16:30+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1333,21 +1333,6 @@
    "result": "loss",
    "actual": -7.0
   },
-  "401873145|Under 53.5": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "total",
-   "label": "Under 53.5",
-   "odds": -104.0,
-   "p": 0.6001,
-   "p_model": 0.7121,
-   "p_market": 0.488,
-   "verdict": "Good bet",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Saturday"
-  },
   "401873147|Under 42.5": {
    "game_id": "401873147",
    "game": "WAS @ MIN",
@@ -1440,21 +1425,6 @@
    "line": null,
    "day": "Sunday"
   },
-  "401873151|Over 41.5": {
-   "game_id": "401873151",
-   "game": "NE @ NYJ",
-   "kind": "total",
-   "label": "Over 41.5",
-   "odds": -103.0,
-   "p": 0.542,
-   "p_model": 0.5993,
-   "p_market": 0.4848,
-   "verdict": "Fair",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Sunday"
-  },
   "401873148|NO -6.5": {
    "game_id": "401873148",
    "game": "ARI @ NO",
@@ -1514,21 +1484,6 @@
    "team": null,
    "line": null,
    "day": "Saturday"
-  },
-  "401873151|NE +3": {
-   "game_id": "401873151",
-   "game": "NE @ NYJ",
-   "kind": "spread",
-   "label": "NE +3",
-   "odds": -114.0,
-   "p": 0.5185,
-   "p_model": 0.6832,
-   "p_market": 0.5098,
-   "verdict": "Avoid",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Sunday"
   },
   "401873140|HOU -6.5": {
    "game_id": "401873140",
@@ -1647,21 +1602,6 @@
    "result": "win",
    "actual": 44.0
   },
-  "401873145|IND +8.5": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "spread",
-   "label": "IND +8.5",
-   "odds": -106.0,
-   "p": 0.4961,
-   "p_model": 0.5667,
-   "p_market": 0.4924,
-   "verdict": "Avoid",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Saturday"
-  },
   "401873154|Under 55.5": {
    "game_id": "401873154",
    "game": "JAX @ DAL",
@@ -1692,36 +1632,6 @@
    "line": null,
    "day": "Sunday"
   },
-  "401873144|CAR ML": {
-   "game_id": "401873144",
-   "game": "CAR @ PIT",
-   "kind": "moneyline",
-   "label": "CAR ML",
-   "odds": -150.0,
-   "p": 0.5812,
-   "p_model": 0.6886,
-   "p_market": 0.5756,
-   "verdict": "Good bet",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Sunday"
-  },
-  "401873144|CAR -2.5": {
-   "game_id": "401873144",
-   "game": "CAR @ PIT",
-   "kind": "spread",
-   "label": "CAR -2.5",
-   "odds": -118.0,
-   "p": 0.5234,
-   "p_model": 0.6143,
-   "p_market": 0.5186,
-   "verdict": "Fair",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Sunday"
-  },
   "401873153|Over 46.5": {
    "game_id": "401873153",
    "game": "SF @ KC",
@@ -1737,35 +1647,110 @@
    "line": null,
    "day": "Sunday"
   },
-  "401873145|CIN -8.5": {
+  "401873145|Under 54.5": {
    "game_id": "401873145",
    "game": "CIN @ IND",
-   "kind": "spread",
-   "label": "CIN -8.5",
+   "kind": "total",
+   "label": "Under 54.5",
    "odds": -113.0,
-   "p": 0.5039,
-   "p_model": 0.4333,
+   "p": 0.6227,
+   "p_model": 0.7377,
    "p_market": 0.5076,
-   "verdict": "Avoid",
+   "verdict": "Good bet",
    "player": null,
    "team": null,
    "line": null,
    "day": "Saturday"
   },
-  "401873145|Over 53.5": {
+  "401873145|IND +9.5": {
    "game_id": "401873145",
    "game": "CIN @ IND",
-   "kind": "total",
-   "label": "Over 53.5",
-   "odds": -115.0,
-   "p": 0.3999,
-   "p_model": 0.2879,
-   "p_market": 0.512,
-   "verdict": "Avoid",
+   "kind": "spread",
+   "label": "IND +9.5",
+   "odds": -112.0,
+   "p": 0.5101,
+   "p_model": 0.5982,
+   "p_market": 0.5055,
+   "verdict": "Fair",
    "player": null,
    "team": null,
    "line": null,
    "day": "Saturday"
+  },
+  "401873151|Over 40.5": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "total",
+   "label": "Over 40.5",
+   "odds": -114.0,
+   "p": 0.5692,
+   "p_model": 0.6286,
+   "p_market": 0.5098,
+   "verdict": "Good bet",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873151|NYJ ML": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "moneyline",
+   "label": "NYJ ML",
+   "odds": -138.0,
+   "p": 0.5497,
+   "p_model": 0.4071,
+   "p_market": 0.5572,
+   "verdict": "Fair",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873151|NE +2.5": {
+   "game_id": "401873151",
+   "game": "NE @ NYJ",
+   "kind": "spread",
+   "label": "NE +2.5",
+   "odds": -106.0,
+   "p": 0.5012,
+   "p_model": 0.6687,
+   "p_market": 0.4924,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873144|CAR -3": {
+   "game_id": "401873144",
+   "game": "CAR @ PIT",
+   "kind": "spread",
+   "label": "CAR -3",
+   "odds": -102.0,
+   "p": 0.4884,
+   "p_model": 0.5988,
+   "p_market": 0.4826,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
+  },
+  "401873144|PIT +3": {
+   "game_id": "401873144",
+   "game": "CAR @ PIT",
+   "kind": "spread",
+   "label": "PIT +3",
+   "odds": -118.0,
+   "p": 0.5116,
+   "p_model": 0.4012,
+   "p_market": 0.5174,
+   "verdict": "Avoid",
+   "player": null,
+   "team": null,
+   "line": null,
+   "day": "Sunday"
   }
  },
  "summary": {
