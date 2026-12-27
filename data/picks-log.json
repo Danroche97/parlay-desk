@@ -261,13 +261,13 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-27T07:22+00:00",
+   "as_of": "2026-12-27T15:26+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
     "hit": [
      "401873151|Over 40.5",
-     "401873144|CAR ML",
+     "401873153|SF ML",
      "401873144|Darnell Washington Under 2.5 Receptions",
      "401873150|Caleb Douglas Under 3.5 Receptions",
      "401873153|Christian McCaffrey Under 4.5 Receptions"
@@ -280,7 +280,7 @@
      "401873152|Elic Ayomanor Under 4.5 Receptions"
     ],
     "vegas": [
-     "401873144|CAR ML",
+     "401873153|SF ML",
      "401873151|Adonai Mitchell Under 2.5 Receptions",
      "401873154|Parker Washington Over 4.5 Receptions",
      "401873150|Greg Dulcich Over 2.5 Receptions",
@@ -289,7 +289,7 @@
    },
    "good": [
     "401873151|Over 40.5",
-    "401873144|CAR ML",
+    "401873153|SF ML",
     "401873144|Darnell Washington Under 2.5 Receptions",
     "401873150|Caleb Douglas Under 3.5 Receptions",
     "401873153|Christian McCaffrey Under 4.5 Receptions",
@@ -319,15 +319,15 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-27T07:22+00:00",
+   "as_of": "2026-12-27T15:26+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
     "hit": [
      "401873155|Jahmyr Gibbs Under 4.5 Receptions",
      "401873155|Malik Nabers Under 5.5 Receptions",
-     "401873155|Jared Goff Over 2.5 Rush yds",
      "401873155|Over 50.5",
+     "401873155|Jared Goff Over 2.5 Rush yds",
      "401873155|Isaiah Likely Over 4.5 Receptions"
     ],
     "model": [
@@ -1374,10 +1374,10 @@
    "game": "NYG @ DET",
    "kind": "total",
    "label": "Over 50.5",
-   "odds": -104.0,
-   "p": 0.5261,
+   "odds": -106.0,
+   "p": 0.5288,
    "p_model": 0.5653,
-   "p_market": 0.487,
+   "p_market": 0.4924,
    "verdict": "Fair",
    "player": null,
    "team": null,
@@ -1508,10 +1508,10 @@
    "game": "NE @ NYJ",
    "kind": "total",
    "label": "Over 40.5",
-   "odds": -114.0,
-   "p": 0.5849,
+   "odds": -116.0,
+   "p": 0.5871,
    "p_model": 0.66,
-   "p_market": 0.5098,
+   "p_market": 0.5142,
    "verdict": "Good bet",
    "player": null,
    "team": null,
@@ -2215,15 +2215,15 @@
    "result": "loss",
    "actual": 13.0
   },
-  "401873144|CAR ML": {
-   "game_id": "401873144",
-   "game": "CAR @ PIT",
+  "401873153|SF ML": {
+   "game_id": "401873153",
+   "game": "SF @ KC",
    "kind": "moneyline",
-   "label": "CAR ML",
-   "odds": -150.0,
-   "p": 0.5828,
-   "p_model": 0.6992,
-   "p_market": 0.5766,
+   "label": "SF ML",
+   "odds": -149.0,
+   "p": 0.577,
+   "p_model": 0.6167,
+   "p_market": 0.5749,
    "verdict": "Good bet",
    "player": null,
    "team": null,
