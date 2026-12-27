@@ -225,40 +225,35 @@
    "weekday": "Saturday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T20:58+00:00",
-   "first_kickoff": "2026-12-26T21:30:00+00:00",
-   "games": 2,
+   "as_of": "2026-12-27T00:55+00:00",
+   "first_kickoff": "2026-12-27T01:00:00+00:00",
+   "games": 1,
    "top": {
     "hit": [
-     "401873145|Under 53.5",
      "401873147|Justin Jefferson Under 7.5 Receptions",
-     "401873145|Jonathan Taylor Under 3.5 Receptions",
      "401873147|Antonio Williams Over 3.5 Receptions",
-     "401873145|Deion Burks Over 0.5 Receptions"
+     "401873147|Aaron Jones Under 2.5 Receptions",
+     "401873147|Austin Ekeler Under 1.5 Receptions",
+     "401873147|Cody White Under 0.5 Rec yds"
     ],
     "model": [
-     "401873145|Anthony Gould Under 2.5 Receptions",
      "401873147|Ben Yurosek Over 0.5 Rec yds",
      "401873147|Jordan Mason Under 47.5 Rush yds",
-     "401873145|Under 53.5",
-     "401873145|Jonathan Taylor Under 3.5 Receptions"
+     "401873147|Chig Okonkwo Under 3.5 Receptions",
+     "401873147|Rachaad White Over 4.5 Rush yds",
+     "401873147|Justin Jefferson Under 7.5 Receptions"
     ],
     "vegas": [
      "401873147|Antonio Williams Over 3.5 Receptions",
      "401873147|Justin Jefferson Under 7.5 Receptions",
-     "401873145|Jonathan Taylor Under 3.5 Receptions",
-     "401873145|Tee Higgins Over 4.5 Receptions",
-     "401873147|Cody White Under 0.5 Rec yds"
+     "401873147|Cody White Under 0.5 Rec yds",
+     "401873147|Cody White Under 0.5 Receptions",
+     "401873147|Jordan Mason Under 1.5 Rec yds"
     ]
    },
    "good": [
-    "401873145|Under 53.5",
     "401873147|Justin Jefferson Under 7.5 Receptions",
-    "401873145|Jonathan Taylor Under 3.5 Receptions",
-    "401873147|Antonio Williams Over 3.5 Receptions",
-    "401873145|Deion Burks Over 0.5 Receptions",
-    "401873145|Tee Higgins Over 4.5 Receptions",
-    "401873145|Jack Endries Under 1.5 Receptions"
+    "401873147|Antonio Williams Over 3.5 Receptions"
    ]
   },
   "2026-12-27": {
@@ -266,7 +261,7 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-27T00:25+00:00",
+   "as_of": "2026-12-27T00:55+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
@@ -323,7 +318,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-27T00:25+00:00",
+   "as_of": "2026-12-27T00:55+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1522,21 +1517,6 @@
    "line": null,
    "day": "Sunday"
   },
-  "401873145|Under 53.5": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "total",
-   "label": "Under 53.5",
-   "odds": -104.0,
-   "p": 0.6049,
-   "p_model": 0.7219,
-   "p_market": 0.488,
-   "verdict": "Good bet",
-   "player": null,
-   "team": null,
-   "line": null,
-   "day": "Saturday"
-  },
   "401873147|Justin Jefferson Under 7.5 Receptions": {
    "game_id": "401873147",
    "game": "WAS @ MIN",
@@ -1552,21 +1532,6 @@
    "line": 7.5,
    "day": "Saturday"
   },
-  "401873145|Jonathan Taylor Under 3.5 Receptions": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "prop",
-   "label": "Jonathan Taylor Under 3.5 Receptions",
-   "odds": -144.0,
-   "p": 0.5638,
-   "p_model": 0.7152,
-   "p_market": 0.5558,
-   "verdict": "Good bet",
-   "player": "Jonathan Taylor",
-   "team": "IND",
-   "line": 3.5,
-   "day": "Saturday"
-  },
   "401873147|Antonio Williams Over 3.5 Receptions": {
    "game_id": "401873147",
    "game": "WAS @ MIN",
@@ -1580,36 +1545,6 @@
    "player": "Antonio Williams",
    "team": "WAS",
    "line": 3.5,
-   "day": "Saturday"
-  },
-  "401873145|Deion Burks Over 0.5 Receptions": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "prop",
-   "label": "Deion Burks Over 0.5 Receptions",
-   "odds": -141.0,
-   "p": 0.5511,
-   "p_model": 0.5483,
-   "p_market": 0.5513,
-   "verdict": "Good bet",
-   "player": "Deion Burks",
-   "team": "IND",
-   "line": 0.5,
-   "day": "Saturday"
-  },
-  "401873145|Anthony Gould Under 2.5 Receptions": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "prop",
-   "label": "Anthony Gould Under 2.5 Receptions",
-   "odds": -125.0,
-   "p": 0.5388,
-   "p_model": 0.8218,
-   "p_market": 0.5239,
-   "verdict": "Fair",
-   "player": "Anthony Gould",
-   "team": "IND",
-   "line": 2.5,
    "day": "Saturday"
   },
   "401873147|Ben Yurosek Over 0.5 Rec yds": {
@@ -1642,21 +1577,6 @@
    "line": 47.5,
    "day": "Saturday"
   },
-  "401873145|Tee Higgins Over 4.5 Receptions": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "prop",
-   "label": "Tee Higgins Over 4.5 Receptions",
-   "odds": -144.0,
-   "p": 0.5506,
-   "p_model": 0.453,
-   "p_market": 0.5558,
-   "verdict": "Good bet",
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "line": 4.5,
-   "day": "Saturday"
-  },
   "401873147|Cody White Under 0.5 Rec yds": {
    "game_id": "401873147",
    "game": "WAS @ MIN",
@@ -1670,21 +1590,6 @@
    "player": "Cody White",
    "team": "MIN",
    "line": 0.5,
-   "day": "Saturday"
-  },
-  "401873145|Jack Endries Under 1.5 Receptions": {
-   "game_id": "401873145",
-   "game": "CIN @ IND",
-   "kind": "prop",
-   "label": "Jack Endries Under 1.5 Receptions",
-   "odds": -139.0,
-   "p": 0.5505,
-   "p_model": 0.5852,
-   "p_market": 0.5486,
-   "verdict": "Good bet",
-   "player": "Jack Endries",
-   "team": "CIN",
-   "line": 1.5,
    "day": "Saturday"
   },
   "401873144|Darnell Washington Under 2.5 Receptions": {
@@ -2196,6 +2101,96 @@
    "team": "SF",
    "line": 2.5,
    "day": "Sunday"
+  },
+  "401873147|Aaron Jones Under 2.5 Receptions": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "prop",
+   "label": "Aaron Jones Under 2.5 Receptions",
+   "odds": -135.0,
+   "p": 0.5476,
+   "p_model": 0.6549,
+   "p_market": 0.542,
+   "verdict": "Fair",
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "line": 2.5,
+   "day": "Saturday"
+  },
+  "401873147|Austin Ekeler Under 1.5 Receptions": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "prop",
+   "label": "Austin Ekeler Under 1.5 Receptions",
+   "odds": -136.0,
+   "p": 0.5475,
+   "p_model": 0.6147,
+   "p_market": 0.544,
+   "verdict": "Fair",
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "line": 1.5,
+   "day": "Saturday"
+  },
+  "401873147|Chig Okonkwo Under 3.5 Receptions": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "prop",
+   "label": "Chig Okonkwo Under 3.5 Receptions",
+   "odds": -119.0,
+   "p": 0.5217,
+   "p_model": 0.6969,
+   "p_market": 0.5125,
+   "verdict": "Fair",
+   "player": "Chig Okonkwo",
+   "team": "WAS",
+   "line": 3.5,
+   "day": "Saturday"
+  },
+  "401873147|Rachaad White Over 4.5 Rush yds": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "prop",
+   "label": "Rachaad White Over 4.5 Rush yds",
+   "odds": -111.0,
+   "p": 0.5059,
+   "p_model": 0.6588,
+   "p_market": 0.4979,
+   "verdict": "Fair",
+   "player": "Rachaad White",
+   "team": "WAS",
+   "line": 4.5,
+   "day": "Saturday"
+  },
+  "401873147|Cody White Under 0.5 Receptions": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "prop",
+   "label": "Cody White Under 0.5 Receptions",
+   "odds": -139.0,
+   "p": 0.5437,
+   "p_model": 0.4498,
+   "p_market": 0.5486,
+   "verdict": "Fair",
+   "player": "Cody White",
+   "team": "MIN",
+   "line": 0.5,
+   "day": "Saturday"
+  },
+  "401873147|Jordan Mason Under 1.5 Rec yds": {
+   "game_id": "401873147",
+   "game": "WAS @ MIN",
+   "kind": "prop",
+   "label": "Jordan Mason Under 1.5 Rec yds",
+   "odds": -138.0,
+   "p": 0.5443,
+   "p_model": 0.4983,
+   "p_market": 0.5467,
+   "verdict": "Fair",
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "line": 1.5,
+   "day": "Saturday"
   }
  },
  "summary": {
