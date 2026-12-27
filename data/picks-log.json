@@ -266,7 +266,7 @@
    "weekday": "Sunday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T20:58+00:00",
+   "as_of": "2026-12-27T00:25+00:00",
    "first_kickoff": "2026-12-27T18:00:00+00:00",
    "games": 9,
    "top": {
@@ -278,11 +278,11 @@
      "401873154|CeeDee Lamb Under 7.5 Receptions"
     ],
     "model": [
+     "401873153|George Kittle Under 5.5 Receptions",
+     "401873153|Jordan Watkins Under 2.5 Receptions",
      "401873146|Kyle Pitts Under 4.5 Receptions",
      "401873144|Darnell Washington Under 2.5 Receptions",
-     "401873152|Elic Ayomanor Under 4.5 Receptions",
-     "401873154|Chris Rodriguez Jr. Over 9.5 Rush yds",
-     "401873153|George Kittle Under 5.5 Receptions"
+     "401873152|Elic Ayomanor Under 4.5 Receptions"
     ],
     "vegas": [
      "401873151|Adonai Mitchell Under 2.5 Receptions",
@@ -298,9 +298,9 @@
     "401873150|Caleb Douglas Under 3.5 Receptions",
     "401873153|Christian McCaffrey Under 4.5 Receptions",
     "401873154|CeeDee Lamb Under 7.5 Receptions",
+    "401873153|Keenan Allen Under 4.5 Receptions",
     "401873151|Adonai Mitchell Under 2.5 Receptions",
     "401873149|KC Concepcion Under 4.5 Receptions",
-    "401873153|Keenan Allen Under 4.5 Receptions",
     "401873150|Greg Dulcich Over 2.5 Receptions",
     "401873148|Reggie Virgil Under 2.5 Receptions",
     "401873146|Ted Hurst III Under 3.5 Receptions",
@@ -314,7 +314,8 @@
     "401873153|Emmett Johnson Under 1.5 Receptions",
     "401873152|Xavier Restrepo Under 5.5 Receptions",
     "401873148|Juwan Johnson Under 3.5 Receptions",
-    "401873148|Chris Olave Under 5.5 Receptions"
+    "401873148|Chris Olave Under 5.5 Receptions",
+    "401873153|George Kittle Under 5.5 Receptions"
    ]
   },
   "2026-12-28": {
@@ -322,7 +323,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-26T20:58+00:00",
+   "as_of": "2026-12-27T00:25+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1776,31 +1777,16 @@
    "line": 4.5,
    "day": "Sunday"
   },
-  "401873154|Chris Rodriguez Jr. Over 9.5 Rush yds": {
-   "game_id": "401873154",
-   "game": "JAX @ DAL",
-   "kind": "prop",
-   "label": "Chris Rodriguez Jr. Over 9.5 Rush yds",
-   "odds": -114.0,
-   "p": 0.5139,
-   "p_model": 0.7777,
-   "p_market": 0.5,
-   "verdict": "Fair",
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "line": 9.5,
-   "day": "Sunday"
-  },
   "401873153|George Kittle Under 5.5 Receptions": {
    "game_id": "401873153",
    "game": "SF @ KC",
    "kind": "prop",
    "label": "George Kittle Under 5.5 Receptions",
    "odds": -131.0,
-   "p": 0.5459,
-   "p_model": 0.7743,
+   "p": 0.5508,
+   "p_model": 0.8707,
    "p_market": 0.5339,
-   "verdict": "Fair",
+   "verdict": "Good bet",
    "player": "George Kittle",
    "team": "SF",
    "line": 5.5,
@@ -1887,8 +1873,8 @@
    "kind": "prop",
    "label": "Keenan Allen Under 4.5 Receptions",
    "odds": -146.0,
-   "p": 0.5639,
-   "p_model": 0.648,
+   "p": 0.5671,
+   "p_model": 0.7116,
    "p_market": 0.5595,
    "verdict": "Good bet",
    "player": "Keenan Allen",
@@ -2195,6 +2181,21 @@
    "team": "NYG",
    "line": 2.5,
    "day": "Monday"
+  },
+  "401873153|Jordan Watkins Under 2.5 Receptions": {
+   "game_id": "401873153",
+   "game": "SF @ KC",
+   "kind": "prop",
+   "label": "Jordan Watkins Under 2.5 Receptions",
+   "odds": -128.0,
+   "p": 0.5424,
+   "p_model": 0.7982,
+   "p_market": 0.5289,
+   "verdict": "Fair",
+   "player": "Jordan Watkins",
+   "team": "SF",
+   "line": 2.5,
+   "day": "Sunday"
   }
  },
  "summary": {
