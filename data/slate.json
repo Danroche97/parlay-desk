@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-27T19:36+00:00",
+ "built": "2026-12-27T20:45+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "fresh, 1042 prop bets, fetched 0h ago",
+ "props": "cached, 1042 prop bets, fetched 1h ago",
  "games": [
   {
    "id": "401873146",
@@ -45,9 +45,9 @@
    "venue": "Mercedes-Benz Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 42.5,
-    "wind": 3.7,
-    "gusts": 8.9,
+    "temp": 40.3,
+    "wind": 3.3,
+    "gusts": 6.7,
     "precip_prob": 47,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -142,6 +142,20 @@
     ],
     "away": [
      {
+      "name": "Jacob Parrish",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Concussion",
+      "role": ""
+     },
+     {
+      "name": "Josiah Trotter",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
       "name": "David Walker",
       "pos": "LB",
       "status": "Questionable",
@@ -160,20 +174,6 @@
       "pos": "S",
       "status": "Out",
       "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Jack Pyburn",
-      "pos": "LB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Trevor Keegan",
-      "pos": "G",
-      "status": "Out",
-      "detail": "Coach's Decision",
       "role": ""
      }
     ]
@@ -398,15 +398,15 @@
    "venue": "Hard Rock Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 77.4,
-    "wind": 4.1,
-    "gusts": 8.3,
+    "temp": 78.5,
+    "wind": 4.7,
+    "gusts": 8.5,
     "precip_prob": 26,
-    "precip_in": 0.02,
+    "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     3,
-     51
+     2,
+     3
     ]
    },
    "lines": {
@@ -459,17 +459,24 @@
    "injuries": {
     "home": [
      {
+      "name": "Jarrett Kingston",
+      "pos": "OT",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
+      "name": "Jaylin Simpson",
+      "pos": "S",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
       "name": "Major Burns",
       "pos": "S",
       "status": "Questionable",
       "detail": "Concussion",
-      "role": ""
-     },
-     {
-      "name": "Jason Marshall Jr.",
-      "pos": "CB",
-      "status": "Questionable",
-      "detail": "Shoulder",
       "role": ""
      },
      {
@@ -485,16 +492,16 @@
       "status": "Out",
       "detail": "Coach's Decision",
       "role": ""
-     },
-     {
-      "name": "JuJu Brents",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Knee",
-      "role": ""
      }
     ],
     "away": [
+     {
+      "name": "Teair Tart",
+      "pos": "DT",
+      "status": "Questionable",
+      "detail": "Hamstring",
+      "role": ""
+     },
      {
       "name": "Greg Desrosiers Jr.",
       "pos": "RB",
@@ -519,13 +526,6 @@
      {
       "name": "Kyu Blu Kelly",
       "pos": "CB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Alex Harkey",
-      "pos": "G",
       "status": "Out",
       "detail": "Coach's Decision",
       "role": ""
@@ -752,9 +752,9 @@
    "venue": "Caesars Superdome",
    "roof": "dome",
    "weather": {
-    "temp": 57.0,
+    "temp": 57.8,
     "wind": 11.3,
-    "gusts": 21.5,
+    "gusts": 22.4,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -849,6 +849,13 @@
     ],
     "away": [
      {
+      "name": "Jared Harrison-Hunte",
+      "pos": "DE",
+      "status": "Questionable",
+      "detail": "Hamstring",
+      "role": ""
+     },
+     {
       "name": "Jon Gaines II",
       "pos": "G",
       "status": "Questionable",
@@ -874,13 +881,6 @@
       "pos": "RB",
       "status": "Out",
       "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Karson Sharar",
-      "pos": "LB",
-      "status": "Out",
-      "detail": "Concussion",
       "role": ""
      }
     ]
@@ -1080,9 +1080,9 @@
    "venue": "MetLife Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 45.7,
-    "wind": 3.0,
-    "gusts": 7.4,
+    "temp": 46.2,
+    "wind": 2.3,
+    "gusts": 7.6,
     "precip_prob": 4,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1140,13 +1140,6 @@
    "injuries": {
     "home": [
      {
-      "name": "Jordan Meredith",
-      "pos": "C",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
       "name": "Geno Smith",
       "pos": "QB",
       "status": "Questionable",
@@ -1173,9 +1166,30 @@
       "status": "Out",
       "detail": "Coach's Decision",
       "role": ""
+     },
+     {
+      "name": "Tim Patrick",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
      }
     ],
     "away": [
+     {
+      "name": "Darius Muasau",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Shoulder",
+      "role": ""
+     },
+     {
+      "name": "Christian Elliss",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Head",
+      "role": ""
+     },
      {
       "name": "Karon Prunty",
       "pos": "CB",
@@ -1195,20 +1209,6 @@
       "pos": "DT",
       "status": "Out",
       "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Channing Canada",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Drake Maye",
-      "pos": "QB",
-      "status": "Out",
-      "detail": "Lower Leg",
       "role": ""
      }
     ]
@@ -1421,9 +1421,9 @@
    "venue": "Acrisure Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 46.8,
-    "wind": 5.0,
-    "gusts": 12.1,
+    "temp": 46.9,
+    "wind": 5.7,
+    "gusts": 16.3,
     "precip_prob": 7,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -1481,6 +1481,13 @@
    "injuries": {
     "home": [
      {
+      "name": "Jamel Dean",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Quadriceps",
+      "role": ""
+     },
+     {
       "name": "Cooper Rush",
       "pos": "QB",
       "status": "Out",
@@ -1504,13 +1511,6 @@
      {
       "name": "Dean Lowry",
       "pos": "DE",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Eli Heidenreich",
-      "pos": "RB",
       "status": "Out",
       "detail": "Coach's Decision",
       "role": ""
@@ -1753,14 +1753,15 @@
    "venue": "M&T Bank Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 44.1,
-    "wind": 3.0,
-    "gusts": 6.9,
+    "temp": 43.4,
+    "wind": 2.5,
+    "gusts": 6.0,
     "precip_prob": 18,
-    "precip_in": 0.0,
+    "precip_in": 0.02,
     "snow_in": 0.0,
     "codes": [
-     3
+     3,
+     51
     ]
    },
    "lines": {
@@ -1809,6 +1810,27 @@
    "injuries": {
     "home": [
      {
+      "name": "Kaimon Rucker",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Head",
+      "role": ""
+     },
+     {
+      "name": "Kyle Hamilton",
+      "pos": "S",
+      "status": "Questionable",
+      "detail": "Groin",
+      "role": ""
+     },
+     {
+      "name": "Ronnie Stanley",
+      "pos": "OT",
+      "status": "Questionable",
+      "detail": "Ankle",
+      "role": ""
+     },
+     {
       "name": "Keyon Martin",
       "pos": "CB",
       "status": "Out",
@@ -1818,27 +1840,6 @@
      {
       "name": "Adam Randall",
       "pos": "RB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Nate Wiggins",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Concussion",
-      "role": ""
-     },
-     {
-      "name": "Aeneas Peebles",
-      "pos": "DT",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "John Jenkins",
-      "pos": "DT",
       "status": "Out",
       "detail": "Coach's Decision",
       "role": ""
@@ -2091,8 +2092,8 @@
    "roof": "dome",
    "weather": {
     "temp": 58.9,
-    "wind": 3.8,
-    "gusts": 8.5,
+    "wind": 2.7,
+    "gusts": 8.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -2101,16 +2102,16 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
-    "home_spread": -3.0,
-    "home_spread_odds": -107.0,
-    "away_spread": 3.0,
-    "away_spread_odds": -112.0,
+    "book": "Draft Kings",
+    "home_spread": -2.5,
+    "home_spread_odds": -114.0,
+    "away_spread": 2.5,
+    "away_spread_odds": -105.0,
     "total": 52.5,
-    "over_odds": -104.0,
-    "under_odds": -115.0,
-    "home_ml": -158.0,
-    "away_ml": 133.0,
+    "over_odds": -105.0,
+    "under_odds": -114.0,
+    "home_ml": -141.0,
+    "away_ml": 120.0,
     "open": {
      "home_spread": -1.5,
      "total": 43.5
@@ -2140,7 +2141,7 @@
     "side": "Under",
     "diff": -3.3,
     "strength": "Lean",
-    "p": 0.555
+    "p": 0.554
    },
    "total_why": [
     {
@@ -2158,26 +2159,36 @@
     {
      "text": "The total opened at 43.5 and has moved up to 52.5: the betting market leans over (news, weather or sharp money)",
      "pts": 0
-    },
-    {
-     "text": "The spread has moved toward LV since it opened (LV -1.5 to -3)",
-     "pts": 0
     }
    ],
    "injuries": {
     "home": [
      {
-      "name": "Jeremy Chinn",
-      "pos": "S",
+      "name": "Maxx Crosby",
+      "pos": "DE",
       "status": "Out",
-      "detail": "Back",
+      "detail": "Shoulder",
       "role": ""
      },
      {
-      "name": "Maxx Crosby",
-      "pos": "DE",
-      "status": "Questionable",
-      "detail": "Shoulder",
+      "name": "Dont'e Thornton Jr.",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "JJ Pegues",
+      "pos": "DT",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Darrell Luter Jr.",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Coach's Decision",
       "role": ""
      },
      {
@@ -2190,17 +2201,17 @@
     ],
     "away": [
      {
-      "name": "Truman Jones",
-      "pos": "DE",
-      "status": "Out",
-      "detail": "Hamstring",
+      "name": "Alontae Taylor",
+      "pos": "CB",
+      "status": "Questionable",
+      "detail": "Concussion",
       "role": ""
      },
      {
-      "name": "John Franklin-Myers",
-      "pos": "DE",
+      "name": "Chandler Zavala",
+      "pos": "G",
       "status": "Out",
-      "detail": "Concussion",
+      "detail": "Coach's Decision",
       "role": ""
      },
      {
@@ -2209,6 +2220,20 @@
       "status": "Out",
       "detail": "Ankle",
       "role": "20% of targets"
+     },
+     {
+      "name": "Corey Thornton",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Truman Jones",
+      "pos": "DE",
+      "status": "Out",
+      "detail": "Hamstring",
+      "role": ""
      }
     ]
    },
@@ -2570,9 +2595,9 @@
    "venue": "Arrowhead Stadium",
    "roof": "outdoor",
    "weather": {
-    "temp": 43.4,
-    "wind": 2.8,
-    "gusts": 5.8,
+    "temp": 45.4,
+    "wind": 2.4,
+    "gusts": 6.0,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -2583,16 +2608,16 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
-    "home_spread": 2.5,
-    "home_spread_odds": -104.0,
-    "away_spread": -2.5,
-    "away_spread_odds": -115.0,
+    "book": "Draft Kings",
+    "home_spread": 1.5,
+    "home_spread_odds": -106.0,
+    "away_spread": -1.5,
+    "away_spread_odds": -114.0,
     "total": 47.5,
-    "over_odds": -110.0,
-    "under_odds": -109.0,
-    "home_ml": 121.0,
-    "away_ml": -143.0,
+    "over_odds": -102.0,
+    "under_odds": -117.0,
+    "home_ml": 108.0,
+    "away_ml": -127.0,
     "open": {
      "home_spread": -2.5,
      "total": 46.5
@@ -2622,7 +2647,7 @@
     "side": "Over",
     "diff": 1.2,
     "strength": "No real edge",
-    "p": 0.519
+    "p": 0.51
    },
    "total_why": [
     {
@@ -2634,12 +2659,33 @@
      "pts": 0
     },
     {
-     "text": "The spread has moved toward SF since it opened (KC -2.5 to +2.5)",
+     "text": "The spread has moved toward SF since it opened (KC -2.5 to +1.5)",
      "pts": 0
     }
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Garrett Nussmeier",
+      "pos": "QB",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Harrison Butker",
+      "pos": "PK",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Diego Pounds",
+      "pos": "OT",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
      {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
@@ -2648,35 +2694,14 @@
       "role": ""
      },
      {
-      "name": "Felix Anudike-Uzomah",
-      "pos": "DE",
+      "name": "Marcus Harris",
+      "pos": "DT",
       "status": "Out",
-      "detail": "Elbow",
-      "role": ""
-     },
-     {
-      "name": "Creed Humphrey",
-      "pos": "C",
-      "status": "Questionable",
-      "detail": "Knee",
-      "role": ""
-     },
-     {
-      "name": "Melvin Smith Jr.",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "detail": "Hand",
+      "detail": "Coach's Decision",
       "role": ""
      }
     ],
     "away": [
-     {
-      "name": "Isaac Guerendo",
-      "pos": "RB",
-      "status": "Out",
-      "detail": "Pectoral",
-      "role": ""
-     },
      {
       "name": "Dominick Puni",
       "pos": "G",
@@ -2685,17 +2710,10 @@
       "role": ""
      },
      {
-      "name": "Deommodore Lenoir",
-      "pos": "CB",
+      "name": "Kurtis Rourke",
+      "pos": "QB",
       "status": "Out",
-      "detail": "Knee - MCL",
-      "role": ""
-     },
-     {
-      "name": "Dre Greenlaw",
-      "pos": "LB",
-      "status": "Questionable",
-      "detail": "Neck",
+      "detail": "Coach's Decision",
       "role": ""
      },
      {
@@ -2704,6 +2722,20 @@
       "status": "Out",
       "detail": "Shoulder",
       "role": "12% of targets"
+     },
+     {
+      "name": "Khalid Kareem",
+      "pos": "DE",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Deommodore Lenoir",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Knee - MCL",
+      "role": ""
      }
     ]
    },
@@ -2931,9 +2963,9 @@
    "venue": "AT&T Stadium",
    "roof": "retractable",
    "weather": {
-    "temp": 47.8,
-    "wind": 2.6,
-    "gusts": 5.6,
+    "temp": 47.1,
+    "wind": 2.5,
+    "gusts": 2.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -2942,7 +2974,7 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": 3.0,
     "home_spread_odds": -102.0,
     "away_spread": -3.0,
@@ -2950,8 +2982,8 @@
     "total": 56.5,
     "over_odds": -114.0,
     "under_odds": -105.0,
-    "home_ml": 151.0,
-    "away_ml": -180.0,
+    "home_ml": 146.0,
+    "away_ml": -174.0,
     "open": {
      "home_spread": -2.5,
      "total": 51.5
@@ -3272,20 +3304,19 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 32.2,
-    "wind": 8.7,
-    "gusts": 24.2,
+    "temp": 32.1,
+    "wind": 8.2,
+    "gusts": 16.1,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     1,
-     2,
-     3
+     0,
+     1
     ]
    },
    "lines": {
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "home_spread": -6.0,
     "home_spread_odds": -111.0,
     "away_spread": 6.0,
@@ -3898,11 +3929,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "JAX ML",
-   "odds": -180.0,
+   "odds": -174.0,
    "eligible": false,
-   "p_market": 0.6174,
+   "p_market": 0.6097,
    "p_model": 0.6941,
-   "p": 0.6212,
+   "p": 0.6139,
    "agree": true,
    "why": "Model win chance: JAX 69%",
    "history": null,
@@ -3910,7 +3941,7 @@
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 62% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 61% of the time."
     },
     {
      "dir": "pro",
@@ -4679,36 +4710,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 2.2 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "LV ML",
-   "odds": -158.0,
-   "eligible": false,
-   "p_market": 0.588,
-   "p_model": 0.5177,
-   "p": 0.5844,
-   "agree": true,
-   "why": "Model win chance: LV 52%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 59% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "TEN Carnell Tate is out (20% of targets). That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "LV Michael Mayer is out (15% of targets). That hurts your side."
     }
    ]
   },
@@ -5577,36 +5578,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "SF ML",
-   "odds": -143.0,
-   "eligible": true,
-   "p_market": 0.5653,
-   "p_model": 0.6167,
-   "p": 0.5679,
-   "agree": true,
-   "why": "Model win chance: SF 62%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 57% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects SF by 3.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -6147,6 +6118,36 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "LV ML",
+   "odds": -141.0,
+   "eligible": true,
+   "p_market": 0.5628,
+   "p_model": 0.5177,
+   "p": 0.5605,
+   "agree": true,
+   "why": "Model win chance: LV 52%",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "TEN Carnell Tate is out (20% of targets). That helps your side."
+    },
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 56% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "LV Michael Mayer is out (15% of targets). That hurts your side."
+    }
+   ]
+  },
+  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -6339,36 +6340,6 @@
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
-   "kind": "total",
-   "label": "Under 52.5",
-   "odds": -115.0,
-   "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.5986,
-   "p": 0.5553,
-   "agree": true,
-   "why": "Model total: 49.2",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "My model projects 49.2 total points vs the line of 52.5, which backs this bet."
-    },
-    {
-     "dir": "pro",
-     "text": "TEN Carnell Tate is out (20% of targets), which could cost TEN points."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 43.5 to 52.5 since it opened: bettors are leaning over."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
    "kind": "prop",
    "player": "Tre Tucker",
    "team": "LV",
@@ -6397,6 +6368,36 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 2.5 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 52.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5098,
+   "p_model": 0.5986,
+   "p": 0.5542,
+   "agree": true,
+   "why": "Model total: 49.2",
+   "history": null,
+   "verdict": "Good bet",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 49.2 total points vs the line of 52.5, which backs this bet."
+    },
+    {
+     "dir": "pro",
+     "text": "TEN Carnell Tate is out (20% of targets), which could cost TEN points."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 43.5 to 52.5 since it opened: bettors are leaning over."
     }
    ]
   },
@@ -6823,6 +6824,36 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "SF ML",
+   "odds": -127.0,
+   "eligible": true,
+   "p_market": 0.5378,
+   "p_model": 0.6167,
+   "p": 0.5418,
+   "agree": true,
+   "why": "Model win chance: SF 62%",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward SF since it opened (KC -2.5 to +1.5)."
+    },
+    {
+     "dir": "pro",
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 54% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "My model projects SF by 3.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
+    }
+   ]
+  },
+  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -7200,7 +7231,7 @@
    "kind": "prop",
    "player": "Cam Ward",
    "team": "TEN",
-   "proj": 228.2,
+   "proj": 228.8,
    "line": 231.5,
    "snap_note": null,
    "role_change": null,
@@ -7212,10 +7243,10 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5347,
-   "p_model": 0.4839,
-   "p": 0.5321,
+   "p_model": 0.4865,
+   "p": 0.5322,
    "agree": false,
-   "why": "Typical game 228.2 (14 games, weighted avg 231.2)",
+   "why": "Typical game 228.8 (14 games, weighted avg 231.2)",
    "verdict": "Fair",
    "points": [
     {
@@ -7224,7 +7255,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 228.2 vs the line of 231.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 228.8 vs the line of 231.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -8500,28 +8531,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 47.5",
-   "odds": -110.0,
-   "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.5364,
-   "p": 0.5187,
-   "agree": true,
-   "why": "Model total: 48.7",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -9600,25 +9609,34 @@
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
-   "kind": "spread",
-   "label": "SF -2.5",
-   "odds": -115.0,
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 16.6,
+   "line": 17.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Under 17.5 Rush yds",
+   "odds": -118.0,
+   "book": "draftkings",
    "eligible": true,
-   "p_market": 0.512,
-   "p_model": 0.538,
-   "p": 0.5133,
+   "p_market": 0.5127,
+   "p_model": 0.5238,
+   "p": 0.5132,
    "agree": true,
-   "why": "Model margin: KC -3.7",
-   "history": null,
+   "why": "Typical game 16.6 (13 games, weighted avg 19.3; -4% from matchup and usage, mostly the opponent's pass defense)",
    "verdict": "Fair",
    "points": [
     {
-     "dir": "pro",
-     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
-    },
-    {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 51%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 16.6 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -9658,41 +9676,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 10.2 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 16.8,
-   "line": 17.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Under 17.5 Rush yds",
-   "odds": -118.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5127,
-   "p_model": 0.5202,
-   "p": 0.513,
-   "agree": true,
-   "why": "Typical game 16.8 (13 games, weighted avg 19.3; -3% from matchup and usage, mostly the opponent's pass defense)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 16.8 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -9949,6 +9932,32 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "SF -1.5",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5087,
+   "p_model": 0.5698,
+   "p": 0.5117,
+   "agree": true,
+   "why": "Model margin: KC -3.7",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward SF since it opened (KC -2.5 to +1.5)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -10120,7 +10129,7 @@
    "kind": "prop",
    "player": "Fernando Mendoza",
    "team": "LV",
-   "proj": 202.0,
+   "proj": 201.6,
    "line": 232.5,
    "snap_note": null,
    "role_change": null,
@@ -10132,15 +10141,15 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.6796,
-   "p": 0.511,
+   "p_model": 0.6819,
+   "p": 0.5111,
    "agree": true,
-   "why": "Typical game 202.0 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
+   "why": "Typical game 201.6 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 202.0 vs the line of 232.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 201.6 vs the line of 232.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -10622,6 +10631,28 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Over 47.5",
+   "odds": -102.0,
+   "eligible": true,
+   "p_market": 0.4836,
+   "p_model": 0.5364,
+   "p": 0.51,
+   "agree": true,
+   "why": "Model total: 48.7",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -11014,36 +11045,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 11.9 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "TEN +3",
-   "odds": -112.0,
-   "eligible": true,
-   "p_market": 0.5055,
-   "p_model": 0.5782,
-   "p": 0.5091,
-   "agree": true,
-   "why": "Model margin: LV +0.6",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "TEN Carnell Tate is out (20% of targets). That hurts your side."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
-    },
-    {
-     "dir": "pro",
-     "text": "LV Michael Mayer is out (15% of targets). That helps your side."
     }
    ]
   },
@@ -11790,6 +11791,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Fernando Mendoza",
+   "team": "LV",
+   "proj": 201.6,
+   "line": 228.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Fernando Mendoza Under 228.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.6598,
+   "p": 0.508,
+   "agree": true,
+   "why": "Typical game 201.6 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 201.6 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -11905,41 +11941,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 21.6 vs the line of 21.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "proj": 202.0,
-   "line": 228.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Fernando Mendoza Under 228.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6574,
-   "p": 0.5079,
-   "agree": true,
-   "why": "Typical game 202.0 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 202.0 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -12169,41 +12170,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Mike Washington Jr.",
-   "team": "LV",
-   "proj": 37.8,
-   "line": 39.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Mike Washington Jr. Over 39.5 Rush yds",
-   "odds": -120.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.509,
-   "p_model": 0.4772,
-   "p": 0.5075,
-   "agree": false,
-   "why": "Typical game 37.8 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 37.8 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -12277,6 +12243,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 12.2 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "proj": 37.7,
+   "line": 39.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Mike Washington Jr. Over 39.5 Rush yds",
+   "odds": -120.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.509,
+   "p_model": 0.4755,
+   "p": 0.5074,
+   "agree": false,
+   "why": "Typical game 37.7 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 37.7 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -12834,41 +12835,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "proj": 29.0,
-   "line": 19.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Fernando Mendoza Over 19.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6322,
-   "p": 0.5066,
-   "agree": true,
-   "why": "Typical game 29.0 (6 games, weighted avg 27.5; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 29.0 vs the line of 19.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -12896,6 +12862,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 55.4 vs the line of 62.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Fernando Mendoza",
+   "team": "LV",
+   "proj": 28.9,
+   "line": 19.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Fernando Mendoza Over 19.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.631,
+   "p": 0.5065,
+   "agree": true,
+   "why": "Typical game 28.9 (6 games, weighted avg 27.5; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 28.9 vs the line of 19.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -12942,6 +12943,41 @@
     {
      "dir": "pro",
      "text": "His snap share is 92% the last 2 games vs 73% before."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 11.4,
+   "line": 12.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Over 12.5 Rush yds",
+   "odds": -116.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5084,
+   "p_model": 0.4686,
+   "p": 0.5064,
+   "agree": false,
+   "why": "Typical game 11.4 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 11.4 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -13058,37 +13094,32 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
+   "game": "TEN @ LV",
+   "game_id": "401873152",
    "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 11.3,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Over 12.5 Rush yds",
-   "odds": -116.0,
-   "book": "draftkings",
+   "kind": "spread",
+   "label": "LV -2.5",
+   "odds": -114.0,
    "eligible": true,
-   "p_market": 0.5084,
-   "p_model": 0.466,
-   "p": 0.5063,
+   "p_market": 0.5098,
+   "p_model": 0.4376,
+   "p": 0.5062,
    "agree": false,
-   "why": "Typical game 11.3 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "why": "Model margin: LV +0.6",
+   "history": null,
    "verdict": "Fair",
    "points": [
     {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
+     "dir": "pro",
+     "text": "TEN Carnell Tate is out (20% of targets). That helps your side."
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 11.3 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "LV Michael Mayer is out (15% of targets). That hurts your side."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -13646,6 +13677,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "proj": 51.2,
+   "line": 58.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian McCaffrey Under 58.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.6146,
+   "p": 0.5057,
+   "agree": true,
+   "why": "Typical game 51.2 (14 games, weighted avg 59.8; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 51.2 vs the line of 58.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -13901,41 +13967,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 42.0 vs the line of 56.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "proj": 51.6,
-   "line": 58.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Christian McCaffrey Under 58.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6084,
-   "p": 0.5054,
-   "agree": true,
-   "why": "Typical game 51.6 (14 games, weighted avg 59.8; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 51.6 vs the line of 58.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -14210,83 +14241,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Tony Pollard",
-   "team": "TEN",
-   "proj": 79.4,
-   "line": 90.5,
-   "snap_note": {
-    "before": 0.7271428571428571,
-    "now": 0.92
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Tony Pollard Under 90.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6019,
-   "p": 0.5051,
-   "agree": true,
-   "why": "Typical game 79.4 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Without Carnell Tate, he's averaged 15.0 carries and 75.0 rush yds vs 19.4 and 81.1 with him."
-    },
-    {
-     "dir": "con",
-     "text": "His snap share is 92% the last 2 games vs 73% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 79.4 vs the line of 90.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 277.6,
-   "line": 252.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Over 252.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6027,
-   "p": 0.5051,
-   "agree": true,
-   "why": "Typical game 277.6 (13 games, weighted avg 275.0)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 277.6 vs the line of 252.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -14406,6 +14360,48 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "proj": 79.6,
+   "line": 90.5,
+   "snap_note": {
+    "before": 0.7271428571428571,
+    "now": 0.92
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Tony Pollard Under 90.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.6005,
+   "p": 0.505,
+   "agree": true,
+   "why": "Typical game 79.6 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "Without Carnell Tate, he's averaged 15.0 carries and 75.0 rush yds vs 19.4 and 81.1 with him."
+    },
+    {
+     "dir": "con",
+     "text": "His snap share is 92% the last 2 games vs 73% before."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 79.6 vs the line of 90.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -14440,6 +14436,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 20.1 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "proj": 51.2,
+   "line": 57.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian McCaffrey Under 57.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5993,
+   "p": 0.505,
+   "agree": true,
+   "why": "Typical game 51.2 (14 games, weighted avg 59.8; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 51.2 vs the line of 57.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -14718,6 +14749,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 276.3,
+   "line": 252.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Over 252.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5977,
+   "p": 0.5049,
+   "agree": true,
+   "why": "Typical game 276.3 (13 games, weighted avg 275.0)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 276.3 vs the line of 252.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -14865,41 +14931,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 45.5 vs the line of 43.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "proj": 51.6,
-   "line": 57.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Christian McCaffrey Under 57.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5931,
-   "p": 0.5047,
-   "agree": true,
-   "why": "Typical game 51.6 (14 games, weighted avg 59.8; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 51.6 vs the line of 57.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -15104,41 +15135,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 277.6,
-   "line": 255.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Over 255.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5907,
-   "p": 0.5045,
-   "agree": true,
-   "why": "Typical game 277.6 (13 games, weighted avg 275.0)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 277.6 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -15321,6 +15317,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 10.2 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 276.3,
+   "line": 255.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Over 255.5 Pass yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5856,
+   "p": 0.5043,
+   "agree": true,
+   "why": "Typical game 276.3 (13 games, weighted avg 275.0)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 276.3 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -15625,7 +15656,7 @@
    "kind": "prop",
    "player": "Fernando Mendoza",
    "team": "LV",
-   "proj": 29.0,
+   "proj": 28.9,
    "line": 20.5,
    "snap_note": null,
    "role_change": null,
@@ -15637,15 +15668,15 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5105,
-   "p_model": 0.3812,
+   "p_model": 0.3825,
    "p": 0.5041,
    "agree": false,
-   "why": "Typical game 29.0 (6 games, weighted avg 27.5; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
+   "why": "Typical game 28.9 (6 games, weighted avg 27.5; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "In a typical game he gets about 29.0 vs the line of 20.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 28.9 vs the line of 20.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -15685,6 +15716,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 32.5 vs the line of 38.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "proj": 42.0,
+   "line": 47.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Ashton Jeanty Under 47.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.581,
+   "p": 0.504,
+   "agree": true,
+   "why": "Typical game 42.0 (14 games, weighted avg 40.8; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 42.0 vs the line of 47.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -15938,29 +16004,29 @@
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Ashton Jeanty",
-   "team": "LV",
-   "proj": 42.1,
-   "line": 47.5,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 18.2,
+   "line": 14.5,
    "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Ashton Jeanty Under 47.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
+   "label": "Cam Ward Over 14.5 Rush yds",
+   "odds": -112.0,
+   "book": "draftkings",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.579,
+   "p_model": 0.5779,
    "p": 0.5039,
    "agree": true,
-   "why": "Typical game 42.1 (14 games, weighted avg 40.8; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 42.1 vs the line of 47.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 18.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -16115,41 +16181,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 190.7 vs the line of 212.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 18.2,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Over 14.5 Rush yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5766,
-   "p": 0.5038,
-   "agree": true,
-   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 18.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -16675,7 +16706,7 @@
    "kind": "prop",
    "player": "Tony Pollard",
    "team": "TEN",
-   "proj": 79.4,
+   "proj": 79.6,
    "line": 91.5,
    "snap_note": {
     "before": 0.7271428571428571,
@@ -16690,10 +16721,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4979,
-   "p_model": 0.6109,
+   "p_model": 0.6094,
    "p": 0.5035,
    "agree": true,
-   "why": "Typical game 79.4 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
+   "why": "Typical game 79.6 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
    "verdict": "Fair",
    "points": [
     {
@@ -16706,7 +16737,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 79.4 vs the line of 91.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 79.6 vs the line of 91.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -17233,41 +17264,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "proj": 80.7,
-   "line": 78.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Kenneth Walker III Under 78.5 Rush yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4825,
-   "p": 0.5031,
-   "agree": false,
-   "why": "Typical game 80.7 (11 games, weighted avg 93.3; -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 80.7 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "TB @ ATL",
    "game_id": "401873146",
    "day": "Sunday",
@@ -17646,28 +17642,28 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
+   "game": "TEN @ LV",
+   "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Kaelon Black",
-   "team": "SF",
-   "proj": 28.6,
-   "line": 27.5,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 18.2,
+   "line": 15.5,
    "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Kaelon Black Over 27.5 Rush yds",
+   "label": "Cam Ward Over 15.5 Rush yds",
    "odds": -113.0,
-   "book": "draftkings",
+   "book": "fanduel",
    "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5173,
+   "p_market": 0.5,
+   "p_model": 0.5573,
    "p": 0.5029,
    "agree": true,
-   "why": "Typical game 28.6 (14 games, weighted avg 34.0; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
    "verdict": "Fair",
    "points": [
     {
@@ -17676,7 +17672,42 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 28.6 vs the line of 27.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 18.2 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "proj": 81.3,
+   "line": 78.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kenneth Walker III Under 78.5 Rush yds",
+   "odds": -114.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5042,
+   "p_model": 0.4771,
+   "p": 0.5029,
+   "agree": false,
+   "why": "Typical game 81.3 (11 games, weighted avg 93.3; -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 81.3 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -17835,76 +17866,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 228.2,
-   "line": 239.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Under 239.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5553,
-   "p": 0.5028,
-   "agree": true,
-   "why": "Typical game 228.2 (14 games, weighted avg 231.2)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 228.2 vs the line of 239.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 18.2,
-   "line": 15.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Over 15.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5559,
-   "p": 0.5028,
-   "agree": true,
-   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 18.2 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "TB @ ATL",
    "game_id": "401873146",
    "day": "Sunday",
@@ -18017,6 +17978,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kaelon Black",
+   "team": "SF",
+   "proj": 28.4,
+   "line": 27.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kaelon Black Over 27.5 Rush yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.5138,
+   "p": 0.5027,
+   "agree": true,
+   "why": "Typical game 28.4 (14 games, weighted avg 34.0; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 28.4 vs the line of 27.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "NE @ NYJ",
    "game_id": "401873151",
    "day": "Sunday",
@@ -18090,6 +18086,41 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 228.8,
+   "line": 239.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Cam Ward Under 239.5 Pass yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5528,
+   "p": 0.5026,
+   "agree": true,
+   "why": "Typical game 228.8 (14 games, weighted avg 231.2)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 228.8 vs the line of 239.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -18318,6 +18349,41 @@
     {
      "dir": "pro",
      "text": "His snap share is 56% the last 2 games vs 43% before."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "proj": 51.2,
+   "line": 59.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian McCaffrey Under 59.5 Rush yds",
+   "odds": -110.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4958,
+   "p_model": 0.6297,
+   "p": 0.5025,
+   "agree": true,
+   "why": "Typical game 51.2 (14 games, weighted avg 59.8; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 51.2 vs the line of 59.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -18886,41 +18952,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "proj": 51.6,
-   "line": 59.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Christian McCaffrey Under 59.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.6236,
-   "p": 0.5022,
-   "agree": true,
-   "why": "Typical game 51.6 (14 games, weighted avg 59.8; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 51.6 vs the line of 59.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -19303,6 +19334,76 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "proj": 81.3,
+   "line": 76.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kenneth Walker III Over 76.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5391,
+   "p": 0.502,
+   "agree": true,
+   "why": "Typical game 81.3 (11 games, weighted avg 93.3; -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 81.3 vs the line of 76.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 248.9,
+   "line": 240.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Over 240.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5391,
+   "p": 0.502,
+   "agree": true,
+   "why": "Typical game 248.9 (14 games, weighted avg 245.0)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 248.9 vs the line of 240.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -19556,41 +19657,6 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 247.8,
-   "line": 246.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Under 246.5 Pass yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.494,
-   "p": 0.5017,
-   "agree": false,
-   "why": "Typical game 247.8 (14 games, weighted avg 245.0)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 247.8 vs the line of 246.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
    "player": "Demarcus Robinson",
    "team": "SF",
    "proj": 18.5,
@@ -19618,76 +19684,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 18.5 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "proj": 80.7,
-   "line": 76.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Kenneth Walker III Over 76.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5337,
-   "p": 0.5017,
-   "agree": true,
-   "why": "Typical game 80.7 (11 games, weighted avg 93.3; -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 80.7 vs the line of 76.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 247.8,
-   "line": 240.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Over 240.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5339,
-   "p": 0.5017,
-   "agree": true,
-   "why": "Typical game 247.8 (14 games, weighted avg 245.0)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 247.8 vs the line of 240.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -20144,6 +20140,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 248.9,
+   "line": 242.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Over 242.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5298,
+   "p": 0.5015,
+   "agree": true,
+   "why": "Typical game 248.9 (14 games, weighted avg 245.0)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 248.9 vs the line of 242.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -20354,6 +20385,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 248.9,
+   "line": 246.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Under 246.5 Pass yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.4887,
+   "p": 0.5014,
+   "agree": false,
+   "why": "Typical game 248.9 (14 games, weighted avg 245.0)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 248.9 vs the line of 246.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -20458,41 +20524,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 45.7 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ashton Jeanty",
-   "team": "LV",
-   "proj": 42.1,
-   "line": 48.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Ashton Jeanty Over 48.5 Rush yds",
-   "odds": -115.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5063,
-   "p_model": 0.4066,
-   "p": 0.5013,
-   "agree": false,
-   "why": "Typical game 42.1 (14 games, weighted avg 40.8; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 42.1 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -20659,6 +20690,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "proj": 42.0,
+   "line": 48.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Ashton Jeanty Over 48.5 Rush yds",
+   "odds": -115.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5063,
+   "p_model": 0.4046,
+   "p": 0.5012,
+   "agree": false,
+   "why": "Typical game 42.0 (14 games, weighted avg 40.8; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 42.0 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -20705,66 +20771,24 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Emmett Johnson",
+   "player": "Patrick Mahomes",
    "team": "KC",
-   "proj": 19.5,
-   "line": 8.5,
-   "snap_note": {
-    "before": 0.4007142857142857,
-    "now": 0.2
-   },
+   "proj": 11.4,
+   "line": 10.5,
+   "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Emmett Johnson Under 8.5 Rush yds",
+   "label": "Patrick Mahomes Over 10.5 Rush yds",
    "odds": -115.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5063,
-   "p_model": 0.4032,
-   "p": 0.5012,
-   "agree": false,
-   "why": "Typical game 19.5 (14 games, weighted avg 31.9; last 3 games 7.0 vs 29.3 season (cold streak, not weighted extra); snap share 20% last 2 games vs 40% season; -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 20% the last 2 games vs 40% before."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 19.5 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 247.8,
-   "line": 242.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Over 242.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
+   "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5246,
+   "p_model": 0.5239,
    "p": 0.5012,
    "agree": true,
-   "why": "Typical game 247.8 (14 games, weighted avg 245.0)",
+   "why": "Typical game 11.4 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -20773,7 +20797,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 247.8 vs the line of 242.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 11.4 vs the line of 10.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -21031,33 +21055,40 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Patrick Mahomes",
+   "player": "Emmett Johnson",
    "team": "KC",
-   "proj": 11.3,
-   "line": 10.5,
-   "snap_note": null,
+   "proj": 19.6,
+   "line": 8.5,
+   "snap_note": {
+    "before": 0.4007142857142857,
+    "now": 0.2
+   },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Patrick Mahomes Over 10.5 Rush yds",
+   "label": "Emmett Johnson Under 8.5 Rush yds",
    "odds": -115.0,
-   "book": "betmgm",
+   "book": "draftkings",
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5214,
+   "p_market": 0.5063,
+   "p_model": 0.4019,
    "p": 0.5011,
-   "agree": true,
-   "why": "Typical game 11.3 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "agree": false,
+   "why": "Typical game 19.6 (14 games, weighted avg 31.9; last 3 games 7.0 vs 29.3 season (cold streak, not weighted extra); snap share 20% last 2 games vs 40% season; -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "dir": "pro",
+     "text": "His snap share is 20% the last 2 games vs 40% before."
     },
     {
-     "dir": "pro",
-     "text": "In a typical game he gets about 11.3 vs the line of 10.5. My props model is untested against real prop lines, so treat this lightly."
+     "dir": "con",
+     "text": "In a typical game he gets about 19.6 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -21419,6 +21450,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 60.3 vs the line of 58.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kaelon Black",
+   "team": "SF",
+   "proj": 28.4,
+   "line": 29.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kaelon Black Under 29.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.518,
+   "p": 0.5009,
+   "agree": true,
+   "why": "Typical game 28.4 (14 games, weighted avg 34.0; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 28.4 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -21797,41 +21863,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 91.2 vs the line of 81.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Kaelon Black",
-   "team": "SF",
-   "proj": 28.6,
-   "line": 29.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Kaelon Black Under 29.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5145,
-   "p": 0.5007,
-   "agree": true,
-   "why": "Typical game 28.6 (14 games, weighted avg 34.0; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 28.6 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -22232,41 +22263,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 16.8,
-   "line": 16.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Over 16.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5072,
-   "p": 0.5004,
-   "agree": true,
-   "why": "Typical game 16.8 (13 games, weighted avg 19.3; -3% from matchup and usage, mostly the opponent's pass defense)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 16.8 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -22495,41 +22491,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 228.2,
-   "line": 229.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Under 229.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5062,
-   "p": 0.5003,
-   "agree": true,
-   "why": "Typical game 228.2 (14 games, weighted avg 231.2)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 228.2 vs the line of 229.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -22568,41 +22529,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 17.8 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 11.3,
-   "line": 11.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Under 11.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5063,
-   "p": 0.5003,
-   "agree": true,
-   "why": "Typical game 11.3 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 11.3 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -22812,24 +22738,24 @@
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Mike Washington Jr.",
-   "team": "LV",
-   "proj": 37.8,
-   "line": 37.5,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 228.8,
+   "line": 229.5,
    "snap_note": null,
    "role_change": null,
-   "stat": "rushing_yards",
+   "stat": "passing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Mike Washington Jr. Over 37.5 Rush yds",
-   "odds": -112.0,
-   "book": "draftkings",
+   "label": "Cam Ward Under 229.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5043,
+   "p_model": 0.5036,
    "p": 0.5002,
    "agree": true,
-   "why": "Typical game 37.8 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "why": "Typical game 228.8 (14 games, weighted avg 231.2)",
    "verdict": "Fair",
    "points": [
     {
@@ -22838,7 +22764,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 37.8 vs the line of 37.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 228.8 vs the line of 229.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -22881,6 +22807,76 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 11.4,
+   "line": 11.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Under 11.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5037,
+   "p": 0.5002,
+   "agree": true,
+   "why": "Typical game 11.4 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 11.4 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 16.6,
+   "line": 16.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Over 16.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5036,
+   "p": 0.5002,
+   "agree": true,
+   "why": "Typical game 16.6 (13 games, weighted avg 19.3; -4% from matchup and usage, mostly the opponent's pass defense)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 16.6 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -22990,6 +22986,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "proj": 37.7,
+   "line": 37.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Mike Washington Jr. Over 37.5 Rush yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5026,
+   "p": 0.5001,
+   "agree": true,
+   "why": "Typical game 37.7 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 37.7 vs the line of 37.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -23038,22 +23069,22 @@
    "kind": "prop",
    "player": "Kaelon Black",
    "team": "SF",
-   "proj": 28.6,
+   "proj": 28.4,
    "line": 28.5,
    "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Kaelon Black Over 28.5 Rush yds",
+   "label": "Kaelon Black Under 28.5 Rush yds",
    "odds": -115.0,
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5014,
+   "p_model": 0.5021,
    "p": 0.5001,
    "agree": true,
-   "why": "Typical game 28.6 (14 games, weighted avg 34.0; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "why": "Typical game 28.4 (14 games, weighted avg 34.0; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
@@ -23062,7 +23093,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 28.6 vs the line of 28.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 28.4 vs the line of 28.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -23921,6 +23952,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "proj": 37.7,
+   "line": 37.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Mike Washington Jr. Under 37.5 Rush yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4974,
+   "p": 0.4999,
+   "agree": false,
+   "why": "Typical game 37.7 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 37.7 vs the line of 37.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -23969,22 +24035,22 @@
    "kind": "prop",
    "player": "Kaelon Black",
    "team": "SF",
-   "proj": 28.6,
+   "proj": 28.4,
    "line": 28.5,
    "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Kaelon Black Under 28.5 Rush yds",
+   "label": "Kaelon Black Over 28.5 Rush yds",
    "odds": -115.0,
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4986,
+   "p_model": 0.4979,
    "p": 0.4999,
    "agree": false,
-   "why": "Typical game 28.6 (14 games, weighted avg 34.0; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "why": "Typical game 28.4 (14 games, weighted avg 34.0; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
@@ -23993,7 +24059,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 28.6 vs the line of 28.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 28.4 vs the line of 28.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24140,24 +24206,24 @@
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Mike Washington Jr.",
-   "team": "LV",
-   "proj": 37.8,
-   "line": 37.5,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 228.8,
+   "line": 229.5,
    "snap_note": null,
    "role_change": null,
-   "stat": "rushing_yards",
+   "stat": "passing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Mike Washington Jr. Under 37.5 Rush yds",
-   "odds": -112.0,
-   "book": "draftkings",
+   "label": "Cam Ward Over 229.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4957,
+   "p_model": 0.4964,
    "p": 0.4998,
    "agree": false,
-   "why": "Typical game 37.8 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "why": "Typical game 228.8 (14 games, weighted avg 231.2)",
    "verdict": "Avoid",
    "points": [
     {
@@ -24166,7 +24232,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 37.8 vs the line of 37.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 228.8 vs the line of 229.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24209,6 +24275,76 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 11.4,
+   "line": 11.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Over 11.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4963,
+   "p": 0.4998,
+   "agree": false,
+   "why": "Typical game 11.4 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 11.4 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 16.6,
+   "line": 16.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Under 16.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4964,
+   "p": 0.4998,
+   "agree": false,
+   "why": "Typical game 16.6 (13 games, weighted avg 19.3; -4% from matchup and usage, mostly the opponent's pass defense)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 16.6 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24406,41 +24542,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 228.2,
-   "line": 229.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Over 229.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4938,
-   "p": 0.4997,
-   "agree": false,
-   "why": "Typical game 228.2 (14 games, weighted avg 231.2)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 228.2 vs the line of 229.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -24479,41 +24580,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 17.8 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 11.3,
-   "line": 11.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Over 11.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4937,
-   "p": 0.4997,
-   "agree": false,
-   "why": "Typical game 11.3 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 11.3 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -24724,41 +24790,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 21.1 vs the line of 20.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 16.8,
-   "line": 16.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Under 16.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4928,
-   "p": 0.4996,
-   "agree": false,
-   "why": "Typical game 16.8 (13 games, weighted avg 19.3; -3% from matchup and usage, mostly the opponent's pass defense)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 16.8 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -25236,41 +25267,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Kaelon Black",
-   "team": "SF",
-   "proj": 28.6,
-   "line": 29.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Kaelon Black Over 29.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4855,
-   "p": 0.4993,
-   "agree": false,
-   "why": "Typical game 28.6 (14 games, weighted avg 34.0; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 28.6 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -25646,6 +25642,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kaelon Black",
+   "team": "SF",
+   "proj": 28.4,
+   "line": 29.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kaelon Black Over 29.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.482,
+   "p": 0.4991,
+   "agree": false,
+   "why": "Typical game 28.4 (14 games, weighted avg 34.0; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 28.4 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "CLE @ BAL",
    "game_id": "401873149",
    "day": "Sunday",
@@ -26007,33 +26038,40 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Patrick Mahomes",
+   "player": "Emmett Johnson",
    "team": "KC",
-   "proj": 11.3,
-   "line": 10.5,
-   "snap_note": null,
+   "proj": 19.6,
+   "line": 8.5,
+   "snap_note": {
+    "before": 0.4007142857142857,
+    "now": 0.2
+   },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Patrick Mahomes Under 10.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
+   "label": "Emmett Johnson Over 8.5 Rush yds",
+   "odds": -109.0,
+   "book": "draftkings",
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4786,
+   "p_market": 0.4937,
+   "p_model": 0.5981,
    "p": 0.4989,
-   "agree": false,
-   "why": "Typical game 11.3 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "agree": true,
+   "why": "Typical game 19.6 (14 games, weighted avg 31.9; last 3 games 7.0 vs 29.3 season (cold streak, not weighted extra); snap share 20% last 2 games vs 40% season; -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "His snap share is 20% the last 2 games vs 40% before."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 19.6 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 11.3 vs the line of 10.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -26182,6 +26220,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "proj": 42.0,
+   "line": 48.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Ashton Jeanty Under 48.5 Rush yds",
+   "odds": -109.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4937,
+   "p_model": 0.5954,
+   "p": 0.4988,
+   "agree": true,
+   "why": "Typical game 42.0 (14 games, weighted avg 40.8; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 42.0 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -26228,66 +26301,24 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Emmett Johnson",
+   "player": "Patrick Mahomes",
    "team": "KC",
-   "proj": 19.5,
-   "line": 8.5,
-   "snap_note": {
-    "before": 0.4007142857142857,
-    "now": 0.2
-   },
+   "proj": 11.4,
+   "line": 10.5,
+   "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Emmett Johnson Over 8.5 Rush yds",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4937,
-   "p_model": 0.5968,
-   "p": 0.4988,
-   "agree": true,
-   "why": "Typical game 19.5 (14 games, weighted avg 31.9; last 3 games 7.0 vs 29.3 season (cold streak, not weighted extra); snap share 20% last 2 games vs 40% season; -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 20% the last 2 games vs 40% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 19.5 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 247.8,
-   "line": 242.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Under 242.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
+   "label": "Patrick Mahomes Under 10.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4754,
+   "p_model": 0.4761,
    "p": 0.4988,
    "agree": false,
-   "why": "Typical game 247.8 (14 games, weighted avg 245.0)",
+   "why": "Typical game 11.4 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -26296,7 +26327,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 247.8 vs the line of 242.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 11.4 vs the line of 10.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -26479,41 +26510,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 45.7 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ashton Jeanty",
-   "team": "LV",
-   "proj": 42.1,
-   "line": 48.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Ashton Jeanty Under 48.5 Rush yds",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4937,
-   "p_model": 0.5934,
-   "p": 0.4987,
-   "agree": true,
-   "why": "Typical game 42.1 (14 games, weighted avg 40.8; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 42.1 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -26781,6 +26777,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 248.9,
+   "line": 246.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Over 246.5 Pass yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.5113,
+   "p": 0.4986,
+   "agree": true,
+   "why": "Typical game 248.9 (14 games, weighted avg 245.0)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 248.9 vs the line of 246.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "TB @ ATL",
    "game_id": "401873146",
    "day": "Sunday",
@@ -27001,6 +27032,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 181.4 vs the line of 188.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 248.9,
+   "line": 242.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Under 242.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4702,
+   "p": 0.4985,
+   "agree": false,
+   "why": "Typical game 248.9 (14 games, weighted avg 245.0)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 248.9 vs the line of 242.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -27338,41 +27404,6 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 247.8,
-   "line": 246.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Over 246.5 Pass yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.506,
-   "p": 0.4983,
-   "agree": true,
-   "why": "Typical game 247.8 (14 games, weighted avg 245.0)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 247.8 vs the line of 246.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
    "player": "Demarcus Robinson",
    "team": "SF",
    "proj": 18.5,
@@ -27400,76 +27431,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 18.5 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "proj": 80.7,
-   "line": 76.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Kenneth Walker III Under 76.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4663,
-   "p": 0.4983,
-   "agree": false,
-   "why": "Typical game 80.7 (11 games, weighted avg 93.3; -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 80.7 vs the line of 76.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 247.8,
-   "line": 240.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Under 240.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4661,
-   "p": 0.4983,
-   "agree": false,
-   "why": "Typical game 247.8 (14 games, weighted avg 245.0)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 247.8 vs the line of 240.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -27734,6 +27695,76 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 219.1 vs the line of 211.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "proj": 81.3,
+   "line": 76.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kenneth Walker III Under 76.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4609,
+   "p": 0.498,
+   "agree": false,
+   "why": "Typical game 81.3 (11 games, weighted avg 93.3; -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 81.3 vs the line of 76.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 248.9,
+   "line": 240.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Under 240.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4609,
+   "p": 0.498,
+   "agree": false,
+   "why": "Typical game 248.9 (14 games, weighted avg 245.0)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 248.9 vs the line of 240.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -28154,41 +28185,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 181.4 vs the line of 191.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "proj": 51.6,
-   "line": 59.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Christian McCaffrey Over 59.5 Rush yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.3764,
-   "p": 0.4978,
-   "agree": false,
-   "why": "Typical game 51.6 (14 games, weighted avg 59.8; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 51.6 vs the line of 59.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -28645,6 +28641,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "proj": 51.2,
+   "line": 59.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian McCaffrey Over 59.5 Rush yds",
+   "odds": -114.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5042,
+   "p_model": 0.3703,
+   "p": 0.4975,
+   "agree": false,
+   "why": "Typical game 51.2 (14 games, weighted avg 59.8; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 51.2 vs the line of 59.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -28873,6 +28904,41 @@
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 228.8,
+   "line": 239.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Cam Ward Over 239.5 Pass yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4472,
+   "p": 0.4974,
+   "agree": false,
+   "why": "Typical game 228.8 (14 games, weighted avg 231.2)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 228.8 vs the line of 239.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
    "player": "Jack Bech",
    "team": "LV",
    "proj": 29.0,
@@ -29055,6 +29121,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kaelon Black",
+   "team": "SF",
+   "proj": 28.4,
+   "line": 27.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kaelon Black Under 27.5 Rush yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.4862,
+   "p": 0.4973,
+   "agree": false,
+   "why": "Typical game 28.4 (14 games, weighted avg 34.0; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 28.4 vs the line of 27.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -29093,76 +29194,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 48.0 vs the line of 54.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 228.2,
-   "line": 239.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Over 239.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4447,
-   "p": 0.4972,
-   "agree": false,
-   "why": "Typical game 228.2 (14 games, weighted avg 231.2)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 228.2 vs the line of 239.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 18.2,
-   "line": 15.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Under 15.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4441,
-   "p": 0.4972,
-   "agree": false,
-   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 18.2 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -29314,28 +29345,28 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
+   "game": "TEN @ LV",
+   "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Kaelon Black",
-   "team": "SF",
-   "proj": 28.6,
-   "line": 27.5,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 18.2,
+   "line": 15.5,
    "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Kaelon Black Under 27.5 Rush yds",
-   "odds": -111.0,
-   "book": "draftkings",
+   "label": "Cam Ward Under 15.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
    "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4827,
+   "p_market": 0.5,
+   "p_model": 0.4427,
    "p": 0.4971,
    "agree": false,
-   "why": "Typical game 28.6 (14 games, weighted avg 34.0; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
    "verdict": "Avoid",
    "points": [
     {
@@ -29344,7 +29375,42 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 28.6 vs the line of 27.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 18.2 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "proj": 81.3,
+   "line": 78.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Kenneth Walker III Over 78.5 Rush yds",
+   "odds": -110.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4958,
+   "p_model": 0.5229,
+   "p": 0.4971,
+   "agree": true,
+   "why": "Typical game 81.3 (11 games, weighted avg 93.3; -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 81.3 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -29762,41 +29828,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 29.0 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "proj": 80.7,
-   "line": 78.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Kenneth Walker III Over 78.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5175,
-   "p": 0.4969,
-   "agree": true,
-   "why": "Typical game 80.7 (11 games, weighted avg 93.3; -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 73.5 rushing yards per game to RBs vs 93.7 average; run blocking: KC line ranks 2 of 32 in line yards per run; SF run defense ranks 13 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 80.7 vs the line of 78.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -30472,7 +30503,7 @@
    "kind": "prop",
    "player": "Tony Pollard",
    "team": "TEN",
-   "proj": 79.4,
+   "proj": 79.6,
    "line": 91.5,
    "snap_note": {
     "before": 0.7271428571428571,
@@ -30487,10 +30518,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.3891,
+   "p_model": 0.3906,
    "p": 0.4965,
    "agree": false,
-   "why": "Typical game 79.4 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
+   "why": "Typical game 79.6 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
    "verdict": "Avoid",
    "points": [
     {
@@ -30503,7 +30534,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 79.4 vs the line of 91.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 79.6 vs the line of 91.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -30809,41 +30840,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 18.2,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Under 14.5 Rush yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4234,
-   "p": 0.4962,
-   "agree": false,
-   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 18.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -31093,29 +31089,29 @@
    "game_id": "401873152",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Ashton Jeanty",
-   "team": "LV",
-   "proj": 42.1,
-   "line": 47.5,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 18.2,
+   "line": 14.5,
    "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Ashton Jeanty Over 47.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
+   "label": "Cam Ward Under 14.5 Rush yds",
+   "odds": -112.0,
+   "book": "draftkings",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.421,
+   "p_model": 0.4221,
    "p": 0.4961,
    "agree": false,
-   "why": "Typical game 42.1 (14 games, weighted avg 40.8; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "why": "Typical game 18.2 (14 games, weighted avg 18.9; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed))",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "In a typical game he gets about 42.1 vs the line of 47.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 18.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -31228,6 +31224,41 @@
     {
      "dir": "con",
      "text": "His snap share is 64% the last 2 games vs 79% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "proj": 42.0,
+   "line": 47.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Ashton Jeanty Over 47.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.419,
+   "p": 0.496,
+   "agree": false,
+   "why": "Typical game 42.0 (14 games, weighted avg 40.8; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 42.0 vs the line of 47.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -31396,7 +31427,7 @@
    "kind": "prop",
    "player": "Fernando Mendoza",
    "team": "LV",
-   "proj": 29.0,
+   "proj": 28.9,
    "line": 20.5,
    "snap_note": null,
    "role_change": null,
@@ -31408,15 +31439,15 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4895,
-   "p_model": 0.6188,
+   "p_model": 0.6175,
    "p": 0.4959,
    "agree": true,
-   "why": "Typical game 29.0 (6 games, weighted avg 27.5; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
+   "why": "Typical game 28.9 (6 games, weighted avg 27.5; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 29.0 vs the line of 20.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 28.9 vs the line of 20.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -31655,6 +31686,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 10.2 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 276.3,
+   "line": 255.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Under 255.5 Pass yds",
+   "odds": -112.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4144,
+   "p": 0.4957,
+   "agree": false,
+   "why": "Typical game 276.3 (13 games, weighted avg 275.0)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 276.3 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -31902,41 +31968,6 @@
    "game_id": "401873153",
    "day": "Sunday",
    "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 277.6,
-   "line": 255.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Under 255.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4093,
-   "p": 0.4955,
-   "agree": false,
-   "why": "Typical game 277.6 (13 games, weighted avg 275.0)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 277.6 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
    "player": "Cyrus Allen",
    "team": "KC",
    "proj": 17.8,
@@ -32006,41 +32037,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 45.5 vs the line of 43.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "proj": 51.6,
-   "line": 57.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Christian McCaffrey Over 57.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4069,
-   "p": 0.4953,
-   "agree": false,
-   "why": "Typical game 51.6 (14 games, weighted avg 59.8; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 51.6 vs the line of 57.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -32477,6 +32473,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "proj": 276.3,
+   "line": 252.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Brock Purdy Under 252.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4023,
+   "p": 0.4951,
+   "agree": false,
+   "why": "Typical game 276.3 (13 games, weighted avg 275.0)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 276.3 vs the line of 252.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -32596,6 +32627,48 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "proj": 79.6,
+   "line": 90.5,
+   "snap_note": {
+    "before": 0.7271428571428571,
+    "now": 0.92
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Tony Pollard Over 90.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.3995,
+   "p": 0.495,
+   "agree": false,
+   "why": "Typical game 79.6 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "Without Carnell Tate, he's averaged 15.0 carries and 75.0 rush yds vs 19.4 and 81.1 with him."
+    },
+    {
+     "dir": "pro",
+     "text": "His snap share is 92% the last 2 games vs 73% before."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 79.6 vs the line of 90.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "SF @ KC",
    "game_id": "401873153",
    "day": "Sunday",
@@ -32638,6 +32711,41 @@
    ]
   },
   {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "proj": 51.2,
+   "line": 57.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian McCaffrey Over 57.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4007,
+   "p": 0.495,
+   "agree": false,
+   "why": "Typical game 51.2 (14 games, weighted avg 59.8; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 51.2 vs the line of 57.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -32669,83 +32777,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 41.1 vs the line of 38.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Tony Pollard",
-   "team": "TEN",
-   "proj": 79.4,
-   "line": 90.5,
-   "snap_note": {
-    "before": 0.7271428571428571,
-    "now": 0.92
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Tony Pollard Over 90.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3981,
-   "p": 0.4949,
-   "agree": false,
-   "why": "Typical game 79.4 (14 games, weighted avg 88.0; last 3 games 103.3 vs 80.2 season (hot streak, not weighted extra); snap share 92% last 2 games vs 73% season; +7% from matchup and usage, mostly the opponent's run defense (line yards allowed); LV allows 114.3 rushing yards per game to RBs vs 93.7 average; run blocking: TEN line ranks 10 of 32 in line yards per run; LV run defense ranks 30 (1 = stingiest); Without Carnell Tate (2 games): 75.0 vs 81.1 with him)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Without Carnell Tate, he's averaged 15.0 carries and 75.0 rush yds vs 19.4 and 81.1 with him."
-    },
-    {
-     "dir": "pro",
-     "text": "His snap share is 92% the last 2 games vs 73% before."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 79.4 vs the line of 90.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "proj": 277.6,
-   "line": 252.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brock Purdy Under 252.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3973,
-   "p": 0.4949,
-   "agree": false,
-   "why": "Typical game 277.6 (13 games, weighted avg 275.0)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 277.6 vs the line of 252.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -33012,41 +33043,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 42.0 vs the line of 56.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "proj": 51.6,
-   "line": 58.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Christian McCaffrey Over 58.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3916,
-   "p": 0.4946,
-   "agree": false,
-   "why": "Typical game 51.6 (14 games, weighted avg 59.8; -3% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 51.6 vs the line of 58.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -33341,6 +33337,41 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 209.1 vs the line of 222.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "proj": 51.2,
+   "line": 58.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Christian McCaffrey Over 58.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.3854,
+   "p": 0.4943,
+   "agree": false,
+   "why": "Typical game 51.2 (14 games, weighted avg 59.8; -4% from matchup and usage, mostly the opponent's pass defense; run blocking: SF line ranks 3 of 32 in line yards per run; KC run defense ranks 18 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 51.2 vs the line of 58.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -33797,6 +33828,36 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "TEN +2.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.5624,
+   "p": 0.4938,
+   "agree": true,
+   "why": "Model margin: LV +0.6",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "TEN Carnell Tate is out (20% of targets). That hurts your side."
+    },
+    {
+     "dir": "pro",
+     "text": "LV Michael Mayer is out (15% of targets). That helps your side."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -33902,41 +33963,6 @@
    ]
   },
   {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "proj": 11.3,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Patrick Mahomes Under 12.5 Rush yds",
-   "odds": -108.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4916,
-   "p_model": 0.534,
-   "p": 0.4937,
-   "agree": true,
-   "why": "Typical game 11.3 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -8% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 11.3 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
@@ -33975,6 +34001,41 @@
     {
      "dir": "con",
      "text": "His snap share is 92% the last 2 games vs 73% before."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "proj": 11.4,
+   "line": 12.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Patrick Mahomes Under 12.5 Rush yds",
+   "odds": -108.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4916,
+   "p_model": 0.5314,
+   "p": 0.4936,
+   "agree": true,
+   "why": "Typical game 11.4 (14 games, weighted avg 13.4; last 3 games 23.0 vs 12.2 season (hot streak, not weighted extra); -7% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); SF allows 6.2 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 11.4 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -34091,6 +34152,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Fernando Mendoza",
+   "team": "LV",
+   "proj": 28.9,
+   "line": 19.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Fernando Mendoza Under 19.5 Rush yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.369,
+   "p": 0.4935,
+   "agree": false,
+   "why": "Typical game 28.9 (6 games, weighted avg 27.5; +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 28.9 vs the line of 19.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
    "game": "CLE @ BAL",
    "game_id": "401873149",
    "day": "Sunday",
@@ -34122,41 +34218,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 22.4 vs the line of 20.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "proj": 29.0,
-   "line": 19.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Fernando Mendoza Under 19.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3678,
-   "p": 0.4934,
-   "agree": false,
-   "why": "Typical game 29.0 (6 games, weighted avg 27.5; +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); TEN allows 20.5 rushing yards per game to QBs vs 15.9 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 29.0 vs the line of 19.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -34756,6 +34817,41 @@
    ]
   },
   {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "proj": 37.7,
+   "line": 39.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Mike Washington Jr. Under 39.5 Rush yds",
+   "odds": -111.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.491,
+   "p_model": 0.5245,
+   "p": 0.4926,
+   "agree": true,
+   "why": "Typical game 37.7 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +14% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 37.7 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
    "game": "ARI @ NO",
    "game_id": "401873148",
    "day": "Sunday",
@@ -34791,41 +34887,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Mike Washington Jr.",
-   "team": "LV",
-   "proj": 37.8,
-   "line": 39.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Mike Washington Jr. Under 39.5 Rush yds",
-   "odds": -111.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.491,
-   "p_model": 0.5228,
-   "p": 0.4925,
-   "agree": true,
-   "why": "Typical game 37.8 (14 games, weighted avg 37.7; last 3 games 47.0 vs 34.4 season (hot streak, not weighted extra); +15% from matchup and usage, mostly his O-line's run blocking (a strong line is already in his average, and then some); run blocking: LV line ranks 32 of 32 in line yards per run; TEN run defense ranks 24 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 37.8 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -35058,41 +35119,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "proj": 202.0,
-   "line": 228.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Fernando Mendoza Over 228.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3426,
-   "p": 0.4921,
-   "agree": false,
-   "why": "Typical game 202.0 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 202.0 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -35127,6 +35153,41 @@
     {
      "dir": "pro",
      "text": "His snap share is 82% the last 2 games vs 65% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Fernando Mendoza",
+   "team": "LV",
+   "proj": 201.6,
+   "line": 228.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Fernando Mendoza Over 228.5 Pass yds",
+   "odds": -113.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.3402,
+   "p": 0.492,
+   "agree": false,
+   "why": "Typical game 201.6 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 201.6 vs the line of 228.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -35877,36 +35938,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "LV -3",
-   "odds": -107.0,
-   "eligible": true,
-   "p_market": 0.4945,
-   "p_model": 0.4218,
-   "p": 0.4909,
-   "agree": false,
-   "why": "Model margin: LV +0.6",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "TEN Carnell Tate is out (20% of targets). That helps your side."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
-    },
-    {
-     "dir": "con",
-     "text": "LV Michael Mayer is out (15% of targets). That hurts your side."
-    }
-   ]
-  },
-  {
    "game": "CAR @ PIT",
    "game_id": "401873144",
    "day": "Sunday",
@@ -36253,6 +36284,28 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "total",
+   "label": "Under 47.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5164,
+   "p_model": 0.4636,
+   "p": 0.49,
+   "agree": false,
+   "why": "Model total: 48.7",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -36817,7 +36870,7 @@
    "kind": "prop",
    "player": "Fernando Mendoza",
    "team": "LV",
-   "proj": 202.0,
+   "proj": 201.6,
    "line": 232.5,
    "snap_note": null,
    "role_change": null,
@@ -36829,15 +36882,15 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4979,
-   "p_model": 0.3204,
-   "p": 0.489,
+   "p_model": 0.3181,
+   "p": 0.4889,
    "agree": false,
-   "why": "Typical game 202.0 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
+   "why": "Typical game 201.6 (6 games, weighted avg 186.8; +6% from matchup and usage, mostly the team's Vegas implied points; TEN allows 270.6 passing yards per game to QBs vs 233.0 average)",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "In a typical game he gets about 202.0 vs the line of 232.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 201.6 vs the line of 232.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -36961,6 +37014,32 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 34.0 vs the line of 40.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "spread",
+   "label": "KC +1.5",
+   "odds": -106.0,
+   "eligible": true,
+   "p_market": 0.4913,
+   "p_model": 0.4302,
+   "p": 0.4883,
+   "agree": false,
+   "why": "Model margin: KC -3.7",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward SF since it opened (KC -2.5 to +1.5)."
     },
     {
      "dir": "con",
@@ -37308,7 +37387,7 @@
    "kind": "prop",
    "player": "Brock Purdy",
    "team": "SF",
-   "proj": 16.8,
+   "proj": 16.6,
    "line": 17.5,
    "snap_note": null,
    "role_change": null,
@@ -37320,10 +37399,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4873,
-   "p_model": 0.4798,
-   "p": 0.487,
+   "p_model": 0.4762,
+   "p": 0.4868,
    "agree": false,
-   "why": "Typical game 16.8 (13 games, weighted avg 19.3; -3% from matchup and usage, mostly the opponent's pass defense)",
+   "why": "Typical game 16.6 (13 games, weighted avg 19.3; -4% from matchup and usage, mostly the opponent's pass defense)",
    "verdict": "Avoid",
    "points": [
     {
@@ -37332,33 +37411,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 16.8 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "spread",
-   "label": "KC +2.5",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.462,
-   "p": 0.4867,
-   "agree": false,
-   "why": "Model margin: KC -3.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
+     "text": "In a typical game he gets about 16.6 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -38434,28 +38487,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 4.3 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Under 47.5",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.4636,
-   "p": 0.4813,
-   "agree": false,
-   "why": "Model total: 48.7",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -39696,41 +39727,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Cam Ward",
-   "team": "TEN",
-   "proj": 228.2,
-   "line": 231.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Ward Under 231.5 Pass yds",
-   "odds": 100.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.4653,
-   "p_model": 0.5161,
-   "p": 0.4679,
-   "agree": true,
-   "why": "Typical game 228.2 (14 games, weighted avg 231.2)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 47% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 228.2 vs the line of 231.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "JAX @ DAL",
    "game_id": "401873154",
    "day": "Sunday",
@@ -39762,6 +39758,41 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 258.6 vs the line of 262.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "prop",
+   "player": "Cam Ward",
+   "team": "TEN",
+   "proj": 228.8,
+   "line": 231.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Cam Ward Under 231.5 Pass yds",
+   "odds": 100.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.4653,
+   "p_model": 0.5135,
+   "p": 0.4678,
+   "agree": true,
+   "why": "Typical game 228.8 (14 games, weighted avg 231.2)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The odds imply it hits only about 47% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 228.8 vs the line of 231.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -40133,6 +40164,36 @@
     {
      "dir": "con",
      "text": "His snap share is 83% the last 2 games vs 66% before."
+    }
+   ]
+  },
+  {
+   "game": "SF @ KC",
+   "game_id": "401873153",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "KC ML",
+   "odds": 108.0,
+   "eligible": true,
+   "p_market": 0.4622,
+   "p_model": 0.3833,
+   "p": 0.4582,
+   "agree": false,
+   "why": "Model win chance: KC 38%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "The line has moved toward SF since it opened (KC -2.5 to +1.5)."
+    },
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 46% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "My model projects KC losing by 3.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -40562,6 +40623,36 @@
    "game": "TEN @ LV",
    "game_id": "401873152",
    "day": "Sunday",
+   "kind": "total",
+   "label": "Over 52.5",
+   "odds": -105.0,
+   "eligible": true,
+   "p_market": 0.4902,
+   "p_model": 0.4014,
+   "p": 0.4458,
+   "agree": false,
+   "why": "Model total: 49.2",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 49.2 total points vs the line of 52.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "TEN Carnell Tate is out (20% of targets), which could cost TEN points."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 43.5 to 52.5 since it opened: bettors are leaning over."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
    "kind": "prop",
    "player": "Tre Tucker",
    "team": "LV",
@@ -40590,36 +40681,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 2.5 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "total",
-   "label": "Over 52.5",
-   "odds": -104.0,
-   "eligible": true,
-   "p_market": 0.488,
-   "p_model": 0.4014,
-   "p": 0.4447,
-   "agree": false,
-   "why": "Model total: 49.2",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 49.2 total points vs the line of 52.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "TEN Carnell Tate is out (20% of targets), which could cost TEN points."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 43.5 to 52.5 since it opened: bettors are leaning over."
     }
    ]
   },
@@ -40809,6 +40870,36 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 2.0 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "TEN @ LV",
+   "game_id": "401873152",
+   "day": "Sunday",
+   "kind": "moneyline",
+   "label": "TEN ML",
+   "odds": 120.0,
+   "eligible": true,
+   "p_market": 0.4372,
+   "p_model": 0.4823,
+   "p": 0.4395,
+   "agree": false,
+   "why": "Model win chance: TEN 48%",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "TEN Carnell Tate is out (20% of targets). That hurts your side."
+    },
+    {
+     "dir": "con",
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 44% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "LV Michael Mayer is out (15% of targets). That helps your side."
     }
    ]
   },
@@ -41349,36 +41440,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 3.1 vs the line of 4.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "SF @ KC",
-   "game_id": "401873153",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "KC ML",
-   "odds": 121.0,
-   "eligible": true,
-   "p_market": 0.4347,
-   "p_model": 0.3833,
-   "p": 0.4321,
-   "agree": false,
-   "why": "Model win chance: KC 38%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward SF since it opened (KC -2.5 to +2.5)."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects KC losing by 3.7. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -42247,36 +42308,6 @@
    ]
   },
   {
-   "game": "TEN @ LV",
-   "game_id": "401873152",
-   "day": "Sunday",
-   "kind": "moneyline",
-   "label": "TEN ML",
-   "odds": 133.0,
-   "eligible": true,
-   "p_market": 0.412,
-   "p_model": 0.4823,
-   "p": 0.4156,
-   "agree": false,
-   "why": "Model win chance: TEN 48%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 41% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "TEN Carnell Tate is out (20% of targets). That hurts your side."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward LV since it opened (LV -1.5 to -3)."
-    }
-   ]
-  },
-  {
    "game": "LAC @ MIA",
    "game_id": "401873150",
    "day": "Sunday",
@@ -43042,11 +43073,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "DAL ML",
-   "odds": 151.0,
+   "odds": 146.0,
    "eligible": true,
-   "p_market": 0.3826,
+   "p_market": 0.3903,
    "p_model": 0.3059,
-   "p": 0.3788,
+   "p": 0.3861,
    "agree": false,
    "why": "Model win chance: DAL 31%",
    "history": null,
@@ -43054,7 +43085,7 @@
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 38% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 39% of the time."
     },
     {
      "dir": "con",
