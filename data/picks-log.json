@@ -319,7 +319,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-27T20:45+00:00",
+   "as_of": "2026-12-27T23:15+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1501,7 +1501,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 34.0
   },
   "401873147|Justin Jefferson Under 7.5 Receptions": {
    "game_id": "401873147",
@@ -1601,7 +1603,9 @@
    "player": "Darnell Washington",
    "team": "PIT",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 3.0
   },
   "401873150|Caleb Douglas Under 3.5 Receptions": {
    "game_id": "401873150",
@@ -1616,7 +1620,9 @@
    "player": "Caleb Douglas",
    "team": "MIA",
    "line": 3.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 8.0
   },
   "401873153|Christian McCaffrey Under 4.5 Receptions": {
    "game_id": "401873153",
@@ -1661,7 +1667,9 @@
    "player": "Kyle Pitts",
    "team": "ATL",
    "line": 4.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 3.0
   },
   "401873152|Elic Ayomanor Under 4.5 Receptions": {
    "game_id": "401873152",
@@ -1706,7 +1714,9 @@
    "player": "Adonai Mitchell",
    "team": "NYJ",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "void",
+   "actual": null
   },
   "401873154|Parker Washington Over 4.5 Receptions": {
    "game_id": "401873154",
@@ -1736,7 +1746,9 @@
    "player": "Greg Dulcich",
    "team": "MIA",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 1.0
   },
   "401873152|Brock Bowers Over 5.5 Receptions": {
    "game_id": "401873152",
@@ -1766,7 +1778,9 @@
    "player": "KC Concepcion",
    "team": "CLE",
    "line": 4.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 3.0
   },
   "401873153|Keenan Allen Under 4.5 Receptions": {
    "game_id": "401873153",
@@ -1796,7 +1810,9 @@
    "player": "Reggie Virgil",
    "team": "ARI",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 2.0
   },
   "401873146|Ted Hurst III Under 3.5 Receptions": {
    "game_id": "401873146",
@@ -1811,7 +1827,9 @@
    "player": "Ted Hurst III",
    "team": "TB",
    "line": 3.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 5.0
   },
   "401873153|Josh Downs Under 3.5 Receptions": {
    "game_id": "401873153",
@@ -1841,7 +1859,9 @@
    "player": "Travis Etienne Jr.",
    "team": "NO",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 1.0
   },
   "401873151|Eli Raridon Under 2.5 Receptions": {
    "game_id": "401873151",
@@ -1856,7 +1876,9 @@
    "player": "Eli Raridon",
    "team": "NE",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "void",
+   "actual": null
   },
   "401873151|Braelon Allen Under 1.5 Receptions": {
    "game_id": "401873151",
@@ -1871,7 +1893,9 @@
    "player": "Braelon Allen",
    "team": "NYJ",
    "line": 1.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 1.0
   },
   "401873151|Mack Hollins Under 3.5 Receptions": {
    "game_id": "401873151",
@@ -1886,7 +1910,9 @@
    "player": "Mack Hollins",
    "team": "NE",
    "line": 3.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "void",
+   "actual": null
   },
   "401873153|Emmett Johnson Under 1.5 Receptions": {
    "game_id": "401873153",
@@ -1931,7 +1957,9 @@
    "player": "Juwan Johnson",
    "team": "NO",
    "line": 3.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 1.0
   },
   "401873148|Chris Olave Under 5.5 Receptions": {
    "game_id": "401873148",
@@ -1946,7 +1974,9 @@
    "player": "Chris Olave",
    "team": "NO",
    "line": 5.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 3.0
   },
   "401873155|Jahmyr Gibbs Under 4.5 Receptions": {
    "game_id": "401873155",
@@ -1955,7 +1985,7 @@
    "label": "Jahmyr Gibbs Under 4.5 Receptions",
    "odds": -128.0,
    "p": 0.5389,
-   "p_model": 0.7285,
+   "p_model": 0.728,
    "p_market": 0.5289,
    "verdict": "Fair",
    "player": "Jahmyr Gibbs",
@@ -1970,7 +2000,7 @@
    "label": "Isaiah Likely Over 4.5 Receptions",
    "odds": -133.0,
    "p": 0.5345,
-   "p_model": 0.4678,
+   "p_model": 0.4685,
    "p_market": 0.538,
    "verdict": "Fair",
    "player": "Isaiah Likely",
@@ -1985,7 +2015,7 @@
    "label": "Amon-Ra St. Brown Under 6.5 Receptions",
    "odds": -144.0,
    "p": 0.5644,
-   "p_model": 0.7052,
+   "p_model": 0.7053,
    "p_market": 0.5569,
    "verdict": "Fair",
    "player": "Amon-Ra St. Brown",
@@ -2000,7 +2030,7 @@
    "label": "Malachi Fields Under 2.5 Receptions",
    "odds": 108.0,
    "p": 0.4655,
-   "p_model": 0.6825,
+   "p_model": 0.6826,
    "p_market": 0.4541,
    "verdict": "Avoid",
    "player": "Malachi Fields",
@@ -2030,7 +2060,7 @@
    "label": "Malachi Fields Over 2.5 Receptions",
    "odds": -137.0,
    "p": 0.5345,
-   "p_model": 0.3175,
+   "p_model": 0.3174,
    "p_market": 0.5459,
    "verdict": "Fair",
    "player": "Malachi Fields",
@@ -2177,7 +2207,7 @@
    "label": "Malik Nabers Over 68.5 Rec yds",
    "odds": -135.0,
    "p": 0.5301,
-   "p_model": 0.4441,
+   "p_model": 0.4442,
    "p_market": 0.5347,
    "verdict": "Fair",
    "player": "Malik Nabers",
@@ -2206,24 +2236,24 @@
    "hit": {
     "top1": {
      "w": 3,
-     "l": 3,
+     "l": 4,
      "push": 1,
-     "expected": 3.4,
-     "rate": 0.5
+     "expected": 4.0,
+     "rate": 0.429
     },
     "top3": {
      "w": 9,
-     "l": 9,
+     "l": 11,
      "push": 1,
-     "expected": 9.9,
-     "rate": 0.5
+     "expected": 11.1,
+     "rate": 0.45
     },
     "top5": {
      "w": 13,
-     "l": 14,
+     "l": 17,
      "push": 2,
-     "expected": 14.8,
-     "rate": 0.481
+     "expected": 16.6,
+     "rate": 0.433
     }
    },
    "model": {
@@ -2235,18 +2265,18 @@
      "rate": 0.167
     },
     "top3": {
-     "w": 6,
+     "w": 7,
      "l": 12,
      "push": 1,
-     "expected": 12.5,
-     "rate": 0.333
+     "expected": 13.3,
+     "rate": 0.368
     },
     "top5": {
-     "w": 13,
-     "l": 15,
+     "w": 14,
+     "l": 16,
      "push": 1,
-     "expected": 19.2,
-     "rate": 0.464
+     "expected": 20.8,
+     "rate": 0.467
     }
    },
    "vegas": {
@@ -2266,10 +2296,10 @@
     },
     "top5": {
      "w": 14,
-     "l": 13,
+     "l": 14,
      "push": 2,
-     "expected": 14.7,
-     "rate": 0.519
+     "expected": 15.2,
+     "rate": 0.5
     }
    }
   },
@@ -2511,17 +2541,17 @@
     "week": 16,
     "hit": {
      "w": 0,
-     "l": 0,
+     "l": 2,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.2,
+     "rate": 0.0
     },
     "model": {
-     "w": 0,
+     "w": 1,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 0.8,
+     "rate": 1.0
     },
     "vegas": {
      "w": 0,
@@ -2531,11 +2561,11 @@
      "rate": null
     },
     "good": {
-     "w": 0,
-     "l": 0,
+     "w": 6,
+     "l": 5,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 6.2,
+     "rate": 0.545
     }
    },
    {
@@ -2573,11 +2603,11 @@
    }
   ],
   "good": {
-   "w": 19,
-   "l": 18,
+   "w": 25,
+   "l": 23,
    "push": 1,
-   "expected": 20.7,
-   "rate": 0.514
+   "expected": 26.9,
+   "rate": 0.521
   },
   "by_kind": {
    "spread": {
@@ -2589,17 +2619,17 @@
    },
    "total": {
     "w": 2,
-    "l": 5,
+    "l": 6,
     "push": 0,
-    "expected": 3.8,
-    "rate": 0.286
+    "expected": 4.4,
+    "rate": 0.25
    },
    "prop": {
     "w": 8,
-    "l": 8,
+    "l": 10,
     "push": 0,
-    "expected": 8.9,
-    "rate": 0.5
+    "expected": 10.1,
+    "rate": 0.444
    },
    "moneyline": {
     "w": 1,
