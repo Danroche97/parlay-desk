@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-28T02:57+00:00",
+ "built": "2026-12-28T09:56+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
@@ -28,340 +28,8 @@
    "luck": 0.0
   }
  },
- "props": "cached, 204 prop bets, fetched 7h ago",
+ "props": "cached, 82 prop bets, fetched 14h ago",
  "games": [
-  {
-   "id": "401873154",
-   "name": "JAX @ DAL",
-   "home": "DAL",
-   "away": "JAX",
-   "home_name": "Dallas Cowboys",
-   "away_name": "Jacksonville Jaguars",
-   "home_record": "5-9",
-   "away_record": "10-4",
-   "kickoff": "2026-12-28T01:20:00+00:00",
-   "kickoff_et": "Sun Dec 27, 8:20 PM ET",
-   "day": "Sunday",
-   "venue": "AT&T Stadium",
-   "roof": "retractable",
-   "weather": {
-    "temp": 47.1,
-    "wind": 3.8,
-    "gusts": 4.9,
-    "precip_prob": 0,
-    "precip_in": 0.0,
-    "snow_in": 0.0,
-    "codes": [
-     0
-    ]
-   },
-   "lines": {
-    "book": null,
-    "home_spread": null,
-    "home_spread_odds": null,
-    "away_spread": null,
-    "away_spread_odds": null,
-    "total": null,
-    "over_odds": null,
-    "under_odds": null,
-    "home_ml": null,
-    "away_ml": null,
-    "open": {
-     "home_spread": null,
-     "total": null
-    }
-   },
-   "projection": {
-    "home_pts": 23.6,
-    "away_pts": 29.9,
-    "total": 53.4,
-    "margin": -6.3
-   },
-   "qbs": {
-    "DAL": {
-     "id": "00-0033077",
-     "usual": "00-0033077",
-     "name": "D.Prescott",
-     "usual_name": "D.Prescott"
-    },
-    "JAX": {
-     "id": "00-0036971",
-     "usual": "00-0036971",
-     "name": "T.Lawrence",
-     "usual_name": "T.Lawrence"
-    }
-   },
-   "total_verdict": null,
-   "total_why": [
-    {
-     "text": "Team ratings: JAX 29.9, DAL 23.6",
-     "pts": 53.4
-    }
-   ],
-   "injuries": {
-    "home": [
-     {
-      "name": "Shavon Revel Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Luke Schoonmaker",
-      "pos": "TE",
-      "status": "Questionable",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Malik Hooker",
-      "pos": "S",
-      "status": "Out",
-      "detail": "Back",
-      "role": ""
-     },
-     {
-      "name": "Otito Ogbonnia",
-      "pos": "DT",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Zacch Pickens",
-      "pos": "DT",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     }
-    ],
-    "away": [
-     {
-      "name": "Daniel Faalele",
-      "pos": "G",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Travis Hunter",
-      "pos": "WR",
-      "status": "Out",
-      "detail": "Thumb",
-      "role": ""
-     },
-     {
-      "name": "Bryan Thomas Jr.",
-      "pos": "DE",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Albert Regis",
-      "pos": "DT",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Kaevon Merriweather",
-      "pos": "S",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     }
-    ]
-   },
-   "next_man_up": [],
-   "notes": {
-    "away_off": [
-     {
-      "tone": "neutral",
-      "text": "DAL blitzes on 24% of dropbacks (29th most), a steady habit week to week. T.Lawrence: -0.03 EPA per dropback when blitzed, +0.20 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
-     },
-     {
-      "tone": "neutral",
-      "text": "Coverage, 2025 season: DAL played man on 25% of dropbacks (24th most; league 31%), most often Cover 3 (29%). 2026 coverage data isn't public, and a new coordinator can change this."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Josh Cameron (WR) has played 65% of snaps over the last 2 games, up from 45% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "T.Lawrence spreads it around normally. Top targets: J.Meyers (WR) 22%, P.Washington (WR) 21%, B.Strange (TE) 12%, J.Cameron (WR) 11%."
-     },
-     {
-      "tone": "good",
-      "text": "DAL gets beat by RBs (154 yds/game allowed, 1st most)"
-     },
-     {
-      "tone": "neutral",
-      "text": "JAX pass offense 14th vs DAL pass defense 32nd; JAX run game 14th vs DAL run defense 32nd (by EPA, adjusted for opponents)."
-     }
-    ],
-    "home_off": [
-     {
-      "tone": "neutral",
-      "text": "JAX blitzes on 33% of dropbacks (12th most), a steady habit week to week. D.Prescott: +0.03 EPA per dropback when blitzed, +0.20 when not. Blitz splits like this haven't held up from season to season, so read it as how he's playing overall."
-     },
-     {
-      "tone": "neutral",
-      "text": "Coverage, 2025 season: JAX played man on 24% of dropbacks (26th most; league 31%), most often Cover 3 (30%). 2026 coverage data isn't public, and a new coordinator can change this."
-     },
-     {
-      "tone": "good",
-      "text": "Role change: Brevyn Spann-Ford (TE) has played 80% of snaps over the last 2 games, up from 53% before that."
-     },
-     {
-      "tone": "neutral",
-      "text": "D.Prescott rarely throws to tight ends (14%). Top targets: C.Lamb (WR) 32%, G.Pickens (WR) 24%, R.Flournoy (WR) 13%, J.Williams (RB) 8%."
-     },
-     {
-      "tone": "good",
-      "text": "JAX gets beat by WRs (170 yds/game allowed, 4th most)"
-     },
-     {
-      "tone": "bad",
-      "text": "JAX shuts down TEs (34 yds/game allowed, 1st fewest)"
-     },
-     {
-      "tone": "bad",
-      "text": "JAX shuts down RBs (92 yds/game allowed, 2nd fewest)"
-     },
-     {
-      "tone": "neutral",
-      "text": "DAL pass offense 5th vs JAX pass defense 2nd; DAL run game 5th vs JAX run defense 1st (by EPA, adjusted for opponents)."
-     }
-    ]
-   },
-   "history": [],
-   "division": false,
-   "luck": {
-    "DAL": {
-     "fum": -1.0,
-     "int": -0.0,
-     "fg": -0.7,
-     "total": -1.7,
-     "rank": 30
-    },
-    "JAX": {
-     "fum": 0.5,
-     "int": 0.3,
-     "fg": 0.7,
-     "total": 1.4,
-     "rank": 3
-    }
-   },
-   "records": {
-    "DAL": {
-     "ats": [
-      4,
-      9,
-      1
-     ],
-     "fav": [
-      3,
-      6,
-      0
-     ],
-     "dog": [
-      1,
-      3,
-      1
-     ],
-     "home": [
-      2,
-      4,
-      1
-     ],
-     "away": [
-      2,
-      5,
-      0
-     ],
-     "ou": [
-      10,
-      4,
-      0
-     ],
-     "avg_cover": -2.8,
-     "avg_vs_total": 7.8,
-     "games": 14,
-     "cover_by": {
-      "lost by 10+": 4,
-      "lost by 3-10": 2,
-      "lost by <3": 4,
-      "won by <3": 0,
-      "won by 3-10": 1,
-      "won by 10+": 3
-     }
-    },
-    "JAX": {
-     "ats": [
-      9,
-      5,
-      0
-     ],
-     "fav": [
-      7,
-      3,
-      0
-     ],
-     "dog": [
-      2,
-      2,
-      0
-     ],
-     "home": [
-      5,
-      2,
-      0
-     ],
-     "away": [
-      4,
-      3,
-      0
-     ],
-     "ou": [
-      6,
-      8,
-      0
-     ],
-     "avg_cover": 5.6,
-     "avg_vs_total": -0.3,
-     "games": 14,
-     "cover_by": {
-      "lost by 10+": 2,
-      "lost by 3-10": 3,
-      "lost by <3": 0,
-      "won by <3": 0,
-      "won by 3-10": 4,
-      "won by 10+": 5
-     }
-    }
-   },
-   "ranks": {
-    "DAL": {
-     "off": 3,
-     "def": 32,
-     "pass_off": 5,
-     "pass_def": 32,
-     "rush_off": 5,
-     "rush_def": 32
-    },
-    "JAX": {
-     "off": 13,
-     "def": 1,
-     "pass_off": 14,
-     "pass_def": 2,
-     "rush_off": 14,
-     "rush_def": 1
-    }
-   }
-  },
   {
    "id": "401873155",
    "name": "NYG @ DET",
@@ -377,15 +45,15 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 31.7,
-    "wind": 7.4,
-    "gusts": 14.8,
+    "temp": 31.5,
+    "wind": 7.8,
+    "gusts": 24.8,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
      0,
-     2
+     1
     ]
    },
    "lines": {
@@ -397,8 +65,8 @@
     "total": 50.5,
     "over_odds": -111.0,
     "under_odds": -108.0,
-    "home_ml": -322.0,
-    "away_ml": 260.0,
+    "home_ml": -323.0,
+    "away_ml": 261.0,
     "open": {
      "home_spread": -5.5,
      "total": 48.5
@@ -708,11 +376,11 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "DET ML",
-   "odds": -322.0,
+   "odds": -323.0,
    "eligible": false,
-   "p_market": 0.7331,
+   "p_market": 0.7338,
    "p_model": 0.6236,
-   "p": 0.7276,
+   "p": 0.7283,
    "agree": true,
    "why": "Model win chance: DET 62%",
    "history": null,
@@ -729,328 +397,6 @@
     {
      "dir": "pro",
      "text": "My model projects DET by 3.9. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "proj": 0.9,
-   "line": 0.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Nate Boerkircher Over 0.5 Receptions",
-   "odds": -215.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.6457,
-   "p_model": 0.615,
-   "p": 0.6442,
-   "agree": true,
-   "why": "Typical game 0.9 (12 games, weighted avg 1.1; +6% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 65% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 0.9 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 3.1,
-   "line": 2.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Over 2.5 Receptions",
-   "odds": -200.0,
-   "book": "fanduel",
-   "eligible": false,
-   "p_market": 0.6231,
-   "p_model": 0.6097,
-   "p": 0.6224,
-   "agree": true,
-   "why": "Typical game 3.1 (13 games, weighted avg 3.8; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 62% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 3.1 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 1.3,
-   "line": 2.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Under 2.5 Receptions",
-   "odds": -164.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.5862,
-   "p_model": 0.8005,
-   "p": 0.5969,
-   "agree": true,
-   "why": "Typical game 1.3 (14 games, weighted avg 1.6; snap share 80% last 2 games vs 57% season; -12% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 4.1 receptions per game to TEs vs 5.2 average)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 1.3 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 59% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "proj": 0.4,
-   "line": 0.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "KaVontae Turpin Over 0.5 Receptions",
-   "odds": -176.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.6018,
-   "p_model": 0.4806,
-   "p": 0.5957,
-   "agree": false,
-   "why": "Typical game 0.4 (10 games, weighted avg 0.6; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 60% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 0.4 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 0.8,
-   "line": 1.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Under 1.5 Receptions",
-   "odds": -166.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.5883,
-   "p_model": 0.675,
-   "p": 0.5927,
-   "agree": true,
-   "why": "Typical game 0.8 (13 games, weighted avg 1.0; +7% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 59% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 0.8 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 3.1,
-   "line": 3.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Under 3.5 Receptions",
-   "odds": -165.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.5878,
-   "p_model": 0.5836,
-   "p": 0.5876,
-   "agree": true,
-   "why": "Typical game 3.1 (13 games, weighted avg 3.8; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 59% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 3.1 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 3.7,
-   "line": 3.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Over 3.5 Receptions",
-   "odds": -164.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.5862,
-   "p_model": 0.5203,
-   "p": 0.5829,
-   "agree": true,
-   "why": "Typical game 3.7 (14 games, weighted avg 4.5; last 3 games 6.0 vs 4.1 season (hot streak, not weighted extra))",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 59% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 3.7 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 1.3,
-   "line": 1.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Over 1.5 Receptions",
-   "odds": -161.0,
-   "book": "draftkings",
-   "eligible": false,
-   "p_market": 0.5823,
-   "p_model": 0.4488,
-   "p": 0.5756,
-   "agree": false,
-   "why": "Typical game 1.3 (12 games, weighted avg 1.7; -6% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 58% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 1.3 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 5.8,
-   "line": 6.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Over 6.5 Receptions",
-   "odds": -166.0,
-   "book": "fanduel",
-   "eligible": false,
-   "p_market": 0.583,
-   "p_model": 0.4331,
-   "p": 0.5755,
-   "agree": false,
-   "why": "Typical game 5.8 (14 games, weighted avg 6.8; last 3 games 4.7 vs 7.3 season (cold streak, not weighted extra); +5% from matchup and usage, mostly how far downfield he's targeted; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 58% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 5.8 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1076,7 +422,7 @@
    "book": "draftkings",
    "eligible": false,
    "p_market": 0.5674,
-   "p_model": 0.6888,
+   "p_model": 0.6887,
    "p": 0.5734,
    "agree": true,
    "why": "Typical game 0.8 (9 games, weighted avg 0.9; snap share 43% last 2 games vs 20% season; -21% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 5.0 receptions per game to RBs vs 4.3 average)",
@@ -1093,41 +439,6 @@
     {
      "dir": "con",
      "text": "His snap share is 43% the last 2 games vs 20% before."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "proj": 3.9,
-   "line": 5.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Parker Washington Under 5.5 Receptions",
-   "odds": -148.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5631,
-   "p_model": 0.7105,
-   "p": 0.5705,
-   "agree": true,
-   "why": "Typical game 3.9 (11 games, weighted avg 4.6; last 3 games 6.7 vs 4.5 season (hot streak, not weighted extra); +5% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 3.9 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 56% of the time."
     }
    ]
   },
@@ -1153,8 +464,8 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5569,
-   "p_model": 0.7051,
-   "p": 0.5644,
+   "p_model": 0.705,
+   "p": 0.5643,
    "agree": true,
    "why": "Typical game 5.0 (14 games, weighted avg 6.5; snap share 64% last 2 games vs 79% season; +4% from matchup and usage, mostly how far downfield he's targeted)",
    "verdict": "Fair",
@@ -1170,41 +481,6 @@
     {
      "dir": "pro",
      "text": "The odds imply it hits about 56% of the time."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 5.8,
-   "line": 7.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Under 7.5 Receptions",
-   "odds": -134.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.54,
-   "p_model": 0.6573,
-   "p": 0.5459,
-   "agree": true,
-   "why": "Typical game 5.8 (14 games, weighted avg 6.8; last 3 games 4.7 vs 7.3 season (cold streak, not weighted extra); +5% from matchup and usage, mostly how far downfield he's targeted; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 5.8 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 54% of the time."
     }
    ]
   },
@@ -1227,10 +503,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5289,
-   "p_model": 0.7282,
+   "p_model": 0.728,
    "p": 0.5389,
    "agree": true,
-   "why": "Typical game 3.2 (13 games, weighted avg 4.3; -6% from matchup and usage, mostly what the defense allows to his position; NYG allows 3.6 receptions per game to RBs vs 4.3 average)",
+   "why": "Typical game 3.2 (13 games, weighted avg 4.3; -6% from matchup and usage, mostly what the defense allows to his position)",
    "verdict": "Fair",
    "points": [
     {
@@ -1262,7 +538,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.538,
-   "p_model": 0.4683,
+   "p_model": 0.4681,
    "p": 0.5345,
    "agree": false,
    "why": "Typical game 4.2 (14 games, weighted avg 4.9; +6% from matchup and usage, mostly what the defense allows to his position; DET allows 6.9 receptions per game to TEs vs 5.2 average)",
@@ -1344,41 +620,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 253.7,
-   "line": 262.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Over 262.5 Pass yds",
-   "odds": -135.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5347,
-   "p_model": 0.4615,
-   "p": 0.531,
-   "agree": false,
-   "why": "Typical game 253.7 (14 games, weighted avg 260.7)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The odds imply it hits about 53% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 253.7 vs the line of 262.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -1397,7 +638,7 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5347,
-   "p_model": 0.4444,
+   "p_model": 0.4445,
    "p": 0.5301,
    "agree": false,
    "why": "Typical game 61.1 (14 games, weighted avg 71.5)",
@@ -1410,76 +651,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 61.1 vs the line of 68.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "proj": 19.3,
-   "line": 8.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Chris Rodriguez Jr. Over 8.5 Rush yds",
-   "odds": -120.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5157,
-   "p_model": 0.7402,
-   "p": 0.5269,
-   "agree": true,
-   "why": "Typical game 19.3 (13 games, weighted avg 24.5; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 19.3 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "proj": 2.4,
-   "line": 2.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Brenton Strange Over 2.5 Receptions",
-   "odds": -128.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5289,
-   "p_model": 0.4831,
-   "p": 0.5266,
-   "agree": false,
-   "why": "Typical game 2.4 (13 games, weighted avg 2.9)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 53%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 2.4 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1505,10 +676,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5239,
-   "p_model": 0.5475,
+   "p_model": 0.5473,
    "p": 0.525,
    "agree": true,
-   "why": "Typical game 1.3 (11 games, weighted avg 1.7; snap share 53% last 2 games vs 65% season; +5% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 5.0 receptions per game to RBs vs 4.3 average)",
+   "why": "Typical game 1.3 (11 games, weighted avg 1.7; snap share 53% last 2 games vs 65% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 5.0 receptions per game to RBs vs 4.3 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -1557,76 +728,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 4.6,
-   "line": 5.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Under 5.5 Receptions",
-   "odds": -120.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5146,
-   "p_model": 0.6174,
-   "p": 0.5197,
-   "agree": true,
-   "why": "Typical game 4.6 (13 games, weighted avg 5.4; +9% from matchup and usage, mostly how far downfield he's targeted; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 4.6 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "proj": 29.8,
-   "line": 30.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.K. Dobbins Over 30.5 Rush yds",
-   "odds": -125.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5203,
-   "p_model": 0.488,
-   "p": 0.5187,
-   "agree": false,
-   "why": "Typical game 29.8 (12 games, weighted avg 34.1; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 29.8 vs the line of 30.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1687,10 +788,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5148,
-   "p_model": 0.5709,
+   "p_model": 0.571,
    "p": 0.5176,
    "agree": true,
-   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.8 average)",
+   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.7 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -1726,7 +827,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5197,
-   "p_model": 0.4378,
+   "p_model": 0.4379,
    "p": 0.5156,
    "agree": false,
    "why": "Typical game 5.0 (14 games, weighted avg 5.9; +7% from matchup and usage, mostly how far downfield he's targeted; DET allows 13.4 receptions per game to WRs vs 11.2 average)",
@@ -1739,195 +840,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 5.0 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "proj": 1.9,
-   "line": 2.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Javonte Williams Under 2.5 Receptions",
-   "odds": -117.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5083,
-   "p_model": 0.6515,
-   "p": 0.5155,
-   "agree": true,
-   "why": "Typical game 1.9 (14 games, weighted avg 2.5; -3% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 1.9 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Cameron",
-   "team": "JAX",
-   "proj": 26.6,
-   "line": 15.5,
-   "snap_note": {
-    "before": 0.47571428571428565,
-    "now": 0.65
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Cameron Over 15.5 Rec yds",
-   "odds": -116.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5084,
-   "p_model": 0.6414,
-   "p": 0.5151,
-   "agree": true,
-   "why": "Typical game 26.6 (14 games, weighted avg 30.8; snap share 65% last 2 games vs 48% season; -7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 26.6 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "His snap share is 65% the last 2 games vs 48% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 9.2,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Under 14.5 Rec yds",
-   "odds": -117.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5094,
-   "p_model": 0.6201,
-   "p": 0.515,
-   "agree": true,
-   "why": "Typical game 9.2 (13 games, weighted avg 10.8; last 3 games 3.3 vs 13.9 season (cold streak, not weighted extra))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 9.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 59.3,
-   "line": 66.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Over 66.5 Rush yds",
-   "odds": -125.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5203,
-   "p_model": 0.3966,
-   "p": 0.5141,
-   "agree": false,
-   "why": "Typical game 59.3 (12 games, weighted avg 65.6; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 59.3 vs the line of 66.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Cameron",
-   "team": "JAX",
-   "proj": 2.1,
-   "line": 1.5,
-   "snap_note": {
-    "before": 0.47571428571428565,
-    "now": 0.65
-   },
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Cameron Over 1.5 Receptions",
-   "odds": -117.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5083,
-   "p_model": 0.6131,
-   "p": 0.5136,
-   "agree": true,
-   "why": "Typical game 2.1 (14 games, weighted avg 2.5; snap share 65% last 2 games vs 48% season; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 65% the last 2 games vs 48% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 2.1 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -1956,7 +868,7 @@
    "p_model": 0.5732,
    "p": 0.5133,
    "agree": true,
-   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
@@ -2009,146 +921,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "proj": 19.3,
-   "line": 9.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Chris Rodriguez Jr. Over 9.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.7204,
-   "p": 0.511,
-   "agree": true,
-   "why": "Typical game 19.3 (13 games, weighted avg 24.5; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 19.3 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "proj": 13.0,
-   "line": 7.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Nate Boerkircher Over 7.5 Rec yds",
-   "odds": -115.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5063,
-   "p_model": 0.5967,
-   "p": 0.5108,
-   "agree": true,
-   "why": "Typical game 13.0 (12 games, weighted avg 14.8; +9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 13.0 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "proj": 29.8,
-   "line": 32.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.K. Dobbins Under 32.5 Rush yds",
-   "odds": -116.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5084,
-   "p_model": 0.5461,
-   "p": 0.5103,
-   "agree": true,
-   "why": "Typical game 29.8 (12 games, weighted avg 34.1; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 29.8 vs the line of 32.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 59.3,
-   "line": 67.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Under 67.5 Rush yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.6173,
-   "p": 0.5099,
-   "agree": true,
-   "why": "Typical game 59.3 (12 games, weighted avg 65.6; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 59.3 vs the line of 67.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -2170,10 +942,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5123,
-   "p_model": 0.4497,
+   "p_model": 0.4496,
    "p": 0.5092,
    "agree": false,
-   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.8 average)",
+   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.7 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -2187,41 +959,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 11.9 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "proj": 63.1,
-   "line": 53.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Javonte Williams Over 53.5 Rush yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.5995,
-   "p": 0.509,
-   "agree": true,
-   "why": "Typical game 63.1 (14 games, weighted avg 69.5; JAX allows 62.7 rushing yards per game to RBs vs 93.7 average; run blocking: DAL line ranks 6 of 32 in line yards per run; JAX run defense ranks 2 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 63.1 vs the line of 53.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -2250,7 +987,7 @@
    "p_model": 0.5017,
    "p": 0.5081,
    "agree": true,
-   "why": "Typical game 7.6 (9 games, weighted avg 8.7; snap share 43% last 2 games vs 20% season; -25% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.8 average)",
+   "why": "Typical game 7.6 (9 games, weighted avg 8.7; snap share 43% last 2 games vs 20% season; -25% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.7 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -2268,118 +1005,13 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 15.1,
-   "line": 13.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Over 13.5 Rush yds",
-   "odds": -115.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5063,
-   "p_model": 0.5368,
-   "p": 0.5078,
-   "agree": true,
-   "why": "Typical game 15.1 (14 games, weighted avg 17.2; last 3 games 29.3 vs 14.7 season (hot streak, not weighted extra))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 15.1 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 65.3,
-   "line": 74.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Under 74.5 Rec yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.5734,
-   "p": 0.5077,
-   "agree": true,
-   "why": "Typical game 65.3 (13 games, weighted avg 75.4; +5% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 65.3 vs the line of 74.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 59.3,
-   "line": 69.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Under 69.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6447,
-   "p": 0.5072,
-   "agree": true,
-   "why": "Typical game 59.3 (12 games, weighted avg 65.6; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 59.3 vs the line of 69.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
    "player": "Malachi Fields",
    "team": "NYG",
-   "proj": 32.5,
+   "proj": 32.6,
    "line": 36.5,
    "snap_note": null,
    "role_change": null,
@@ -2394,7 +1026,7 @@
    "p_model": 0.4718,
    "p": 0.5072,
    "agree": false,
-   "why": "Typical game 32.5 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
+   "why": "Typical game 32.6 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
    "verdict": "Fair",
    "points": [
     {
@@ -2403,84 +1035,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 32.5 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 9.2,
-   "line": 15.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Under 15.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.642,
-   "p": 0.5071,
-   "agree": true,
-   "why": "Typical game 9.2 (13 games, weighted avg 10.8; last 3 games 3.3 vs 13.9 season (cold streak, not weighted extra))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 9.2 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Cameron",
-   "team": "JAX",
-   "proj": 26.6,
-   "line": 16.5,
-   "snap_note": {
-    "before": 0.47571428571428565,
-    "now": 0.65
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Cameron Over 16.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.6292,
-   "p": 0.5065,
-   "agree": true,
-   "why": "Typical game 26.6 (14 games, weighted avg 30.8; snap share 65% last 2 games vs 48% season; -7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 26.6 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "pro",
-     "text": "His snap share is 65% the last 2 games vs 48% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "In a typical game he gets about 32.6 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2588,41 +1143,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 9.2,
-   "line": 13.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Under 13.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5977,
-   "p": 0.5049,
-   "agree": true,
-   "why": "Typical game 9.2 (13 games, weighted avg 10.8; last 3 games 3.3 vs 13.9 season (cold streak, not weighted extra))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 9.2 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -2647,7 +1167,7 @@
    "p_model": 0.5944,
    "p": 0.5047,
    "agree": true,
-   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
@@ -2657,41 +1177,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 17.4 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "proj": 62.5,
-   "line": 76.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Parker Washington Under 76.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5872,
-   "p": 0.5044,
-   "agree": true,
-   "why": "Typical game 62.5 (11 games, weighted avg 72.2; last 3 games 96.0 vs 71.0 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 62.5 vs the line of 76.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -2742,52 +1227,13 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 242.1,
-   "line": 259.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Under 259.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5823,
-   "p": 0.5041,
-   "agree": true,
-   "why": "Typical game 242.1 (13 games, weighted avg 239.7)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 242.1 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
    "player": "Malachi Fields",
    "team": "NYG",
-   "proj": 32.5,
+   "proj": 32.6,
    "line": 38.5,
    "snap_note": null,
    "role_change": null,
@@ -2802,7 +1248,7 @@
    "p_model": 0.5424,
    "p": 0.5041,
    "agree": true,
-   "why": "Typical game 32.5 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
+   "why": "Typical game 32.6 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
    "verdict": "Fair",
    "points": [
     {
@@ -2811,7 +1257,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 32.5 vs the line of 38.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 32.6 vs the line of 38.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2840,7 +1286,7 @@
    "p_model": 0.5411,
    "p": 0.5041,
    "agree": true,
-   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
@@ -2876,7 +1322,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5042,
-   "p_model": 0.5005,
+   "p_model": 0.5003,
    "p": 0.504,
    "agree": true,
    "why": "Typical game 36.5 (13 games, weighted avg 43.7)",
@@ -2889,41 +1335,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 36.5 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 35.4,
-   "line": 29.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Over 29.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5776,
-   "p": 0.5039,
-   "agree": true,
-   "why": "Typical game 35.4 (13 games, weighted avg 41.5; last 3 games 25.3 vs 41.7 season (cold streak, not weighted extra); JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 35.4 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -2949,7 +1360,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.5378,
+   "p_model": 0.5377,
    "p": 0.5039,
    "agree": true,
    "why": "Typical game 65.2 (14 games, weighted avg 78.1; snap share 64% last 2 games vs 79% season; +8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
@@ -3005,48 +1416,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 14.4,
-   "line": 17.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Under 17.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5733,
-   "p": 0.5037,
-   "agree": true,
-   "why": "Typical game 14.4 (14 games, weighted avg 18.1; snap share 80% last 2 games vs 57% season; -15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 33.6 receiving yards per game to TEs vs 52.8 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 14.4 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -3081,45 +1450,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 203.1 vs the line of 224.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 242.1,
-   "line": 257.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Under 257.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5729,
-   "p": 0.5036,
-   "agree": true,
-   "why": "Typical game 242.1 (13 games, weighted avg 239.7)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 242.1 vs the line of 257.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -3163,76 +1493,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "proj": 62.5,
-   "line": 79.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Parker Washington Under 79.5 Rec yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.6056,
-   "p": 0.5033,
-   "agree": true,
-   "why": "Typical game 62.5 (11 games, weighted avg 72.2; last 3 games 96.0 vs 71.0 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 62.5 vs the line of 79.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 65.3,
-   "line": 73.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Under 73.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5655,
-   "p": 0.5033,
-   "agree": true,
-   "why": "Typical game 65.3 (13 games, weighted avg 75.4; +5% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 65.3 vs the line of 73.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -3264,150 +1524,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 15.1,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Over 12.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5598,
-   "p": 0.503,
-   "agree": true,
-   "why": "Typical game 15.1 (14 games, weighted avg 17.2; last 3 games 29.3 vs 14.7 season (hot streak, not weighted extra))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 15.1 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 46.2,
-   "line": 48.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Over 48.5 Rec yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4786,
-   "p": 0.5029,
-   "agree": false,
-   "why": "Typical game 46.2 (14 games, weighted avg 53.5)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 46.2 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 65.3,
-   "line": 72.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Under 72.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5576,
-   "p": 0.5029,
-   "agree": true,
-   "why": "Typical game 65.3 (13 games, weighted avg 75.4; +5% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 65.3 vs the line of 72.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 242.1,
-   "line": 254.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Under 254.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5589,
-   "p": 0.5029,
-   "agree": true,
-   "why": "Typical game 242.1 (13 games, weighted avg 239.7)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 242.1 vs the line of 254.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3454,164 +1570,13 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 12.2,
-   "line": 11.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Over 11.5 Rush yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5143,
-   "p": 0.5027,
-   "agree": true,
-   "why": "Typical game 12.2 (13 games, weighted avg 13.4; DAL allows 20.5 rushing yards per game to QBs vs 15.8 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 12.2 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "proj": 27.1,
-   "line": 29.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brenton Strange Over 29.5 Rec yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4729,
-   "p": 0.5026,
-   "agree": false,
-   "why": "Typical game 27.1 (13 games, weighted avg 31.4; +3% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 27.1 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 14.4,
-   "line": 16.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Under 16.5 Rec yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5499,
-   "p": 0.5025,
-   "agree": true,
-   "why": "Typical game 14.4 (14 games, weighted avg 18.1; snap share 80% last 2 games vs 57% season; -15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 33.6 receiving yards per game to TEs vs 52.8 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 14.4 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "proj": 12.1,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Javonte Williams Under 12.5 Rec yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5103,
-   "p": 0.5025,
-   "agree": true,
-   "why": "Typical game 12.1 (14 games, weighted avg 14.3)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 12.1 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
    "player": "Malachi Fields",
    "team": "NYG",
-   "proj": 32.5,
+   "proj": 32.6,
    "line": 39.5,
    "snap_note": null,
    "role_change": null,
@@ -3626,7 +1591,7 @@
    "p_model": 0.5495,
    "p": 0.5025,
    "agree": true,
-   "why": "Typical game 32.5 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
+   "why": "Typical game 32.6 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
    "verdict": "Fair",
    "points": [
     {
@@ -3635,7 +1600,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 32.5 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 32.6 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3658,10 +1623,10 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5493,
+   "p_model": 0.5495,
    "p": 0.5025,
    "agree": true,
-   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.8 average)",
+   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.9 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -3710,41 +1675,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 253.7,
-   "line": 263.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Under 263.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5428,
-   "p": 0.5021,
-   "agree": true,
-   "why": "Typical game 253.7 (14 games, weighted avg 260.7)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 253.7 vs the line of 263.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -3763,10 +1693,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5407,
+   "p_model": 0.5409,
    "p": 0.502,
    "agree": true,
-   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.8 average)",
+   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.9 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -3776,41 +1706,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 47.8 vs the line of 52.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "proj": 6.9,
-   "line": 5.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "KaVontae Turpin Over 5.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5338,
-   "p": 0.5017,
-   "agree": true,
-   "why": "Typical game 6.9 (10 games, weighted avg 8.6; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 6.9 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3850,41 +1745,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 82.5,
-   "line": 88.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Under 88.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5314,
-   "p": 0.5016,
-   "agree": true,
-   "why": "Typical game 82.5 (14 games, weighted avg 94.7; +3% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 82.5 vs the line of 88.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -3909,7 +1769,7 @@
    "p_model": 0.6125,
    "p": 0.5016,
    "agree": true,
-   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
@@ -3923,41 +1783,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "proj": 29.8,
-   "line": 31.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.K. Dobbins Under 31.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5291,
-   "p": 0.5015,
-   "agree": true,
-   "why": "Typical game 29.8 (12 games, weighted avg 34.1; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 29.8 vs the line of 31.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3986,7 +1811,7 @@
    "p_model": 0.5303,
    "p": 0.5015,
    "agree": true,
-   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
@@ -4000,83 +1825,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 52.3 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 14.4,
-   "line": 15.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Under 15.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5262,
-   "p": 0.5013,
-   "agree": true,
-   "why": "Typical game 14.4 (14 games, weighted avg 18.1; snap share 80% last 2 games vs 57% season; -15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 33.6 receiving yards per game to TEs vs 52.8 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 14.4 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 253.7,
-   "line": 268.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Under 268.5 Pass yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.5645,
-   "p": 0.5012,
-   "agree": true,
-   "why": "Typical game 253.7 (14 games, weighted avg 260.7)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 253.7 vs the line of 268.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -4099,8 +1847,8 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4979,
-   "p_model": 0.563,
-   "p": 0.5012,
+   "p_model": 0.5629,
+   "p": 0.5011,
    "agree": true,
    "why": "Typical game 61.1 (14 games, weighted avg 71.5)",
    "verdict": "Fair",
@@ -4112,111 +1860,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 61.1 vs the line of 69.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 14.9,
-   "line": 13.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Over 13.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5219,
-   "p": 0.5011,
-   "agree": true,
-   "why": "Typical game 14.9 (12 games, weighted avg 16.9; last 3 games 6.3 vs 18.8 season (cold streak, not weighted extra); +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 14.9 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 35.4,
-   "line": 30.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Under 30.5 Rec yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4355,
-   "p": 0.5008,
-   "agree": false,
-   "why": "Typical game 35.4 (13 games, weighted avg 41.5; last 3 games 25.3 vs 41.7 season (cold streak, not weighted extra); JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 35.4 vs the line of 30.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 82.5,
-   "line": 85.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Under 85.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5157,
-   "p": 0.5008,
-   "agree": true,
-   "why": "Typical game 82.5 (14 games, weighted avg 94.7; +3% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 82.5 vs the line of 85.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -4242,7 +1885,7 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5164,
+   "p_model": 0.5163,
    "p": 0.5008,
    "agree": true,
    "why": "Typical game 65.2 (14 games, weighted avg 78.1; snap share 64% last 2 games vs 79% season; +8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
@@ -4281,124 +1924,19 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5042,
-   "p_model": 0.4335,
+   "p_model": 0.4332,
    "p": 0.5007,
    "agree": false,
-   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.8 average)",
+   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.9 average)",
    "verdict": "Fair",
    "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
     {
      "dir": "con",
      "text": "In a typical game he gets about 47.8 vs the line of 55.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 46.2,
-   "line": 47.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Under 47.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.512,
-   "p": 0.5006,
-   "agree": true,
-   "why": "Typical game 46.2 (14 games, weighted avg 53.5)",
-   "verdict": "Fair",
-   "points": [
+    },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 46.2 vs the line of 47.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "proj": 6.9,
-   "line": 6.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "KaVontae Turpin Over 6.5 Rec yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5101,
-   "p": 0.5005,
-   "agree": true,
-   "why": "Typical game 6.9 (10 games, weighted avg 8.6; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 6.9 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 82.5,
-   "line": 91.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Under 91.5 Rec yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.5471,
-   "p": 0.5004,
-   "agree": true,
-   "why": "Typical game 82.5 (14 games, weighted avg 94.7; +3% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 82.5 vs the line of 91.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -4421,7 +1959,7 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5087,
+   "p_model": 0.5088,
    "p": 0.5004,
    "agree": true,
    "why": "Typical game 36.5 (13 games, weighted avg 43.7)",
@@ -4434,76 +1972,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 36.5 vs the line of 35.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 14.9,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Over 14.5 Rec yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5063,
-   "p": 0.5003,
-   "agree": true,
-   "why": "Typical game 14.9 (12 games, weighted avg 16.9; last 3 games 6.3 vs 18.8 season (cold streak, not weighted extra); +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 14.9 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 46.2,
-   "line": 45.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Over 45.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5068,
-   "p": 0.5003,
-   "agree": true,
-   "why": "Typical game 46.2 (14 games, weighted avg 53.5)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 46.2 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -4592,111 +2060,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 14.9,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Under 14.5 Rec yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4937,
-   "p": 0.4997,
-   "agree": false,
-   "why": "Typical game 14.9 (12 games, weighted avg 16.9; last 3 games 6.3 vs 18.8 season (cold streak, not weighted extra); +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 14.9 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 46.2,
-   "line": 45.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Under 45.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4932,
-   "p": 0.4997,
-   "agree": false,
-   "why": "Typical game 46.2 (14 games, weighted avg 53.5)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 46.2 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 82.5,
-   "line": 91.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Over 91.5 Rec yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.4529,
-   "p": 0.4996,
-   "agree": false,
-   "why": "Typical game 82.5 (14 games, weighted avg 94.7; +3% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 82.5 vs the line of 91.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -4715,7 +2078,7 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4913,
+   "p_model": 0.4912,
    "p": 0.4996,
    "agree": false,
    "why": "Typical game 36.5 (13 games, weighted avg 43.7)",
@@ -4728,76 +2091,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 36.5 vs the line of 35.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "proj": 6.9,
-   "line": 6.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "KaVontae Turpin Under 6.5 Rec yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4899,
-   "p": 0.4995,
-   "agree": false,
-   "why": "Typical game 6.9 (10 games, weighted avg 8.6; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 6.9 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 46.2,
-   "line": 47.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Over 47.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.488,
-   "p": 0.4994,
-   "agree": false,
-   "why": "Typical game 46.2 (14 games, weighted avg 53.5)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 46.2 vs the line of 47.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -4820,89 +2113,19 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4958,
-   "p_model": 0.5665,
+   "p_model": 0.5668,
    "p": 0.4993,
    "agree": true,
-   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.8 average)",
+   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.9 average)",
    "verdict": "Avoid",
    "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
     {
      "dir": "pro",
      "text": "In a typical game he gets about 47.8 vs the line of 55.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 35.4,
-   "line": 30.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Over 30.5 Rec yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5645,
-   "p": 0.4992,
-   "agree": true,
-   "why": "Typical game 35.4 (13 games, weighted avg 41.5; last 3 games 25.3 vs 41.7 season (cold streak, not weighted extra); JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 35.4 vs the line of 30.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 82.5,
-   "line": 85.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Over 85.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4843,
-   "p": 0.4992,
-   "agree": false,
-   "why": "Typical game 82.5 (14 games, weighted avg 94.7; +3% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 82.5 vs the line of 85.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -4928,7 +2151,7 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4836,
+   "p_model": 0.4837,
    "p": 0.4992,
    "agree": false,
    "why": "Typical game 65.2 (14 games, weighted avg 78.1; snap share 64% last 2 games vs 79% season; +8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
@@ -4945,76 +2168,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 14.9,
-   "line": 13.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Under 13.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4781,
-   "p": 0.4989,
-   "agree": false,
-   "why": "Typical game 14.9 (12 games, weighted avg 16.9; last 3 games 6.3 vs 18.8 season (cold streak, not weighted extra); +4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 14.9 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 253.7,
-   "line": 268.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Over 268.5 Pass yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.4355,
-   "p": 0.4988,
-   "agree": false,
-   "why": "Typical game 253.7 (14 games, weighted avg 260.7)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 253.7 vs the line of 268.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5037,8 +2190,8 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.437,
-   "p": 0.4988,
+   "p_model": 0.4371,
+   "p": 0.4989,
    "agree": false,
    "why": "Typical game 61.1 (14 games, weighted avg 71.5)",
    "verdict": "Avoid",
@@ -5050,83 +2203,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 61.1 vs the line of 69.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 14.4,
-   "line": 15.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Over 15.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4738,
-   "p": 0.4987,
-   "agree": false,
-   "why": "Typical game 14.4 (14 games, weighted avg 18.1; snap share 80% last 2 games vs 57% season; -15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 33.6 receiving yards per game to TEs vs 52.8 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 14.4 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "proj": 29.8,
-   "line": 31.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.K. Dobbins Over 31.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4709,
-   "p": 0.4985,
-   "agree": false,
-   "why": "Typical game 29.8 (12 games, weighted avg 34.1; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 29.8 vs the line of 31.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5155,7 +2231,7 @@
    "p_model": 0.4697,
    "p": 0.4985,
    "agree": false,
-   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
@@ -5169,41 +2245,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 52.3 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 82.5,
-   "line": 88.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Over 88.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4686,
-   "p": 0.4984,
-   "agree": false,
-   "why": "Typical game 82.5 (14 games, weighted avg 94.7; +3% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 82.5 vs the line of 88.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5232,7 +2273,7 @@
    "p_model": 0.3875,
    "p": 0.4984,
    "agree": false,
-   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
@@ -5246,41 +2287,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "proj": 6.9,
-   "line": 5.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "KaVontae Turpin Under 5.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4662,
-   "p": 0.4983,
-   "agree": false,
-   "why": "Typical game 6.9 (10 games, weighted avg 8.6; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 6.9 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5338,10 +2344,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4593,
+   "p_model": 0.4591,
    "p": 0.498,
    "agree": false,
-   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.8 average)",
+   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.9 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -5351,41 +2357,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 47.8 vs the line of 52.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 253.7,
-   "line": 263.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Over 263.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4572,
-   "p": 0.4979,
-   "agree": false,
-   "why": "Typical game 253.7 (14 games, weighted avg 260.7)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 253.7 vs the line of 263.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5425,90 +2396,13 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 14.4,
-   "line": 16.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Over 16.5 Rec yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4501,
-   "p": 0.4975,
-   "agree": false,
-   "why": "Typical game 14.4 (14 games, weighted avg 18.1; snap share 80% last 2 games vs 57% season; -15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 33.6 receiving yards per game to TEs vs 52.8 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 14.4 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "proj": 12.1,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Javonte Williams Over 12.5 Rec yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4897,
-   "p": 0.4975,
-   "agree": false,
-   "why": "Typical game 12.1 (14 games, weighted avg 14.3)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 12.1 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
    "player": "Malachi Fields",
    "team": "NYG",
-   "proj": 32.5,
+   "proj": 32.6,
    "line": 39.5,
    "snap_note": null,
    "role_change": null,
@@ -5523,7 +2417,7 @@
    "p_model": 0.4505,
    "p": 0.4975,
    "agree": false,
-   "why": "Typical game 32.5 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
+   "why": "Typical game 32.6 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
    "verdict": "Avoid",
    "points": [
     {
@@ -5532,7 +2426,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 32.5 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 32.6 vs the line of 39.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5555,10 +2449,10 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4507,
+   "p_model": 0.4505,
    "p": 0.4975,
    "agree": false,
-   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.8 average)",
+   "why": "Typical game 47.8 (14 games, weighted avg 53.5; +4% from matchup and usage, mostly what the defense allows to his position; DET allows 69.6 receiving yards per game to TEs vs 52.9 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -5568,189 +2462,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 47.8 vs the line of 53.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "proj": 27.1,
-   "line": 29.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brenton Strange Under 29.5 Rec yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5271,
-   "p": 0.4974,
-   "agree": true,
-   "why": "Typical game 27.1 (13 games, weighted avg 31.4; +3% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 27.1 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 12.2,
-   "line": 11.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Under 11.5 Rush yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4857,
-   "p": 0.4973,
-   "agree": false,
-   "why": "Typical game 12.2 (13 games, weighted avg 13.4; DAL allows 20.5 rushing yards per game to QBs vs 15.8 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 12.2 vs the line of 11.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 46.2,
-   "line": 48.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Under 48.5 Rec yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5214,
-   "p": 0.4971,
-   "agree": true,
-   "why": "Typical game 46.2 (14 games, weighted avg 53.5)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 46.2 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 65.3,
-   "line": 72.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Over 72.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4424,
-   "p": 0.4971,
-   "agree": false,
-   "why": "Typical game 65.3 (13 games, weighted avg 75.4; +5% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 65.3 vs the line of 72.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 242.1,
-   "line": 254.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Over 254.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4411,
-   "p": 0.4971,
-   "agree": false,
-   "why": "Typical game 242.1 (13 games, weighted avg 239.7)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 242.1 vs the line of 254.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -5797,111 +2508,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 15.1,
-   "line": 12.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Under 12.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4402,
-   "p": 0.497,
-   "agree": false,
-   "why": "Typical game 15.1 (14 games, weighted avg 17.2; last 3 games 29.3 vs 14.7 season (hot streak, not weighted extra))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 15.1 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "proj": 62.5,
-   "line": 79.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Parker Washington Over 79.5 Rec yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.3944,
-   "p": 0.4967,
-   "agree": false,
-   "why": "Typical game 62.5 (11 games, weighted avg 72.2; last 3 games 96.0 vs 71.0 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 62.5 vs the line of 79.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 65.3,
-   "line": 73.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Over 73.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4345,
-   "p": 0.4967,
-   "agree": false,
-   "why": "Typical game 65.3 (13 games, weighted avg 75.4; +5% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 65.3 vs the line of 73.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -5929,45 +2535,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 274.8 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 242.1,
-   "line": 257.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Over 257.5 Pass yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4271,
-   "p": 0.4964,
-   "agree": false,
-   "why": "Typical game 242.1 (13 games, weighted avg 239.7)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 242.1 vs the line of 257.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -6007,48 +2574,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 108.7 vs the line of 107.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 14.4,
-   "line": 17.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Over 17.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4267,
-   "p": 0.4963,
-   "agree": false,
-   "why": "Typical game 14.4 (14 games, weighted avg 18.1; snap share 80% last 2 games vs 57% season; -15% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 33.6 receiving yards per game to TEs vs 52.8 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 14.4 vs the line of 17.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -6130,41 +2655,6 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 35.4,
-   "line": 29.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Under 29.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4224,
-   "p": 0.4961,
-   "agree": false,
-   "why": "Typical game 35.4 (13 games, weighted avg 41.5; last 3 games 25.3 vs 41.7 season (cold streak, not weighted extra); JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 35.4 vs the line of 29.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
@@ -6186,7 +2676,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4979,
-   "p_model": 0.4622,
+   "p_model": 0.4623,
    "p": 0.4961,
    "agree": false,
    "why": "Typical game 65.2 (14 games, weighted avg 78.1; snap share 64% last 2 games vs 79% season; +8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
@@ -6225,7 +2715,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4958,
-   "p_model": 0.4995,
+   "p_model": 0.4997,
    "p": 0.496,
    "agree": false,
    "why": "Typical game 36.5 (13 games, weighted avg 43.7)",
@@ -6242,52 +2732,13 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "proj": 242.1,
-   "line": 259.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 1,
-   "windy": false,
-   "label": "Trevor Lawrence Over 259.5 Pass yds",
-   "odds": -112.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4177,
-   "p": 0.4959,
-   "agree": false,
-   "why": "Typical game 242.1 (13 games, weighted avg 239.7)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "He's back after missing 1 game. Since 2016, players returning from 1 missed game beat their usual number about 43% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 242.1 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
    "player": "Malachi Fields",
    "team": "NYG",
-   "proj": 32.5,
+   "proj": 32.6,
    "line": 38.5,
    "snap_note": null,
    "role_change": null,
@@ -6302,7 +2753,7 @@
    "p_model": 0.4576,
    "p": 0.4959,
    "agree": false,
-   "why": "Typical game 32.5 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
+   "why": "Typical game 32.6 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
    "verdict": "Avoid",
    "points": [
     {
@@ -6311,7 +2762,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 32.5 vs the line of 38.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 32.6 vs the line of 38.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -6340,7 +2791,7 @@
    "p_model": 0.4589,
    "p": 0.4959,
    "agree": false,
-   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
@@ -6354,41 +2805,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 52.3 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "proj": 62.5,
-   "line": 76.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Parker Washington Over 76.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4128,
-   "p": 0.4956,
-   "agree": false,
-   "why": "Typical game 62.5 (11 games, weighted avg 72.2; last 3 games 96.0 vs 71.0 season (hot streak, not weighted extra); +4% from matchup and usage, mostly what the defense allows to his position)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 62.5 vs the line of 76.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -6459,7 +2875,7 @@
    "p_model": 0.4056,
    "p": 0.4953,
    "agree": false,
-   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 17.4 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
@@ -6469,41 +2885,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 17.4 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 9.2,
-   "line": 13.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Over 13.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4023,
-   "p": 0.4951,
-   "agree": false,
-   "why": "Typical game 9.2 (13 games, weighted avg 10.8; last 3 games 3.3 vs 13.9 season (cold streak, not weighted extra))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 9.2 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -6615,125 +2996,13 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Cameron",
-   "team": "JAX",
-   "proj": 26.6,
-   "line": 16.5,
-   "snap_note": {
-    "before": 0.47571428571428565,
-    "now": 0.65
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Cameron Under 16.5 Rec yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3708,
-   "p": 0.4935,
-   "agree": false,
-   "why": "Typical game 26.6 (14 games, weighted avg 30.8; snap share 65% last 2 games vs 48% season; -7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 26.6 vs the line of 16.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "His snap share is 65% the last 2 games vs 48% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 9.2,
-   "line": 15.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Over 15.5 Rec yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.358,
-   "p": 0.4929,
-   "agree": false,
-   "why": "Typical game 9.2 (13 games, weighted avg 10.8; last 3 games 3.3 vs 13.9 season (cold streak, not weighted extra))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 9.2 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 59.3,
-   "line": 69.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Over 69.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.3553,
-   "p": 0.4928,
-   "agree": false,
-   "why": "Typical game 59.3 (12 games, weighted avg 65.6; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 59.3 vs the line of 69.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
    "player": "Malachi Fields",
    "team": "NYG",
-   "proj": 32.5,
+   "proj": 32.6,
    "line": 36.5,
    "snap_note": null,
    "role_change": null,
@@ -6748,7 +3017,7 @@
    "p_model": 0.5282,
    "p": 0.4928,
    "agree": true,
-   "why": "Typical game 32.5 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
+   "why": "Typical game 32.6 (14 games, weighted avg 38.1; last 3 games 9.7 vs 38.9 season (cold streak, not weighted extra))",
    "verdict": "Avoid",
    "points": [
     {
@@ -6757,77 +3026,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 32.5 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 65.3,
-   "line": 74.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Over 74.5 Rec yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.4266,
-   "p": 0.4923,
-   "agree": false,
-   "why": "Typical game 65.3 (13 games, weighted avg 75.4; +5% from matchup and usage, mostly what the defense allows to his position; JAX allows 169.7 receiving yards per game to WRs vs 147.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 65.3 vs the line of 74.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 15.1,
-   "line": 13.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Under 13.5 Rush yds",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4937,
-   "p_model": 0.4632,
-   "p": 0.4922,
-   "agree": false,
-   "why": "Typical game 15.1 (14 games, weighted avg 17.2; last 3 games 29.3 vs 14.7 season (hot streak, not weighted extra))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 15.1 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 32.6 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -6856,7 +3055,7 @@
    "p_model": 0.4983,
    "p": 0.4919,
    "agree": false,
-   "why": "Typical game 7.6 (9 games, weighted avg 8.7; snap share 43% last 2 games vs 20% season; -25% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.8 average)",
+   "why": "Typical game 7.6 (9 games, weighted avg 8.7; snap share 43% last 2 games vs 20% season; -25% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.7 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -6870,41 +3069,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 7.6 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "proj": 63.1,
-   "line": 53.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Javonte Williams Under 53.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.4005,
-   "p": 0.491,
-   "agree": false,
-   "why": "Typical game 63.1 (14 games, weighted avg 69.5; JAX allows 62.7 rushing yards per game to RBs vs 93.7 average; run blocking: DAL line ranks 6 of 32 in line yards per run; JAX run defense ranks 2 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 63.1 vs the line of 53.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -6930,10 +3094,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.4877,
-   "p_model": 0.5503,
+   "p_model": 0.5504,
    "p": 0.4908,
    "agree": true,
-   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.8 average)",
+   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.7 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -6947,146 +3111,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 11.9 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 59.3,
-   "line": 67.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Over 67.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.3827,
-   "p": 0.4901,
-   "agree": false,
-   "why": "Typical game 59.3 (12 games, weighted avg 65.6; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 59.3 vs the line of 67.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "proj": 29.8,
-   "line": 32.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.K. Dobbins Over 32.5 Rush yds",
-   "odds": -108.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4916,
-   "p_model": 0.4539,
-   "p": 0.4897,
-   "agree": false,
-   "why": "Typical game 29.8 (12 games, weighted avg 34.1; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 29.8 vs the line of 32.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "proj": 13.0,
-   "line": 7.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Nate Boerkircher Under 7.5 Rec yds",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4937,
-   "p_model": 0.4033,
-   "p": 0.4892,
-   "agree": false,
-   "why": "Typical game 13.0 (12 games, weighted avg 14.8; +9% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 13.0 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "proj": 19.3,
-   "line": 9.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Chris Rodriguez Jr. Under 9.5 Rush yds",
-   "odds": -113.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.2796,
-   "p": 0.489,
-   "agree": false,
-   "why": "Typical game 19.3 (13 games, weighted avg 24.5; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 19.3 vs the line of 9.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -7150,7 +3174,7 @@
    "p_model": 0.4268,
    "p": 0.4867,
    "agree": false,
-   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.7 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 52.3 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
@@ -7160,195 +3184,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 52.3 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Cameron",
-   "team": "JAX",
-   "proj": 2.1,
-   "line": 1.5,
-   "snap_note": {
-    "before": 0.47571428571428565,
-    "now": 0.65
-   },
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Cameron Under 1.5 Receptions",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4917,
-   "p_model": 0.3869,
-   "p": 0.4864,
-   "agree": false,
-   "why": "Typical game 2.1 (14 games, weighted avg 2.5; snap share 65% last 2 games vs 48% season; -4% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 65% the last 2 games vs 48% before."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 2.1 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 59.3,
-   "line": 66.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Under 66.5 Rush yds",
-   "odds": -105.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.4797,
-   "p_model": 0.6034,
-   "p": 0.4859,
-   "agree": true,
-   "why": "Typical game 59.3 (12 games, weighted avg 65.6; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 59.3 vs the line of 66.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 9.2,
-   "line": 14.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Over 14.5 Rec yds",
-   "odds": -108.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4906,
-   "p_model": 0.3799,
-   "p": 0.485,
-   "agree": false,
-   "why": "Typical game 9.2 (13 games, weighted avg 10.8; last 3 games 3.3 vs 13.9 season (cold streak, not weighted extra))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 9.2 vs the line of 14.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Josh Cameron",
-   "team": "JAX",
-   "proj": 26.6,
-   "line": 15.5,
-   "snap_note": {
-    "before": 0.47571428571428565,
-    "now": 0.65
-   },
-   "role_change": null,
-   "stat": "receiving_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Josh Cameron Under 15.5 Rec yds",
-   "odds": -108.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4916,
-   "p_model": 0.3586,
-   "p": 0.4849,
-   "agree": false,
-   "why": "Typical game 26.6 (14 games, weighted avg 30.8; snap share 65% last 2 games vs 48% season; -7% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 26.6 vs the line of 15.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "His snap share is 65% the last 2 games vs 48% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "proj": 1.9,
-   "line": 2.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Javonte Williams Over 2.5 Receptions",
-   "odds": -109.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4917,
-   "p_model": 0.3485,
-   "p": 0.4845,
-   "agree": false,
-   "why": "Typical game 1.9 (14 games, weighted avg 2.5; -3% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 1.9 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -7375,7 +3210,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4803,
-   "p_model": 0.5622,
+   "p_model": 0.5621,
    "p": 0.4844,
    "agree": true,
    "why": "Typical game 5.0 (14 games, weighted avg 5.9; +7% from matchup and usage, mostly how far downfield he's targeted; DET allows 13.4 receptions per game to WRs vs 11.2 average)",
@@ -7413,10 +3248,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4852,
-   "p_model": 0.4291,
+   "p_model": 0.429,
    "p": 0.4824,
    "agree": false,
-   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.8 average)",
+   "why": "Typical game 11.9 (11 games, weighted avg 13.2; snap share 53% last 2 games vs 65% season; +17% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 41.6 receiving yards per game to RBs vs 31.7 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -7465,76 +3300,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 4.3 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "proj": 29.8,
-   "line": 30.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.K. Dobbins Under 30.5 Rush yds",
-   "odds": -105.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.4797,
-   "p_model": 0.512,
-   "p": 0.4813,
-   "agree": true,
-   "why": "Typical game 29.8 (12 games, weighted avg 34.1; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 29.8 vs the line of 30.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "George Pickens",
-   "team": "DAL",
-   "proj": 4.6,
-   "line": 5.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "George Pickens Over 5.5 Receptions",
-   "odds": -106.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4854,
-   "p_model": 0.3826,
-   "p": 0.4803,
-   "agree": false,
-   "why": "Typical game 4.6 (13 games, weighted avg 5.4; +9% from matchup and usage, mostly how far downfield he's targeted; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 4.6 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -7595,10 +3360,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4761,
-   "p_model": 0.4525,
+   "p_model": 0.4527,
    "p": 0.475,
    "agree": false,
-   "why": "Typical game 1.3 (11 games, weighted avg 1.7; snap share 53% last 2 games vs 65% season; +5% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 5.0 receptions per game to RBs vs 4.3 average)",
+   "why": "Typical game 1.3 (11 games, weighted avg 1.7; snap share 53% last 2 games vs 65% season; +6% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 5.0 receptions per game to RBs vs 4.3 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -7612,76 +3377,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 1.3 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "proj": 2.4,
-   "line": 2.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Brenton Strange Under 2.5 Receptions",
-   "odds": 100.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4711,
-   "p_model": 0.5169,
-   "p": 0.4734,
-   "agree": true,
-   "why": "Typical game 2.4 (13 games, weighted avg 2.9)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 47%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 2.4 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "proj": 19.3,
-   "line": 8.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Chris Rodriguez Jr. Under 8.5 Rush yds",
-   "odds": -105.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4843,
-   "p_model": 0.2598,
-   "p": 0.4731,
-   "agree": false,
-   "why": "Typical game 19.3 (13 games, weighted avg 24.5; DAL allows 120.2 rushing yards per game to RBs vs 93.7 average; run blocking: JAX line ranks 17 of 32 in line yards per run; DAL run defense ranks 32 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 19.3 vs the line of 8.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
     }
    ]
   },
@@ -7704,7 +3399,7 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.4653,
-   "p_model": 0.5556,
+   "p_model": 0.5555,
    "p": 0.4699,
    "agree": true,
    "why": "Typical game 61.1 (14 games, weighted avg 71.5)",
@@ -7717,41 +3412,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 61.1 vs the line of 68.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "proj": 253.7,
-   "line": 262.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Dak Prescott Under 262.5 Pass yds",
-   "odds": 100.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.4653,
-   "p_model": 0.5385,
-   "p": 0.469,
-   "agree": true,
-   "why": "Typical game 253.7 (14 games, weighted avg 260.7)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 47% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 253.7 vs the line of 262.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -7804,7 +3464,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.462,
-   "p_model": 0.5317,
+   "p_model": 0.5319,
    "p": 0.4655,
    "agree": true,
    "why": "Typical game 4.2 (14 games, weighted avg 4.9; +6% from matchup and usage, mostly what the defense allows to his position; DET allows 6.9 receptions per game to TEs vs 5.2 average)",
@@ -7874,10 +3534,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4711,
-   "p_model": 0.2718,
+   "p_model": 0.272,
    "p": 0.4611,
    "agree": false,
-   "why": "Typical game 3.2 (13 games, weighted avg 4.3; -6% from matchup and usage, mostly what the defense allows to his position; NYG allows 3.6 receptions per game to RBs vs 4.3 average)",
+   "why": "Typical game 3.2 (13 games, weighted avg 4.3; -6% from matchup and usage, mostly what the defense allows to his position)",
    "verdict": "Avoid",
    "points": [
     {
@@ -7887,41 +3547,6 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 47%."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 5.8,
-   "line": 7.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Over 7.5 Receptions",
-   "odds": 105.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.46,
-   "p_model": 0.3427,
-   "p": 0.4541,
-   "agree": false,
-   "why": "Typical game 5.8 (14 games, weighted avg 6.8; last 3 games 4.7 vs 7.3 season (cold streak, not weighted extra); +5% from matchup and usage, mostly how far downfield he's targeted; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 5.8 vs the line of 7.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 46% of the time."
     }
    ]
   },
@@ -7947,8 +3572,8 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4431,
-   "p_model": 0.2949,
-   "p": 0.4356,
+   "p_model": 0.295,
+   "p": 0.4357,
    "agree": false,
    "why": "Typical game 5.0 (14 games, weighted avg 6.5; snap share 64% last 2 games vs 79% season; +4% from matchup and usage, mostly how far downfield he's targeted)",
    "verdict": "Avoid",
@@ -7960,41 +3585,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 5.0 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 44% of the time."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "proj": 3.9,
-   "line": 5.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Parker Washington Over 5.5 Receptions",
-   "odds": 116.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4369,
-   "p_model": 0.2895,
-   "p": 0.4295,
-   "agree": false,
-   "why": "Typical game 3.9 (11 games, weighted avg 4.6; last 3 games 6.7 vs 4.5 season (hot streak, not weighted extra); +5% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 3.9 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -8024,7 +3614,7 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4326,
-   "p_model": 0.3112,
+   "p_model": 0.3113,
    "p": 0.4266,
    "agree": false,
    "why": "Typical game 0.8 (9 games, weighted avg 0.9; snap share 43% last 2 games vs 20% season; -21% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; DET allows 5.0 receptions per game to RBs vs 4.3 average)",
@@ -8045,338 +3635,16 @@
    ]
   },
   {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "proj": 5.8,
-   "line": 6.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "CeeDee Lamb Under 6.5 Receptions",
-   "odds": 124.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.417,
-   "p_model": 0.5669,
-   "p": 0.4245,
-   "agree": true,
-   "why": "Typical game 5.8 (14 games, weighted avg 6.8; last 3 games 4.7 vs 7.3 season (cold streak, not weighted extra); +5% from matchup and usage, mostly how far downfield he's targeted; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 42% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 5.8 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "proj": 1.3,
-   "line": 1.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Bhayshul Tuten Under 1.5 Receptions",
-   "odds": 126.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4177,
-   "p_model": 0.5512,
-   "p": 0.4244,
-   "agree": true,
-   "why": "Typical game 1.3 (12 games, weighted avg 1.7; -6% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 42% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 1.3 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "proj": 3.7,
-   "line": 3.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Jakobi Meyers Under 3.5 Receptions",
-   "odds": 128.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4138,
-   "p_model": 0.4797,
-   "p": 0.4171,
-   "agree": false,
-   "why": "Typical game 3.7 (14 games, weighted avg 4.5; last 3 games 6.0 vs 4.1 season (hot streak, not weighted extra))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 41% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 3.7 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 3.1,
-   "line": 3.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Over 3.5 Receptions",
-   "odds": 129.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4122,
-   "p_model": 0.4164,
-   "p": 0.4124,
-   "agree": false,
-   "why": "Typical game 3.1 (13 games, weighted avg 3.8; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 41% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 3.1 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brian Thomas Jr",
-   "team": "JAX",
-   "proj": 0.8,
-   "line": 1.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Brian Thomas Jr Over 1.5 Receptions",
-   "odds": 129.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4117,
-   "p_model": 0.325,
-   "p": 0.4073,
-   "agree": false,
-   "why": "Typical game 0.8 (13 games, weighted avg 1.0; +7% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 41% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 0.8 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "proj": 0.4,
-   "line": 0.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "KaVontae Turpin Under 0.5 Receptions",
-   "odds": 137.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.3982,
-   "p_model": 0.5194,
-   "p": 0.4043,
-   "agree": true,
-   "why": "Typical game 0.4 (10 games, weighted avg 0.6; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 40% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 0.4 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "proj": 1.3,
-   "line": 2.5,
-   "snap_note": {
-    "before": 0.5685714285714286,
-    "now": 0.8
-   },
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Brevyn Spann-Ford Over 2.5 Receptions",
-   "odds": 128.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4138,
-   "p_model": 0.1995,
-   "p": 0.4031,
-   "agree": false,
-   "why": "Typical game 1.3 (14 games, weighted avg 1.6; snap share 80% last 2 games vs 57% season; -12% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs; JAX allows 4.1 receptions per game to TEs vs 5.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 1.3 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 41% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "His snap share is 80% the last 2 games vs 57% before."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "proj": 3.1,
-   "line": 2.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Ryan Flournoy Under 2.5 Receptions",
-   "odds": 148.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.3769,
-   "p_model": 0.3903,
-   "p": 0.3776,
-   "agree": false,
-   "why": "Typical game 3.1 (13 games, weighted avg 3.8; JAX allows 13.0 receptions per game to WRs vs 11.2 average)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 38% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 3.1 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "JAX @ DAL",
-   "game_id": "401873154",
-   "day": "Sunday",
-   "kind": "prop",
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "proj": 0.9,
-   "line": 0.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "receptions",
-   "missed": 0,
-   "windy": false,
-   "label": "Nate Boerkircher Under 0.5 Receptions",
-   "odds": 167.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.3543,
-   "p_model": 0.385,
-   "p": 0.3558,
-   "agree": false,
-   "why": "Typical game 0.9 (12 games, weighted avg 1.1; +6% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The odds imply it hits only about 35% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 0.9 vs the line of 0.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
    "kind": "moneyline",
    "label": "NYG ML",
-   "odds": 260.0,
+   "odds": 261.0,
    "eligible": true,
-   "p_market": 0.2669,
+   "p_market": 0.2662,
    "p_model": 0.3764,
-   "p": 0.2724,
+   "p": 0.2717,
    "agree": false,
    "why": "Model win chance: NYG 38%",
    "history": null,

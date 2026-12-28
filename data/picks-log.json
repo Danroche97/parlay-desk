@@ -296,7 +296,7 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-28T02:57+00:00",
+   "as_of": "2026-12-28T09:56+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -1563,7 +1563,9 @@
    "player": "CeeDee Lamb",
    "team": "DAL",
    "line": 7.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 4.0
   },
   "401873155|Jahmyr Gibbs Under 4.5 Receptions": {
    "game_id": "401873155",
@@ -1572,7 +1574,7 @@
    "label": "Jahmyr Gibbs Under 4.5 Receptions",
    "odds": -128.0,
    "p": 0.5389,
-   "p_model": 0.7282,
+   "p_model": 0.728,
    "p_market": 0.5289,
    "verdict": "Fair",
    "player": "Jahmyr Gibbs",
@@ -1587,7 +1589,7 @@
    "label": "Isaiah Likely Over 4.5 Receptions",
    "odds": -133.0,
    "p": 0.5345,
-   "p_model": 0.4683,
+   "p_model": 0.4681,
    "p_market": 0.538,
    "verdict": "Fair",
    "player": "Isaiah Likely",
@@ -1601,8 +1603,8 @@
    "kind": "prop",
    "label": "Amon-Ra St. Brown Under 6.5 Receptions",
    "odds": -144.0,
-   "p": 0.5644,
-   "p_model": 0.7051,
+   "p": 0.5643,
+   "p_model": 0.705,
    "p_market": 0.5569,
    "verdict": "Fair",
    "player": "Amon-Ra St. Brown",
@@ -1764,7 +1766,7 @@
    "label": "Malik Nabers Over 68.5 Rec yds",
    "odds": -135.0,
    "p": 0.5301,
-   "p_model": 0.4444,
+   "p_model": 0.4445,
    "p_market": 0.5347,
    "verdict": "Fair",
    "player": "Malik Nabers",
@@ -1800,7 +1802,9 @@
    "player": "Parker Washington",
    "team": "JAX",
    "line": 5.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 1.0
   },
   "401873154|Under 56.5": {
    "game_id": "401873154",
@@ -1815,7 +1819,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 54.0
   },
   "401873154|Dak Prescott Over 262.5 Pass yds": {
    "game_id": "401873154",
@@ -1830,7 +1836,9 @@
    "player": "Dak Prescott",
    "team": "DAL",
    "line": 262.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 287.0
   },
   "401873154|Chris Rodriguez Jr. Over 8.5 Rush yds": {
    "game_id": "401873154",
@@ -1845,7 +1853,9 @@
    "player": "Chris Rodriguez Jr.",
    "team": "JAX",
    "line": 8.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 3.0
   },
   "401873154|Javonte Williams Under 2.5 Receptions": {
    "game_id": "401873154",
@@ -1860,7 +1870,9 @@
    "player": "Javonte Williams",
    "team": "DAL",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 1.0
   },
   "401873154|Brian Thomas Jr Under 15.5 Rec yds": {
    "game_id": "401873154",
@@ -1875,7 +1887,9 @@
    "player": "Brian Thomas Jr",
    "team": "JAX",
    "line": 15.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "loss",
+   "actual": 25.0
   },
   "401873154|Brenton Strange Over 2.5 Receptions": {
    "game_id": "401873154",
@@ -1890,7 +1904,9 @@
    "player": "Brenton Strange",
    "team": "JAX",
    "line": 2.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 3.0
   },
   "401873154|J.K. Dobbins Over 30.5 Rush yds": {
    "game_id": "401873154",
@@ -1905,7 +1921,9 @@
    "player": "J.K. Dobbins",
    "team": "JAX",
    "line": 30.5,
-   "day": "Sunday"
+   "day": "Sunday",
+   "result": "win",
+   "actual": 79.0
   },
   "401873155|Over 50.5": {
    "game_id": "401873155",
@@ -1927,71 +1945,71 @@
   "methods": {
    "hit": {
     "top1": {
-     "w": 3,
+     "w": 4,
      "l": 3,
      "push": 1,
-     "expected": 3.4,
-     "rate": 0.5
+     "expected": 3.9,
+     "rate": 0.571
     },
     "top3": {
-     "w": 9,
+     "w": 12,
      "l": 9,
      "push": 1,
-     "expected": 9.9,
-     "rate": 0.5
+     "expected": 11.6,
+     "rate": 0.571
     },
     "top5": {
-     "w": 13,
-     "l": 14,
+     "w": 17,
+     "l": 15,
      "push": 2,
-     "expected": 14.8,
-     "rate": 0.481
+     "expected": 17.6,
+     "rate": 0.531
     }
    },
    "model": {
     "top1": {
      "w": 1,
-     "l": 5,
+     "l": 6,
      "push": 1,
-     "expected": 4.4,
-     "rate": 0.167
+     "expected": 5.2,
+     "rate": 0.143
     },
     "top3": {
-     "w": 6,
-     "l": 12,
+     "w": 8,
+     "l": 13,
      "push": 1,
-     "expected": 12.5,
-     "rate": 0.333
+     "expected": 14.7,
+     "rate": 0.381
     },
     "top5": {
-     "w": 13,
-     "l": 15,
+     "w": 16,
+     "l": 17,
      "push": 1,
-     "expected": 19.2,
-     "rate": 0.464
+     "expected": 22.7,
+     "rate": 0.485
     }
    },
    "vegas": {
     "top1": {
-     "w": 5,
+     "w": 6,
      "l": 2,
      "push": 0,
-     "expected": 3.8,
-     "rate": 0.714
+     "expected": 4.4,
+     "rate": 0.75
     },
     "top3": {
-     "w": 10,
+     "w": 13,
      "l": 7,
      "push": 2,
-     "expected": 9.3,
-     "rate": 0.588
+     "expected": 10.9,
+     "rate": 0.65
     },
     "top5": {
-     "w": 14,
+     "w": 19,
      "l": 13,
      "push": 2,
-     "expected": 14.7,
-     "rate": 0.519
+     "expected": 17.4,
+     "rate": 0.594
     }
    }
   },
@@ -2232,32 +2250,32 @@
     "weekday": "Sunday",
     "week": 16,
     "hit": {
-     "w": 0,
+     "w": 3,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.7,
+     "rate": 1.0
     },
     "model": {
-     "w": 0,
-     "l": 0,
+     "w": 2,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 2.2,
+     "rate": 0.667
     },
     "vegas": {
-     "w": 0,
+     "w": 3,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.6,
+     "rate": 1.0
     },
     "good": {
-     "w": 0,
+     "w": 1,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 0.6,
+     "rate": 1.0
     }
    },
    {
@@ -2295,11 +2313,11 @@
    }
   ],
   "good": {
-   "w": 19,
+   "w": 20,
    "l": 18,
    "push": 1,
-   "expected": 20.7,
-   "rate": 0.514
+   "expected": 21.2,
+   "rate": 0.526
   },
   "by_kind": {
    "spread": {
@@ -2310,18 +2328,18 @@
     "rate": 0.667
    },
    "total": {
-    "w": 2,
+    "w": 3,
     "l": 5,
     "push": 0,
-    "expected": 3.8,
-    "rate": 0.286
+    "expected": 4.3,
+    "rate": 0.375
    },
    "prop": {
-    "w": 8,
-    "l": 8,
+    "w": 11,
+    "l": 9,
     "push": 0,
-    "expected": 8.9,
-    "rate": 0.5
+    "expected": 11.1,
+    "rate": 0.55
    },
    "moneyline": {
     "w": 1,
