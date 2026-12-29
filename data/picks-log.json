@@ -1582,7 +1582,9 @@
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "line": 4.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 4.0
   },
   "401873155|Isaiah Likely Over 4.5 Receptions": {
    "game_id": "401873155",
@@ -1597,7 +1599,9 @@
    "player": "Isaiah Likely",
    "team": "NYG",
    "line": 4.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 7.0
   },
   "401873155|Amon-Ra St. Brown Under 6.5 Receptions": {
    "game_id": "401873155",
@@ -1612,7 +1616,9 @@
    "player": "Amon-Ra St. Brown",
    "team": "DET",
    "line": 6.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 5.0
   },
   "401873155|Malachi Fields Under 2.5 Receptions": {
    "game_id": "401873155",
@@ -1627,7 +1633,9 @@
    "player": "Malachi Fields",
    "team": "NYG",
    "line": 2.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 1.0
   },
   "401873155|Tyrone Tracy Jr. Under 23.5 Rush yds": {
    "game_id": "401873155",
@@ -1642,7 +1650,9 @@
    "player": "Tyrone Tracy Jr.",
    "team": "NYG",
    "line": 23.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 34.0
   },
   "401873155|Malachi Fields Over 2.5 Receptions": {
    "game_id": "401873155",
@@ -1657,7 +1667,9 @@
    "player": "Malachi Fields",
    "team": "NYG",
    "line": 2.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 1.0
   },
   "401873147|Aaron Jones Under 2.5 Receptions": {
    "game_id": "401873147",
@@ -1774,7 +1786,9 @@
    "player": "Malik Nabers",
    "team": "NYG",
    "line": 68.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 34.0
   },
   "401873155|J.J. McCarthy Under 224.5 Pass yds": {
    "game_id": "401873155",
@@ -1789,7 +1803,9 @@
    "player": "J.J. McCarthy",
    "team": "NYG",
    "line": 224.5,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "win",
+   "actual": 182.0
   },
   "401873154|Parker Washington Under 5.5 Receptions": {
    "game_id": "401873154",
@@ -1940,78 +1956,80 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Monday"
+   "day": "Monday",
+   "result": "loss",
+   "actual": 27.0
   }
  },
  "summary": {
   "methods": {
    "hit": {
     "top1": {
-     "w": 4,
+     "w": 5,
      "l": 3,
      "push": 1,
-     "expected": 3.9,
-     "rate": 0.571
+     "expected": 4.5,
+     "rate": 0.625
     },
     "top3": {
-     "w": 12,
-     "l": 9,
+     "w": 14,
+     "l": 10,
      "push": 1,
-     "expected": 11.6,
-     "rate": 0.571
+     "expected": 13.2,
+     "rate": 0.583
     },
     "top5": {
-     "w": 17,
-     "l": 15,
+     "w": 20,
+     "l": 17,
      "push": 2,
-     "expected": 17.6,
-     "rate": 0.531
+     "expected": 20.3,
+     "rate": 0.541
     }
    },
    "model": {
     "top1": {
-     "w": 1,
+     "w": 2,
      "l": 6,
      "push": 1,
-     "expected": 5.2,
-     "rate": 0.143
+     "expected": 5.9,
+     "rate": 0.25
     },
     "top3": {
-     "w": 8,
+     "w": 11,
      "l": 13,
      "push": 1,
-     "expected": 14.7,
-     "rate": 0.381
+     "expected": 16.8,
+     "rate": 0.458
     },
     "top5": {
-     "w": 16,
-     "l": 17,
+     "w": 20,
+     "l": 18,
      "push": 1,
-     "expected": 22.7,
-     "rate": 0.485
+     "expected": 26.0,
+     "rate": 0.526
     }
    },
    "vegas": {
     "top1": {
-     "w": 6,
+     "w": 7,
      "l": 2,
      "push": 0,
-     "expected": 4.4,
-     "rate": 0.75
+     "expected": 4.9,
+     "rate": 0.778
     },
     "top3": {
-     "w": 13,
-     "l": 7,
+     "w": 15,
+     "l": 8,
      "push": 2,
-     "expected": 10.9,
-     "rate": 0.65
+     "expected": 12.5,
+     "rate": 0.652
     },
     "top5": {
-     "w": 19,
-     "l": 13,
+     "w": 22,
+     "l": 15,
      "push": 2,
-     "expected": 17.4,
-     "rate": 0.594
+     "expected": 20.1,
+     "rate": 0.595
     }
    }
   },
@@ -2285,41 +2303,41 @@
     "weekday": "Monday",
     "week": 16,
     "hit": {
-     "w": 0,
-     "l": 0,
+     "w": 2,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.6,
+     "rate": 0.667
     },
     "model": {
-     "w": 0,
+     "w": 3,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 2.1,
+     "rate": 1.0
     },
     "vegas": {
-     "w": 0,
-     "l": 0,
+     "w": 2,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.6,
+     "rate": 0.667
     },
     "good": {
-     "w": 0,
+     "w": 1,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 0.6,
+     "rate": 1.0
     }
    }
   ],
   "good": {
-   "w": 20,
+   "w": 21,
    "l": 18,
    "push": 1,
-   "expected": 21.2,
-   "rate": 0.526
+   "expected": 21.8,
+   "rate": 0.538
   },
   "by_kind": {
    "spread": {
@@ -2331,17 +2349,17 @@
    },
    "total": {
     "w": 3,
-    "l": 5,
+    "l": 6,
     "push": 0,
-    "expected": 4.3,
-    "rate": 0.375
+    "expected": 4.9,
+    "rate": 0.333
    },
    "prop": {
-    "w": 11,
-    "l": 9,
+    "w": 14,
+    "l": 10,
     "push": 0,
-    "expected": 11.1,
-    "rate": 0.55
+    "expected": 13.3,
+    "rate": 0.583
    },
    "moneyline": {
     "w": 1,
