@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-29T00:52+00:00",
+ "built": "2026-12-29T03:46+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 82 prop bets, fetched 29h ago",
+ "props": "cached, 82 prop bets, fetched 32h ago",
  "games": [
   {
    "id": "401873155",
@@ -45,9 +45,9 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 32.0,
-    "wind": 7.2,
-    "gusts": 16.3,
+    "temp": 33.2,
+    "wind": 7.9,
+    "gusts": 15.4,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -56,19 +56,19 @@
     ]
    },
    "lines": {
-    "book": "DraftKings",
-    "home_spread": -7.0,
-    "home_spread_odds": -114.0,
-    "away_spread": 7.0,
-    "away_spread_odds": -106.0,
-    "total": 50.5,
-    "over_odds": -117.0,
-    "under_odds": -103.0,
-    "home_ml": -345.0,
-    "away_ml": 277.0,
+    "book": null,
+    "home_spread": null,
+    "home_spread_odds": null,
+    "away_spread": null,
+    "away_spread_odds": null,
+    "total": null,
+    "over_odds": null,
+    "under_odds": null,
+    "home_ml": null,
+    "away_ml": null,
     "open": {
-     "home_spread": -5.5,
-     "total": 48.5
+     "home_spread": null,
+     "total": null
     }
    },
    "projection": {
@@ -91,28 +91,36 @@
      "usual_name": "J.McCarthy"
     }
    },
-   "total_verdict": {
-    "side": "Over",
-    "diff": 2.4,
-    "strength": "No real edge",
-    "p": 0.544
-   },
+   "total_verdict": null,
    "total_why": [
     {
      "text": "Team ratings: NYG 24.4, DET 28.5",
      "pts": 52.9
-    },
-    {
-     "text": "The total opened at 48.5 and has moved up to 50.5: the betting market leans over (news, weather or sharp money)",
-     "pts": 0
-    },
-    {
-     "text": "The spread has moved toward DET since it opened (DET -5.5 to -7)",
-     "pts": 0
     }
    ],
    "injuries": {
     "home": [
+     {
+      "name": "Brian Branch",
+      "pos": "S",
+      "status": "Out",
+      "detail": "Concussion",
+      "role": ""
+     },
+     {
+      "name": "Chris Hubbard",
+      "pos": "G",
+      "status": "Questionable",
+      "detail": "Knee",
+      "role": ""
+     },
+     {
+      "name": "Tyler Lacy",
+      "pos": "DT",
+      "status": "Questionable",
+      "detail": "Finger",
+      "role": ""
+     },
      {
       "name": "Devin Cochran",
       "pos": "OT",
@@ -126,27 +134,6 @@
       "status": "Out",
       "detail": "Coach's Decision",
       "role": "8% of targets"
-     },
-     {
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "status": "Out",
-      "detail": "Ankle",
-      "role": ""
-     },
-     {
-      "name": "Tyrus Wheat",
-      "pos": "LB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Ennis Rakestraw Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Coach's Decision",
-      "role": ""
      }
     ],
     "away": [
@@ -246,24 +233,7 @@
      }
     ]
    },
-   "history": [
-    {
-     "key": "total_high",
-     "stat": "over",
-     "lean": null,
-     "rate": 0.501,
-     "n": 405,
-     "text": "Totals set this high: overs have hit 50% since 2010 (405 games)."
-    },
-    {
-     "key": "fav_3_7",
-     "stat": "fav_cover",
-     "lean": null,
-     "rate": 0.495,
-     "n": 1648,
-     "text": "Favorites of this size have covered 50% since 2010 (1648 games), so the underdog covered 50%."
-    }
-   ],
+   "history": [],
    "division": false,
    "luck": {
     "DET": {
@@ -394,36 +364,6 @@
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
-   "kind": "moneyline",
-   "label": "DET ML",
-   "odds": -345.0,
-   "eligible": false,
-   "p_market": 0.7451,
-   "p_model": 0.6312,
-   "p": 0.7394,
-   "agree": true,
-   "why": "Model win chance: DET 63%",
-   "history": null,
-   "verdict": "Good bet",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 75% of the time."
-    },
-    {
-     "dir": "pro",
-     "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects DET by 4.2. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
    "kind": "prop",
    "player": "Tyrone Tracy Jr.",
    "team": "NYG",
@@ -501,36 +441,6 @@
     {
      "dir": "pro",
      "text": "His snap share is 64% the last 2 games vs 79% before."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "total",
-   "label": "Over 50.5",
-   "odds": -117.0,
-   "eligible": true,
-   "p_market": 0.5152,
-   "p_model": 0.5728,
-   "p": 0.544,
-   "agree": true,
-   "why": "Model total: 52.9",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "My model projects 52.9 total points vs the line of 50.5, which backs this bet."
-    },
-    {
-     "dir": "pro",
-     "text": "The total has moved from 48.5 to 50.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -723,7 +633,7 @@
    "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 4.4,
+   "proj": 4.1,
    "line": 1.5,
    "snap_note": null,
    "role_change": null,
@@ -735,15 +645,15 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5203,
-   "p_model": 0.5786,
-   "p": 0.5232,
+   "p_model": 0.5713,
+   "p": 0.5229,
    "agree": true,
-   "why": "Typical game 4.4 (14 games, weighted avg 4.5; +7% from matchup and usage, mostly game script (favorites run more); NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
+   "why": "Typical game 4.1 (14 games, weighted avg 4.5; NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 4.4 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 4.1 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -758,7 +668,7 @@
    "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 4.4,
+   "proj": 4.1,
    "line": 2.5,
    "snap_note": null,
    "role_change": null,
@@ -770,10 +680,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5169,
-   "p_model": 0.5513,
-   "p": 0.5186,
+   "p_model": 0.5439,
+   "p": 0.5182,
    "agree": true,
-   "why": "Typical game 4.4 (14 games, weighted avg 4.5; +7% from matchup and usage, mostly game script (favorites run more); NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
+   "why": "Typical game 4.1 (14 games, weighted avg 4.5; NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -782,7 +692,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 4.4 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 4.1 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -833,6 +743,48 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "proj": 57.5,
+   "line": 45.5,
+   "snap_note": {
+    "before": 0.6490909090909092,
+    "now": 0.5349999999999999
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Cam Skattebo Over 45.5 Rush yds",
+   "odds": -120.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5101,
+   "p_model": 0.628,
+   "p": 0.516,
+   "agree": true,
+   "why": "Typical game 57.5 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 57.5 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "His snap share is 53% the last 2 games vs 65% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
    "player": "Malik Nabers",
    "team": "NYG",
    "proj": 5.0,
@@ -868,51 +820,9 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "proj": 52.1,
-   "line": 45.5,
-   "snap_note": {
-    "before": 0.6490909090909092,
-    "now": 0.5349999999999999
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Skattebo Over 45.5 Rush yds",
-   "odds": -120.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5101,
-   "p_model": 0.5709,
-   "p": 0.5132,
-   "agree": true,
-   "why": "Typical game 52.1 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 53% the last 2 games vs 65% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 52.1 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 4.4,
+   "proj": 4.1,
    "line": 3.5,
    "snap_note": null,
    "role_change": null,
@@ -924,10 +834,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5123,
-   "p_model": 0.5237,
-   "p": 0.5129,
+   "p_model": 0.5163,
+   "p": 0.5125,
    "agree": true,
-   "why": "Typical game 4.4 (14 games, weighted avg 4.5; +7% from matchup and usage, mostly game script (favorites run more); NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
+   "why": "Typical game 4.1 (14 games, weighted avg 4.5; NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Fair",
    "points": [
     {
@@ -936,7 +846,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 4.4 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 4.1 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1064,29 +974,36 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Jared Goff",
-   "team": "DET",
-   "proj": 275.4,
-   "line": 255.5,
-   "snap_note": null,
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "proj": 57.5,
+   "line": 48.5,
+   "snap_note": {
+    "before": 0.6490909090909092,
+    "now": 0.5349999999999999
+   },
    "role_change": null,
-   "stat": "passing_yards",
+   "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Jared Goff Over 255.5 Pass yds",
+   "label": "Cam Skattebo Over 48.5 Rush yds",
    "odds": -113.0,
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.5867,
-   "p": 0.5063,
+   "p_model": 0.5969,
+   "p": 0.5068,
    "agree": true,
-   "why": "Typical game 275.4 (14 games, weighted avg 259.4; +5% from matchup and usage, mostly the team's Vegas implied points)",
+   "why": "Typical game 57.5 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
+     "dir": "con",
+     "text": "His snap share is 53% the last 2 games vs 65% before."
+    },
+    {
      "dir": "pro",
-     "text": "In a typical game he gets about 275.4 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 57.5 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -1099,9 +1016,44 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "proj": 102.4,
+   "line": 107.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jahmyr Gibbs Under 107.5 Rush yds",
+   "odds": -114.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5042,
+   "p_model": 0.5329,
+   "p": 0.5056,
+   "agree": true,
+   "why": "Typical game 102.4 (13 games, weighted avg 115.4; run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 102.4 vs the line of 107.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
    "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 202.7,
+   "proj": 205.2,
    "line": 223.5,
    "snap_note": {
     "before": 0.7859999999999999,
@@ -1116,10 +1068,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.612,
-   "p": 0.5056,
+   "p_model": 0.5987,
+   "p": 0.5049,
    "agree": true,
-   "why": "Typical game 202.7 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
+   "why": "Typical game 205.2 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
    "verdict": "Fair",
    "points": [
     {
@@ -1128,7 +1080,7 @@
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 202.7 vs the line of 223.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 205.2 vs the line of 223.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -1141,78 +1093,36 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Tyrone Tracy Jr.",
+   "player": "Cam Skattebo",
    "team": "NYG",
-   "proj": 17.3,
-   "line": 22.5,
+   "proj": 57.5,
+   "line": 49.5,
    "snap_note": {
-    "before": 0.2033333333333333,
-    "now": 0.43
+    "before": 0.6490909090909092,
+    "now": 0.5349999999999999
    },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Tyrone Tracy Jr. Under 22.5 Rush yds",
+   "label": "Cam Skattebo Over 49.5 Rush yds",
    "odds": -114.0,
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5957,
-   "p": 0.5048,
+   "p_model": 0.5863,
+   "p": 0.5043,
    "agree": true,
-   "why": "Typical game 17.3 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 57.5 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Fair",
    "points": [
     {
      "dir": "con",
-     "text": "His snap share is 43% the last 2 games vs 20% before."
+     "text": "His snap share is 53% the last 2 games vs 65% before."
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 17.3 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "J.J. McCarthy",
-   "team": "NYG",
-   "proj": 202.7,
-   "line": 219.5,
-   "snap_note": {
-    "before": 0.7859999999999999,
-    "now": 0.97
-   },
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.J. McCarthy Under 219.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5909,
-   "p": 0.5045,
-   "agree": true,
-   "why": "Typical game 202.7 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 97% the last 2 games vs 79% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 202.7 vs the line of 219.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 57.5 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -1260,6 +1170,48 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "proj": 13.6,
+   "line": 13.5,
+   "snap_note": {
+    "before": 0.7859999999999999,
+    "now": 0.97
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "J.J. McCarthy Over 13.5 Rush yds",
+   "odds": -114.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5042,
+   "p_model": 0.5022,
+   "p": 0.5041,
+   "agree": true,
+   "why": "Typical game 13.6 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "His snap share is 97% the last 2 games vs 79% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 13.6 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "proj": 36.5,
@@ -1287,48 +1239,6 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 36.5 vs the line of 36.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "J.J. McCarthy",
-   "team": "NYG",
-   "proj": 202.7,
-   "line": 224.5,
-   "snap_note": {
-    "before": 0.7859999999999999,
-    "now": 0.97
-   },
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "J.J. McCarthy Under 224.5 Pass yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.6172,
-   "p": 0.5039,
-   "agree": true,
-   "why": "Typical game 202.7 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 97% the last 2 games vs 79% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 202.7 vs the line of 224.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
     }
    ]
   },
@@ -1379,171 +1289,75 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Cam Skattebo",
+   "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 52.1,
-   "line": 48.5,
+   "proj": 205.2,
+   "line": 219.5,
    "snap_note": {
-    "before": 0.6490909090909092,
-    "now": 0.5349999999999999
+    "before": 0.7859999999999999,
+    "now": 0.97
    },
    "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Skattebo Over 48.5 Rush yds",
-   "odds": -113.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5021,
-   "p_model": 0.5387,
-   "p": 0.5039,
-   "agree": true,
-   "why": "Typical game 52.1 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 53% the last 2 games vs 65% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 52.1 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jared Goff",
-   "team": "DET",
-   "proj": 275.4,
-   "line": 257.5,
-   "snap_note": null,
-   "role_change": null,
    "stat": "passing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Jared Goff Over 257.5 Pass yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5781,
-   "p": 0.5039,
-   "agree": true,
-   "why": "Typical game 275.4 (14 games, weighted avg 259.4; +5% from matchup and usage, mostly the team's Vegas implied points)",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 275.4 vs the line of 257.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "spread",
-   "label": "DET -7",
-   "odds": -114.0,
-   "eligible": true,
-   "p_market": 0.5087,
-   "p_model": 0.4094,
-   "p": 0.5037,
-   "agree": false,
-   "why": "Model margin: DET +4.2",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 51%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "proj": 109.1,
-   "line": 107.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jahmyr Gibbs Under 107.5 Rush yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4899,
-   "p": 0.5035,
-   "agree": false,
-   "why": "Typical game 109.1 (13 games, weighted avg 115.4; +7% from matchup and usage, mostly game script (favorites run more); run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 109.1 vs the line of 107.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jared Goff",
-   "team": "DET",
-   "proj": 275.4,
-   "line": 259.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "passing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jared Goff Over 259.5 Pass yds",
+   "label": "J.J. McCarthy Under 219.5 Pass yds",
    "odds": -115.0,
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5695,
-   "p": 0.5035,
+   "p_model": 0.5774,
+   "p": 0.5039,
    "agree": true,
-   "why": "Typical game 275.4 (14 games, weighted avg 259.4; +5% from matchup and usage, mostly the team's Vegas implied points)",
+   "why": "Typical game 205.2 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
    "verdict": "Fair",
    "points": [
     {
+     "dir": "con",
+     "text": "His snap share is 97% the last 2 games vs 79% before."
+    },
+    {
      "dir": "pro",
-     "text": "In a typical game he gets about 275.4 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 205.2 vs the line of 219.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Jared Goff",
+   "team": "DET",
+   "proj": 261.2,
+   "line": 255.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jared Goff Over 255.5 Pass yds",
+   "odds": -113.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.5021,
+   "p_model": 0.5248,
+   "p": 0.5032,
+   "agree": true,
+   "why": "Typical game 261.2 (14 games, weighted avg 259.4)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 261.2 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1554,38 +1368,80 @@
    "kind": "prop",
    "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 12.3,
-   "line": 13.5,
+   "proj": 205.2,
+   "line": 224.5,
    "snap_note": {
     "before": 0.7859999999999999,
     "now": 0.97
    },
    "role_change": null,
-   "stat": "rushing_yards",
+   "stat": "passing_yards",
    "missed": 0,
    "windy": false,
-   "label": "J.J. McCarthy Over 13.5 Rush yds",
-   "odds": -114.0,
+   "label": "J.J. McCarthy Under 224.5 Pass yds",
+   "odds": -111.0,
    "book": "draftkings",
    "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.4766,
-   "p": 0.5028,
-   "agree": false,
-   "why": "Typical game 12.3 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
+   "p_market": 0.4979,
+   "p_model": 0.604,
+   "p": 0.5032,
+   "agree": true,
+   "why": "Typical game 205.2 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
    "verdict": "Fair",
    "points": [
     {
-     "dir": "pro",
+     "dir": "con",
      "text": "His snap share is 97% the last 2 games vs 79% before."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 205.2 vs the line of 224.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "proj": 19.1,
+   "line": 22.5,
+   "snap_note": {
+    "before": 0.2033333333333333,
+    "now": 0.43
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Tyrone Tracy Jr. Under 22.5 Rush yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5626,
+   "p": 0.5031,
+   "agree": true,
+   "why": "Typical game 19.1 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "His snap share is 43% the last 2 games vs 20% before."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
-     "dir": "con",
-     "text": "In a typical game he gets about 12.3 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
+     "dir": "pro",
+     "text": "In a typical game he gets about 19.1 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1664,41 +1520,6 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "proj": 109.1,
-   "line": 101.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jahmyr Gibbs Over 101.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5483,
-   "p": 0.5024,
-   "agree": true,
-   "why": "Typical game 109.1 (13 games, weighted avg 115.4; +7% from matchup and usage, mostly game script (favorites run more); run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 109.1 vs the line of 101.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
    "player": "Isaiah Likely",
    "team": "NYG",
    "proj": 47.8,
@@ -1734,125 +1555,6 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "proj": 109.1,
-   "line": 103.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jahmyr Gibbs Over 103.5 Rush yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5356,
-   "p": 0.5018,
-   "agree": true,
-   "why": "Typical game 109.1 (13 games, weighted avg 115.4; +7% from matchup and usage, mostly game script (favorites run more); run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 109.1 vs the line of 103.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "proj": 17.3,
-   "line": 23.5,
-   "snap_note": {
-    "before": 0.2033333333333333,
-    "now": 0.43
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Tyrone Tracy Jr. Under 23.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.6137,
-   "p": 0.5017,
-   "agree": true,
-   "why": "Typical game 17.3 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 43% the last 2 games vs 20% before."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 17.3 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "proj": 52.1,
-   "line": 49.5,
-   "snap_note": {
-    "before": 0.6490909090909092,
-    "now": 0.5349999999999999
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Skattebo Over 49.5 Rush yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.5279,
-   "p": 0.5014,
-   "agree": true,
-   "why": "Typical game 52.1 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 53% the last 2 games vs 65% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 52.1 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
    "player": "Malik Nabers",
    "team": "NYG",
    "proj": 61.1,
@@ -1880,6 +1582,83 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 61.1 vs the line of 69.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "proj": 13.6,
+   "line": 12.5,
+   "snap_note": {
+    "before": 0.7859999999999999,
+    "now": 0.97
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "J.J. McCarthy Over 12.5 Rush yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5219,
+   "p": 0.5011,
+   "agree": true,
+   "why": "Typical game 13.6 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "His snap share is 97% the last 2 games vs 79% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 13.6 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Jared Goff",
+   "team": "DET",
+   "proj": 261.2,
+   "line": 257.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jared Goff Over 257.5 Pass yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.516,
+   "p": 0.5008,
+   "agree": true,
+   "why": "Typical game 261.2 (14 games, weighted avg 259.4)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 261.2 vs the line of 257.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2000,40 +1779,33 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "J.J. McCarthy",
-   "team": "NYG",
-   "proj": 12.3,
-   "line": 12.5,
-   "snap_note": {
-    "before": 0.7859999999999999,
-    "now": 0.97
-   },
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "proj": 102.4,
+   "line": 103.5,
+   "snap_note": null,
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "J.J. McCarthy Under 12.5 Rush yds",
+   "label": "Jahmyr Gibbs Under 103.5 Rush yds",
    "odds": -114.0,
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.5036,
-   "p": 0.5002,
+   "p_model": 0.5073,
+   "p": 0.5004,
    "agree": true,
-   "why": "Typical game 12.3 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
-   "verdict": "Avoid",
+   "why": "Typical game 102.4 (13 games, weighted avg 115.4; run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
+   "verdict": "Fair",
    "points": [
-    {
-     "dir": "con",
-     "text": "His snap share is 97% the last 2 games vs 79% before."
-    },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
      "dir": "pro",
-     "text": "In a typical game he gets about 12.3 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 102.4 vs the line of 103.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2042,40 +1814,187 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "J.J. McCarthy",
+   "player": "Jared Goff",
+   "team": "DET",
+   "proj": 261.2,
+   "line": 259.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jared Goff Over 259.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5073,
+   "p": 0.5004,
+   "agree": true,
+   "why": "Typical game 261.2 (14 games, weighted avg 259.4)",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 261.2 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "proj": 102.4,
+   "line": 101.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jahmyr Gibbs Over 101.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.5055,
+   "p": 0.5003,
+   "agree": true,
+   "why": "Typical game 102.4 (13 games, weighted avg 115.4; run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 102.4 vs the line of 101.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Tyrone Tracy Jr.",
    "team": "NYG",
-   "proj": 12.3,
-   "line": 12.5,
+   "proj": 19.1,
+   "line": 23.5,
    "snap_note": {
-    "before": 0.7859999999999999,
-    "now": 0.97
+    "before": 0.2033333333333333,
+    "now": 0.43
    },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "J.J. McCarthy Over 12.5 Rush yds",
+   "label": "Tyrone Tracy Jr. Over 23.5 Rush yds",
    "odds": -114.0,
-   "book": "fanduel",
+   "book": "draftkings",
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4964,
-   "p": 0.4998,
+   "p_market": 0.5042,
+   "p_model": 0.4191,
+   "p": 0.5,
    "agree": false,
-   "why": "Typical game 12.3 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
-   "verdict": "Avoid",
+   "why": "Typical game 19.1 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "verdict": "Fair",
    "points": [
     {
      "dir": "pro",
-     "text": "His snap share is 97% the last 2 games vs 79% before."
+     "text": "His snap share is 43% the last 2 games vs 20% before."
     },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 19.1 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "proj": 19.1,
+   "line": 23.5,
+   "snap_note": {
+    "before": 0.2033333333333333,
+    "now": 0.43
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Tyrone Tracy Jr. Under 23.5 Rush yds",
+   "odds": -110.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4958,
+   "p_model": 0.5809,
+   "p": 0.5,
+   "agree": true,
+   "why": "Typical game 19.1 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "con",
+     "text": "His snap share is 43% the last 2 games vs 20% before."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 19.1 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "proj": 102.4,
+   "line": 101.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jahmyr Gibbs Under 101.5 Rush yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4945,
+   "p": 0.4997,
+   "agree": false,
+   "why": "Typical game 102.4 (13 games, weighted avg 115.4; run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 12.3 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 102.4 vs the line of 101.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2119,6 +2038,76 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "proj": 102.4,
+   "line": 103.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jahmyr Gibbs Over 103.5 Rush yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4927,
+   "p": 0.4996,
+   "agree": false,
+   "why": "Typical game 102.4 (13 games, weighted avg 115.4; run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 102.4 vs the line of 103.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Jared Goff",
+   "team": "DET",
+   "proj": 261.2,
+   "line": 259.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jared Goff Under 259.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.4927,
+   "p": 0.4996,
+   "agree": false,
+   "why": "Typical game 261.2 (14 games, weighted avg 259.4)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 261.2 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
    "player": "Isaiah Likely",
    "team": "NYG",
    "proj": 47.8,
@@ -2146,6 +2135,41 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Jared Goff",
+   "team": "DET",
+   "proj": 261.2,
+   "line": 257.5,
+   "snap_note": null,
+   "role_change": null,
+   "stat": "passing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Jared Goff Under 257.5 Pass yds",
+   "odds": -114.0,
+   "book": "fanduel",
+   "eligible": true,
+   "p_market": 0.5,
+   "p_model": 0.484,
+   "p": 0.4992,
+   "agree": false,
+   "why": "Typical game 261.2 (14 games, weighted avg 259.4)",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 261.2 vs the line of 257.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2231,32 +2255,32 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Cam Skattebo",
+   "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 52.1,
-   "line": 49.5,
+   "proj": 13.6,
+   "line": 12.5,
    "snap_note": {
-    "before": 0.6490909090909092,
-    "now": 0.5349999999999999
+    "before": 0.7859999999999999,
+    "now": 0.97
    },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Cam Skattebo Under 49.5 Rush yds",
+   "label": "J.J. McCarthy Under 12.5 Rush yds",
    "odds": -114.0,
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4721,
-   "p": 0.4986,
+   "p_model": 0.4781,
+   "p": 0.4989,
    "agree": false,
-   "why": "Typical game 52.1 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 13.6 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
-     "text": "His snap share is 53% the last 2 games vs 65% before."
+     "dir": "con",
+     "text": "His snap share is 97% the last 2 games vs 79% before."
     },
     {
      "dir": "con",
@@ -2264,84 +2288,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 52.1 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "proj": 17.3,
-   "line": 23.5,
-   "snap_note": {
-    "before": 0.2033333333333333,
-    "now": 0.43
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Tyrone Tracy Jr. Over 23.5 Rush yds",
-   "odds": -114.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.5042,
-   "p_model": 0.3863,
-   "p": 0.4983,
-   "agree": false,
-   "why": "Typical game 17.3 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 43% the last 2 games vs 20% before."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 17.3 vs the line of 23.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "proj": 109.1,
-   "line": 103.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jahmyr Gibbs Under 103.5 Rush yds",
-   "odds": -114.0,
-   "book": "fanduel",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4644,
-   "p": 0.4982,
-   "agree": false,
-   "why": "Typical game 109.1 (13 games, weighted avg 115.4; +7% from matchup and usage, mostly game script (favorites run more); run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 109.1 vs the line of 103.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 13.6 vs the line of 12.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2377,41 +2324,6 @@
     {
      "dir": "con",
      "text": "In a typical game he gets about 47.8 vs the line of 52.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "proj": 109.1,
-   "line": 101.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jahmyr Gibbs Under 101.5 Rush yds",
-   "odds": -115.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4517,
-   "p": 0.4976,
-   "agree": false,
-   "why": "Typical game 109.1 (13 games, weighted avg 115.4; +7% from matchup and usage, mostly game script (favorites run more); run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 109.1 vs the line of 101.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2490,75 +2402,40 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "J.J. McCarthy",
+   "player": "Tyrone Tracy Jr.",
    "team": "NYG",
-   "proj": 12.3,
-   "line": 13.5,
+   "proj": 19.1,
+   "line": 22.5,
    "snap_note": {
-    "before": 0.7859999999999999,
-    "now": 0.97
+    "before": 0.2033333333333333,
+    "now": 0.43
    },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "J.J. McCarthy Under 13.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
+   "label": "Tyrone Tracy Jr. Over 22.5 Rush yds",
+   "odds": -114.0,
+   "book": "fanduel",
    "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5234,
-   "p": 0.4972,
-   "agree": true,
-   "why": "Typical game 12.3 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
+   "p_market": 0.5,
+   "p_model": 0.4374,
+   "p": 0.4969,
+   "agree": false,
+   "why": "Typical game 19.1 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "con",
-     "text": "His snap share is 97% the last 2 games vs 79% before."
+     "dir": "pro",
+     "text": "His snap share is 43% the last 2 games vs 20% before."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
-     "dir": "pro",
-     "text": "In a typical game he gets about 12.3 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "proj": 109.1,
-   "line": 107.5,
-   "snap_note": null,
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Jahmyr Gibbs Over 107.5 Rush yds",
-   "odds": -110.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4958,
-   "p_model": 0.5101,
-   "p": 0.4965,
-   "agree": true,
-   "why": "Typical game 109.1 (13 games, weighted avg 115.4; +7% from matchup and usage, mostly game script (favorites run more); run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "pro",
-     "text": "In a typical game he gets about 109.1 vs the line of 107.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 19.1 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2569,57 +2446,31 @@
    "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 275.4,
-   "line": 259.5,
+   "proj": 261.2,
+   "line": 255.5,
    "snap_note": null,
    "role_change": null,
    "stat": "passing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Jared Goff Under 259.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
+   "label": "Jared Goff Under 255.5 Pass yds",
+   "odds": -111.0,
+   "book": "draftkings",
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4305,
-   "p": 0.4965,
+   "p_market": 0.4979,
+   "p_model": 0.4752,
+   "p": 0.4968,
    "agree": false,
-   "why": "Typical game 275.4 (14 games, weighted avg 259.4; +5% from matchup and usage, mostly the team's Vegas implied points)",
+   "why": "Typical game 261.2 (14 games, weighted avg 259.4)",
    "verdict": "Avoid",
    "points": [
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 275.4 vs the line of 259.5. My props model is untested against real prop lines, so treat this lightly."
-    },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "spread",
-   "label": "NYG +7",
-   "odds": -106.0,
-   "eligible": true,
-   "p_market": 0.4913,
-   "p_model": 0.5906,
-   "p": 0.4963,
-   "agree": true,
-   "why": "Model margin: DET +4.2",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
+     "text": "In a typical game he gets about 261.2 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2630,7 +2481,7 @@
    "kind": "prop",
    "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 202.7,
+   "proj": 205.2,
    "line": 224.5,
    "snap_note": {
     "before": 0.7859999999999999,
@@ -2645,10 +2496,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.5021,
-   "p_model": 0.3828,
-   "p": 0.4961,
+   "p_model": 0.396,
+   "p": 0.4968,
    "agree": false,
-   "why": "Typical game 202.7 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
+   "why": "Typical game 205.2 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
    "verdict": "Avoid",
    "points": [
     {
@@ -2657,7 +2508,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 202.7 vs the line of 224.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 205.2 vs the line of 224.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -2712,71 +2563,36 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Cam Skattebo",
+   "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 52.1,
-   "line": 48.5,
+   "proj": 205.2,
+   "line": 219.5,
    "snap_note": {
-    "before": 0.6490909090909092,
-    "now": 0.5349999999999999
+    "before": 0.7859999999999999,
+    "now": 0.97
    },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Skattebo Under 48.5 Rush yds",
-   "odds": -111.0,
-   "book": "draftkings",
-   "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4613,
-   "p": 0.4961,
-   "agree": false,
-   "why": "Typical game 52.1 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 53% the last 2 games vs 65% before."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 52.1 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Jared Goff",
-   "team": "DET",
-   "proj": 275.4,
-   "line": 257.5,
-   "snap_note": null,
    "role_change": null,
    "stat": "passing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Jared Goff Under 257.5 Pass yds",
-   "odds": -114.0,
-   "book": "fanduel",
+   "label": "J.J. McCarthy Over 219.5 Pass yds",
+   "odds": -115.0,
+   "book": "betmgm",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4219,
+   "p_model": 0.4226,
    "p": 0.4961,
    "agree": false,
-   "why": "Typical game 275.4 (14 games, weighted avg 259.4; +5% from matchup and usage, mostly the team's Vegas implied points)",
+   "why": "Typical game 205.2 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
    "verdict": "Avoid",
    "points": [
     {
+     "dir": "pro",
+     "text": "His snap share is 97% the last 2 games vs 79% before."
+    },
+    {
      "dir": "con",
-     "text": "In a typical game he gets about 275.4 vs the line of 257.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 205.2 vs the line of 219.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -2861,38 +2677,38 @@
    "kind": "prop",
    "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 202.7,
-   "line": 219.5,
+   "proj": 13.6,
+   "line": 13.5,
    "snap_note": {
     "before": 0.7859999999999999,
     "now": 0.97
    },
    "role_change": null,
-   "stat": "passing_yards",
+   "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "J.J. McCarthy Over 219.5 Pass yds",
-   "odds": -115.0,
-   "book": "betmgm",
+   "label": "J.J. McCarthy Under 13.5 Rush yds",
+   "odds": -110.0,
+   "book": "draftkings",
    "eligible": true,
-   "p_market": 0.5,
-   "p_model": 0.4091,
-   "p": 0.4955,
+   "p_market": 0.4958,
+   "p_model": 0.4978,
+   "p": 0.4959,
    "agree": false,
-   "why": "Typical game 202.7 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
+   "why": "Typical game 13.6 (10 games, weighted avg 14.1; snap share 97% last 2 games vs 79% season; DET allows 19.5 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
+     "dir": "con",
      "text": "His snap share is 97% the last 2 games vs 79% before."
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 202.7 vs the line of 219.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "It's close to a coin flip: the odds imply about 50%."
     },
     {
      "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "In a typical game he gets about 13.6 vs the line of 13.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2901,36 +2717,36 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Tyrone Tracy Jr.",
+   "player": "Cam Skattebo",
    "team": "NYG",
-   "proj": 17.3,
-   "line": 22.5,
+   "proj": 57.5,
+   "line": 49.5,
    "snap_note": {
-    "before": 0.2033333333333333,
-    "now": 0.43
+    "before": 0.6490909090909092,
+    "now": 0.5349999999999999
    },
    "role_change": null,
    "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Tyrone Tracy Jr. Over 22.5 Rush yds",
+   "label": "Cam Skattebo Under 49.5 Rush yds",
    "odds": -114.0,
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.4043,
-   "p": 0.4952,
+   "p_model": 0.4137,
+   "p": 0.4957,
    "agree": false,
-   "why": "Typical game 17.3 (9 games, weighted avg 15.4; last 3 games 24.0 vs 12.4 season (hot streak, not weighted extra); snap share 43% last 2 games vs 20% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "why": "Typical game 57.5 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "pro",
-     "text": "His snap share is 43% the last 2 games vs 20% before."
+     "text": "His snap share is 53% the last 2 games vs 65% before."
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 17.3 vs the line of 22.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 57.5 vs the line of 49.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -2945,7 +2761,7 @@
    "kind": "prop",
    "player": "J.J. McCarthy",
    "team": "NYG",
-   "proj": 202.7,
+   "proj": 205.2,
    "line": 223.5,
    "snap_note": {
     "before": 0.7859999999999999,
@@ -2960,10 +2776,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.5,
-   "p_model": 0.388,
-   "p": 0.4944,
+   "p_model": 0.4013,
+   "p": 0.4951,
    "agree": false,
-   "why": "Typical game 202.7 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
+   "why": "Typical game 205.2 (10 games, weighted avg 191.9; snap share 97% last 2 games vs 79% season)",
    "verdict": "Avoid",
    "points": [
     {
@@ -2972,7 +2788,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 202.7 vs the line of 223.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 205.2 vs the line of 223.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -2985,29 +2801,71 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "prop",
-   "player": "Jared Goff",
+   "player": "Jahmyr Gibbs",
    "team": "DET",
-   "proj": 275.4,
-   "line": 255.5,
+   "proj": 102.4,
+   "line": 107.5,
    "snap_note": null,
    "role_change": null,
-   "stat": "passing_yards",
+   "stat": "rushing_yards",
    "missed": 0,
    "windy": false,
-   "label": "Jared Goff Under 255.5 Pass yds",
-   "odds": -111.0,
+   "label": "Jahmyr Gibbs Over 107.5 Rush yds",
+   "odds": -110.0,
    "book": "draftkings",
    "eligible": true,
-   "p_market": 0.4979,
-   "p_model": 0.4133,
-   "p": 0.4937,
+   "p_market": 0.4958,
+   "p_model": 0.4671,
+   "p": 0.4944,
    "agree": false,
-   "why": "Typical game 275.4 (14 games, weighted avg 259.4; +5% from matchup and usage, mostly the team's Vegas implied points)",
+   "why": "Typical game 102.4 (13 games, weighted avg 115.4; run blocking: DET line ranks 7 of 32 in line yards per run; NYG run defense ranks 16 (1 = stingiest))",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "In a typical game he gets about 275.4 vs the line of 255.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 102.4 vs the line of 107.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "proj": 57.5,
+   "line": 48.5,
+   "snap_note": {
+    "before": 0.6490909090909092,
+    "now": 0.5349999999999999
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Cam Skattebo Under 48.5 Rush yds",
+   "odds": -111.0,
+   "book": "draftkings",
+   "eligible": true,
+   "p_market": 0.4979,
+   "p_model": 0.4031,
+   "p": 0.4932,
+   "agree": false,
+   "why": "Typical game 57.5 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "His snap share is 53% the last 2 games vs 65% before."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 57.5 vs the line of 48.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -3141,7 +2999,7 @@
    "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 4.4,
+   "proj": 4.1,
    "line": 3.5,
    "snap_note": null,
    "role_change": null,
@@ -3153,10 +3011,10 @@
    "book": "fanduel",
    "eligible": true,
    "p_market": 0.4877,
-   "p_model": 0.4763,
-   "p": 0.4871,
+   "p_model": 0.4837,
+   "p": 0.4875,
    "agree": false,
-   "why": "Typical game 4.4 (14 games, weighted avg 4.5; +7% from matchup and usage, mostly game script (favorites run more); NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
+   "why": "Typical game 4.1 (14 games, weighted avg 4.5; NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -3165,49 +3023,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 4.4 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "prop",
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "proj": 52.1,
-   "line": 45.5,
-   "snap_note": {
-    "before": 0.6490909090909092,
-    "now": 0.5349999999999999
-   },
-   "role_change": null,
-   "stat": "rushing_yards",
-   "missed": 0,
-   "windy": false,
-   "label": "Cam Skattebo Under 45.5 Rush yds",
-   "odds": -110.0,
-   "book": "betmgm",
-   "eligible": true,
-   "p_market": 0.4899,
-   "p_model": 0.4291,
-   "p": 0.4868,
-   "agree": false,
-   "why": "Typical game 52.1 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; -9% from matchup and usage, mostly the opponent's run defense (line yards allowed); DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "His snap share is 53% the last 2 games vs 65% before."
-    },
-    {
-     "dir": "con",
-     "text": "In a typical game he gets about 52.1 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 49%."
+     "text": "In a typical game he gets about 4.1 vs the line of 3.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3243,6 +3059,48 @@
     {
      "dir": "pro",
      "text": "In a typical game he gets about 5.0 vs the line of 5.5. My props model is untested against real prop lines, so treat this lightly."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "prop",
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "proj": 57.5,
+   "line": 45.5,
+   "snap_note": {
+    "before": 0.6490909090909092,
+    "now": 0.5349999999999999
+   },
+   "role_change": null,
+   "stat": "rushing_yards",
+   "missed": 0,
+   "windy": false,
+   "label": "Cam Skattebo Under 45.5 Rush yds",
+   "odds": -110.0,
+   "book": "betmgm",
+   "eligible": true,
+   "p_market": 0.4899,
+   "p_model": 0.372,
+   "p": 0.484,
+   "agree": false,
+   "why": "Typical game 57.5 (11 games, weighted avg 69.7; snap share 53% last 2 games vs 65% season; DET allows 68.6 rushing yards per game to RBs vs 93.8 average; run blocking: NYG line ranks 25 of 32 in line yards per run; DET run defense ranks 6 (1 = stingiest))",
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 57.5 vs the line of 45.5. My props model is untested against real prop lines, so treat this lightly."
+    },
+    {
+     "dir": "pro",
+     "text": "His snap share is 53% the last 2 games vs 65% before."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -3295,7 +3153,7 @@
    "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 4.4,
+   "proj": 4.1,
    "line": 2.5,
    "snap_note": null,
    "role_change": null,
@@ -3307,10 +3165,10 @@
    "book": "draftkings",
    "eligible": true,
    "p_market": 0.4831,
-   "p_model": 0.4487,
-   "p": 0.4814,
+   "p_model": 0.4561,
+   "p": 0.4818,
    "agree": false,
-   "why": "Typical game 4.4 (14 games, weighted avg 4.5; +7% from matchup and usage, mostly game script (favorites run more); NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
+   "why": "Typical game 4.1 (14 games, weighted avg 4.5; NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Avoid",
    "points": [
     {
@@ -3319,7 +3177,7 @@
     },
     {
      "dir": "con",
-     "text": "In a typical game he gets about 4.4 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 4.1 vs the line of 2.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3330,7 +3188,7 @@
    "kind": "prop",
    "player": "Jared Goff",
    "team": "DET",
-   "proj": 4.4,
+   "proj": 4.1,
    "line": 1.5,
    "snap_note": null,
    "role_change": null,
@@ -3342,15 +3200,15 @@
    "book": "betmgm",
    "eligible": true,
    "p_market": 0.4797,
-   "p_model": 0.4214,
-   "p": 0.4768,
+   "p_model": 0.4287,
+   "p": 0.4771,
    "agree": false,
-   "why": "Typical game 4.4 (14 games, weighted avg 4.5; +7% from matchup and usage, mostly game script (favorites run more); NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
+   "why": "Typical game 4.1 (14 games, weighted avg 4.5; NYG allows 25.4 rushing yards per game to QBs vs 15.8 average)",
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "In a typical game he gets about 4.4 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
+     "text": "In a typical game he gets about 4.1 vs the line of 1.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
@@ -3544,36 +3402,6 @@
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
-   "kind": "total",
-   "label": "Under 50.5",
-   "odds": -103.0,
-   "eligible": true,
-   "p_market": 0.4848,
-   "p_model": 0.4272,
-   "p": 0.456,
-   "agree": false,
-   "why": "Model total: 52.9",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "My model projects 52.9 total points vs the line of 50.5, which goes against it."
-    },
-    {
-     "dir": "con",
-     "text": "The total has moved from 48.5 to 50.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 48%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
    "kind": "prop",
    "player": "Amon-Ra St. Brown",
    "team": "DET",
@@ -3651,36 +3479,6 @@
     {
      "dir": "pro",
      "text": "His snap share is 43% the last 2 games vs 20% before."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "moneyline",
-   "label": "NYG ML",
-   "odds": 277.0,
-   "eligible": true,
-   "p_market": 0.2549,
-   "p_model": 0.3688,
-   "p": 0.2606,
-   "agree": false,
-   "why": "Model win chance: NYG 37%",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 25% of the time."
-    },
-    {
-     "dir": "con",
-     "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects NYG losing by 4.2. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   }
