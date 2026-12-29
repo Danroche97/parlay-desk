@@ -1,75 +1,75 @@
 {
  "params": {
-  "sd_total": 13.03,
-  "sd_margin": 12.41,
+  "sd_total": 13.09,
+  "sd_margin": 12.43,
   "weather": {
    "wind_free": 8,
-   "wind": -0.3335100215739261,
+   "wind": -0.2855260320542975,
    "cold": -3.0
   },
   "blend_weights": {
-   "total": 0.5,
+   "total": 0.45,
    "spread": 0.05
   },
-  "fitted": "2026-12-22",
-  "games": 432
+  "fitted": "2026-12-29",
+  "games": 448
  },
  "blend_weights": {
-  "total": 0.5,
+  "total": 0.45,
   "spread": 0.05
  },
  "blend_weights_raw": {
-  "total": 0.55,
+  "total": 0.45,
   "spread": 0.0
  },
  "logloss": {
   "total": {
-   "market": 0.6935378597899314,
-   "blend": 0.690235941196178
+   "market": 0.6933015635311833,
+   "blend": 0.6911315954210028
   },
   "spread": {
-   "market": 0.6918925991685945,
-   "blend": 0.6919078506769454
+   "market": 0.6914828100393622,
+   "blend": 0.691542705863884
   }
  },
- "total_mae_model": 10.214858936834819,
- "total_mae_line": 10.1875,
- "margin_mae_model": 9.77225234083856,
- "margin_mae_line": 9.586805555555555,
+ "total_mae_model": 10.267842472342194,
+ "total_mae_line": 10.207589285714286,
+ "margin_mae_model": 9.719523137840635,
+ "margin_mae_line": 9.517857142857142,
  "totals_when_disagree": {
   "2": [
    105,
-   190
+   197
   ],
   "3": [
-   57,
-   100
+   59,
+   106
   ],
   "4": [
-   32,
-   52
+   33,
+   56
   ],
   "5": [
    15,
-   21
+   22
   ]
  },
  "spreads_when_disagree": {
   "2": [
-   103,
-   193
+   107,
+   201
   ],
   "3": [
-   52,
-   108
+   54,
+   111
   ],
   "4": [
    21,
-   49
+   50
   ],
   "5": [
    12,
-   27
+   28
   ]
  },
  "weekly": [
@@ -77,7 +77,7 @@
    "season": 2025,
    "week": 3,
    "pick": "DET @ BAL: Over 53.5 (-115)",
-   "p": 0.568,
+   "p": 0.562,
    "hit": true,
    "market_pick_hit": true
   },
@@ -93,7 +93,7 @@
    "season": 2025,
    "week": 5,
    "pick": "MIN @ CLE: Under 35.5 (-112)",
-   "p": 0.578,
+   "p": 0.567,
    "hit": false,
    "market_pick_hit": true
   },
@@ -101,7 +101,7 @@
    "season": 2025,
    "week": 6,
    "pick": "DAL @ CAR: Over 47.5 (-115)",
-   "p": 0.578,
+   "p": 0.576,
    "hit": true,
    "market_pick_hit": true
   },
@@ -109,7 +109,7 @@
    "season": 2025,
    "week": 7,
    "pick": "CAR @ NYJ: Over 39.5 (-118)",
-   "p": 0.575,
+   "p": 0.572,
    "hit": false,
    "market_pick_hit": true
   },
@@ -125,7 +125,7 @@
    "season": 2025,
    "week": 9,
    "pick": "NO @ LA: Under 44.5 (-105)",
-   "p": 0.598,
+   "p": 0.587,
    "hit": true,
    "market_pick_hit": true
   },
@@ -140,16 +140,16 @@
   {
    "season": 2025,
    "week": 11,
-   "pick": "CHI @ MIN: Under 47.5 (-102)",
-   "p": 0.574,
+   "pick": "WAS @ MIA: MIA ML (-148)",
+   "p": 0.569,
    "hit": true,
    "market_pick_hit": true
   },
   {
    "season": 2025,
    "week": 12,
-   "pick": "CLE @ LV: Under 35.5 (-102)",
-   "p": 0.58,
+   "pick": "ATL @ NO: Under 41.5 (-118)",
+   "p": 0.572,
    "hit": true,
    "market_pick_hit": true
   },
@@ -157,7 +157,7 @@
    "season": 2025,
    "week": 13,
    "pick": "NYG @ NE: Over 46.5 (-115)",
-   "p": 0.569,
+   "p": 0.562,
    "hit": true,
    "market_pick_hit": true
   },
@@ -173,7 +173,7 @@
    "season": 2025,
    "week": 15,
    "pick": "LV @ PHI: Under 37.5 (-118)",
-   "p": 0.593,
+   "p": 0.578,
    "hit": true,
    "market_pick_hit": false
   },
@@ -188,16 +188,16 @@
   {
    "season": 2025,
    "week": 17,
-   "pick": "SEA @ CAR: Over 42.5 (-110)",
-   "p": 0.555,
+   "pick": "BAL @ GB: GB ML (-142)",
+   "p": 0.554,
    "hit": false,
    "market_pick_hit": false
   },
   {
    "season": 2025,
    "week": 18,
-   "pick": "CLE @ CIN: Under 47.5 (-118)",
-   "p": 0.577,
+   "pick": "SEA @ SF: SEA ML (-148)",
+   "p": 0.572,
    "hit": true,
    "market_pick_hit": true
   },
@@ -205,7 +205,7 @@
    "season": 2026,
    "week": 3,
    "pick": "HOU @ IND: Over 41.5 (-115)",
-   "p": 0.603,
+   "p": 0.593,
    "hit": false,
    "market_pick_hit": false
   },
@@ -213,7 +213,7 @@
    "season": 2026,
    "week": 4,
    "pick": "GB @ TB: Over 38.5 (-115)",
-   "p": 0.589,
+   "p": 0.581,
    "hit": false,
    "market_pick_hit": false
   },
@@ -221,23 +221,23 @@
    "season": 2026,
    "week": 5,
    "pick": "IND @ PIT: Over 41.5 (-110)",
-   "p": 0.588,
+   "p": 0.579,
    "hit": true,
    "market_pick_hit": true
   },
   {
    "season": 2026,
    "week": 6,
-   "pick": "BAL @ CLE: Over 39.5 (-112)",
-   "p": 0.573,
-   "hit": false,
+   "pick": "PIT @ TB: PIT ML (-142)",
+   "p": 0.568,
+   "hit": true,
    "market_pick_hit": false
   },
   {
    "season": 2026,
    "week": 7,
-   "pick": "CIN @ BAL: Over 46.5 (-108)",
-   "p": 0.551,
+   "pick": "CLE @ TEN: CLE ML (-130)",
+   "p": 0.547,
    "hit": true,
    "market_pick_hit": true
   },
@@ -245,7 +245,7 @@
    "season": 2026,
    "week": 8,
    "pick": "NE @ MIA: Over 41.5 (-108)",
-   "p": 0.587,
+   "p": 0.578,
    "hit": true,
    "market_pick_hit": true
   },
@@ -253,7 +253,7 @@
    "season": 2026,
    "week": 9,
    "pick": "CLE @ NO: Under 43.5 (-115)",
-   "p": 0.558,
+   "p": 0.553,
    "hit": false,
    "market_pick_hit": true
   },
@@ -261,7 +261,7 @@
    "season": 2026,
    "week": 10,
    "pick": "SEA @ LV: Under 40.5 (-112)",
-   "p": 0.589,
+   "p": 0.58,
    "hit": true,
    "market_pick_hit": true
   },
@@ -277,7 +277,7 @@
    "season": 2026,
    "week": 12,
    "pick": "SEA @ SF: Over 40.5 (-108)",
-   "p": 0.581,
+   "p": 0.572,
    "hit": false,
    "market_pick_hit": true
   },
@@ -285,7 +285,7 @@
    "season": 2026,
    "week": 13,
    "pick": "DET @ ATL: Under 54.5 (-108)",
-   "p": 0.615,
+   "p": 0.603,
    "hit": true,
    "market_pick_hit": false
   },
@@ -293,7 +293,7 @@
    "season": 2026,
    "week": 14,
    "pick": "NYG @ SEA: Over 39.5 (-116)",
-   "p": 0.571,
+   "p": 0.565,
    "hit": true,
    "market_pick_hit": false
   },
@@ -301,12 +301,20 @@
    "season": 2026,
    "week": 15,
    "pick": "NE @ KC: Over 36.5 (-124)",
-   "p": 0.581,
+   "p": 0.575,
    "hit": true,
+   "market_pick_hit": true
+  },
+  {
+   "season": 2026,
+   "week": 16,
+   "pick": "CIN @ IND: Under 53.5 (-104)",
+   "p": 0.587,
+   "hit": false,
    "market_pick_hit": true
   }
  ],
- "weekly_hits": 19,
- "weekly_n": 29,
- "market_pick_hits": 20
+ "weekly_hits": 20,
+ "weekly_n": 30,
+ "market_pick_hits": 21
 }
