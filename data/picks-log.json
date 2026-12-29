@@ -296,16 +296,16 @@
    "weekday": "Monday",
    "week": 16,
    "season": 2026,
-   "as_of": "2026-12-28T20:53+00:00",
+   "as_of": "2026-12-29T00:52+00:00",
    "first_kickoff": "2026-12-29T01:15:00+00:00",
    "games": 1,
    "top": {
     "hit": [
      "401873155|Amon-Ra St. Brown Under 6.5 Receptions",
+     "401873155|Over 50.5",
      "401873155|Jahmyr Gibbs Under 4.5 Receptions",
      "401873155|Isaiah Likely Over 4.5 Receptions",
-     "401873155|Malachi Fields Over 2.5 Receptions",
-     "401873155|Over 50.5"
+     "401873155|Malachi Fields Over 2.5 Receptions"
     ],
     "model": [
      "401873155|Jahmyr Gibbs Under 4.5 Receptions",
@@ -322,7 +322,9 @@
      "401873155|Jahmyr Gibbs Under 4.5 Receptions"
     ]
    },
-   "good": []
+   "good": [
+    "401873155|Amon-Ra St. Brown Under 6.5 Receptions"
+   ]
   }
  },
  "legs": {
@@ -1606,7 +1608,7 @@
    "p": 0.5643,
    "p_model": 0.705,
    "p_market": 0.5569,
-   "verdict": "Fair",
+   "verdict": "Good bet",
    "player": "Amon-Ra St. Brown",
    "team": "DET",
    "line": 6.5,
@@ -1930,10 +1932,10 @@
    "game": "NYG @ DET",
    "kind": "total",
    "label": "Over 50.5",
-   "odds": -111.0,
-   "p": 0.5343,
-   "p_model": 0.5653,
-   "p_market": 0.5033,
+   "odds": -117.0,
+   "p": 0.544,
+   "p_model": 0.5728,
+   "p_market": 0.5152,
    "verdict": "Fair",
    "player": null,
    "team": null,

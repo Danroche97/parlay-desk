@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-28T20:53+00:00",
+ "built": "2026-12-29T00:52+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.03,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 82 prop bets, fetched 25h ago",
+ "props": "cached, 82 prop bets, fetched 29h ago",
  "games": [
   {
    "id": "401873155",
@@ -45,38 +45,37 @@
    "venue": "Ford Field",
    "roof": "dome",
    "weather": {
-    "temp": 32.4,
-    "wind": 7.5,
-    "gusts": 23.3,
+    "temp": 32.0,
+    "wind": 7.2,
+    "gusts": 16.3,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
-     0,
-     2
+     0
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -7.0,
-    "home_spread_odds": -110.0,
+    "home_spread_odds": -114.0,
     "away_spread": 7.0,
-    "away_spread_odds": -109.0,
+    "away_spread_odds": -106.0,
     "total": 50.5,
-    "over_odds": -111.0,
-    "under_odds": -108.0,
-    "home_ml": -326.0,
-    "away_ml": 264.0,
+    "over_odds": -117.0,
+    "under_odds": -103.0,
+    "home_ml": -345.0,
+    "away_ml": 277.0,
     "open": {
      "home_spread": -5.5,
      "total": 48.5
     }
    },
    "projection": {
-    "home_pts": 28.3,
+    "home_pts": 28.5,
     "away_pts": 24.4,
-    "total": 52.6,
-    "margin": 3.9
+    "total": 52.9,
+    "margin": 4.2
    },
    "qbs": {
     "DET": {
@@ -94,18 +93,14 @@
    },
    "total_verdict": {
     "side": "Over",
-    "diff": 2.1,
+    "diff": 2.4,
     "strength": "No real edge",
-    "p": 0.534
+    "p": 0.544
    },
    "total_why": [
     {
      "text": "Team ratings: NYG 24.4, DET 28.5",
      "pts": 52.9
-    },
-    {
-     "text": "Amon-Ra St. Brown (WR, 29% of targets) is Questionable",
-     "pts": -0.2
     },
     {
      "text": "The total opened at 48.5 and has moved up to 50.5: the betting market leans over (news, weather or sharp money)",
@@ -119,28 +114,49 @@
    "injuries": {
     "home": [
      {
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "status": "Questionable",
-      "detail": "Ribs",
-      "role": "29% of targets"
-     },
-     {
-      "name": "Giovanni Manu",
+      "name": "Devin Cochran",
       "pos": "OT",
       "status": "Out",
-      "detail": "Knee",
+      "detail": "Knee - Meniscus",
       "role": ""
      },
      {
-      "name": "Trevor Nowaske",
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": "8% of targets"
+     },
+     {
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "status": "Out",
+      "detail": "Ankle",
+      "role": ""
+     },
+     {
+      "name": "Tyrus Wheat",
       "pos": "LB",
-      "status": "Questionable",
-      "detail": "Illness",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Ennis Rakestraw Jr.",
+      "pos": "CB",
+      "status": "Out",
+      "detail": "Coach's Decision",
       "role": ""
      }
     ],
     "away": [
+     {
+      "name": "Dominic Zvada",
+      "pos": "PK",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
      {
       "name": "Jon Runyan",
       "pos": "G",
@@ -149,25 +165,25 @@
       "role": ""
      },
      {
-      "name": "Deonte Banks",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Concussion",
-      "role": ""
-     },
-     {
-      "name": "Paulson Adebo",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Shoulder",
-      "role": ""
-     },
-     {
       "name": "Darnell Mooney",
       "pos": "WR",
       "status": "Out",
       "detail": "Knee",
       "role": "10% of targets"
+     },
+     {
+      "name": "J.C. Davis",
+      "pos": "OT",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
+     },
+     {
+      "name": "Thomas Fidone II",
+      "pos": "TE",
+      "status": "Out",
+      "detail": "Coach's Decision",
+      "role": ""
      }
     ]
    },
@@ -380,27 +396,27 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "DET ML",
-   "odds": -326.0,
+   "odds": -345.0,
    "eligible": false,
-   "p_market": 0.7358,
-   "p_model": 0.6236,
-   "p": 0.7302,
+   "p_market": 0.7451,
+   "p_model": 0.6312,
+   "p": 0.7394,
    "agree": true,
-   "why": "Model win chance: DET 62%",
+   "why": "Model win chance: DET 63%",
    "history": null,
    "verdict": "Good bet",
    "points": [
     {
      "dir": "pro",
-     "text": "Vegas has it as the likelier side: the odds imply it hits about 74% of the time."
+     "text": "Vegas has it as the likelier side: the odds imply it hits about 75% of the time."
     },
     {
      "dir": "pro",
      "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
     },
     {
-     "dir": "con",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That hurts your side."
+     "dir": "pro",
+     "text": "My model projects DET by 4.2. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   },
@@ -472,12 +488,8 @@
    "p": 0.5643,
    "agree": true,
    "why": "Typical game 5.0 (14 games, weighted avg 6.5; snap share 64% last 2 games vs 79% season; +4% from matchup and usage, mostly how far downfield he's targeted)",
-   "verdict": "Fair",
+   "verdict": "Good bet",
    "points": [
-    {
-     "dir": "con",
-     "text": "Amon-Ra St. Brown is questionable. If he's ruled out, books usually void the bet, which can mess with your parlay."
-    },
     {
      "dir": "pro",
      "text": "In a typical game he gets about 5.0 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
@@ -485,6 +497,40 @@
     {
      "dir": "pro",
      "text": "The odds imply it hits about 56% of the time."
+    },
+    {
+     "dir": "pro",
+     "text": "His snap share is 64% the last 2 games vs 79% before."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "total",
+   "label": "Over 50.5",
+   "odds": -117.0,
+   "eligible": true,
+   "p_market": 0.5152,
+   "p_model": 0.5728,
+   "p": 0.544,
+   "agree": true,
+   "why": "Model total: 52.9",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "My model projects 52.9 total points vs the line of 50.5, which backs this bet."
+    },
+    {
+     "dir": "pro",
+     "text": "The total has moved from 48.5 to 50.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 52%."
     }
    ]
   },
@@ -590,36 +636,6 @@
     {
      "dir": "pro",
      "text": "The odds imply it hits about 55% of the time."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
-   "kind": "total",
-   "label": "Over 50.5",
-   "odds": -111.0,
-   "eligible": true,
-   "p_market": 0.5033,
-   "p_model": 0.5653,
-   "p": 0.5343,
-   "agree": true,
-   "why": "Model total: 52.6",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "pro",
-     "text": "The total has moved from 48.5 to 50.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "pro",
-     "text": "My model projects 52.6 total points vs the line of 50.5, which backs this bet."
-    },
-    {
-     "dir": "con",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets), which could cost DET points."
     }
    ]
   },
@@ -1278,36 +1294,6 @@
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
-   "kind": "spread",
-   "label": "NYG +7",
-   "odds": -109.0,
-   "eligible": true,
-   "p_market": 0.4989,
-   "p_model": 0.5984,
-   "p": 0.5039,
-   "agree": true,
-   "why": "Model margin: DET +3.9",
-   "history": null,
-   "verdict": "Fair",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
-    },
-    {
-     "dir": "pro",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That helps your side."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
    "kind": "prop",
    "player": "J.J. McCarthy",
    "team": "NYG",
@@ -1375,16 +1361,16 @@
    "verdict": "Fair",
    "points": [
     {
-     "dir": "con",
-     "text": "Amon-Ra St. Brown is questionable. If he's ruled out, books usually void the bet, which can mess with your parlay."
-    },
-    {
      "dir": "pro",
      "text": "His snap share is 64% the last 2 games vs 79% before."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 65.2 vs the line of 70.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -1462,6 +1448,32 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
+   "kind": "spread",
+   "label": "DET -7",
+   "odds": -114.0,
+   "eligible": true,
+   "p_market": 0.5087,
+   "p_model": 0.4094,
+   "p": 0.5037,
+   "agree": false,
+   "why": "Model margin: DET +4.2",
+   "history": null,
+   "verdict": "Fair",
+   "points": [
+    {
+     "dir": "pro",
+     "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 51%."
     }
    ]
   },
@@ -1897,12 +1909,8 @@
    "p": 0.5008,
    "agree": true,
    "why": "Typical game 65.2 (14 games, weighted avg 78.1; snap share 64% last 2 games vs 79% season; +8% from matchup and usage, mostly his usual share of the team's targets/carries x how often the team throws/runs)",
-   "verdict": "Avoid",
+   "verdict": "Fair",
    "points": [
-    {
-     "dir": "con",
-     "text": "Amon-Ra St. Brown is questionable. If he's ruled out, books usually void the bet, which can mess with your parlay."
-    },
     {
      "dir": "pro",
      "text": "His snap share is 64% the last 2 games vs 79% before."
@@ -1910,6 +1918,10 @@
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "pro",
+     "text": "In a typical game he gets about 65.2 vs the line of 67.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2167,15 +2179,15 @@
    "points": [
     {
      "dir": "con",
-     "text": "Amon-Ra St. Brown is questionable. If he gets hurt early or plays limited, the over is dead."
-    },
-    {
-     "dir": "con",
      "text": "His snap share is 64% the last 2 games vs 79% before."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 65.2 vs the line of 67.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -2590,28 +2602,24 @@
    "game_id": "401873155",
    "day": "Monday",
    "kind": "spread",
-   "label": "DET -7",
-   "odds": -110.0,
+   "label": "NYG +7",
+   "odds": -106.0,
    "eligible": true,
-   "p_market": 0.5011,
-   "p_model": 0.4016,
-   "p": 0.4961,
-   "agree": false,
-   "why": "Model margin: DET +3.9",
+   "p_market": 0.4913,
+   "p_model": 0.5906,
+   "p": 0.4963,
+   "agree": true,
+   "why": "Model margin: DET +4.2",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
-     "dir": "pro",
+     "dir": "con",
      "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
     },
     {
      "dir": "con",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That hurts your side."
-    },
-    {
-     "dir": "con",
-     "text": "It's close to a coin flip: the odds imply about 50%."
+     "text": "It's close to a coin flip: the odds imply about 49%."
     }
    ]
   },
@@ -2687,15 +2695,15 @@
    "points": [
     {
      "dir": "con",
-     "text": "Amon-Ra St. Brown is questionable. If he gets hurt early or plays limited, the over is dead."
-    },
-    {
-     "dir": "con",
      "text": "His snap share is 64% the last 2 games vs 79% before."
     },
     {
      "dir": "con",
      "text": "It's close to a coin flip: the odds imply about 50%."
+    },
+    {
+     "dir": "con",
+     "text": "In a typical game he gets about 65.2 vs the line of 70.5. My props model is untested against real prop lines, so treat this lightly."
     }
    ]
   },
@@ -3431,36 +3439,6 @@
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
-   "kind": "total",
-   "label": "Under 50.5",
-   "odds": -108.0,
-   "eligible": true,
-   "p_market": 0.4967,
-   "p_model": 0.4347,
-   "p": 0.4657,
-   "agree": false,
-   "why": "Model total: 52.6",
-   "history": null,
-   "verdict": "Avoid",
-   "points": [
-    {
-     "dir": "con",
-     "text": "The total has moved from 48.5 to 50.5 since it opened: bettors are leaning over."
-    },
-    {
-     "dir": "con",
-     "text": "My model projects 52.6 total points vs the line of 50.5, which goes against it."
-    },
-    {
-     "dir": "pro",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets), which could cost DET points."
-    }
-   ]
-  },
-  {
-   "game": "NYG @ DET",
-   "game_id": "401873155",
-   "day": "Monday",
    "kind": "prop",
    "player": "Isaiah Likely",
    "team": "NYG",
@@ -3566,6 +3544,36 @@
    "game": "NYG @ DET",
    "game_id": "401873155",
    "day": "Monday",
+   "kind": "total",
+   "label": "Under 50.5",
+   "odds": -103.0,
+   "eligible": true,
+   "p_market": 0.4848,
+   "p_model": 0.4272,
+   "p": 0.456,
+   "agree": false,
+   "why": "Model total: 52.9",
+   "history": null,
+   "verdict": "Avoid",
+   "points": [
+    {
+     "dir": "con",
+     "text": "My model projects 52.9 total points vs the line of 50.5, which goes against it."
+    },
+    {
+     "dir": "con",
+     "text": "The total has moved from 48.5 to 50.5 since it opened: bettors are leaning over."
+    },
+    {
+     "dir": "con",
+     "text": "It's close to a coin flip: the odds imply about 48%."
+    }
+   ]
+  },
+  {
+   "game": "NYG @ DET",
+   "game_id": "401873155",
+   "day": "Monday",
    "kind": "prop",
    "player": "Amon-Ra St. Brown",
    "team": "DET",
@@ -3592,15 +3600,15 @@
    "points": [
     {
      "dir": "con",
-     "text": "Amon-Ra St. Brown is questionable. If he gets hurt early or plays limited, the over is dead."
-    },
-    {
-     "dir": "con",
      "text": "In a typical game he gets about 5.0 vs the line of 6.5. My props model is untested against real prop lines, so treat this lightly."
     },
     {
      "dir": "con",
      "text": "The odds imply it hits only about 44% of the time."
+    },
+    {
+     "dir": "con",
+     "text": "His snap share is 64% the last 2 games vs 79% before."
     }
    ]
   },
@@ -3652,27 +3660,27 @@
    "day": "Monday",
    "kind": "moneyline",
    "label": "NYG ML",
-   "odds": 264.0,
+   "odds": 277.0,
    "eligible": true,
-   "p_market": 0.2642,
-   "p_model": 0.3764,
-   "p": 0.2698,
+   "p_market": 0.2549,
+   "p_model": 0.3688,
+   "p": 0.2606,
    "agree": false,
-   "why": "Model win chance: NYG 38%",
+   "why": "Model win chance: NYG 37%",
    "history": null,
    "verdict": "Avoid",
    "points": [
     {
      "dir": "con",
-     "text": "Vegas has it as the underdog side: the odds imply it hits only about 26% of the time."
+     "text": "Vegas has it as the underdog side: the odds imply it hits only about 25% of the time."
     },
     {
      "dir": "con",
      "text": "The line has moved toward DET since it opened (DET -5.5 to -7)."
     },
     {
-     "dir": "pro",
-     "text": "DET Amon-Ra St. Brown is questionable (29% of targets). That helps your side."
+     "dir": "con",
+     "text": "My model projects NYG losing by 4.2. It's weaker than Vegas on sides, so this is a lean, not a reason on its own."
     }
    ]
   }
