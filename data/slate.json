@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "built": "2026-12-29T19:04+00:00",
+ "built": "2026-12-30T01:55+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.09,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 0 prop bets, fetched 47h ago",
+ "props": "cached, 0 prop bets, fetched 54h ago",
  "games": [],
  "legs": [],
  "league": {
