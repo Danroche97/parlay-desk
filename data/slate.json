@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "built": "2027-01-01T02:51+00:00",
+ "built": "2027-01-01T03:09+00:00",
  "data_through_week": 16,
  "params": {
   "sd_total": 13.09,
@@ -28,7 +28,7 @@
    "luck": 0.0
   }
  },
- "props": "cached, 0 prop bets, fetched 103h ago",
+ "props": "cached, 0 prop bets, fetched 104h ago",
  "games": [
   {
    "id": "401873156",
@@ -46,8 +46,8 @@
    "roof": "outdoor",
    "weather": {
     "temp": 32.5,
-    "wind": 2.3,
-    "gusts": 6.5,
+    "wind": 2.4,
+    "gusts": 6.9,
     "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
@@ -138,6 +138,13 @@
     ],
     "away": [
      {
+      "name": "Kaimon Rucker",
+      "pos": "LB",
+      "status": "Questionable",
+      "detail": "Shoulder",
+      "role": ""
+     },
+     {
       "name": "Aeneas Peebles",
       "pos": "DT",
       "status": "Out",
@@ -163,13 +170,6 @@
       "pos": "DT",
       "status": "Out",
       "detail": "Coach's Decision",
-      "role": ""
-     },
-     {
-      "name": "Chidobe Awuzie",
-      "pos": "CB",
-      "status": "Out",
-      "detail": "Neck",
       "role": ""
      }
     ]
@@ -385,7 +385,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -6.5,
     "home_spread_odds": -110.0,
     "away_spread": 6.5,
@@ -748,7 +748,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 7.5,
     "home_spread_odds": -117.0,
     "away_spread": -7.5,
@@ -1107,7 +1107,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 2.5,
     "home_spread_odds": -115.0,
     "away_spread": -2.5,
@@ -1463,7 +1463,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -6.5,
     "home_spread_odds": -109.0,
     "away_spread": 6.5,
@@ -1825,7 +1825,7 @@
     "temp": 65.0,
     "wind": 11.8,
     "gusts": 22.8,
-    "precip_prob": 86,
+    "precip_prob": 84,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -1835,7 +1835,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.0,
     "home_spread_odds": -106.0,
     "away_spread": 3.0,
@@ -2190,7 +2190,7 @@
     "temp": 52.4,
     "wind": 7.8,
     "gusts": 23.5,
-    "precip_prob": 12,
+    "precip_prob": 10,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2198,7 +2198,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 2.5,
     "home_spread_odds": -102.0,
     "away_spread": -2.5,
@@ -2542,7 +2542,7 @@
     "temp": 73.2,
     "wind": 10.9,
     "gusts": 11.4,
-    "precip_prob": 1,
+    "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -2551,7 +2551,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 16.5,
     "home_spread_odds": -114.0,
     "away_spread": -16.5,
@@ -2559,7 +2559,7 @@
     "total": 44.5,
     "over_odds": -105.0,
     "under_odds": -114.0,
-    "home_ml": 920.0,
+    "home_ml": 930.0,
     "away_ml": -1660.0,
     "open": {
      "home_spread": 7.5,
@@ -2917,7 +2917,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.5,
     "home_spread_odds": -104.0,
     "away_spread": -3.5,
@@ -3285,7 +3285,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.5,
     "home_spread_odds": -103.0,
     "away_spread": -3.5,
@@ -3797,7 +3797,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 3.5,
     "home_spread_odds": -108.0,
     "away_spread": -3.5,
@@ -4150,7 +4150,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 4.5,
     "home_spread_odds": -105.0,
     "away_spread": -4.5,
@@ -4489,7 +4489,7 @@
     "temp": 42.3,
     "wind": 11.5,
     "gusts": 34.7,
-    "precip_prob": 1,
+    "precip_prob": 0,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -4497,7 +4497,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -5.5,
     "home_spread_odds": -114.0,
     "away_spread": 5.5,
@@ -4860,7 +4860,7 @@
     "temp": 52.5,
     "wind": 6.0,
     "gusts": 10.7,
-    "precip_prob": 64,
+    "precip_prob": 68,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -4868,7 +4868,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -15.5,
     "home_spread_odds": -112.0,
     "away_spread": 15.5,
@@ -5235,7 +5235,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": 2.5,
     "home_spread_odds": -102.0,
     "away_spread": -2.5,
@@ -5565,7 +5565,7 @@
     "temp": 46.7,
     "wind": 17.6,
     "gusts": 38.0,
-    "precip_prob": 36,
+    "precip_prob": 22,
     "precip_in": 0.0,
     "snow_in": 0.0,
     "codes": [
@@ -5573,7 +5573,7 @@
     ]
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "home_spread": -3.5,
     "home_spread_odds": -107.0,
     "away_spread": 3.5,
@@ -5916,9 +5916,9 @@
    "label": "BUF ML",
    "odds": -1660.0,
    "eligible": false,
-   "p_market": 0.9058,
+   "p_market": 0.9067,
    "p_model": 0.8018,
-   "p": 0.9006,
+   "p": 0.9014,
    "agree": true,
    "why": "Model win chance: BUF 80%",
    "history": null,
@@ -8576,11 +8576,11 @@
    "day": "Sunday",
    "kind": "moneyline",
    "label": "MIA ML",
-   "odds": 920.0,
+   "odds": 930.0,
    "eligible": true,
-   "p_market": 0.0942,
+   "p_market": 0.0933,
    "p_model": 0.1982,
-   "p": 0.0994,
+   "p": 0.0986,
    "agree": false,
    "why": "Model win chance: MIA 20%",
    "history": null,
