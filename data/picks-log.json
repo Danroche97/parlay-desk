@@ -355,7 +355,7 @@
    "weekday": "Saturday",
    "week": 17,
    "season": 2026,
-   "as_of": "2027-01-01T03:09+00:00",
+   "as_of": "2027-01-01T11:22+00:00",
    "first_kickoff": "2027-01-02T21:30:00+00:00",
    "games": 2,
    "top": {
@@ -385,7 +385,7 @@
    "weekday": "Sunday",
    "week": 17,
    "season": 2026,
-   "as_of": "2027-01-01T03:09+00:00",
+   "as_of": "2027-01-01T11:22+00:00",
    "first_kickoff": "2027-01-03T18:00:00+00:00",
    "games": 12,
    "top": {
@@ -397,8 +397,8 @@
      "401873164|NO ML"
     ],
     "model": [
-     "401873170|Over 38.5",
      "401873164|NO ML",
+     "401873170|Over 38.5",
      "401873161|MIA +16.5",
      "401873157|Over 38.5",
      "401873162|IND +6.5"
@@ -424,7 +424,7 @@
    "weekday": "Monday",
    "week": 17,
    "season": 2026,
-   "as_of": "2027-01-01T03:09+00:00",
+   "as_of": "2027-01-01T11:22+00:00",
    "first_kickoff": "2027-01-05T01:15:00+00:00",
    "games": 1,
    "top": {
@@ -2090,7 +2090,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Thursday"
+   "day": "Thursday",
+   "result": "win",
+   "actual": 67.0
   },
   "401873160|Over 43.5": {
    "game_id": "401873160",
@@ -2142,10 +2144,10 @@
    "game": "DEN @ NE",
    "kind": "moneyline",
    "label": "DEN ML",
-   "odds": -142.0,
-   "p": 0.5655,
+   "odds": -145.0,
+   "p": 0.5707,
    "p_model": 0.6038,
-   "p_market": 0.5635,
+   "p_market": 0.5689,
    "verdict": "Good bet",
    "player": null,
    "team": null,
@@ -2158,9 +2160,9 @@
    "kind": "moneyline",
    "label": "PIT ML",
    "odds": -146.0,
-   "p": 0.564,
+   "p": 0.565,
    "p_model": 0.4568,
-   "p_market": 0.5696,
+   "p_market": 0.5707,
    "verdict": "Good bet",
    "player": null,
    "team": null,
@@ -2225,7 +2227,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Thursday"
+   "day": "Thursday",
+   "result": "win",
+   "actual": -7.0
   },
   "401873156|CIN -10.5": {
    "game_id": "401873156",
@@ -2240,7 +2244,9 @@
    "player": null,
    "team": null,
    "line": null,
-   "day": "Thursday"
+   "day": "Thursday",
+   "result": "loss",
+   "actual": 7.0
   },
   "401873160|Under 43.5": {
    "game_id": "401873160",
@@ -2293,10 +2299,10 @@
    "kind": "total",
    "label": "Over 40.5",
    "odds": -117.0,
-   "p": 0.534,
-   "p_model": 0.5569,
+   "p": 0.5301,
+   "p_model": 0.5483,
    "p_market": 0.5152,
-   "verdict": "Fair",
+   "verdict": "Avoid",
    "player": null,
    "team": null,
    "line": null,
@@ -2353,8 +2359,8 @@
    "kind": "total",
    "label": "Over 38.5",
    "odds": -114.0,
-   "p": 0.5997,
-   "p_model": 0.711,
+   "p": 0.5966,
+   "p_model": 0.7041,
    "p_market": 0.5087,
    "verdict": "Good bet",
    "player": null,
@@ -2367,71 +2373,71 @@
   "methods": {
    "hit": {
     "top1": {
-     "w": 5,
+     "w": 6,
      "l": 3,
      "push": 1,
-     "expected": 4.5,
-     "rate": 0.625
+     "expected": 5.0,
+     "rate": 0.667
     },
     "top3": {
-     "w": 14,
+     "w": 16,
      "l": 10,
      "push": 1,
-     "expected": 13.2,
-     "rate": 0.583
+     "expected": 14.2,
+     "rate": 0.615
     },
     "top5": {
-     "w": 20,
+     "w": 22,
      "l": 17,
      "push": 2,
-     "expected": 20.3,
-     "rate": 0.541
+     "expected": 21.3,
+     "rate": 0.564
     }
    },
    "model": {
     "top1": {
-     "w": 2,
+     "w": 3,
      "l": 6,
      "push": 1,
-     "expected": 5.9,
-     "rate": 0.25
+     "expected": 6.6,
+     "rate": 0.333
     },
     "top3": {
-     "w": 11,
+     "w": 13,
      "l": 13,
      "push": 1,
-     "expected": 16.8,
-     "rate": 0.458
+     "expected": 18.0,
+     "rate": 0.5
     },
     "top5": {
-     "w": 20,
+     "w": 22,
      "l": 18,
      "push": 1,
-     "expected": 26.0,
-     "rate": 0.526
+     "expected": 27.2,
+     "rate": 0.55
     }
    },
    "vegas": {
     "top1": {
      "w": 7,
-     "l": 2,
+     "l": 3,
      "push": 0,
-     "expected": 4.9,
-     "rate": 0.778
+     "expected": 5.4,
+     "rate": 0.7
     },
     "top3": {
-     "w": 15,
-     "l": 8,
+     "w": 16,
+     "l": 9,
      "push": 2,
-     "expected": 12.5,
-     "rate": 0.652
+     "expected": 13.5,
+     "rate": 0.64
     },
     "top5": {
-     "w": 22,
-     "l": 15,
+     "w": 23,
+     "l": 16,
      "push": 2,
-     "expected": 20.1,
-     "rate": 0.595
+     "expected": 21.1,
+     "rate": 0.59
     }
    }
   },
@@ -2738,25 +2744,25 @@
     "weekday": "Thursday",
     "week": 17,
     "hit": {
-     "w": 0,
+     "w": 2,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.0,
+     "rate": 1.0
     },
     "model": {
-     "w": 0,
+     "w": 2,
      "l": 0,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.2,
+     "rate": 1.0
     },
     "vegas": {
-     "w": 0,
-     "l": 0,
+     "w": 1,
+     "l": 1,
      "push": 0,
-     "expected": 0,
-     "rate": null
+     "expected": 1.0,
+     "rate": 0.5
     },
     "good": {
      "w": 0,
@@ -2875,18 +2881,18 @@
   },
   "by_kind": {
    "spread": {
-    "w": 2,
+    "w": 3,
     "l": 1,
     "push": 1,
-    "expected": 1.5,
-    "rate": 0.667
+    "expected": 2.0,
+    "rate": 0.75
    },
    "total": {
-    "w": 3,
+    "w": 4,
     "l": 6,
     "push": 0,
-    "expected": 4.9,
-    "rate": 0.333
+    "expected": 5.4,
+    "rate": 0.4
    },
    "prop": {
     "w": 14,
